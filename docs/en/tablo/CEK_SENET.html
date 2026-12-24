@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CEK_SENET table: Cheques and promissory notes | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox table CEK_SENET: Cheques and promissory notes. Descriptions and types of its 55 fields: BLKODU, EVRAK_TURU, EVRAK_DURUMU, BANKA_DURUMU, TARIHI, VADESI.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CEK_SENET.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CEK_SENET.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CEK_SENET.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Table Guide", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CEK_SENET", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CEK_SENET.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m10">Cheques, Notes and Currency</a></nav>
+<h1><code>CEK_SENET</code> table</h1>
+<p>Cheques and promissory notes. Part of the Cheques, Notes and Currency module in the Akınsoft Wolvox database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>BLKODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Record number (primary key)</td><td>bigint</td></tr>
+<tr><td><code>EVRAK_TURU</code></td><td>Document type (1 customer cheque, 2 customer note, 3 own cheque, 4 own note)</td><td>smallint</td></tr>
+<tr><td><code>EVRAK_DURUMU</code></td><td>Document status</td><td>smallint</td></tr>
+<tr><td><code>BANKA_DURUMU</code></td><td>Bank status</td><td>smallint</td></tr>
+<tr><td><code>TARIHI</code></td><td>Date</td><td>timestamp</td></tr>
+<tr><td><code>VADESI</code></td><td>Due date</td><td>timestamp</td></tr>
+<tr><td><code>ODEME_TARIHI</code></td><td>Payment date</td><td>timestamp</td></tr>
+<tr><td><code>BANKA_ADI</code></td><td>Bank name</td><td>varchar (70)</td></tr>
+<tr><td><code>KASA_ADI</code></td><td>Cash account name</td><td>varchar (20)</td></tr>
+<tr><td><code>EVRAK_NO</code></td><td>Document number</td><td>varchar (30)</td></tr>
+<tr><td><code>KESIDE_YERI</code></td><td>Place of issue</td><td>varchar (30)</td></tr>
+<tr><td><code>EVRAK_BANKA</code></td><td>Bank of the document</td><td>varchar (40)</td></tr>
+<tr><td><code>BANKA_SUBESI</code></td><td>Bank branch</td><td>varchar (30)</td></tr>
+<tr><td><code>BANKA_HESAPNO</code></td><td>Bank account number</td><td>varchar (32)</td></tr>
+<tr><td><code>KPBDVZ</code></td><td>Whether the document is in local or foreign currency</td><td>smallint</td></tr>
+<tr><td><code>KPB_TUTARI</code></td><td>Amount (local currency)</td><td>double precision</td></tr>
+<tr><td><code>DOVIZ_TUTARI</code></td><td>Amount in foreign currency</td><td>double precision</td></tr>
+<tr><td><code>DOVIZ_BIRIMI</code></td><td>Currency</td><td>varchar (4)</td></tr>
+<tr><td><code>DOVIZ_ALIS</code></td><td>Buying rate at document time</td><td>double precision</td></tr>
+<tr><td><code>DOVIZ_SATIS</code></td><td>Selling rate at document time</td><td>double precision</td></tr>
+<tr><td><code>ODKS_ADI</code></td><td>Payer&#x27;s first name</td><td>varchar (50)</td></tr>
+<tr><td><code>ODKS_SOYADI</code></td><td>Payer&#x27;s last name</td><td>varchar (50)</td></tr>
+<tr><td><code>ODKS_UNVANI</code></td><td>Payer&#x27;s company name</td><td>varchar (250)</td></tr>
+<tr><td><code>ODKS_TEL</code></td><td>Payer&#x27;s phone</td><td>varchar (15)</td></tr>
+<tr><td><code>ODKS_ADRESI</code></td><td>Payer&#x27;s address</td><td>varchar (250)</td></tr>
+<tr><td><code>KEFIL_ADI</code></td><td>Guarantor name</td><td>varchar (50)</td></tr>
+<tr><td><code>KEFIL_SOYADI</code></td><td>Guarantor last name</td><td>varchar (50)</td></tr>
+<tr><td><code>KEFIL_VERGI_NO</code></td><td>Guarantor tax number</td><td>varchar (20)</td></tr>
+<tr><td><code>KEFIL_VERGI_DR</code></td><td>Guarantor tax office</td><td>varchar (250)</td></tr>
+<tr><td><code>KEFIL_ADRESI</code></td><td>Guarantor address</td><td>varchar (250)</td></tr>
+<tr><td><code>KEFIL_TELEFON</code></td><td>Guarantor phone</td><td>varchar (20)</td></tr>
+<tr><td><code>CIRO1</code></td><td>Endorsement 1</td><td>varchar (100)</td></tr>
+<tr><td><code>CIRO2</code></td><td>Endorsement 2</td><td>varchar (100)</td></tr>
+<tr><td><code>NOT1</code></td><td>Note 1</td><td>varchar (100)</td></tr>
+<tr><td><code>NOT2</code></td><td>Note 2</td><td>varchar (100)</td></tr>
+<tr><td><code>TEMINAT_MI</code></td><td>Is it a guarantee?</td><td>smallint</td></tr>
+<tr><td><code>KAYDEDEN</code></td><td>User who created the record</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISTIREN</code></td><td>User who last changed the record</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISTIRME_TARIHI</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>BLBNHSKODU</code></td><td>Number of the linked record (<code>BANKA_HESAP.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>SILINDI</code></td><td>Is deleted? Filter with <code>SILINDI = 0</code> in reports</td><td>smallint</td></tr>
+<tr><td><code>BLCRKODU</code></td><td>Number of the linked record (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>PROTESTO_OLDU</code></td><td>Has it been protested?</td><td>smallint</td></tr>
+<tr><td><code>ODKS_CARIKODU</code></td><td>Payer&#x27;s account code</td><td>varchar (30)</td></tr>
+<tr><td><code>CEK_TANIMI</code></td><td>Cheque definition</td><td>varchar (30)</td></tr>
+<tr><td><code>GM_ENTEGRASYON</code></td><td>General ledger transfer information</td><td>smallint</td></tr>
+<tr><td><code>DOVIZ_HES_ISLE</code></td><td>Post to the currency account?</td><td>smallint</td></tr>
+<tr><td><code>OZEL_KODU</code></td><td>Special code</td><td>varchar (20)</td></tr>
+<tr><td><code>DEVIR</code></td><td>Is an opening (carry-forward) record?</td><td>smallint</td></tr>
+<tr><td><code>ASIL_BORCLU</code></td><td>Principal debtor</td><td>smallint</td></tr>
+<tr><td><code>OZEL_KODU2</code></td><td>Special code 2</td><td>varchar (20)</td></tr>
+<tr><td><code>OFFLINE_DURUM</code></td><td>Offline synchronisation status</td><td>smallint</td></tr>
+<tr><td><code>SOURCE_APP</code></td><td>Application that created the record</td><td>varchar (20)</td></tr>
+<tr><td><code>ODENEN_TUTAR</code></td><td>Paid amount</td><td>double precision</td></tr>
+<tr><td><code>KALAN_TUTAR</code></td><td>Remaining amount</td><td>double precision</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLBNHSKODU</code></td><td><a href="BANKA_HESAP.html"><code>BANKA_HESAP</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="KASAHR.html"><code>KASAHR</code></a>, <a href="CEK_SENET_DT.html"><code>CEK_SENET_DT</code></a></p>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/11-cek-doviz.md#cek_senet">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CEK_SENET.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

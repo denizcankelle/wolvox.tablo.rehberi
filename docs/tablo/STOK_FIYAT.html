@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STOK_FIYAT tablosu: Stok fiyatları (alış ve satış) | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox STOK_FIYAT tablosu: Stok fiyatları (alış ve satış). 16 alanın Türkçe açıklaması ve tipi: BLKODU, BLSTKODU, TANIMI, BARKODU, HESAP, BIRIMI.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_FIYAT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_FIYAT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_FIYAT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Tablo Rehberi", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "STOK_FIYAT", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_FIYAT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m2">Fiyat, İskonto ve Kampanya</a></nav>
+<h1><code>STOK_FIYAT</code> tablosu</h1>
+<p>Stok fiyatları (alış ve satış). Akınsoft Wolvox veritabanında, Fiyat, İskonto ve Kampanya modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>BLKODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
+<tr><td><code>BLSTKODU</code></td><td>Bağlı kaydın numarası (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>TANIMI</code></td><td>Tanım</td><td>varchar (20)</td></tr>
+<tr><td><code>BARKODU</code></td><td>Barkod</td><td>varchar (100)</td></tr>
+<tr><td><code>HESAP</code></td><td>Hesap</td><td>varchar (4)</td></tr>
+<tr><td><code>BIRIMI</code></td><td>Birim</td><td>varchar (15)</td></tr>
+<tr><td><code>FIYATI</code></td><td>Fiyat (KDV hariç)</td><td>double precision</td></tr>
+<tr><td><code>ALIS_SATIS</code></td><td>Alış mı satış mı? (1 alış, 2 satış)</td><td>smallint</td></tr>
+<tr><td><code>KPB_MI</code></td><td>Yerel para mı? (1 yerel para, 2 döviz)</td><td>smallint</td></tr>
+<tr><td><code>FIYAT_NO</code></td><td>Fiyat numarası</td><td>smallint</td></tr>
+<tr><td><code>KAYNAK_FIYAT_TIPI</code></td><td>Marjın hesaplandığı fiyatın tipi</td><td>smallint</td></tr>
+<tr><td><code>KAYNAK_FIYAT_INDEX</code></td><td>Marjın hesaplandığı fiyatın numarası</td><td>smallint</td></tr>
+<tr><td><code>KAR_MARJI</code></td><td>Kâr marjı</td><td>double precision</td></tr>
+<tr><td><code>ALIS_FIYATI_DEGISTI</code></td><td>Alış fiyatı değişti mi?</td><td>smallint</td></tr>
+<tr><td><code>OFFLINE_GUID</code></td><td>Çevrimdışı eşitleme kimliği</td><td>varchar (40)</td></tr>
+<tr><td><code>FIYAT_DEG_TARIHI</code></td><td>Fiyatın değiştiği tarih</td><td>timestamp</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/03-fiyat.md#stok_fiyat">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/STOK_FIYAT.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

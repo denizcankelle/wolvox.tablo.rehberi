@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ADISYONFIS tablosu: Adisyon fişleri | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox ADISYONFIS tablosu: Adisyon fişleri. 40 alanın Türkçe açıklaması ve tipi: BLKODU, MASAADI, ADISYONNO, BLCRKODU, DURUMU, ACILISTARIHI.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYONFIS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYONFIS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ADISYONFIS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Tablo Rehberi", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ADISYONFIS", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYONFIS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m16">Restoran (Adisyon)</a></nav>
+<h1><code>ADISYONFIS</code> tablosu</h1>
+<p>Adisyon fişleri *. Akınsoft Wolvox veritabanında, Restoran (Adisyon) modülünde yer alır.</p>
+<p class="not">Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>BLKODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
+<tr><td><code>MASAADI</code></td><td>Masa adı</td><td>varchar (20)</td></tr>
+<tr><td><code>ADISYONNO</code></td><td>Adisyon numarası</td><td>integer</td></tr>
+<tr><td><code>BLCRKODU</code></td><td>Bağlı kaydın numarası (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>DURUMU</code></td><td>Durum</td><td>integer</td></tr>
+<tr><td><code>ACILISTARIHI</code></td><td>Açılış zamanı</td><td>timestamp</td></tr>
+<tr><td><code>KAPANISTARIHI</code></td><td>Kapanış zamanı</td><td>timestamp</td></tr>
+<tr><td><code>OZELKODU</code></td><td>Özel kod</td><td>varchar (100)</td></tr>
+<tr><td><code>ADI</code></td><td>Ad</td><td>varchar (50)</td></tr>
+<tr><td><code>SOYADI</code></td><td>Soyad</td><td>varchar (50)</td></tr>
+<tr><td><code>TICARI_UNVANI</code></td><td>Ticari unvan</td><td>varchar (250)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (400)</td></tr>
+<tr><td><code>GARSONADI</code></td><td>Garsonun adı</td><td>varchar (50)</td></tr>
+<tr><td><code>GARSONSOYADI</code></td><td>Garsonun soyadı</td><td>varchar (50)</td></tr>
+<tr><td><code>ADRES</code></td><td>Adres</td><td>varchar (250)</td></tr>
+<tr><td><code>KISISAYISI</code></td><td>Kişi sayısı</td><td>integer</td></tr>
+<tr><td><code>ARATUTAR</code></td><td>Ara tutar</td><td>double precision</td></tr>
+<tr><td><code>INDIRIM</code></td><td>İndirim</td><td>double precision</td></tr>
+<tr><td><code>TOPLAMTUTAR</code></td><td>Toplam tutar</td><td>double precision</td></tr>
+<tr><td><code>BLFTKODU</code></td><td>Bağlı kaydın numarası (<code>FATURA.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLRZVKODU</code></td><td>Bağlı kaydın numarası (<code>ADISYON_REZERVASYON.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>INDIRIMORANI</code></td><td>İndirim oranı</td><td>double precision</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>OFFLINE_DURUM</code></td><td>Çevrimdışı eşitleme durumu</td><td>smallint</td></tr>
+<tr><td><code>TESLIM_DURUM</code></td><td>Teslim durumu</td><td>smallint</td></tr>
+<tr><td><code>CIKIS_ZAMANI</code></td><td>Çıkış zamanı</td><td>timestamp</td></tr>
+<tr><td><code>DONUS_ZAMANI</code></td><td>Dönüş zamanı</td><td>timestamp</td></tr>
+<tr><td><code>DOVIZ_BIRIMI</code></td><td>Döviz birimi</td><td>varchar (6)</td></tr>
+<tr><td><code>TELEFON</code></td><td>Telefon</td><td>varchar (20)</td></tr>
+<tr><td><code>BARKODU</code></td><td>Barkod</td><td>varchar (100)</td></tr>
+<tr><td><code>MUHASEBELENDI</code></td><td>Muhasebeleşti mi?</td><td>smallint</td></tr>
+<tr><td><code>OFFLINE_GUID</code></td><td>Çevrimdışı eşitleme kimliği</td><td>varchar (40)</td></tr>
+<tr><td><code>YAZDIRILDI</code></td><td>Yazdırıldı mı?</td><td>smallint</td></tr>
+<tr><td><code>ONLINE_ID</code></td><td>Çevrimiçi sistemdeki kimliği</td><td>varchar (520)</td></tr>
+<tr><td><code>ARATUTAR_DVZ</code></td><td>Ara tutar (döviz)</td><td>double precision</td></tr>
+<tr><td><code>INDIRIM_DVZ</code></td><td>İndirim (döviz)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAMTUTAR_DVZ</code></td><td>Toplam tutar (döviz)</td><td>double precision</td></tr>
+<tr><td><code>DEGISTIRME_TARIHI</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>MASATIPI</code></td><td>Masa tipi</td><td>smallint</td></tr>
+<tr><td><code>OZELKODU2</code></td><td>Özel kod 2</td><td>varchar (100)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLFTKODU</code></td><td><a href="FATURA.html"><code>FATURA</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLRZVKODU</code></td><td><a href="ADISYON_REZERVASYON.html"><code>ADISYON_REZERVASYON</code></a></td><td>BLKODU ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="OKC_ANDROID_SATIS.html"><code>OKC_ANDROID_SATIS</code></a>, <a href="KREDILIKARTHR.html"><code>KREDILIKARTHR</code></a>, <a href="ADISYONHAREKET.html"><code>ADISYONHAREKET</code></a>, <a href="ADISYONODEME.html"><code>ADISYONODEME</code></a>, <a href="ADISYONODEMEHR.html"><code>ADISYONODEMEHR</code></a>, <a href="ADISYONCARIHR.html"><code>ADISYONCARIHR</code></a>, <a href="ADISYONHAREKETPRINT.html"><code>ADISYONHAREKETPRINT</code></a>, <a href="ADISYONMUTFAKPRINT.html"><code>ADISYONMUTFAKPRINT</code></a>, <a href="ADISYON_MUTFAK.html"><code>ADISYON_MUTFAK</code></a>, <a href="ADISYON_MUTFAK_MESAJ.html"><code>ADISYON_MUTFAK_MESAJ</code></a>, <a href="HHOURS_HAREKET.html"><code>HHOURS_HAREKET</code></a>, <a href="EADISYONHR.html"><code>EADISYONHR</code></a></p>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/17-restoran.md#adisyonfis">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ADISYONFIS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

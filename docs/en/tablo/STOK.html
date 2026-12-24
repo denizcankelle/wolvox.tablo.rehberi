@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STOK table: Item cards | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox table STOK: Item cards. Descriptions and types of its 102 fields: BLKODU, STOKKODU, STOK_ADI, OZEL_KODU1, OZEL_KODU2, OZEL_KODU3.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Table Guide", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "STOK", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m0">Item Cards</a></nav>
+<h1><code>STOK</code> table</h1>
+<p>Item cards. Part of the Item Cards module in the Akınsoft Wolvox database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>BLKODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Record number (primary key)</td><td>bigint</td></tr>
+<tr><td><code>STOKKODU</code></td><td>Item code</td><td>varchar (30)</td></tr>
+<tr><td><code>STOK_ADI</code></td><td>Item name</td><td>varchar (250)</td></tr>
+<tr><td><code>OZEL_KODU1</code></td><td>Special code 1</td><td>varchar (20)</td></tr>
+<tr><td><code>OZEL_KODU2</code></td><td>Special code 2</td><td>varchar (20)</td></tr>
+<tr><td><code>OZEL_KODU3</code></td><td>Special code 3</td><td>varchar (20)</td></tr>
+<tr><td><code>ARA_GRUBU</code></td><td>Middle group</td><td>varchar (35)</td></tr>
+<tr><td><code>ALT_GRUBU</code></td><td>Sub group</td><td>varchar (35)</td></tr>
+<tr><td><code>BIRIMI</code></td><td>Unit</td><td>varchar (15)</td></tr>
+<tr><td><code>KDV_ORANI</code></td><td>VAT rate</td><td>double precision</td></tr>
+<tr><td><code>ALIS_ISKONTO_KULLAN</code></td><td>Uses purchase discounts?</td><td>smallint</td></tr>
+<tr><td><code>SATIS_ISKONTO_KULLAN</code></td><td>Uses sales discounts?</td><td>smallint</td></tr>
+<tr><td><code>ALIS_ISKONTO_ORANI</code></td><td>Purchase discount rate</td><td>double precision</td></tr>
+<tr><td><code>SATIS_ISKONTO_ORANI</code></td><td>Sales discount rate</td><td>double precision</td></tr>
+<tr><td><code>KAYIT_TARIHI</code></td><td>Creation time</td><td>timestamp</td></tr>
+<tr><td><code>DOVIZ_KULLAN</code></td><td>Uses foreign currency?</td><td>smallint</td></tr>
+<tr><td><code>DOVIZ_BIRIMI</code></td><td>Currency</td><td>varchar (4)</td></tr>
+<tr><td><code>BAKIYE_UYARI</code></td><td>Balance alert</td><td>smallint</td></tr>
+<tr><td><code>MIKTAR_MINIMUM</code></td><td>Minimum quantity</td><td>double precision</td></tr>
+<tr><td><code>MIKTAR_MAXIMUM</code></td><td>Maximum quantity</td><td>double precision</td></tr>
+<tr><td><code>KALITE</code></td><td>Quality</td><td>varchar (10)</td></tr>
+<tr><td><code>URETICI_FIRMA</code></td><td>Manufacturer</td><td>varchar (30)</td></tr>
+<tr><td><code>ACIKLAMA1</code></td><td>Description 1</td><td>varchar (60)</td></tr>
+<tr><td><code>ACIKLAMA2</code></td><td>Description 2</td><td>varchar (60)</td></tr>
+<tr><td><code>ACIKLAMA3</code></td><td>Description 3</td><td>varchar (60)</td></tr>
+<tr><td><code>DEPO_ADI</code></td><td>Warehouse name</td><td>varchar (30)</td></tr>
+<tr><td><code>SIPARIS_EKLE</code></td><td>Create an order automatically?</td><td>smallint</td></tr>
+<tr><td><code>SIPARIS_MINIMUM_MIKTAR</code></td><td>Minimum order quantity</td><td>integer</td></tr>
+<tr><td><code>SIPARIS_EKLENECEK_MIKTAR</code></td><td>Quantity to add to the order</td><td>integer</td></tr>
+<tr><td><code>MUH_ALIS</code></td><td>Purchase ledger account</td><td>varchar (30)</td></tr>
+<tr><td><code>MUH_SATIS_YI</code></td><td>Domestic sales ledger account</td><td>varchar (30)</td></tr>
+<tr><td><code>MUH_SATIS_YD</code></td><td>Export sales ledger account</td><td>varchar (30)</td></tr>
+<tr><td><code>MUH_IADE_YI</code></td><td>Domestic returns ledger account</td><td>varchar (30)</td></tr>
+<tr><td><code>MUH_IADE_YD</code></td><td>Export returns ledger account</td><td>varchar (25)</td></tr>
+<tr><td><code>KAYDEDEN</code></td><td>User who created the record</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISTIREN</code></td><td>User who last changed the record</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISTIRME_TARIHI</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>GRUBU</code></td><td>Main group</td><td>varchar (35)</td></tr>
+<tr><td><code>VADE_GUNU</code></td><td>Payment term in days</td><td>smallint</td></tr>
+<tr><td><code>OTV_ORANI</code></td><td>Excise duty rate</td><td>double precision</td></tr>
+<tr><td><code>OTV_BIRIMI</code></td><td>Excise duty per unit</td><td>double precision</td></tr>
+<tr><td><code>OIV_ORANI</code></td><td>Communication tax rate</td><td>double precision</td></tr>
+<tr><td><code>BIRIMLER</code></td><td>Unit details</td><td>blob</td></tr>
+<tr><td><code>BARKODU</code></td><td>Barcode</td><td>varchar (100)</td></tr>
+<tr><td><code>ANA_STOK</code></td><td>Main item</td><td>smallint</td></tr>
+<tr><td><code>ANA_STOKKODU</code></td><td>Main item code</td><td>varchar (30)</td></tr>
+<tr><td><code>RENK</code></td><td>Colour</td><td>varchar (50)</td></tr>
+<tr><td><code>BEDEN</code></td><td>Size</td><td>varchar (20)</td></tr>
+<tr><td><code>MARKASI</code></td><td>Brand</td><td>varchar (50)</td></tr>
+<tr><td><code>MODELI</code></td><td>Model</td><td>varchar (50)</td></tr>
+<tr><td><code>BIRIMI_2</code></td><td>Second unit</td><td>varchar (15)</td></tr>
+<tr><td><code>WEBDE_GORUNSUN</code></td><td>Show on the web site?</td><td>smallint</td></tr>
+<tr><td><code>AKTIF</code></td><td>Is active? (1 active, 0 inactive)</td><td>smallint</td></tr>
+<tr><td><code>SIPARIS_DURUMU</code></td><td>Order status</td><td>smallint</td></tr>
+<tr><td><code>PAZARLAMACI_KAR_ORANI</code></td><td>Salesperson profit rate</td><td>double precision</td></tr>
+<tr><td><code>STOK_ADI_YD</code></td><td>Item name in a foreign language</td><td>varchar (250)</td></tr>
+<tr><td><code>BIRIM_AGIRLIK</code></td><td>Unit weight</td><td>double precision</td></tr>
+<tr><td><code>STISK1_KULLAN</code></td><td>Uses sales discount 1?</td><td>smallint</td></tr>
+<tr><td><code>STISK1_ORANI</code></td><td>Sales discount rate 1</td><td>double precision</td></tr>
+<tr><td><code>STISK2_KULLAN</code></td><td>Uses sales discount 2?</td><td>smallint</td></tr>
+<tr><td><code>STISK2_ORANI</code></td><td>Sales discount rate 2</td><td>double precision</td></tr>
+<tr><td><code>STISK3_KULLAN</code></td><td>Uses sales discount 3?</td><td>smallint</td></tr>
+<tr><td><code>STISK3_ORANI</code></td><td>Sales discount rate 3</td><td>double precision</td></tr>
+<tr><td><code>ASORTI_KULLAN</code></td><td>Uses assortments?</td><td>smallint</td></tr>
+<tr><td><code>ETICARET_ACIKLAMA</code></td><td>E-commerce description</td><td>blob</td></tr>
+<tr><td><code>SERINO_KULLAN</code></td><td>Uses serial numbers?</td><td>smallint</td></tr>
+<tr><td><code>OZELLIK_TANIMI</code></td><td>Feature definition</td><td>varchar (30)</td></tr>
+<tr><td><code>KDV_ORANI_ALIS</code></td><td>Purchase VAT rate</td><td>double precision</td></tr>
+<tr><td><code>RESIM_YOLU</code></td><td>Path of the picture file</td><td>varchar (150)</td></tr>
+<tr><td><code>ALISISK1_KULLAN</code></td><td>Uses purchase discount 1?</td><td>smallint</td></tr>
+<tr><td><code>ALISISK1_ORANI</code></td><td>Purchase discount rate 1</td><td>double precision</td></tr>
+<tr><td><code>ALISISK2_KULLAN</code></td><td>Uses purchase discount 2?</td><td>smallint</td></tr>
+<tr><td><code>ALISISK2_ORANI</code></td><td>Purchase discount rate 2</td><td>double precision</td></tr>
+<tr><td><code>ALISISK3_KULLAN</code></td><td>Uses purchase discount 3?</td><td>smallint</td></tr>
+<tr><td><code>ALISISK3_ORANI</code></td><td>Purchase discount rate 3</td><td>double precision</td></tr>
+<tr><td><code>TEVKIFAT_ORANI_1</code></td><td>VAT withholding rate numerator</td><td>double precision</td></tr>
+<tr><td><code>TEVKIFAT_ORANI_2</code></td><td>VAT withholding rate denominator</td><td>double precision</td></tr>
+<tr><td><code>KDV_85_KULLAN</code></td><td>Uses the old 8/5 VAT rule?</td><td>smallint</td></tr>
+<tr><td><code>MUH_MALIYET_HESABI</code></td><td>Cost ledger account</td><td>varchar (30)</td></tr>
+<tr><td><code>BIRIM_AGIRLIK_BRUT</code></td><td>Gross unit weight</td><td>double precision</td></tr>
+<tr><td><code>FORMUL_HACIM</code></td><td>Formula volume</td><td>bigint</td></tr>
+<tr><td><code>OFFLINE_DURUM</code></td><td>Offline synchronisation status</td><td>smallint</td></tr>
+<tr><td><code>LOT_PARCALANABILIR</code></td><td>Can the lot be split?</td><td>smallint</td></tr>
+<tr><td><code>KDV_ORANI_SATIS_TPT</code></td><td>Wholesale VAT rate</td><td>double precision</td></tr>
+<tr><td><code>BONUS_ORANI</code></td><td>Bonus rate</td><td>double precision</td></tr>
+<tr><td><code>SOURCE_APP</code></td><td>Application that created the record</td><td>varchar (20)</td></tr>
+<tr><td><code>BARKOD_TIPI</code></td><td>Barcode type</td><td>smallint</td></tr>
+<tr><td><code>ACIKLAMA4</code></td><td>Description 4</td><td>blob</td></tr>
+<tr><td><code>OFFLINE_GUID</code></td><td>Offline synchronisation ID</td><td>varchar (40)</td></tr>
+<tr><td><code>GTIP_NO</code></td><td>Customs tariff code</td><td>varchar (12)</td></tr>
+<tr><td><code>YERLI_URETIM</code></td><td>Is it domestic production?</td><td>smallint</td></tr>
+<tr><td><code>URETIM_YERI</code></td><td>Production place</td><td>varchar (35)</td></tr>
+<tr><td><code>TEVKIFAT_KODU</code></td><td>VAT withholding code</td><td>varchar (4)</td></tr>
+<tr><td><code>TEVKIFAT_KODU_ALIS</code></td><td>Purchase VAT withholding code</td><td>varchar (4)</td></tr>
+<tr><td><code>TEVKIFAT_ORANI_ALIS_1</code></td><td>VAT withholding rate purchase 1</td><td>double precision</td></tr>
+<tr><td><code>TEVKIFAT_ORANI_ALIS_2</code></td><td>VAT withholding rate purchase 2</td><td>double precision</td></tr>
+<tr><td><code>MUH_GIDER_YANSIMA</code></td><td>Expense reflection ledger account</td><td>varchar (30)</td></tr>
+<tr><td><code>MUH_MAMUL_YANSIMA</code></td><td>Finished goods reflection ledger account</td><td>varchar (30)</td></tr>
+<tr><td><code>OZEL_MATRAH_KODU</code></td><td>Special tax base code</td><td>varchar (6)</td></tr>
+<tr><td><code>VARYANT_GRUPKODU</code></td><td>Variant group code</td><td>varchar (50)</td></tr>
+<tr><td><code>IADE_EDILEMEZ_URUN</code></td><td>Is non-returnable?</td><td>smallint</td></tr>
+<tr><td><code>GTIN_NO</code></td><td>GTIN number *</td><td>varchar (30)</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="STOK_BARKOD.html"><code>STOK_BARKOD</code></a>, <a href="STOK_TEDARIKCI.html"><code>STOK_TEDARIKCI</code></a>, <a href="STOK_ALTERNATIF.html"><code>STOK_ALTERNATIF</code></a>, <a href="STOK_ALT_URUNLER.html"><code>STOK_ALT_URUNLER</code></a>, <a href="STOK_UYUMLU_MARKALAR.html"><code>STOK_UYUMLU_MARKALAR</code></a>, <a href="STOK_KATEGORI.html"><code>STOK_KATEGORI</code></a>, <a href="STOK_ETICVARYANT.html"><code>STOK_ETICVARYANT</code></a>, <a href="STOK_PAKET.html"><code>STOK_PAKET</code></a>, <a href="STOK_PAKET_DT.html"><code>STOK_PAKET_DT</code></a>, <a href="STOK_GMUHASEBE.html"><code>STOK_GMUHASEBE</code></a>, <a href="STOKHR.html"><code>STOKHR</code></a>, <a href="STOKHR_MALIYET.html"><code>STOKHR_MALIYET</code></a>, <a href="STOK_DETAY_HAREKET.html"><code>STOK_DETAY_HAREKET</code></a>, <a href="STOK_DEPO.html"><code>STOK_DEPO</code></a>, <a href="DEPO_LOKASYONHR.html"><code>DEPO_LOKASYONHR</code></a>, <a href="STOK_BLOKE.html"><code>STOK_BLOKE</code></a>, <a href="STOK_SAYIM_SONUC_DT.html"><code>STOK_SAYIM_SONUC_DT</code></a>, <a href="STOKDEPO_SAYIM.html"><code>STOKDEPO_SAYIM</code></a>, <a href="SERI_NO.html"><code>SERI_NO</code></a>, <a href="SARFMLZM_FISI_DETAY.html"><code>SARFMLZM_FISI_DETAY</code></a>, <a href="STOK_SIPARIS_LISTESI.html"><code>STOK_SIPARIS_LISTESI</code></a>, <a href="STOK_FIYAT.html"><code>STOK_FIYAT</code></a>, <a href="STOK_FIYAT_LISTE_DT.html"><code>STOK_FIYAT_LISTE_DT</code></a>, <a href="STOK_FIYAT_DEGISIM_LOG.html"><code>STOK_FIYAT_DEGISIM_LOG</code></a>, <a href="STOK_ISKONTO_DETAY.html"><code>STOK_ISKONTO_DETAY</code></a>, <a href="STOK_ISK_KIST_DETAY.html"><code>STOK_ISK_KIST_DETAY</code></a>, <a href="PROMOSYON_TANIM_URUN.html"><code>PROMOSYON_TANIM_URUN</code></a>, <a href="PROMOSYON_TANIM_SATIS_SART.html"><code>PROMOSYON_TANIM_SATIS_SART</code></a>, <a href="PROMOSYON_SATIS_DT.html"><code>PROMOSYON_SATIS_DT</code></a>, <a href="CARI_SERVIS.html"><code>CARI_SERVIS</code></a>, <a href="FATURAHR.html"><code>FATURAHR</code></a>, <a href="FATURA_SERINO.html"><code>FATURA_SERINO</code></a>, <a href="FATURA_ASORTI.html"><code>FATURA_ASORTI</code></a>, <a href="EFATURA_ESLESTIRME.html"><code>EFATURA_ESLESTIRME</code></a>, <a href="IRSALIYEHR.html"><code>IRSALIYEHR</code></a>, <a href="IRSALIYE_SERINO.html"><code>IRSALIYE_SERINO</code></a>, <a href="SEVKIYAT_DETAY.html"><code>SEVKIYAT_DETAY</code></a>, <a href="SEVKIYAT_SAYIM.html"><code>SEVKIYAT_SAYIM</code></a>, <a href="CEKI_LISTESI.html"><code>CEKI_LISTESI</code></a>, <a href="SIPARISHR.html"><code>SIPARISHR</code></a>, <a href="SIPARIS_TESLIM_DETAY.html"><code>SIPARIS_TESLIM_DETAY</code></a>, <a href="SIPARIS_SERINO.html"><code>SIPARIS_SERINO</code></a>, <a href="TEKLIFHR.html"><code>TEKLIFHR</code></a>, <a href="BASIT_URETIM.html"><code>BASIT_URETIM</code></a>, <a href="BASIT_URETIMHR.html"><code>BASIT_URETIMHR</code></a>, <a href="BASIT_URETIM_PRC_KAYNAK.html"><code>BASIT_URETIM_PRC_KAYNAK</code></a>, <a href="BASIT_URETIM_PRC_HEDEF.html"><code>BASIT_URETIM_PRC_HEDEF</code></a>, <a href="MRP_EMIRLERI.html"><code>MRP_EMIRLERI</code></a>, <a href="MRP_EMIRLERI_DETAY.html"><code>MRP_EMIRLERI_DETAY</code></a>, <a href="MRP_EMIRLERI_IS_EMRI_DETAY.html"><code>MRP_EMIRLERI_IS_EMRI_DETAY</code></a>, <a href="MRP_EMIRLERI_FASON.html"><code>MRP_EMIRLERI_FASON</code></a>, <a href="MRP_EMIRLERI_FASON_GIDEN.html"><code>MRP_EMIRLERI_FASON_GIDEN</code></a>, <a href="MRP_EMIRLERI_FASON_GELEN.html"><code>MRP_EMIRLERI_FASON_GELEN</code></a>, <a href="MRP_EMIRLERI_FASON_STOK.html"><code>MRP_EMIRLERI_FASON_STOK</code></a>, <a href="MRP_EMIRLERI_GANTT.html"><code>MRP_EMIRLERI_GANTT</code></a>, <a href="MRP_EMIRLERI_HURDA.html"><code>MRP_EMIRLERI_HURDA</code></a>, <a href="MRP_EMIRLERI_HURDA_SONUC.html"><code>MRP_EMIRLERI_HURDA_SONUC</code></a>, <a href="MRP_EMIRLERI_KALITE_SONUCLAR.html"><code>MRP_EMIRLERI_KALITE_SONUCLAR</code></a>, <a href="MRP_HAMMADDE_GIRIS.html"><code>MRP_HAMMADDE_GIRIS</code></a>, <a href="MRP_MAKINE_STOK.html"><code>MRP_MAKINE_STOK</code></a>, <a href="STOK_MRP_KK.html"><code>STOK_MRP_KK</code></a>, <a href="URETIM_SERILOT.html"><code>URETIM_SERILOT</code></a>, <a href="MM_DAGITIM_GIDER.html"><code>MM_DAGITIM_GIDER</code></a>, <a href="MM_DAGITIM_URETIM.html"><code>MM_DAGITIM_URETIM</code></a>, <a href="MM_ILKMADDE_DETAY.html"><code>MM_ILKMADDE_DETAY</code></a>, <a href="MM_ILKMADDE_SERINO.html"><code>MM_ILKMADDE_SERINO</code></a>, <a href="ITHALAT_GIRIS_SERINO.html"><code>ITHALAT_GIRIS_SERINO</code></a>, <a href="SERVISHR.html"><code>SERVISHR</code></a>, <a href="SERVIS_SERINO.html"><code>SERVIS_SERINO</code></a>, <a href="TEKNIKDESTEK.html"><code>TEKNIKDESTEK</code></a>, <a href="ONODEME_TANIM.html"><code>ONODEME_TANIM</code></a>, <a href="ONODEME_SATIS.html"><code>ONODEME_SATIS</code></a>, <a href="TUPSU_DT.html"><code>TUPSU_DT</code></a>, <a href="SATIR_IPTAL.html"><code>SATIR_IPTAL</code></a>, <a href="ADISYONHAREKET.html"><code>ADISYONHAREKET</code></a>, <a href="ADISYONSTOKDETAY.html"><code>ADISYONSTOKDETAY</code></a>, <a href="ADISYONBUTON.html"><code>ADISYONBUTON</code></a>, <a href="ADISYON_DISKO_FIYAT.html"><code>ADISYON_DISKO_FIYAT</code></a>, <a href="MASA_SURE_TARIFE.html"><code>MASA_SURE_TARIFE</code></a>, <a href="YSURUNESLESME.html"><code>YSURUNESLESME</code></a>, <a href="DOKUMAN_KAYIT.html"><code>DOKUMAN_KAYIT</code></a></p>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/01-stok-kart.md#stok">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/STOK.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

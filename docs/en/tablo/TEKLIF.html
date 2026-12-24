@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TEKLIF table: Quotation headers | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox table TEKLIF: Quotation headers. Descriptions and types of its 116 fields: BLKODU, TEKLIF_TURU, BLCRKODU, CARIKODU, TICARI_UNVANI, ADI_SOYADI.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/TEKLIF.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/TEKLIF.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/TEKLIF.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Table Guide", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TEKLIF", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/TEKLIF.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m8">Orders and Quotations</a></nav>
+<h1><code>TEKLIF</code> table</h1>
+<p>Quotation headers. Part of the Orders and Quotations module in the Akınsoft Wolvox database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>BLKODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Record number (primary key)</td><td>bigint</td></tr>
+<tr><td><code>TEKLIF_TURU</code></td><td>Quotation type</td><td>smallint</td></tr>
+<tr><td><code>BLCRKODU</code></td><td>Number of the linked record (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>CARIKODU</code></td><td>Account code</td><td>varchar (30)</td></tr>
+<tr><td><code>TICARI_UNVANI</code></td><td>Company name</td><td>varchar (250)</td></tr>
+<tr><td><code>ADI_SOYADI</code></td><td>Full name</td><td>varchar (101)</td></tr>
+<tr><td><code>VERGI_NO</code></td><td>Tax number</td><td>varchar (20)</td></tr>
+<tr><td><code>VERGI_DAIRESI</code></td><td>Tax office</td><td>varchar (250)</td></tr>
+<tr><td><code>TEL1</code></td><td>Phone 1</td><td>varchar (20)</td></tr>
+<tr><td><code>FAKS</code></td><td>Fax</td><td>varchar (20)</td></tr>
+<tr><td><code>ADRESI</code></td><td>Address</td><td>varchar (250)</td></tr>
+<tr><td><code>ILI</code></td><td>Province</td><td>varchar (25)</td></tr>
+<tr><td><code>ILCESI</code></td><td>District</td><td>varchar (25)</td></tr>
+<tr><td><code>OZEL_KODU</code></td><td>Special code</td><td>varchar (20)</td></tr>
+<tr><td><code>KUL_STOK_FIYATI</code></td><td>Item price to use</td><td>smallint</td></tr>
+<tr><td><code>TEKLIF_NO</code></td><td>Quotation number</td><td>varchar (30)</td></tr>
+<tr><td><code>TARIHI</code></td><td>Date</td><td>timestamp</td></tr>
+<tr><td><code>GRUBU</code></td><td>Main group</td><td>varchar (35)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (100)</td></tr>
+<tr><td><code>KDV_DURUMU</code></td><td>VAT status (included or excluded)</td><td>smallint</td></tr>
+<tr><td><code>KDV_ORANI</code></td><td>VAT rate</td><td>double precision</td></tr>
+<tr><td><code>EKBILGI_1</code></td><td>Extra information 1</td><td>varchar (50)</td></tr>
+<tr><td><code>EKBILGI_2</code></td><td>Extra information 2</td><td>varchar (50)</td></tr>
+<tr><td><code>ISK_KUL_CARI</code></td><td>Apply account discount?</td><td>smallint</td></tr>
+<tr><td><code>ISK_ORAN_CARI</code></td><td>Account discount rate</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_CARI</code></td><td>Account discount amount</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_1</code></td><td>Apply discount? 1</td><td>smallint</td></tr>
+<tr><td><code>ISK_ORAN_1</code></td><td>Discount rate 1</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_1</code></td><td>Discount amount 1</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_2</code></td><td>Apply discount? 2</td><td>smallint</td></tr>
+<tr><td><code>ISK_ORAN_2</code></td><td>Discount rate 2</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_2</code></td><td>Discount amount 2</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_3</code></td><td>Apply discount? 3</td><td>smallint</td></tr>
+<tr><td><code>ISK_ORAN_3</code></td><td>Discount rate 3</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_3</code></td><td>Discount amount 3</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_STOK</code></td><td>Apply item discount?</td><td>smallint</td></tr>
+<tr><td><code>ISK_TUTAR_STOK</code></td><td>Item discount amount</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_OZEL</code></td><td>Apply special discount?</td><td>smallint</td></tr>
+<tr><td><code>ISK_TUTAR_OZEL</code></td><td>Special discount amount</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_ALT</code></td><td>Apply bottom discount?</td><td>smallint</td></tr>
+<tr><td><code>ISK_ORAN_ALT</code></td><td>Bottom discount rate</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_ALT1</code></td><td>Bottom discount amount 1</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_ALT2</code></td><td>Bottom discount amount 2</td><td>double precision</td></tr>
+<tr><td><code>DOVIZ_KULLAN</code></td><td>Uses foreign currency?</td><td>smallint</td></tr>
+<tr><td><code>DOVIZ_BIRIMI</code></td><td>Currency</td><td>varchar (4)</td></tr>
+<tr><td><code>PAZ_DURUMU</code></td><td>Sales commission status</td><td>smallint</td></tr>
+<tr><td><code>PAZ_PERSONEL</code></td><td>Salesperson</td><td>varchar (40)</td></tr>
+<tr><td><code>PAZ_PERS_BLKODU</code></td><td>Record number of the salesperson</td><td>double precision</td></tr>
+<tr><td><code>PAZ_URUN_TUTARI</code></td><td>Commission amount by product</td><td>double precision</td></tr>
+<tr><td><code>PAZ_URUN_ORANI</code></td><td>Commission rate by product</td><td>double precision</td></tr>
+<tr><td><code>PAZ_ISC_ORANI</code></td><td>Labour commission rate</td><td>double precision</td></tr>
+<tr><td><code>PAZ_ISC_TUTARI</code></td><td>Labour commission amount</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ALT_KPB</code></td><td>Lower total (local currency)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_KPB</code></td><td>Total discount (local currency)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ARA_KPB</code></td><td>Subtotal (local currency)</td><td>double precision</td></tr>
+<tr><td><code>YUVARLAMA_KPB</code></td><td>Rounding (local currency)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_KDV_KPB</code></td><td>Total VAT (local currency)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_GENEL_KPB</code></td><td>Grand total (local currency)</td><td>double precision</td></tr>
+<tr><td><code>MIKTAR1_TOPLAM</code></td><td>Quantity 1 total</td><td>double precision</td></tr>
+<tr><td><code>MIKTAR2_TOPLAM</code></td><td>Quantity in the second unit total</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ALT_DVZ</code></td><td>Lower total (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_DVZ</code></td><td>Total discount (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ARA_DVZ</code></td><td>Subtotal (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>YUVARLAMA_DVZ</code></td><td>Rounding (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_KDV_DVZ</code></td><td>Total VAT (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_GENEL_DVZ</code></td><td>Grand total (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_STOK</code></td><td>Total item discounts</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_FAT</code></td><td>Total bottom discount of the invoice</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_YUZDESI</code></td><td>Total discount percentage</td><td>double precision</td></tr>
+<tr><td><code>DEGISTIRME_TARIHI</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>KAYDEDEN</code></td><td>User who created the record</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISTIREN</code></td><td>User who last changed the record</td><td>varchar (20)</td></tr>
+<tr><td><code>SILINDI</code></td><td>Is deleted? Filter with <code>SILINDI = 0</code> in reports</td><td>smallint</td></tr>
+<tr><td><code>TEKLIF_DURUMU</code></td><td>Quotation status</td><td>smallint</td></tr>
+<tr><td><code>TEKLIF_SURESI</code></td><td>Quotation duration</td><td>smallint</td></tr>
+<tr><td><code>GECERLILIK_TARIHI</code></td><td>Valid until</td><td>timestamp</td></tr>
+<tr><td><code>ONAY_TARIHI</code></td><td>Approval date</td><td>timestamp</td></tr>
+<tr><td><code>KPBDVZ</code></td><td>Whether the document is in local or foreign currency</td><td>smallint</td></tr>
+<tr><td><code>MUH_EVRAK_NO</code></td><td>Ledger document number</td><td>varchar (30)</td></tr>
+<tr><td><code>SEVK_ADRESI</code></td><td>Shipping address</td><td>varchar (250)</td></tr>
+<tr><td><code>SEVK_ILI</code></td><td>Shipping province</td><td>varchar (25)</td></tr>
+<tr><td><code>SEVK_ILCESI</code></td><td>Shipping district</td><td>varchar (25)</td></tr>
+<tr><td><code>STOK_BLOKE</code></td><td>Block the stock?</td><td>smallint</td></tr>
+<tr><td><code>BLFIRSATKODU</code></td><td>Number of the linked record (<code>FIRSAT.BLKODU</code>)</td><td>double precision</td></tr>
+<tr><td><code>ACIKLAMA_2</code></td><td>Description 2</td><td>blob</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
+<tr><td><code>ULKESI</code></td><td>Country</td><td>varchar (25)</td></tr>
+<tr><td><code>SEVK_ULKESI</code></td><td>Shipping country</td><td>varchar (25)</td></tr>
+<tr><td><code>ISK_TUTAR_CARI_DVZ</code></td><td>Account discount amount (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_1_DVZ</code></td><td>Discount amount 1 (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_2_DVZ</code></td><td>Discount amount 2 (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_3_DVZ</code></td><td>Discount amount 3 (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_STOK_DVZ</code></td><td>Item discount amount (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_OZEL_DVZ</code></td><td>Special discount amount (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_ALT1_DVZ</code></td><td>Bottom discount amount 1 (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_ALT2_DVZ</code></td><td>Bottom discount amount 2 (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_STOK_DVZ</code></td><td>Total item discounts (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_FAT_DVZ</code></td><td>Total bottom discount of the invoice (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>PAZ_URUN_TUTARI_DVZ</code></td><td>Commission amount by product (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>PAZ_ISC_TUTARI_DVZ</code></td><td>Labour commission amount (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>OFFLINE_DURUM</code></td><td>Offline synchronisation status</td><td>smallint</td></tr>
+<tr><td><code>YUVARLAMA_KULLAN</code></td><td>Uses rounding?</td><td>smallint</td></tr>
+<tr><td><code>CEP_TEL</code></td><td>Mobile phone</td><td>varchar (20)</td></tr>
+<tr><td><code>KAYIT_TARIHI</code></td><td>Creation time</td><td>timestamp</td></tr>
+<tr><td><code>VADE_GUNU</code></td><td>Payment term in days</td><td>integer</td></tr>
+<tr><td><code>OFFLINE_GUID</code></td><td>Offline synchronisation ID</td><td>varchar (40)</td></tr>
+<tr><td><code>SEVK_TANIMI</code></td><td>Shipping definition</td><td>varchar (30)</td></tr>
+<tr><td><code>SEVK_YETKILISI</code></td><td>Shipping contact person</td><td>varchar (101)</td></tr>
+<tr><td><code>SEVK_TEL</code></td><td>Shipping phone</td><td>varchar (20)</td></tr>
+<tr><td><code>BELGE_ONAY_DURUMU</code></td><td>Document approval status</td><td>smallint</td></tr>
+<tr><td><code>BELGE_ONAY_KULLANICI</code></td><td>User who approved the document</td><td>varchar (200)</td></tr>
+<tr><td><code>TEVKIFAT_TUTARI_DVZ</code></td><td>VAT withholding amount (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>TEVKIFAT_TUTARI_KPB</code></td><td>VAT withholding amount (local currency)</td><td>double precision</td></tr>
+<tr><td><code>TEVKIFAT_LIMIT_KULLAN</code></td><td>Apply the VAT withholding threshold?</td><td>smallint</td></tr>
+<tr><td><code>HESAPLANAN_KDV_KPB</code></td><td>Calculated VAT (local currency)</td><td>double precision</td></tr>
+<tr><td><code>HESAPLANAN_KDV_DVZ</code></td><td>Calculated VAT (foreign currency)</td><td>double precision</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLFIRSATKODU</code></td><td><a href="FIRSAT.html"><code>FIRSAT</code></a></td><td>matches BLKODU</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="TEKLIFHR.html"><code>TEKLIFHR</code></a>, <a href="TEKLIF_BILGI.html"><code>TEKLIF_BILGI</code></a>, <a href="TEKLIF_KDV.html"><code>TEKLIF_KDV</code></a>, <a href="TEKLIF_KUR.html"><code>TEKLIF_KUR</code></a>, <a href="TEKLIF_ODEME.html"><code>TEKLIF_ODEME</code></a></p>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/09-siparis.md#teklif">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TEKLIF.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

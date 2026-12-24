@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OTEL_DONEM table: Price periods | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox table OTEL_DONEM: Price periods. Descriptions and types of its 17 fields: BLKODU, BLTARIFEKODU, TANIMI, BASLANGIC, BITIS, ODATIPI.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_DONEM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_DONEM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_DONEM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Table Guide", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "OTEL_DONEM", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_DONEM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m17">Hotel</a></nav>
+<h1><code>OTEL_DONEM</code> table</h1>
+<p>Price periods *. Part of the Hotel module in the Akınsoft Wolvox database.</p>
+<p class="not">This table was seen in only one source; check its name and fields in your installation.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>BLKODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Record number (primary key)</td><td>bigint</td></tr>
+<tr><td><code>BLTARIFEKODU</code></td><td>Number of the linked record (<code>OTEL_TARIFE.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>TANIMI</code></td><td>Definition</td><td>varchar (50)</td></tr>
+<tr><td><code>BASLANGIC</code></td><td>Start</td><td>timestamp</td></tr>
+<tr><td><code>BITIS</code></td><td>End</td><td>timestamp</td></tr>
+<tr><td><code>ODATIPI</code></td><td>Room type</td><td>varchar (100)</td></tr>
+<tr><td><code>GECELIKUCRET</code></td><td>Nightly rate</td><td>double precision</td></tr>
+<tr><td><code>COCUK_1</code></td><td>Child 1</td><td>double precision</td></tr>
+<tr><td><code>COCUK_2</code></td><td>Child 2</td><td>double precision</td></tr>
+<tr><td><code>COCUK_3</code></td><td>Child 3</td><td>double precision</td></tr>
+<tr><td><code>MIN_GUN</code></td><td>Minimum day</td><td>smallint</td></tr>
+<tr><td><code>MAX_GUN</code></td><td>Maximum day</td><td>smallint</td></tr>
+<tr><td><code>MIN_GELIS</code></td><td>Minimum arrival</td><td>smallint</td></tr>
+<tr><td><code>MAX_GELIS</code></td><td>Maximum arrival</td><td>smallint</td></tr>
+<tr><td><code>MIN_KISI</code></td><td>Minimum person</td><td>smallint</td></tr>
+<tr><td><code>MAX_KISI</code></td><td>Maximum person</td><td>smallint</td></tr>
+<tr><td><code>KDV_ORANI</code></td><td>VAT rate</td><td>double precision</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLTARIFEKODU</code></td><td><a href="OTEL_TARIFE.html"><code>OTEL_TARIFE</code></a></td><td>matches BLKODU</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/18-otel.md#otel_donem">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/OTEL_DONEM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

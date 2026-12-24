@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CARIHR tablosu: Cari hareketler (borç ve alacak) | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox CARIHR tablosu: Cari hareketler (borç ve alacak). 54 alanın Türkçe açıklaması ve tipi: BLKODU, BLCRKODU, OZEL_KODU, EVRAK_NO, TARIHI, VADESI.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CARIHR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CARIHR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CARIHR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Tablo Rehberi", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CARIHR", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CARIHR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m3">Cari Hesaplar</a></nav>
+<h1><code>CARIHR</code> tablosu</h1>
+<p>Cari hareketler (borç ve alacak). Akınsoft Wolvox veritabanında, Cari Hesaplar modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>BLKODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
+<tr><td><code>BLCRKODU</code></td><td>Bağlı kaydın numarası (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>OZEL_KODU</code></td><td>Özel kod</td><td>varchar (20)</td></tr>
+<tr><td><code>EVRAK_NO</code></td><td>Evrak numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>TARIHI</code></td><td>Tarih</td><td>timestamp</td></tr>
+<tr><td><code>VADESI</code></td><td>Vade tarihi</td><td>timestamp</td></tr>
+<tr><td><code>MUH_DURUM</code></td><td>Muhasebe durumu</td><td>smallint</td></tr>
+<tr><td><code>MUH_HESKODU</code></td><td>Muhasebe hesap kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>DOVIZ_KULLAN</code></td><td>Döviz kullanılıyor mu?</td><td>smallint</td></tr>
+<tr><td><code>DOVIZ_ALIS</code></td><td>Belge anındaki alış kuru</td><td>double precision</td></tr>
+<tr><td><code>DOVIZ_SATIS</code></td><td>Belge anındaki satış kuru</td><td>double precision</td></tr>
+<tr><td><code>KPBDVZ</code></td><td>Belge yerel parayla mı dövizle mi işlendi</td><td>smallint</td></tr>
+<tr><td><code>DOVIZ_BIRIMI</code></td><td>Döviz birimi</td><td>varchar (4)</td></tr>
+<tr><td><code>DOVIZ_HES_ISLE</code></td><td>Döviz hesabına işlensin mi?</td><td>smallint</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (100)</td></tr>
+<tr><td><code>KASA_ADI</code></td><td>Kasa adı</td><td>varchar (20)</td></tr>
+<tr><td><code>BANKA_ADI</code></td><td>Banka adı</td><td>varchar (70)</td></tr>
+<tr><td><code>KKARTI_DETAY</code></td><td>Kredi kartı ayrıntısı</td><td>varchar (25)</td></tr>
+<tr><td><code>ENTEGRASYON</code></td><td>Hareketi oluşturan modülün bağlantı bilgisi</td><td>varchar (30)</td></tr>
+<tr><td><code>KPB_BTUT</code></td><td>Borç tutarı (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>KPB_ATUT</code></td><td>Alacak tutarı (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>DVZ_BTUT</code></td><td>Borç tutarı (döviz)</td><td>double precision</td></tr>
+<tr><td><code>DVZ_ATUT</code></td><td>Alacak tutarı (döviz)</td><td>double precision</td></tr>
+<tr><td><code>SILINDI</code></td><td>Silindi mi? Raporda <code>SILINDI = 0</code> süzün</td><td>smallint</td></tr>
+<tr><td><code>KAYDEDEN</code></td><td>Kaydı açan kullanıcı</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISTIREN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISTIRME_TARIHI</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>ISLEM_TURU</code></td><td>Hareketin kaynağı (9 fatura, 3 banka, 7 ve 8 çek ve senet, 1 elle giriş veya açılış; kurulumunuzda kontrol edin)</td><td>smallint</td></tr>
+<tr><td><code>BLBNHSKODU</code></td><td>Bağlı kaydın numarası (<code>BANKA_HESAP.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>POS_DETAY</code></td><td>POS ayrıntısı</td><td>varchar (25)</td></tr>
+<tr><td><code>CEK_ODENDI</code></td><td>Çek ödendi mi?</td><td>smallint</td></tr>
+<tr><td><code>GM_ENTEGRASYON</code></td><td>Genel muhasebeye aktarım bilgisi</td><td>smallint</td></tr>
+<tr><td><code>PROVIZYON_TUTARI</code></td><td>Provizyon tutarı</td><td>double precision</td></tr>
+<tr><td><code>MAKBUZNO</code></td><td>Makbuz numarası</td><td>varchar (30)</td></tr>
+<tr><td><code>FATURA_DURUMU</code></td><td>Fatura durumu</td><td>smallint</td></tr>
+<tr><td><code>BONUS_MIKTARI</code></td><td>Bonus miktarı</td><td>smallint</td></tr>
+<tr><td><code>BANKA_ISLEM_UCRETI</code></td><td>Banka işlem ücreti</td><td>double precision</td></tr>
+<tr><td><code>DVZ_BTUT2</code></td><td>Borç tutarı 2 (döviz)</td><td>double precision</td></tr>
+<tr><td><code>DVZ_ATUT2</code></td><td>Alacak tutarı 2 (döviz)</td><td>double precision</td></tr>
+<tr><td><code>DOVIZ_SATIS2</code></td><td>Belge anındaki satış kuru 2</td><td>double precision</td></tr>
+<tr><td><code>DOVIZ_ALIS2</code></td><td>Belge anındaki alış kuru 2</td><td>double precision</td></tr>
+<tr><td><code>DOVIZ_BIRIMI2</code></td><td>Döviz birimi 2</td><td>varchar (4)</td></tr>
+<tr><td><code>POS_VADE_TARIHI</code></td><td>POS vade tarihi</td><td>timestamp</td></tr>
+<tr><td><code>KP_DEVIR</code></td><td>Devir kaydı mı?</td><td>smallint</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>TAKSIT_SAYISI</code></td><td>Taksit sayısı</td><td>smallint</td></tr>
+<tr><td><code>OFFLINE_DURUM</code></td><td>Çevrimdışı eşitleme durumu</td><td>smallint</td></tr>
+<tr><td><code>SOURCE_APP</code></td><td>Kaydı oluşturan uygulama</td><td>varchar (20)</td></tr>
+<tr><td><code>KAYIT_TARIHI</code></td><td>Kayıt zamanı</td><td>timestamp</td></tr>
+<tr><td><code>OZEL_KODU2</code></td><td>Özel kod 2</td><td>varchar (20)</td></tr>
+<tr><td><code>EDF_BELGE_TURU</code></td><td>e-Defter belge türü</td><td>varchar (30)</td></tr>
+<tr><td><code>EDF_BELGE_TURU_DIG</code></td><td>e-Defter diğer belge türü açıklaması</td><td>varchar (30)</td></tr>
+<tr><td><code>OFFLINE_GUID</code></td><td>Çevrimdışı eşitleme kimliği</td><td>varchar (40)</td></tr>
+<tr><td><code>BLITHALATKODU</code></td><td>Bağlı kaydın numarası (<code>ITHALAT.BLKODU</code>)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLBNHSKODU</code></td><td><a href="BANKA_HESAP.html"><code>BANKA_HESAP</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLITHALATKODU</code></td><td><a href="ITHALAT.html"><code>ITHALAT</code></a></td><td>BLKODU ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="BONUSHR.html"><code>BONUSHR</code></a>, <a href="KASAHR.html"><code>KASAHR</code></a>, <a href="KREDILIKARTHR.html"><code>KREDILIKARTHR</code></a>, <a href="OTEL_FOLIOHR.html"><code>OTEL_FOLIOHR</code></a></p>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/04-cari.md#carihr">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/CARIHR.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

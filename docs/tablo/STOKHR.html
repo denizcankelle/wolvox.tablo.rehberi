@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STOKHR tablosu: Stok hareketleri (giriş ve çıkış) | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox STOKHR tablosu: Stok hareketleri (giriş ve çıkış). 54 alanın Türkçe açıklaması ve tipi: BLKODU, BLSTKODU, TUTAR_TURU, TARIHI, EVRAK_NO, ACIKLAMA.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOKHR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOKHR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOKHR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Tablo Rehberi", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "STOKHR", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOKHR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m1">Stok Hareketleri ve Depo</a></nav>
+<h1><code>STOKHR</code> tablosu</h1>
+<p>Stok hareketleri (giriş ve çıkış). Akınsoft Wolvox veritabanında, Stok Hareketleri ve Depo modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>BLKODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
+<tr><td><code>BLSTKODU</code></td><td>Bağlı kaydın numarası (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>TUTAR_TURU</code></td><td>Hareketin yönü (1 giriş, 0 çıkış)</td><td>smallint</td></tr>
+<tr><td><code>TARIHI</code></td><td>Tarih</td><td>timestamp</td></tr>
+<tr><td><code>EVRAK_NO</code></td><td>Evrak numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (100)</td></tr>
+<tr><td><code>MIKTARI</code></td><td>Miktar</td><td>double precision</td></tr>
+<tr><td><code>KPB_TUTARI</code></td><td>Tutar (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>KPB_FIYATI</code></td><td>Fiyat (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>DOVIZ_TUTARI</code></td><td>Döviz tutarı</td><td>double precision</td></tr>
+<tr><td><code>DOVIZ_FIYATI</code></td><td>Dövizli fiyat</td><td>double precision</td></tr>
+<tr><td><code>OZEL_KODU</code></td><td>Özel kod</td><td>varchar (20)</td></tr>
+<tr><td><code>CARIKODU</code></td><td>Cari kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>DOVIZ_KULLAN</code></td><td>Döviz kullanılıyor mu?</td><td>smallint</td></tr>
+<tr><td><code>KPBDVZ</code></td><td>Belge yerel parayla mı dövizle mi işlendi</td><td>smallint</td></tr>
+<tr><td><code>DOVIZ_BIRIMI</code></td><td>Döviz birimi</td><td>varchar (4)</td></tr>
+<tr><td><code>DOVIZ_HES_ISLE</code></td><td>Döviz hesabına işlensin mi?</td><td>smallint</td></tr>
+<tr><td><code>DOVIZ_ALIS</code></td><td>Belge anındaki alış kuru</td><td>double precision</td></tr>
+<tr><td><code>DOVIZ_SATIS</code></td><td>Belge anındaki satış kuru</td><td>double precision</td></tr>
+<tr><td><code>DEPO_ADI</code></td><td>Depo adı</td><td>varchar (30)</td></tr>
+<tr><td><code>MIKTAR_2</code></td><td>İkinci birimle miktar</td><td>double precision</td></tr>
+<tr><td><code>KPB_GMIK</code></td><td>Giren miktar (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>KPB_CMIK</code></td><td>Çıkan miktar (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>KPB_GTUT</code></td><td>Giriş tutarı (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>KPB_CTUT</code></td><td>Çıkış tutarı (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>DVZ_GMIK</code></td><td>Giren miktar (döviz)</td><td>double precision</td></tr>
+<tr><td><code>DVZ_CMIK</code></td><td>Çıkan miktar (döviz)</td><td>double precision</td></tr>
+<tr><td><code>DVZ_GTUT</code></td><td>Giriş tutarı (döviz)</td><td>double precision</td></tr>
+<tr><td><code>DVZ_CTUT</code></td><td>Çıkış tutarı (döviz)</td><td>double precision</td></tr>
+<tr><td><code>ENTEGRASYON</code></td><td>Hareketi oluşturan modülün bağlantı bilgisi</td><td>varchar (30)</td></tr>
+<tr><td><code>DEVIR</code></td><td>Devir kaydı mı?</td><td>smallint</td></tr>
+<tr><td><code>IADE</code></td><td>İade mi?</td><td>smallint</td></tr>
+<tr><td><code>SILINDI</code></td><td>Silindi mi? Raporda <code>SILINDI = 0</code> süzün</td><td>smallint</td></tr>
+<tr><td><code>KAYDEDEN</code></td><td>Kaydı açan kullanıcı</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISTIREN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISTIRME_TARIHI</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>EKBILGI_1</code></td><td>Ek bilgi 1</td><td>varchar (30)</td></tr>
+<tr><td><code>EKBILGI_2</code></td><td>Ek bilgi 2</td><td>varchar (30)</td></tr>
+<tr><td><code>EKBILGI_3</code></td><td>Ek bilgi 3</td><td>varchar (30)</td></tr>
+<tr><td><code>EKBILGI_4</code></td><td>Ek bilgi 4</td><td>varchar (30)</td></tr>
+<tr><td><code>MALIYETE_EKLE</code></td><td>Maliyete eklensin mi?</td><td>smallint</td></tr>
+<tr><td><code>BIRIM_2</code></td><td>İkinci birim</td><td>varchar (15)</td></tr>
+<tr><td><code>ANA_STOKKODU</code></td><td>Ana stokun kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>GM_ENTEGRASYON</code></td><td>Genel muhasebeye aktarım bilgisi</td><td>smallint</td></tr>
+<tr><td><code>TRANSFER_IRSALIYESI</code></td><td>Transfer irsaliyesi mi?</td><td>smallint</td></tr>
+<tr><td><code>EK_MALIYET_KPB</code></td><td>Ek maliyet (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>EK_MALIYET_DVZ</code></td><td>Ek maliyet (döviz)</td><td>double precision</td></tr>
+<tr><td><code>OFFLINE_DURUM</code></td><td>Çevrimdışı eşitleme durumu</td><td>smallint</td></tr>
+<tr><td><code>BLFHKODU</code></td><td>Bağlı kaydın numarası (<code>FATURAHR.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>SOURCE_APP</code></td><td>Kaydı oluşturan uygulama</td><td>varchar (20)</td></tr>
+<tr><td><code>KAYIT_TARIHI</code></td><td>Kayıt zamanı</td><td>timestamp</td></tr>
+<tr><td><code>VARYANT_KODU</code></td><td>Varyant kodu</td><td>varchar (50)</td></tr>
+<tr><td><code>VARYANT_ACIKLAMA</code></td><td>Varyant açıklaması</td><td>varchar (200)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLFHKODU</code></td><td><a href="FATURAHR.html"><code>FATURAHR</code></a></td><td>BLKODU ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="SERI_NO.html"><code>SERI_NO</code></a>, <a href="SIPARISHR_URETIM_DETAY.html"><code>SIPARISHR_URETIM_DETAY</code></a></p>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/02-stok-hareket.md#stokhr">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/STOKHR.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

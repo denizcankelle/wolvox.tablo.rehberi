@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SIPARISHR_URETIM_DETAY tablosu: Sipariş satırının üretim ayrıntıları | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox SIPARISHR_URETIM_DETAY tablosu: Sipariş satırının üretim ayrıntıları. 5 alanın Türkçe açıklaması ve tipi: BLKODU, BLSPKODU, BLSHKODU, URETIM_MODUL, MIKTARI.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SIPARISHR_URETIM_DETAY.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SIPARISHR_URETIM_DETAY.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SIPARISHR_URETIM_DETAY.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Tablo Rehberi", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SIPARISHR_URETIM_DETAY", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SIPARISHR_URETIM_DETAY.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m8">Sipariş ve Teklif</a></nav>
+<h1><code>SIPARISHR_URETIM_DETAY</code> tablosu</h1>
+<p>Sipariş satırının üretim ayrıntıları *. Akınsoft Wolvox veritabanında, Sipariş ve Teklif modülünde yer alır.</p>
+<p class="not">Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>BLKODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
+<tr><td><code>BLSPKODU</code></td><td>Bağlı kaydın numarası (<code>SIPARIS.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLSHKODU</code></td><td>Bağlı kaydın numarası (<code>STOKHR.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>URETIM_MODUL</code></td><td>Üretim modülü</td><td>varchar (30)</td></tr>
+<tr><td><code>MIKTARI</code></td><td>Miktar</td><td>double precision</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLSPKODU</code></td><td><a href="SIPARIS.html"><code>SIPARIS</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLSHKODU</code></td><td><a href="STOKHR.html"><code>STOKHR</code></a></td><td>BLKODU ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/09-siparis.md#siparishr_uretim_detay">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/SIPARISHR_URETIM_DETAY.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

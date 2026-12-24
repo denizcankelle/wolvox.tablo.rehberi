@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ADISYONBUTON tablosu: Satış ekranı ürün düğmeleri | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox ADISYONBUTON tablosu: Satış ekranı ürün düğmeleri. 14 alanın Türkçe açıklaması ve tipi: BLKODU, BLSTKODU, SOL, UST, BIRIMI, GENISLIK.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYONBUTON.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYONBUTON.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ADISYONBUTON.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Tablo Rehberi", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ADISYONBUTON", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYONBUTON.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m16">Restoran (Adisyon)</a></nav>
+<h1><code>ADISYONBUTON</code> tablosu</h1>
+<p>Satış ekranı ürün düğmeleri *. Akınsoft Wolvox veritabanında, Restoran (Adisyon) modülünde yer alır.</p>
+<p class="not">Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>BLKODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
+<tr><td><code>BLSTKODU</code></td><td>Bağlı kaydın numarası (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>SOL</code></td><td>Soldan konumu</td><td>integer</td></tr>
+<tr><td><code>UST</code></td><td>Üst</td><td>integer</td></tr>
+<tr><td><code>BIRIMI</code></td><td>Birim</td><td>varchar (15)</td></tr>
+<tr><td><code>GENISLIK</code></td><td>Genişlik</td><td>integer</td></tr>
+<tr><td><code>YUKSEKLIK</code></td><td>Yükseklik</td><td>integer</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>GRUBU</code></td><td>Ana grup</td><td>varchar (35)</td></tr>
+<tr><td><code>OFFLINE_ID</code></td><td>Çevrimdışı eşitleme kimliği</td><td>varchar (32)</td></tr>
+<tr><td><code>BLOKEZAMAN</code></td><td>Kilitlendiği zaman</td><td>timestamp</td></tr>
+<tr><td><code>ARA_GRUBU</code></td><td>Ara grup</td><td>varchar (35)</td></tr>
+<tr><td><code>ALT_GRUBU</code></td><td>Alt grup</td><td>varchar (35)</td></tr>
+<tr><td><code>OFFLINE_GUID</code></td><td>Çevrimdışı eşitleme kimliği</td><td>varchar (40)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/17-restoran.md#adisyonbuton">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ADISYONBUTON.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

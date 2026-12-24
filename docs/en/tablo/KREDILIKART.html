@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KREDILIKART table: Credit (prepaid) cards | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox table KREDILIKART: Credit (prepaid) cards. Descriptions and types of its 26 fields: BLKODU, KARTNO, AKTIF, KAYITTARIHI, KARTTIPI, BLCRKODU.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/KREDILIKART.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/KREDILIKART.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/KREDILIKART.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Table Guide", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KREDILIKART", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/KREDILIKART.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m15">Retail and Quick Sales</a></nav>
+<h1><code>KREDILIKART</code> table</h1>
+<p>Credit (prepaid) cards *. Part of the Retail and Quick Sales module in the Akınsoft Wolvox database.</p>
+<p class="not">This table was seen in only one source; check its name and fields in your installation.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>BLKODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Record number (primary key)</td><td>bigint</td></tr>
+<tr><td><code>KARTNO</code></td><td>Card number</td><td>varchar (32)</td></tr>
+<tr><td><code>AKTIF</code></td><td>Is active? (1 active, 0 inactive)</td><td>smallint</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Creation time</td><td>timestamp</td></tr>
+<tr><td><code>KARTTIPI</code></td><td>Card type</td><td>varchar (20)</td></tr>
+<tr><td><code>BLCRKODU</code></td><td>Number of the linked record (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (100)</td></tr>
+<tr><td><code>DOVIZ_BIRIMI</code></td><td>Currency</td><td>varchar (6)</td></tr>
+<tr><td><code>GRUP_1</code></td><td>Group 1</td><td>varchar (20)</td></tr>
+<tr><td><code>GRUP_2</code></td><td>Group 2</td><td>varchar (20)</td></tr>
+<tr><td><code>GRUP_3</code></td><td>Group 3</td><td>varchar (20)</td></tr>
+<tr><td><code>GRUP_4</code></td><td>Group 4</td><td>varchar (20)</td></tr>
+<tr><td><code>GRUP_5</code></td><td>Group 5</td><td>varchar (20)</td></tr>
+<tr><td><code>GRUP_6</code></td><td>Group 6</td><td>varchar (20)</td></tr>
+<tr><td><code>GRUP_7</code></td><td>Group 7</td><td>varchar (20)</td></tr>
+<tr><td><code>GRUP_8</code></td><td>Group 8</td><td>varchar (20)</td></tr>
+<tr><td><code>GRUP_9</code></td><td>Group 9</td><td>varchar (20)</td></tr>
+<tr><td><code>GRUP_10</code></td><td>Group 10</td><td>varchar (20)</td></tr>
+<tr><td><code>EKBILGI1</code></td><td>Extra information 1</td><td>varchar (100)</td></tr>
+<tr><td><code>EKBILGI2</code></td><td>Extra information 2</td><td>varchar (100)</td></tr>
+<tr><td><code>EKBILGI3</code></td><td>Extra information 3</td><td>varchar (100)</td></tr>
+<tr><td><code>EKBILGI4</code></td><td>Extra information 4</td><td>varchar (100)</td></tr>
+<tr><td><code>EKBILGI5</code></td><td>Extra information 5</td><td>varchar (100)</td></tr>
+<tr><td><code>OFFLINE_DURUM</code></td><td>Offline synchronisation status</td><td>smallint</td></tr>
+<tr><td><code>OFFLINE_GUID</code></td><td>Offline synchronisation ID</td><td>varchar (40)</td></tr>
+<tr><td><code>DEPOZITO_UCRETI</code></td><td>Deposit fee</td><td>double precision</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="KREDILIKARTHR.html"><code>KREDILIKARTHR</code></a>, <a href="KREDILIKARTKONTOR.html"><code>KREDILIKARTKONTOR</code></a></p>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/16-perakende.md#kredilikart">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KREDILIKART.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

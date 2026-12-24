@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ADISYONODEME tablosu: Adisyon ödemeleri | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox ADISYONODEME tablosu: Adisyon ödemeleri. 13 alanın Türkçe açıklaması ve tipi: BLKODU, BLFISKODU, ISLEM_TURU, BANKA_ADI, BLBNHSKODU, POS_DETAY.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYONODEME.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYONODEME.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ADISYONODEME.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Tablo Rehberi", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ADISYONODEME", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYONODEME.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m16">Restoran (Adisyon)</a></nav>
+<h1><code>ADISYONODEME</code> tablosu</h1>
+<p>Adisyon ödemeleri *. Akınsoft Wolvox veritabanında, Restoran (Adisyon) modülünde yer alır.</p>
+<p class="not">Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>BLKODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
+<tr><td><code>BLFISKODU</code></td><td>Bağlı kaydın numarası (<code>ADISYONFIS.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>ISLEM_TURU</code></td><td>İşlem türü</td><td>smallint</td></tr>
+<tr><td><code>BANKA_ADI</code></td><td>Banka adı</td><td>varchar (50)</td></tr>
+<tr><td><code>BLBNHSKODU</code></td><td>Bağlı kaydın numarası (<code>BANKA_HESAP.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>POS_DETAY</code></td><td>POS ayrıntısı</td><td>varchar (50)</td></tr>
+<tr><td><code>KASA_ADI</code></td><td>Kasa adı</td><td>varchar (50)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Tutar</td><td>double precision</td></tr>
+<tr><td><code>KOMISYON_ORANI</code></td><td>Komisyon oranı</td><td>double precision</td></tr>
+<tr><td><code>PARAUSTUTUTAR</code></td><td>Para üstü tutarı</td><td>double precision</td></tr>
+<tr><td><code>PARAUSTUSIMGE</code></td><td>Para üstünün para birimi</td><td>varchar (5)</td></tr>
+<tr><td><code>PARAUSTUTUTAR_KPB</code></td><td>Para üstü tutarı (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>TUTAR_KPB</code></td><td>Tutar (yerel para)</td><td>double precision</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLFISKODU</code></td><td><a href="ADISYONFIS.html"><code>ADISYONFIS</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLBNHSKODU</code></td><td><a href="BANKA_HESAP.html"><code>BANKA_HESAP</code></a></td><td>BLKODU ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/17-restoran.md#adisyonodeme">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ADISYONODEME.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

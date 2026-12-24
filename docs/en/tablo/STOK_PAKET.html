@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STOK_PAKET table: Package (set) item definitions | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox table STOK_PAKET: Package (set) item definitions. Descriptions and types of its 22 fields: BLKODU, PAKET_KODU, PAKET_ADI, KAYDEDEN, DEGISTIREN, DEGISTIRME_TARIHI.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_PAKET.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_PAKET.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_PAKET.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Table Guide", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "STOK_PAKET", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_PAKET.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m0">Item Cards</a></nav>
+<h1><code>STOK_PAKET</code> table</h1>
+<p>Package (set) item definitions. Part of the Item Cards module in the Akınsoft Wolvox database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>BLKODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Record number (primary key)</td><td>bigint</td></tr>
+<tr><td><code>PAKET_KODU</code></td><td>Package code *</td><td>varchar (20)</td></tr>
+<tr><td><code>PAKET_ADI</code></td><td>Package name *</td><td>varchar (250)</td></tr>
+<tr><td><code>KAYDEDEN</code></td><td>User who created the record</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISTIREN</code></td><td>User who last changed the record</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISTIRME_TARIHI</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>BARKODU</code></td><td>Barcode</td><td>varchar (100)</td></tr>
+<tr><td><code>MODUL_KODU</code></td><td>Module code *</td><td>varchar (4)</td></tr>
+<tr><td><code>OZEL_KODU</code></td><td>Special code</td><td>varchar (20)</td></tr>
+<tr><td><code>KAYIT_TARIHI</code></td><td>Creation time</td><td>timestamp</td></tr>
+<tr><td><code>BLSTKODU</code></td><td>Number of the linked record (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>FIYAT_TIPI</code></td><td>Price type *</td><td>smallint</td></tr>
+<tr><td><code>PARA_BIRIMI</code></td><td>Currency *</td><td>varchar (4)</td></tr>
+<tr><td><code>FIYATI</code></td><td>Price</td><td>double precision</td></tr>
+<tr><td><code>BARKOD_TIPI</code></td><td>Barcode type *</td><td>smallint</td></tr>
+<tr><td><code>OZEL_KODU_2</code></td><td>Special code 2 *</td><td>varchar (20)</td></tr>
+<tr><td><code>OZEL_KODU_3</code></td><td>Special code 3 *</td><td>varchar (20)</td></tr>
+<tr><td><code>WEBDE_GORUNSUN</code></td><td>Show on the web site? *</td><td>smallint</td></tr>
+<tr><td><code>AKTIF</code></td><td>Is active? (1 active, 0 inactive)</td><td>smallint</td></tr>
+<tr><td><code>GRUBU</code></td><td>Main group</td><td>varchar (35)</td></tr>
+<tr><td><code>ARA_GRUBU</code></td><td>Middle group</td><td>varchar (35)</td></tr>
+<tr><td><code>ALT_GRUBU</code></td><td>Sub group</td><td>varchar (35)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="STOK_PAKET_DT.html"><code>STOK_PAKET_DT</code></a></p>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/01-stok-kart.md#stok_paket">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/STOK_PAKET.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

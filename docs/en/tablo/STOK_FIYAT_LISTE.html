@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STOK_FIYAT_LISTE table: Dated price lists | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox table STOK_FIYAT_LISTE: Dated price lists. Descriptions and types of its 47 fields: BLKODU, FIYAT_TANIMI, ACIKLAMA, OZEL_KODU, HESAP, SUBE_KODU.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_FIYAT_LISTE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_FIYAT_LISTE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_FIYAT_LISTE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Table Guide", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "STOK_FIYAT_LISTE", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_FIYAT_LISTE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m2">Prices, Discounts and Campaigns</a></nav>
+<h1><code>STOK_FIYAT_LISTE</code> table</h1>
+<p>Dated price lists *. Part of the Prices, Discounts and Campaigns module in the Akınsoft Wolvox database.</p>
+<p class="not">This table was seen in only one source; check its name and fields in your installation.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>BLKODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Record number (primary key)</td><td>bigint</td></tr>
+<tr><td><code>FIYAT_TANIMI</code></td><td>Price definition</td><td>varchar (50)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (200)</td></tr>
+<tr><td><code>OZEL_KODU</code></td><td>Special code</td><td>varchar (20)</td></tr>
+<tr><td><code>HESAP</code></td><td>Account</td><td>varchar (4)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
+<tr><td><code>GECERLI_SUBELER</code></td><td>Branches it applies to</td><td>blob</td></tr>
+<tr><td><code>BSL_TARIHI</code></td><td>Start date</td><td>timestamp</td></tr>
+<tr><td><code>BTS_TARIHI</code></td><td>End date</td><td>timestamp</td></tr>
+<tr><td><code>CARI_GRUBU</code></td><td>Account main group</td><td>varchar (35)</td></tr>
+<tr><td><code>CARI_ARA_GRUBU</code></td><td>Account middle group</td><td>varchar (35)</td></tr>
+<tr><td><code>CARI_ALT_GRUBU</code></td><td>Account sub group</td><td>varchar (35)</td></tr>
+<tr><td><code>CARI_ILI</code></td><td>Account province</td><td>varchar (25)</td></tr>
+<tr><td><code>DURUMU</code></td><td>Status</td><td>smallint</td></tr>
+<tr><td><code>CARI_ILCESI</code></td><td>Account district</td><td>varchar (25)</td></tr>
+<tr><td><code>CARI_ULKESI</code></td><td>Account country</td><td>varchar (25)</td></tr>
+<tr><td><code>CARI_OZEL_KODU1</code></td><td>Account special code 1</td><td>varchar (25)</td></tr>
+<tr><td><code>STOK_BAZINDA</code></td><td>Is it per item?</td><td>smallint</td></tr>
+<tr><td><code>STOK_GRUBU</code></td><td>Item main group</td><td>smallint</td></tr>
+<tr><td><code>STOK_ARA_GRUBU</code></td><td>Item middle group</td><td>smallint</td></tr>
+<tr><td><code>STOK_ALT_GRUBU</code></td><td>Item sub group</td><td>smallint</td></tr>
+<tr><td><code>STOK_MARKA</code></td><td>Item brand</td><td>smallint</td></tr>
+<tr><td><code>STOK_MODEL</code></td><td>Item model</td><td>smallint</td></tr>
+<tr><td><code>GUN_PTS</code></td><td>Valid on Monday?</td><td>smallint</td></tr>
+<tr><td><code>GUN_SAL</code></td><td>Valid on Tuesday?</td><td>smallint</td></tr>
+<tr><td><code>GUN_CAR</code></td><td>Valid on Wednesday?</td><td>smallint</td></tr>
+<tr><td><code>GUN_PER</code></td><td>Valid on Thursday?</td><td>smallint</td></tr>
+<tr><td><code>GUN_CUM</code></td><td>Valid on Friday?</td><td>smallint</td></tr>
+<tr><td><code>GUN_CTS</code></td><td>Valid on Saturday?</td><td>smallint</td></tr>
+<tr><td><code>GUN_PAZ</code></td><td>Valid on Sunday?</td><td>smallint</td></tr>
+<tr><td><code>SAAT_PTS_1</code></td><td>Monday time 1</td><td>timestamp</td></tr>
+<tr><td><code>SAAT_PTS_2</code></td><td>Monday time 2</td><td>timestamp</td></tr>
+<tr><td><code>SAAT_SAL_1</code></td><td>Tuesday time 1</td><td>timestamp</td></tr>
+<tr><td><code>SAAT_SAL_2</code></td><td>Tuesday time 2</td><td>timestamp</td></tr>
+<tr><td><code>SAAT_CAR_1</code></td><td>Wednesday time 1</td><td>timestamp</td></tr>
+<tr><td><code>SAAT_CAR_2</code></td><td>Wednesday time 2</td><td>timestamp</td></tr>
+<tr><td><code>SAAT_PER_1</code></td><td>Thursday time 1</td><td>timestamp</td></tr>
+<tr><td><code>SAAT_PER_2</code></td><td>Thursday time 2</td><td>timestamp</td></tr>
+<tr><td><code>SAAT_CUM_1</code></td><td>Friday time 1</td><td>timestamp</td></tr>
+<tr><td><code>SAAT_CUM_2</code></td><td>Friday time 2</td><td>timestamp</td></tr>
+<tr><td><code>SAAT_CTS_1</code></td><td>Saturday time 1</td><td>timestamp</td></tr>
+<tr><td><code>SAAT_CTS_2</code></td><td>Saturday time 2</td><td>timestamp</td></tr>
+<tr><td><code>SAAT_PAZ_1</code></td><td>Sunday time 1</td><td>timestamp</td></tr>
+<tr><td><code>SAAT_PAZ_2</code></td><td>Sunday time 2</td><td>timestamp</td></tr>
+<tr><td><code>ALIS_FIYAT_NO</code></td><td>Purchase price number</td><td>smallint</td></tr>
+<tr><td><code>CARI_ADRES_TANIMI</code></td><td>Account address definition</td><td>varchar (30)</td></tr>
+<tr><td><code>OFFLINE_GUID</code></td><td>Offline synchronisation ID</td><td>varchar (40)</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="STOK_FIYAT_LISTE_DT.html"><code>STOK_FIYAT_LISTE_DT</code></a></p>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/03-fiyat.md#stok_fiyat_liste">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/STOK_FIYAT_LISTE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

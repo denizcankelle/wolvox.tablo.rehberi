@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HIZMET tablosu: Hizmet kartları | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox HIZMET tablosu: Hizmet kartları. 20 alanın Türkçe açıklaması ve tipi: BLKODU, OZEL_KODU, KPB_FIYATI, DOVIZ_FIYATI, DOVIZ_BIRIMI, ACIKLAMA.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/HIZMET.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/HIZMET.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/HIZMET.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Tablo Rehberi", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "HIZMET", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/HIZMET.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m0">Stok Kartları</a></nav>
+<h1><code>HIZMET</code> tablosu</h1>
+<p>Hizmet kartları. Akınsoft Wolvox veritabanında, Stok Kartları modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>BLKODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
+<tr><td><code>OZEL_KODU</code></td><td>Özel kod</td><td>varchar (20)</td></tr>
+<tr><td><code>KPB_FIYATI</code></td><td>Fiyat (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>DOVIZ_FIYATI</code></td><td>Dövizli fiyat</td><td>double precision</td></tr>
+<tr><td><code>DOVIZ_BIRIMI</code></td><td>Döviz birimi</td><td>varchar (6)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (100)</td></tr>
+<tr><td><code>MUH_KODU</code></td><td>Muhasebe hesap kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>KDV_ORANI</code></td><td>KDV oranı</td><td>double precision</td></tr>
+<tr><td><code>BIRIMI</code></td><td>Birim</td><td>varchar (15)</td></tr>
+<tr><td><code>GRUBU</code></td><td>Ana grup</td><td>varchar (35)</td></tr>
+<tr><td><code>ARA_GRUBU</code></td><td>Ara grup</td><td>varchar (35)</td></tr>
+<tr><td><code>ALT_GRUBU</code></td><td>Alt grup</td><td>varchar (35)</td></tr>
+<tr><td><code>OIV_ORANI</code></td><td>ÖİV oranı</td><td>double precision</td></tr>
+<tr><td><code>BONUS_ORANI</code></td><td>Bonus oranı</td><td>double precision</td></tr>
+<tr><td><code>AKTIF</code></td><td>Aktif mi? (1 aktif, 0 pasif)</td><td>smallint</td></tr>
+<tr><td><code>ITHALAT_DAGITIM_SEKLI</code></td><td>İthalat dağıtım şekli</td><td>smallint</td></tr>
+<tr><td><code>ADI</code></td><td>Ad</td><td>varchar (250)</td></tr>
+<tr><td><code>MUH_KODU2</code></td><td>Muhasebe hesap kodu 2</td><td>varchar (30)</td></tr>
+<tr><td><code>MUH_KODU2_ORANI</code></td><td>Muhasebe hesap kodu 2 oranı</td><td>double precision</td></tr>
+<tr><td><code>KDV_DEPARTMANI</code></td><td>Yazarkasa KDV departmanı</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="FATURAHR.html"><code>FATURAHR</code></a>, <a href="EFATURA_ESLESTIRME.html"><code>EFATURA_ESLESTIRME</code></a>, <a href="EFATURA_ESL_DETAY2.html"><code>EFATURA_ESL_DETAY2</code></a>, <a href="IRSALIYEHR.html"><code>IRSALIYEHR</code></a>, <a href="SIPARISHR.html"><code>SIPARISHR</code></a>, <a href="TEKLIFHR.html"><code>TEKLIFHR</code></a>, <a href="BASIT_URETIMHR.html"><code>BASIT_URETIMHR</code></a>, <a href="SERVISHR.html"><code>SERVISHR</code></a></p>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/01-stok-kart.md#hizmet">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/HIZMET.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

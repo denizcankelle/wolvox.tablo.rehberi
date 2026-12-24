@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EVENTS tablosu: Takvim etkinlikleri | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox EVENTS tablosu: Takvim etkinlikleri. 17 alanın Türkçe açıklaması ve tipi: DESCRIPTION, NOTES, BLCRKODU, TIPI, DURUMU, BLKAMPANYAKODU.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/EVENTS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/EVENTS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/EVENTS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Tablo Rehberi", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "EVENTS", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/EVENTS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m18">Sistem ve Ayarlar</a></nav>
+<h1><code>EVENTS</code> tablosu</h1>
+<p>Takvim etkinlikleri *. Akınsoft Wolvox veritabanında, Sistem ve Ayarlar modülünde yer alır.</p>
+<p class="not">Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>varchar (255)</td></tr>
+<tr><td><code>NOTES</code></td><td>Not</td><td>varchar (3000)</td></tr>
+<tr><td><code>BLCRKODU</code></td><td>Bağlı kaydın numarası (<code>CARI.BLKODU</code>)</td><td>varchar (10)</td></tr>
+<tr><td><code>TIPI</code></td><td>Tip</td><td>varchar (20)</td></tr>
+<tr><td><code>DURUMU</code></td><td>Durum</td><td>varchar (4)</td></tr>
+<tr><td><code>BLKAMPANYAKODU</code></td><td>Bağlı kaydın numarası (<code>KAMPANYA.BLKODU</code>)</td><td>varchar (10)</td></tr>
+<tr><td><code>BLFIRSATKODU</code></td><td>Bağlı kaydın numarası (<code>FIRSAT.BLKODU</code>)</td><td>varchar (10)</td></tr>
+<tr><td><code>KAYDEDEN</code></td><td>Kaydı açan kullanıcı</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISTIREN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISTIRME_TARIHI</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>KODU</code></td><td>Kod</td><td>varchar (30)</td></tr>
+<tr><td><code>ENTEGRASYON</code></td><td>Hareketi oluşturan modülün bağlantı bilgisi</td><td>varchar (30)</td></tr>
+<tr><td><code>OZEL_KODU1</code></td><td>Özel kod 1</td><td>varchar (30)</td></tr>
+<tr><td><code>OZEL_KODU2</code></td><td>Özel kod 2</td><td>varchar (30)</td></tr>
+<tr><td><code>OZEL_KODU3</code></td><td>Özel kod 3</td><td>varchar (30)</td></tr>
+<tr><td><code>BLCARIYETKILIKODU</code></td><td>Bağlı kaydın numarası (<code>CARI_YETKILI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>KAYIT_TARIHI</code></td><td>Kayıt zamanı</td><td>timestamp</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLKAMPANYAKODU</code></td><td><a href="KAMPANYA.html"><code>KAMPANYA</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLFIRSATKODU</code></td><td><a href="FIRSAT.html"><code>FIRSAT</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLCARIYETKILIKODU</code></td><td><a href="CARI_YETKILI.html"><code>CARI_YETKILI</code></a></td><td>BLKODU ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/19-sistem.md#events">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/EVENTS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>
