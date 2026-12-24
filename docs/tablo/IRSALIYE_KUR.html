@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IRSALIYE_KUR tablosu: İrsaliyede kullanılan kurlar | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox IRSALIYE_KUR tablosu: İrsaliyede kullanılan kurlar. 6 alanın Türkçe açıklaması ve tipi: BLKODU, BLIRKODU, DOVIZ_BIRIMI, DOVIZ_ALIS, DOVIZ_SATIS, OFFLINE_GUID.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/IRSALIYE_KUR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/IRSALIYE_KUR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/IRSALIYE_KUR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Tablo Rehberi", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "IRSALIYE_KUR", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/IRSALIYE_KUR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m7">İrsaliye ve Sevkiyat</a></nav>
+<h1><code>IRSALIYE_KUR</code> tablosu</h1>
+<p>İrsaliyede kullanılan kurlar *. Akınsoft Wolvox veritabanında, İrsaliye ve Sevkiyat modülünde yer alır.</p>
+<p class="not">Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.</p>
+<p>Birincil anahtar: <code>BLKODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
+<tr><td><code>BLIRKODU</code></td><td>Bağlı kaydın numarası (<code>IRSALIYE.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>DOVIZ_BIRIMI</code></td><td>Döviz birimi</td><td>varchar (4)</td></tr>
+<tr><td><code>DOVIZ_ALIS</code></td><td>Belge anındaki alış kuru</td><td>double precision</td></tr>
+<tr><td><code>DOVIZ_SATIS</code></td><td>Belge anındaki satış kuru</td><td>double precision</td></tr>
+<tr><td><code>OFFLINE_GUID</code></td><td>Çevrimdışı eşitleme kimliği</td><td>varchar (40)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLIRKODU</code></td><td><a href="IRSALIYE.html"><code>IRSALIYE</code></a></td><td>BLKODU ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/08-irsaliye.md#irsaliye_kur">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/IRSALIYE_KUR.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TEKNIKDESTEK tablosu: Teknik destek kayıtları | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox TEKNIKDESTEK tablosu: Teknik destek kayıtları. 30 alanın Türkçe açıklaması ve tipi: BLKODU, BLCRKODU, BLSTKODU, ADI, SOYADI, TICARI_UNVANI.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/TEKNIKDESTEK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/TEKNIKDESTEK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/TEKNIKDESTEK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Tablo Rehberi", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TEKNIKDESTEK", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/TEKNIKDESTEK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m14">Teknik Servis</a></nav>
+<h1><code>TEKNIKDESTEK</code> tablosu</h1>
+<p>Teknik destek kayıtları *. Akınsoft Wolvox veritabanında, Teknik Servis modülünde yer alır.</p>
+<p class="not">Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>BLKODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
+<tr><td><code>BLCRKODU</code></td><td>Bağlı kaydın numarası (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLSTKODU</code></td><td>Bağlı kaydın numarası (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>ADI</code></td><td>Ad</td><td>varchar (50)</td></tr>
+<tr><td><code>SOYADI</code></td><td>Soyad</td><td>varchar (50)</td></tr>
+<tr><td><code>TICARI_UNVANI</code></td><td>Ticari unvan</td><td>varchar (250)</td></tr>
+<tr><td><code>IL</code></td><td>İl</td><td>varchar (25)</td></tr>
+<tr><td><code>ILCE</code></td><td>İlçe</td><td>varchar (25)</td></tr>
+<tr><td><code>ULKE</code></td><td>Ülke</td><td>varchar (25)</td></tr>
+<tr><td><code>TEL1</code></td><td>Telefon 1</td><td>varchar (20)</td></tr>
+<tr><td><code>TEL2</code></td><td>Telefon 2</td><td>varchar (20)</td></tr>
+<tr><td><code>CEP_TEL</code></td><td>Cep telefonu</td><td>varchar (20)</td></tr>
+<tr><td><code>EV_TEL</code></td><td>Ev telefonu</td><td>varchar (20)</td></tr>
+<tr><td><code>EMAIL</code></td><td>E-posta</td><td>varchar (60)</td></tr>
+<tr><td><code>OZEL_KODU1</code></td><td>Özel kod 1</td><td>varchar (20)</td></tr>
+<tr><td><code>OZEL_KODU2</code></td><td>Özel kod 2</td><td>varchar (20)</td></tr>
+<tr><td><code>DURUMU</code></td><td>Durum</td><td>smallint</td></tr>
+<tr><td><code>ONCELIK</code></td><td>Öncelik</td><td>smallint</td></tr>
+<tr><td><code>KATEGORI</code></td><td>Kategori</td><td>smallint</td></tr>
+<tr><td><code>TIPI</code></td><td>Tip</td><td>smallint</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>blob</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kayıt zamanı</td><td>timestamp</td></tr>
+<tr><td><code>SORUMLU</code></td><td>Sorumlu</td><td>varchar (20)</td></tr>
+<tr><td><code>KAYDEDEN</code></td><td>Kaydı açan kullanıcı</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISTIREN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISTIRME_TARIHI</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>KONU</code></td><td>Konu</td><td>varchar (100)</td></tr>
+<tr><td><code>KODU</code></td><td>Kod</td><td>varchar (30)</td></tr>
+<tr><td><code>ENTEGRASYON</code></td><td>Hareketi oluşturan modülün bağlantı bilgisi</td><td>varchar (30)</td></tr>
+<tr><td><code>ADRESI</code></td><td>Adres</td><td>varchar (250)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/15-servis.md#teknikdestek">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/TEKNIKDESTEK.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

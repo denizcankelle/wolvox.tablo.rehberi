@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AYAR table: Program settings | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox table AYAR: Program settings. Descriptions and types of its 30 fields: BLKODU, PARA_BIRIMI, PARA_ORAN, DOVIZ_KULLAN, DOVIZ_BIRIMI, DOVIZ_HASSASIYET.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/AYAR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/AYAR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/AYAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Table Guide", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AYAR", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/AYAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m18">System and Settings</a></nav>
+<h1><code>AYAR</code> table</h1>
+<p>Program settings. Part of the System and Settings module in the Akınsoft Wolvox database.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>BLKODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Record number (primary key)</td><td>bigint</td></tr>
+<tr><td><code>PARA_BIRIMI</code></td><td>Currency</td><td>varchar (25)</td></tr>
+<tr><td><code>PARA_ORAN</code></td><td>Money rate</td><td>smallint</td></tr>
+<tr><td><code>DOVIZ_KULLAN</code></td><td>Uses foreign currency?</td><td>smallint</td></tr>
+<tr><td><code>DOVIZ_BIRIMI</code></td><td>Currency</td><td>varchar (4)</td></tr>
+<tr><td><code>DOVIZ_HASSASIYET</code></td><td>Currency number of decimal places</td><td>smallint</td></tr>
+<tr><td><code>DOVIZ_ISLEMI_1</code></td><td>Currency transaction 1</td><td>smallint</td></tr>
+<tr><td><code>DOVIZ_ISLEMI_2</code></td><td>Currency transaction 2</td><td>smallint</td></tr>
+<tr><td><code>DOVIZ_ISLEMI_3</code></td><td>Currency transaction 3</td><td>smallint</td></tr>
+<tr><td><code>DOVIZ_ISLEMI_4</code></td><td>Currency transaction 4</td><td>smallint</td></tr>
+<tr><td><code>ONAY_TARIHI</code></td><td>Approval date</td><td>timestamp</td></tr>
+<tr><td><code>KASA_ADI</code></td><td>Cash account name</td><td>varchar (20)</td></tr>
+<tr><td><code>DEPO_ADI</code></td><td>Warehouse name</td><td>varchar (30)</td></tr>
+<tr><td><code>SERINO_GUN</code></td><td>Serial number day</td><td>smallint</td></tr>
+<tr><td><code>SERINO_AY</code></td><td>Serial number month</td><td>smallint</td></tr>
+<tr><td><code>SERINO_YIL</code></td><td>Serial number year</td><td>smallint</td></tr>
+<tr><td><code>STOK_LIMIT_KONTROL</code></td><td>Stock limit check</td><td>smallint</td></tr>
+<tr><td><code>GM_ENTEGRASYON_TIPI</code></td><td>General ledger transfer type</td><td>smallint</td></tr>
+<tr><td><code>GM_BONUS_HESAP_KODU</code></td><td>Bonus ledger account code</td><td>varchar (30)</td></tr>
+<tr><td><code>STOK_BARKOD_TIPI</code></td><td>Item barcode type</td><td>smallint</td></tr>
+<tr><td><code>STOK_BARKOD_ULKE</code></td><td>Country code of the item barcode</td><td>varchar (3)</td></tr>
+<tr><td><code>BIRIM_UCRETI_ELEKTRIK</code></td><td>Electricity unit fee</td><td>double precision</td></tr>
+<tr><td><code>STOK_ALIS_FIYATI_KONTROL</code></td><td>Purchase price check</td><td>smallint</td></tr>
+<tr><td><code>GENEL_BLOB</code></td><td>Extra data (binary)</td><td>blob</td></tr>
+<tr><td><code>SERINO_ISLEMTURU</code></td><td>Serial number transaction type</td><td>smallint</td></tr>
+<tr><td><code>BONUS_MATRAHI</code></td><td>Bonus tax base</td><td>smallint</td></tr>
+<tr><td><code>STOK_BIRIMI</code></td><td>Item unit</td><td>varchar (15)</td></tr>
+<tr><td><code>STOK_BAKIYE_UYARI</code></td><td>Item balance alert</td><td>smallint</td></tr>
+<tr><td><code>BONUS_ODEME_TIPI</code></td><td>Bonus payment type</td><td>smallint</td></tr>
+<tr><td><code>CARI_KREDI_LIMIT_UYARI</code></td><td>Account credit limit alert</td><td>smallint</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/19-sistem.md#ayar">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AYAR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

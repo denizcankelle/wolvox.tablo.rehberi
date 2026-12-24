@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OTEL_PANSIYON_KONSEPT tablosu: Pansiyon ve konsept tanımları | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox OTEL_PANSIYON_KONSEPT tablosu: Pansiyon ve konsept tanımları. 24 alanın Türkçe açıklaması ve tipi: BLKODU, BLREZERVASYONKODU, PANSIYON, TANIM, ACIKLAMA, BASLANGIC_TARIHI.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_PANSIYON_KONSEPT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_PANSIYON_KONSEPT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_PANSIYON_KONSEPT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Tablo Rehberi", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "OTEL_PANSIYON_KONSEPT", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_PANSIYON_KONSEPT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m17">Otel</a></nav>
+<h1><code>OTEL_PANSIYON_KONSEPT</code> tablosu</h1>
+<p>Pansiyon ve konsept tanımları *. Akınsoft Wolvox veritabanında, Otel modülünde yer alır.</p>
+<p class="not">Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>BLKODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
+<tr><td><code>BLREZERVASYONKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_REZERVASYON.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>PANSIYON</code></td><td>Pansiyon</td><td>smallint</td></tr>
+<tr><td><code>TANIM</code></td><td>Tanım</td><td>varchar (20)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (500)</td></tr>
+<tr><td><code>BASLANGIC_TARIHI</code></td><td>Başlangıç tarihi</td><td>timestamp</td></tr>
+<tr><td><code>BITIS_TARIHI</code></td><td>Bitiş tarihi</td><td>timestamp</td></tr>
+<tr><td><code>BASLANGIC_SAATI</code></td><td>Başlangıç saati</td><td>timestamp</td></tr>
+<tr><td><code>BITIS_SAATI</code></td><td>Bitiş saati</td><td>timestamp</td></tr>
+<tr><td><code>YUZDE_TUTAR</code></td><td>Yüzde veya tutar</td><td>smallint</td></tr>
+<tr><td><code>DEGER</code></td><td>Değer</td><td>double precision</td></tr>
+<tr><td><code>PAZARTESI</code></td><td>Pazartesi geçerli mi?</td><td>smallint</td></tr>
+<tr><td><code>SALI</code></td><td>Salı geçerli mi?</td><td>smallint</td></tr>
+<tr><td><code>CARSAMBA</code></td><td>Çarşamba geçerli mi?</td><td>smallint</td></tr>
+<tr><td><code>PERSEMBE</code></td><td>Perşembe geçerli mi?</td><td>smallint</td></tr>
+<tr><td><code>CUMA</code></td><td>Cuma geçerli mi?</td><td>smallint</td></tr>
+<tr><td><code>CUMARTESI</code></td><td>Cumartesi geçerli mi?</td><td>smallint</td></tr>
+<tr><td><code>PAZAR</code></td><td>Pazar geçerli mi?</td><td>smallint</td></tr>
+<tr><td><code>AKTIF</code></td><td>Aktif mi? (1 aktif, 0 pasif)</td><td>smallint</td></tr>
+<tr><td><code>KAYDEDEN</code></td><td>Kaydı açan kullanıcı</td><td>varchar (20)</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Kayıt zamanı</td><td>timestamp</td></tr>
+<tr><td><code>DEGISTIREN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISTIRME_TARIHI</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLREZERVASYONKODU</code></td><td><a href="OTEL_REZERVASYON.html"><code>OTEL_REZERVASYON</code></a></td><td>BLKODU ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/18-otel.md#otel_pansiyon_konsept">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/OTEL_PANSIYON_KONSEPT.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

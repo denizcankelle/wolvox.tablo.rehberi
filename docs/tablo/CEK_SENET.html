@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CEK_SENET tablosu: Çek ve senetler | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox CEK_SENET tablosu: Çek ve senetler. 55 alanın Türkçe açıklaması ve tipi: BLKODU, EVRAK_TURU, EVRAK_DURUMU, BANKA_DURUMU, TARIHI, VADESI.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CEK_SENET.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CEK_SENET.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CEK_SENET.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Tablo Rehberi", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CEK_SENET", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CEK_SENET.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m10">Çek, Senet ve Döviz</a></nav>
+<h1><code>CEK_SENET</code> tablosu</h1>
+<p>Çek ve senetler. Akınsoft Wolvox veritabanında, Çek, Senet ve Döviz modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>BLKODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
+<tr><td><code>EVRAK_TURU</code></td><td>Evrak türü (1 müşteri çeki, 2 müşteri senedi, 3 kendi çekimiz, 4 kendi senedimiz)</td><td>smallint</td></tr>
+<tr><td><code>EVRAK_DURUMU</code></td><td>Evrak durumu</td><td>smallint</td></tr>
+<tr><td><code>BANKA_DURUMU</code></td><td>Banka durumu</td><td>smallint</td></tr>
+<tr><td><code>TARIHI</code></td><td>Tarih</td><td>timestamp</td></tr>
+<tr><td><code>VADESI</code></td><td>Vade tarihi</td><td>timestamp</td></tr>
+<tr><td><code>ODEME_TARIHI</code></td><td>Ödeme tarihi</td><td>timestamp</td></tr>
+<tr><td><code>BANKA_ADI</code></td><td>Banka adı</td><td>varchar (70)</td></tr>
+<tr><td><code>KASA_ADI</code></td><td>Kasa adı</td><td>varchar (20)</td></tr>
+<tr><td><code>EVRAK_NO</code></td><td>Evrak numarası</td><td>varchar (30)</td></tr>
+<tr><td><code>KESIDE_YERI</code></td><td>Keşide yeri</td><td>varchar (30)</td></tr>
+<tr><td><code>EVRAK_BANKA</code></td><td>Evrakın bankası</td><td>varchar (40)</td></tr>
+<tr><td><code>BANKA_SUBESI</code></td><td>Banka şubesi</td><td>varchar (30)</td></tr>
+<tr><td><code>BANKA_HESAPNO</code></td><td>Banka hesap numarası</td><td>varchar (32)</td></tr>
+<tr><td><code>KPBDVZ</code></td><td>Belge yerel parayla mı dövizle mi işlendi</td><td>smallint</td></tr>
+<tr><td><code>KPB_TUTARI</code></td><td>Tutar (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>DOVIZ_TUTARI</code></td><td>Döviz tutarı</td><td>double precision</td></tr>
+<tr><td><code>DOVIZ_BIRIMI</code></td><td>Döviz birimi</td><td>varchar (4)</td></tr>
+<tr><td><code>DOVIZ_ALIS</code></td><td>Belge anındaki alış kuru</td><td>double precision</td></tr>
+<tr><td><code>DOVIZ_SATIS</code></td><td>Belge anındaki satış kuru</td><td>double precision</td></tr>
+<tr><td><code>ODKS_ADI</code></td><td>Ödeyecek kişinin adı</td><td>varchar (50)</td></tr>
+<tr><td><code>ODKS_SOYADI</code></td><td>Ödeyecek kişinin soyadı</td><td>varchar (50)</td></tr>
+<tr><td><code>ODKS_UNVANI</code></td><td>Ödeyecek firmanın unvanı</td><td>varchar (250)</td></tr>
+<tr><td><code>ODKS_TEL</code></td><td>Ödeyecek kişinin telefonu</td><td>varchar (15)</td></tr>
+<tr><td><code>ODKS_ADRESI</code></td><td>Ödeyecek kişinin adresi</td><td>varchar (250)</td></tr>
+<tr><td><code>KEFIL_ADI</code></td><td>Kefil adı</td><td>varchar (50)</td></tr>
+<tr><td><code>KEFIL_SOYADI</code></td><td>Kefil soyadı</td><td>varchar (50)</td></tr>
+<tr><td><code>KEFIL_VERGI_NO</code></td><td>Kefil vergi numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>KEFIL_VERGI_DR</code></td><td>Kefil vergi dairesi</td><td>varchar (250)</td></tr>
+<tr><td><code>KEFIL_ADRESI</code></td><td>Kefil adresi</td><td>varchar (250)</td></tr>
+<tr><td><code>KEFIL_TELEFON</code></td><td>Kefil telefonu</td><td>varchar (20)</td></tr>
+<tr><td><code>CIRO1</code></td><td>Ciro 1</td><td>varchar (100)</td></tr>
+<tr><td><code>CIRO2</code></td><td>Ciro 2</td><td>varchar (100)</td></tr>
+<tr><td><code>NOT1</code></td><td>Not 1</td><td>varchar (100)</td></tr>
+<tr><td><code>NOT2</code></td><td>Not 2</td><td>varchar (100)</td></tr>
+<tr><td><code>TEMINAT_MI</code></td><td>Teminat mı?</td><td>smallint</td></tr>
+<tr><td><code>KAYDEDEN</code></td><td>Kaydı açan kullanıcı</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISTIREN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISTIRME_TARIHI</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>BLBNHSKODU</code></td><td>Bağlı kaydın numarası (<code>BANKA_HESAP.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>SILINDI</code></td><td>Silindi mi? Raporda <code>SILINDI = 0</code> süzün</td><td>smallint</td></tr>
+<tr><td><code>BLCRKODU</code></td><td>Bağlı kaydın numarası (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>PROTESTO_OLDU</code></td><td>Protesto oldu mu?</td><td>smallint</td></tr>
+<tr><td><code>ODKS_CARIKODU</code></td><td>Ödeyecek carinin kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>CEK_TANIMI</code></td><td>Çek tanımı</td><td>varchar (30)</td></tr>
+<tr><td><code>GM_ENTEGRASYON</code></td><td>Genel muhasebeye aktarım bilgisi</td><td>smallint</td></tr>
+<tr><td><code>DOVIZ_HES_ISLE</code></td><td>Döviz hesabına işlensin mi?</td><td>smallint</td></tr>
+<tr><td><code>OZEL_KODU</code></td><td>Özel kod</td><td>varchar (20)</td></tr>
+<tr><td><code>DEVIR</code></td><td>Devir kaydı mı?</td><td>smallint</td></tr>
+<tr><td><code>ASIL_BORCLU</code></td><td>Asıl borçlu</td><td>smallint</td></tr>
+<tr><td><code>OZEL_KODU2</code></td><td>Özel kod 2</td><td>varchar (20)</td></tr>
+<tr><td><code>OFFLINE_DURUM</code></td><td>Çevrimdışı eşitleme durumu</td><td>smallint</td></tr>
+<tr><td><code>SOURCE_APP</code></td><td>Kaydı oluşturan uygulama</td><td>varchar (20)</td></tr>
+<tr><td><code>ODENEN_TUTAR</code></td><td>Ödenen tutar</td><td>double precision</td></tr>
+<tr><td><code>KALAN_TUTAR</code></td><td>Kalan tutar</td><td>double precision</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLBNHSKODU</code></td><td><a href="BANKA_HESAP.html"><code>BANKA_HESAP</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="KASAHR.html"><code>KASAHR</code></a>, <a href="CEK_SENET_DT.html"><code>CEK_SENET_DT</code></a></p>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/11-cek-doviz.md#cek_senet">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/CEK_SENET.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

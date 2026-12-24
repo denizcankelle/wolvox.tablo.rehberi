@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CARI_YETKILI table: Contact persons of an account | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox table CARI_YETKILI: Contact persons of an account. Descriptions and types of its 14 fields: BLKODU, BLMASKODU, KODU, ADI, SOYADI, GOREVI.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CARI_YETKILI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CARI_YETKILI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CARI_YETKILI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Table Guide", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CARI_YETKILI", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CARI_YETKILI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m3">Customers and Vendors</a></nav>
+<h1><code>CARI_YETKILI</code> table</h1>
+<p>Contact persons of an account *. Part of the Customers and Vendors module in the Akınsoft Wolvox database.</p>
+<p class="not">This table was seen in only one source; check its name and fields in your installation.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>BLKODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Record number (primary key)</td><td>bigint</td></tr>
+<tr><td><code>BLMASKODU</code></td><td>Number of the parent record</td><td>bigint</td></tr>
+<tr><td><code>KODU</code></td><td>Code</td><td>varchar (30)</td></tr>
+<tr><td><code>ADI</code></td><td>Name</td><td>varchar (50)</td></tr>
+<tr><td><code>SOYADI</code></td><td>Last name</td><td>varchar (50)</td></tr>
+<tr><td><code>GOREVI</code></td><td>Job title</td><td>varchar (30)</td></tr>
+<tr><td><code>DAHILI_NO</code></td><td>Extension number</td><td>varchar (20)</td></tr>
+<tr><td><code>E_MAIL</code></td><td>E-mail</td><td>varchar (60)</td></tr>
+<tr><td><code>DOGUM_TARIHI</code></td><td>Date of birth</td><td>timestamp</td></tr>
+<tr><td><code>DEPARTMANI</code></td><td>Department</td><td>varchar (30)</td></tr>
+<tr><td><code>OFFLINE_GUID</code></td><td>Offline synchronisation ID</td><td>varchar (40)</td></tr>
+<tr><td><code>OFFLINE_DURUM</code></td><td>Offline synchronisation status</td><td>smallint</td></tr>
+<tr><td><code>AKTIF</code></td><td>Is active? (1 active, 0 inactive)</td><td>smallint</td></tr>
+<tr><td><code>CINSIYET</code></td><td>Gender</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLMASKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU *</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="FIRSAT.html"><code>FIRSAT</code></a>, <a href="ANKET_SONUC.html"><code>ANKET_SONUC</code></a>, <a href="EVENTS.html"><code>EVENTS</code></a></p>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/04-cari.md#cari_yetkili">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CARI_YETKILI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

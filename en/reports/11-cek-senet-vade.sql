@@ -1,0 +1,8 @@
+-- Cheques and notes with a remaining amount. EVRAK_TURU: 1 customer cheque, 2 customer note, 3 own cheque, 4 own note
+SELECT e.EVRAK_TURU, e.VADESI, e.EVRAK_NO, c.TICARI_UNVANI, e.EVRAK_BANKA, e.KPB_TUTARI, e.KALAN_TUTAR
+FROM CEK_SENET e
+LEFT JOIN CARI c ON c.BLKODU = e.BLCRKODU
+WHERE COALESCE(e.SILINDI, 0) = 0
+  AND COALESCE(e.KALAN_TUTAR, e.KPB_TUTARI) > 0
+  AND e.VADESI >= '2026-01-01'
+ORDER BY e.VADESI, e.EVRAK_NO;

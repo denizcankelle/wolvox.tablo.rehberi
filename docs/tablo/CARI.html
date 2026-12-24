@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CARI tablosu: Cari kartlar (müşteri ve tedarikçi) | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox CARI tablosu: Cari kartlar (müşteri ve tedarikçi). 131 alanın Türkçe açıklaması ve tipi: BLKODU, CARIKODU, GRUBU, ARA_GRUBU, ALT_GRUBU, OZEL_KODU1.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Tablo Rehberi", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CARI", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m3">Cari Hesaplar</a></nav>
+<h1><code>CARI</code> tablosu</h1>
+<p>Cari kartlar (müşteri ve tedarikçi). Akınsoft Wolvox veritabanında, Cari Hesaplar modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>BLKODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
+<tr><td><code>CARIKODU</code></td><td>Cari kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>GRUBU</code></td><td>Ana grup</td><td>varchar (35)</td></tr>
+<tr><td><code>ARA_GRUBU</code></td><td>Ara grup</td><td>varchar (35)</td></tr>
+<tr><td><code>ALT_GRUBU</code></td><td>Alt grup</td><td>varchar (35)</td></tr>
+<tr><td><code>OZEL_KODU1</code></td><td>Özel kod 1</td><td>varchar (20)</td></tr>
+<tr><td><code>OZEL_KODU2</code></td><td>Özel kod 2</td><td>varchar (20)</td></tr>
+<tr><td><code>OZEL_KODU3</code></td><td>Özel kod 3</td><td>varchar (20)</td></tr>
+<tr><td><code>KAYIT_TARIHI</code></td><td>Kayıt zamanı</td><td>timestamp</td></tr>
+<tr><td><code>ADI</code></td><td>Ad</td><td>varchar (50)</td></tr>
+<tr><td><code>SOYADI</code></td><td>Soyad</td><td>varchar (50)</td></tr>
+<tr><td><code>TICARI_UNVANI</code></td><td>Ticari unvan</td><td>varchar (250)</td></tr>
+<tr><td><code>VERGI_DAIRESI</code></td><td>Vergi dairesi</td><td>varchar (250)</td></tr>
+<tr><td><code>VERGI_NO</code></td><td>Vergi numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>ISKONTO</code></td><td>İskonto</td><td>smallint</td></tr>
+<tr><td><code>ISKONTO_ORAN</code></td><td>İskonto oranı</td><td>double precision</td></tr>
+<tr><td><code>TEL1</code></td><td>Telefon 1</td><td>varchar (20)</td></tr>
+<tr><td><code>TEL2</code></td><td>Telefon 2</td><td>varchar (20)</td></tr>
+<tr><td><code>EV_TEL</code></td><td>Ev telefonu</td><td>varchar (20)</td></tr>
+<tr><td><code>CEP_TEL</code></td><td>Cep telefonu</td><td>varchar (20)</td></tr>
+<tr><td><code>FAKS</code></td><td>Faks</td><td>varchar (20)</td></tr>
+<tr><td><code>E_MAIL</code></td><td>E-posta</td><td>varchar (60)</td></tr>
+<tr><td><code>WEB</code></td><td>Web adresi</td><td>varchar (100)</td></tr>
+<tr><td><code>DOVIZ_KULLAN</code></td><td>Döviz kullanılıyor mu?</td><td>smallint</td></tr>
+<tr><td><code>DOVIZ_BIRIMI</code></td><td>Döviz birimi</td><td>varchar (6)</td></tr>
+<tr><td><code>KREDI_LIMIT_UYARI</code></td><td>Kredi limiti uyarısı</td><td>smallint</td></tr>
+<tr><td><code>KREDI_LIMITI_CEKSENET</code></td><td>Çek ve senet kredi limiti</td><td>smallint</td></tr>
+<tr><td><code>VADE_KULLAN</code></td><td>Vade kullanılıyor mu?</td><td>smallint</td></tr>
+<tr><td><code>VADE_GUN</code></td><td>Vade gün sayısı</td><td>smallint</td></tr>
+<tr><td><code>VADE_AY</code></td><td>Vade, ay olarak</td><td>smallint</td></tr>
+<tr><td><code>VADE_ORANI</code></td><td>Vade oranı</td><td>double precision</td></tr>
+<tr><td><code>PAZARLAMA_KULLAN</code></td><td>Satış primi kullanılıyor mu?</td><td>smallint</td></tr>
+<tr><td><code>PAZARLAMA_ORAN_URUN</code></td><td>Ürün satış primi oranı</td><td>double precision</td></tr>
+<tr><td><code>PAZARLAMA_ORAN_ISCILIK</code></td><td>İşçilik primi oranı</td><td>double precision</td></tr>
+<tr><td><code>MUHKODU_ALIS</code></td><td>Alış muhasebe hesap kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>MUHKODU_SATIS</code></td><td>Satış muhasebe hesap kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>ADRESI_1</code></td><td>Adres 1</td><td>varchar (250)</td></tr>
+<tr><td><code>ILI_1</code></td><td>İl 1</td><td>varchar (25)</td></tr>
+<tr><td><code>ILCESI_1</code></td><td>İlçe 1</td><td>varchar (25)</td></tr>
+<tr><td><code>KEFIL_ADISOYADI</code></td><td>Kefilin adı ve soyadı</td><td>varchar (101)</td></tr>
+<tr><td><code>KEFIL_TEL1</code></td><td>Kefil telefonu 1</td><td>varchar (20)</td></tr>
+<tr><td><code>KEFIL_TEL2</code></td><td>Kefil telefonu 2</td><td>varchar (20)</td></tr>
+<tr><td><code>KEFIL_ADRES</code></td><td>Kefil adresi</td><td>varchar (250)</td></tr>
+<tr><td><code>ADRESI_2</code></td><td>Adres 2</td><td>varchar (250)</td></tr>
+<tr><td><code>ILI_2</code></td><td>İl 2</td><td>varchar (25)</td></tr>
+<tr><td><code>ILCESI_2</code></td><td>İlçe 2</td><td>varchar (25)</td></tr>
+<tr><td><code>STOK_FIYATI</code></td><td>Carinin kullandığı satış fiyatı numarası</td><td>smallint</td></tr>
+<tr><td><code>YASLANDIRMA_GRUBU</code></td><td>Yaşlandırma grubu</td><td>smallint</td></tr>
+<tr><td><code>RISKLI_MUSTERI</code></td><td>Riskli müşteri mi?</td><td>smallint</td></tr>
+<tr><td><code>RISK_NOTU</code></td><td>Risk notu</td><td>varchar (300)</td></tr>
+<tr><td><code>BABA_ADI</code></td><td>Baba adı</td><td>varchar (20)</td></tr>
+<tr><td><code>ANA_ADI</code></td><td>Ana adı</td><td>varchar (20)</td></tr>
+<tr><td><code>DOGUM_YERI</code></td><td>Doğum yeri</td><td>varchar (25)</td></tr>
+<tr><td><code>DOGUM_TARIHI</code></td><td>Doğum tarihi</td><td>timestamp</td></tr>
+<tr><td><code>TC_KIMLIK_NO</code></td><td>T.C. kimlik numarası</td><td>varchar (11)</td></tr>
+<tr><td><code>MEDENI_HALI</code></td><td>Medeni hâl</td><td>varchar (15)</td></tr>
+<tr><td><code>ILI</code></td><td>İl</td><td>varchar (25)</td></tr>
+<tr><td><code>ILCESI</code></td><td>İlçe</td><td>varchar (25)</td></tr>
+<tr><td><code>SERI_NO</code></td><td>Seri numarası</td><td>varchar (10)</td></tr>
+<tr><td><code>SIRA_NO</code></td><td>Sıra numarası</td><td>varchar (10)</td></tr>
+<tr><td><code>UYRUGU</code></td><td>Uyruk</td><td>varchar (20)</td></tr>
+<tr><td><code>CINSIYETI</code></td><td>Cinsiyet</td><td>smallint</td></tr>
+<tr><td><code>KAYDEDEN</code></td><td>Kaydı açan kullanıcı</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISTIREN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISTIRME_TARIHI</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>SILINDI</code></td><td>Silindi mi? Raporda <code>SILINDI = 0</code> süzün</td><td>smallint</td></tr>
+<tr><td><code>BANKA_ADI_1</code></td><td>Banka adı 1</td><td>varchar (25)</td></tr>
+<tr><td><code>BANKA_HESNO_1</code></td><td>Banka hesap numarası 1</td><td>varchar (25)</td></tr>
+<tr><td><code>BANKA_ADI_2</code></td><td>Banka adı 2</td><td>varchar (25)</td></tr>
+<tr><td><code>BANKA_HESNO_2</code></td><td>Banka hesap numarası 2</td><td>varchar (25)</td></tr>
+<tr><td><code>NOT_1</code></td><td>Not 1</td><td>varchar (60)</td></tr>
+<tr><td><code>NOT_2</code></td><td>Not 2</td><td>varchar (60)</td></tr>
+<tr><td><code>NOT_3</code></td><td>Not 3</td><td>varchar (60)</td></tr>
+<tr><td><code>BONUS_TANIMI</code></td><td>Bonus tanımı</td><td>varchar (20)</td></tr>
+<tr><td><code>OZEL_TARIH</code></td><td>Özel tarih</td><td>timestamp</td></tr>
+<tr><td><code>AKTIF</code></td><td>Aktif mi? (1 aktif, 0 pasif)</td><td>smallint</td></tr>
+<tr><td><code>SEKTOR</code></td><td>Sektör</td><td>varchar (50)</td></tr>
+<tr><td><code>BLKAMPANYAKODU</code></td><td>Bağlı kaydın numarası (<code>KAMPANYA.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>TOPLAMALISVERIS</code></td><td>Toplam alışveriş</td><td>double precision</td></tr>
+<tr><td><code>TOPLAMPUAN</code></td><td>Toplam puan</td><td>double precision</td></tr>
+<tr><td><code>ROTAKODU</code></td><td>Rota kodu</td><td>varchar (50)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>ULKESI_1</code></td><td>Ülke 1</td><td>varchar (25)</td></tr>
+<tr><td><code>ULKESI_2</code></td><td>Ülke 2</td><td>varchar (25)</td></tr>
+<tr><td><code>BANKA_1_SUBE_ADI</code></td><td>Banka 1 şube adı</td><td>varchar (25)</td></tr>
+<tr><td><code>BANKA_1_SUBE_KODU</code></td><td>Banka 1 şube kodu</td><td>varchar (10)</td></tr>
+<tr><td><code>BANKA_1_IBAN</code></td><td>Banka 1 IBAN</td><td>varchar (40)</td></tr>
+<tr><td><code>BANKA_1_SWIFT</code></td><td>Banka 1 SWIFT kodu</td><td>varchar (25)</td></tr>
+<tr><td><code>BANKA_2_SUBE_ADI</code></td><td>Banka 2 şube adı</td><td>varchar (25)</td></tr>
+<tr><td><code>BANKA_2_SUBE_KODU</code></td><td>Banka 2 şube kodu</td><td>varchar (10)</td></tr>
+<tr><td><code>BANKA_2_IBAN</code></td><td>Banka 2 IBAN</td><td>varchar (40)</td></tr>
+<tr><td><code>BANKA_2_SWIFT</code></td><td>Banka 2 SWIFT kodu</td><td>varchar (25)</td></tr>
+<tr><td><code>ISK1_KULLAN</code></td><td>İskonto 1 kullanılıyor mu?</td><td>smallint</td></tr>
+<tr><td><code>ISK1_ORAN</code></td><td>İskonto 1 oranı</td><td>double precision</td></tr>
+<tr><td><code>ISK2_KULLAN</code></td><td>İskonto 2 kullanılıyor mu?</td><td>smallint</td></tr>
+<tr><td><code>ISK2_ORAN</code></td><td>İskonto 2 oranı</td><td>double precision</td></tr>
+<tr><td><code>ISK3_KULLAN</code></td><td>İskonto 3 kullanılıyor mu?</td><td>smallint</td></tr>
+<tr><td><code>ISK3_ORAN</code></td><td>İskonto 3 oranı</td><td>double precision</td></tr>
+<tr><td><code>ADRESI_FATURA</code></td><td>Fatura adresi</td><td>varchar (250)</td></tr>
+<tr><td><code>ILI_FATURA</code></td><td>Fatura ili</td><td>varchar (25)</td></tr>
+<tr><td><code>ILCESI_FATURA</code></td><td>Fatura ilçesi</td><td>varchar (25)</td></tr>
+<tr><td><code>ULKESI_FATURA</code></td><td>Fatura ülkesi</td><td>varchar (25)</td></tr>
+<tr><td><code>ADI_SOYADI</code></td><td>Ad ve soyad</td><td>varchar</td></tr>
+<tr><td><code>EFATURA_KULLAN</code></td><td>e-Fatura kullanılıyor mu?</td><td>smallint</td></tr>
+<tr><td><code>ROTA_GRUBU</code></td><td>Rota grubu</td><td>varchar (20)</td></tr>
+<tr><td><code>ROTA_SIRASI</code></td><td>Rota sırası</td><td>integer</td></tr>
+<tr><td><code>OFFLINE_DURUM</code></td><td>Çevrimdışı eşitleme durumu</td><td>smallint</td></tr>
+<tr><td><code>SOURCE_APP</code></td><td>Kaydı oluşturan uygulama</td><td>varchar (20)</td></tr>
+<tr><td><code>EFATURA_SENARYO</code></td><td>e-Fatura senaryosu (1 temel, 2 ticari)</td><td>smallint</td></tr>
+<tr><td><code>UYARI_METNI</code></td><td>Uyarı metni</td><td>blob</td></tr>
+<tr><td><code>EFATURA_ADR_CADDE</code></td><td>e-Fatura adresi, cadde</td><td>varchar (30)</td></tr>
+<tr><td><code>EFATURA_ADR_KOY</code></td><td>e-Fatura adresi, köy</td><td>varchar (30)</td></tr>
+<tr><td><code>EFATURA_ADR_BINAADI</code></td><td>e-Fatura adresi, bina adı</td><td>varchar (30)</td></tr>
+<tr><td><code>EFATURA_ADR_DISNO</code></td><td>e-Fatura adresi, dış kapı numarası</td><td>varchar (10)</td></tr>
+<tr><td><code>EFATURA_ADR_ICNO</code></td><td>e-Fatura adresi, iç kapı numarası</td><td>varchar (10)</td></tr>
+<tr><td><code>EFATURA_ADR_PKODU</code></td><td>e-Fatura adresi, posta kodu</td><td>varchar (10)</td></tr>
+<tr><td><code>TAKSITLI_MUSTERI</code></td><td>Taksitli müşteri mi?</td><td>smallint</td></tr>
+<tr><td><code>EFATURA_ADR_MAHALLE</code></td><td>e-Fatura adresi, mahalle</td><td>varchar (30)</td></tr>
+<tr><td><code>EFATURA_ADR_BLOKADI</code></td><td>e-Fatura adresi, blok adı</td><td>varchar (30)</td></tr>
+<tr><td><code>EFATURA_GONDTIPI</code></td><td>e-Fatura gönderim tipi</td><td>smallint</td></tr>
+<tr><td><code>EFATURA_HESAP</code></td><td>e-Fatura hesabı</td><td>smallint</td></tr>
+<tr><td><code>OFFLINE_GUID</code></td><td>Çevrimdışı eşitleme kimliği</td><td>varchar (40)</td></tr>
+<tr><td><code>EFATURA_POSTA_KUTUSU</code></td><td>e-Fatura posta kutusu etiketi</td><td>varchar (100)</td></tr>
+<tr><td><code>EIRSALIYE_POSTA_KUTUSU</code></td><td>e-İrsaliye posta kutusu etiketi</td><td>varchar (100)</td></tr>
+<tr><td><code>EIRSALIYE_KULLAN</code></td><td>e-İrsaliye kullanılıyor mu?</td><td>smallint</td></tr>
+<tr><td><code>EMUSTAHSIL_KULLAN</code></td><td>e-Müstahsil kullanılıyor mu?</td><td>smallint</td></tr>
+<tr><td><code>KAMU_KURUMU</code></td><td>Kamu kurumu mu?</td><td>smallint</td></tr>
+<tr><td><code>PASIFLIK_TARIHI</code></td><td>Pasife alındığı tarih</td><td>timestamp</td></tr>
+<tr><td><code>POSTA_KODU_FATURA</code></td><td>Fatura adresinin posta kodu</td><td>varchar (10)</td></tr>
+<tr><td><code>POSTA_KODU_1</code></td><td>Posta kodu 1</td><td>varchar (10)</td></tr>
+<tr><td><code>POSTA_KODU_2</code></td><td>Posta kodu 2</td><td>varchar (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLKAMPANYAKODU</code></td><td><a href="KAMPANYA.html"><code>KAMPANYA</code></a></td><td>BLKODU ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="STOK_TEDARIKCI.html"><code>STOK_TEDARIKCI</code></a>, <a href="STOK_BLOKE.html"><code>STOK_BLOKE</code></a>, <a href="KAMPANYA_MUSTERI.html"><code>KAMPANYA_MUSTERI</code></a>, <a href="BONUSHR.html"><code>BONUSHR</code></a>, <a href="HEDIYE_KART.html"><code>HEDIYE_KART</code></a>, <a href="CARIHR.html"><code>CARIHR</code></a>, <a href="CARI_ADRES.html"><code>CARI_ADRES</code></a>, <a href="CARI_YETKILI.html"><code>CARI_YETKILI</code></a>, <a href="CARI_NOTLAR.html"><code>CARI_NOTLAR</code></a>, <a href="CARI_DOVIZ.html"><code>CARI_DOVIZ</code></a>, <a href="CARI_MANUEL_YASLANDIRMA.html"><code>CARI_MANUEL_YASLANDIRMA</code></a>, <a href="CARIHR_VALOR.html"><code>CARIHR_VALOR</code></a>, <a href="CARI_PAZ_HEDEF.html"><code>CARI_PAZ_HEDEF</code></a>, <a href="CARI_EK_KESINTILER.html"><code>CARI_EK_KESINTILER</code></a>, <a href="CARI_SERVIS.html"><code>CARI_SERVIS</code></a>, <a href="TAKSITHR.html"><code>TAKSITHR</code></a>, <a href="FIRSAT.html"><code>FIRSAT</code></a>, <a href="CRM_CARI_LISTE_DETAY.html"><code>CRM_CARI_LISTE_DETAY</code></a>, <a href="ROTA_HAREKET.html"><code>ROTA_HAREKET</code></a>, <a href="FATURA.html"><code>FATURA</code></a>, <a href="EFATURA_ESLESTIRME.html"><code>EFATURA_ESLESTIRME</code></a>, <a href="IRSALIYE.html"><code>IRSALIYE</code></a>, <a href="SEVKIYAT_DETAY.html"><code>SEVKIYAT_DETAY</code></a>, <a href="SIPARIS.html"><code>SIPARIS</code></a>, <a href="TEKLIF.html"><code>TEKLIF</code></a>, <a href="KASAHR.html"><code>KASAHR</code></a>, <a href="BANKAHR.html"><code>BANKAHR</code></a>, <a href="CEK_SENET.html"><code>CEK_SENET</code></a>, <a href="CEK_SENET_BORDRO.html"><code>CEK_SENET_BORDRO</code></a>, <a href="DOVIZ_BUROSU.html"><code>DOVIZ_BUROSU</code></a>, <a href="MRP_EMIRLERI.html"><code>MRP_EMIRLERI</code></a>, <a href="MRP_EMIRLERI_MAKINE.html"><code>MRP_EMIRLERI_MAKINE</code></a>, <a href="MRP_EMIRLERI_IS_EMRI_DETAY.html"><code>MRP_EMIRLERI_IS_EMRI_DETAY</code></a>, <a href="MRP_EMIRLERI_FASON.html"><code>MRP_EMIRLERI_FASON</code></a>, <a href="ITHALAT.html"><code>ITHALAT</code></a>, <a href="SERVIS.html"><code>SERVIS</code></a>, <a href="SERVIS_FIS_PERSONEL.html"><code>SERVIS_FIS_PERSONEL</code></a>, <a href="SERVIS_SOZLESME.html"><code>SERVIS_SOZLESME</code></a>, <a href="SERVIS_DISSRV.html"><code>SERVIS_DISSRV</code></a>, <a href="TEKNIKDESTEK.html"><code>TEKNIKDESTEK</code></a>, <a href="OKC_ANDROID_SATIS.html"><code>OKC_ANDROID_SATIS</code></a>, <a href="KREDILIKART.html"><code>KREDILIKART</code></a>, <a href="ONODEME_SATIS.html"><code>ONODEME_SATIS</code></a>, <a href="TUPSU.html"><code>TUPSU</code></a>, <a href="ADISYONFIS.html"><code>ADISYONFIS</code></a>, <a href="ADISYONCARIHR.html"><code>ADISYONCARIHR</code></a>, <a href="ADISYON_FISTIPI.html"><code>ADISYON_FISTIPI</code></a>, <a href="ADISYON_REZERVASYON.html"><code>ADISYON_REZERVASYON</code></a>, <a href="EADISYONHR.html"><code>EADISYONHR</code></a>, <a href="OTEL_MUSTERI.html"><code>OTEL_MUSTERI</code></a>, <a href="OTEL_ACENTA.html"><code>OTEL_ACENTA</code></a>, <a href="DOKUMAN_KAYIT.html"><code>DOKUMAN_KAYIT</code></a>, <a href="EVENTS.html"><code>EVENTS</code></a></p>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/04-cari.md#cari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/CARI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

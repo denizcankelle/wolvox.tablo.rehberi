@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OTEL_REZERVASYON table: Reservations | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox table OTEL_REZERVASYON: Reservations. Descriptions and types of its 36 fields: BLKODU, BLACENTAKODU, KAYITTARIHI, GIRISTARIHI, CIKISTARIHI, YETISKIN.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_REZERVASYON.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_REZERVASYON.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_REZERVASYON.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Table Guide", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "OTEL_REZERVASYON", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_REZERVASYON.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m17">Hotel</a></nav>
+<h1><code>OTEL_REZERVASYON</code> table</h1>
+<p>Reservations *. Part of the Hotel module in the Akınsoft Wolvox database.</p>
+<p class="not">This table was seen in only one source; check its name and fields in your installation.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>BLKODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Record number (primary key)</td><td>bigint</td></tr>
+<tr><td><code>BLACENTAKODU</code></td><td>Number of the linked record (<code>OTEL_ACENTA.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>KAYITTARIHI</code></td><td>Creation time</td><td>timestamp</td></tr>
+<tr><td><code>GIRISTARIHI</code></td><td>Entry date</td><td>timestamp</td></tr>
+<tr><td><code>CIKISTARIHI</code></td><td>Exit date</td><td>timestamp</td></tr>
+<tr><td><code>YETISKIN</code></td><td>Adult</td><td>smallint</td></tr>
+<tr><td><code>UCRETLICOCUK</code></td><td>Number of paying children</td><td>smallint</td></tr>
+<tr><td><code>COCUK1</code></td><td>Child 1</td><td>smallint</td></tr>
+<tr><td><code>COCUK2</code></td><td>Child 2</td><td>smallint</td></tr>
+<tr><td><code>ODATIPI</code></td><td>Room type</td><td>varchar (100)</td></tr>
+<tr><td><code>PANSIYON</code></td><td>Board type</td><td>smallint</td></tr>
+<tr><td><code>BLTARIFEKODU</code></td><td>Number of the linked record (<code>OTEL_TARIFE.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>GECELIKUCRET</code></td><td>Nightly rate</td><td>double precision</td></tr>
+<tr><td><code>DOVIZ_BIRIMI</code></td><td>Currency</td><td>varchar (6)</td></tr>
+<tr><td><code>KAYDEDEN</code></td><td>User who created the record</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISTIREN</code></td><td>User who last changed the record</td><td>varchar (20)</td></tr>
+<tr><td><code>NOT1</code></td><td>Note 1</td><td>varchar (150)</td></tr>
+<tr><td><code>NOT2</code></td><td>Note 2</td><td>varchar (150)</td></tr>
+<tr><td><code>DURUMU</code></td><td>Status</td><td>smallint</td></tr>
+<tr><td><code>SILINDI</code></td><td>Is deleted? Filter with <code>SILINDI = 0</code> in reports</td><td>smallint</td></tr>
+<tr><td><code>DEGISTIRME_TARIHI</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>OZELKODU1</code></td><td>Special code 1</td><td>varchar (30)</td></tr>
+<tr><td><code>OZELKODU2</code></td><td>Special code 2</td><td>varchar (30)</td></tr>
+<tr><td><code>OZELKODU3</code></td><td>Special code 3</td><td>varchar (30)</td></tr>
+<tr><td><code>YATAK_TIPI</code></td><td>Bed type</td><td>varchar (25)</td></tr>
+<tr><td><code>ARIZA</code></td><td>Fault</td><td>smallint</td></tr>
+<tr><td><code>RENK</code></td><td>Colour</td><td>integer</td></tr>
+<tr><td><code>KOMISYON_ODA</code></td><td>Room commission</td><td>double precision</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
+<tr><td><code>BLBLOKAJKODU</code></td><td>Number of the linked record (<code>OTEL_BLOKAJ.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>COCUK3</code></td><td>Child 3</td><td>smallint</td></tr>
+<tr><td><code>MUSTERI_TURU</code></td><td>Customer type</td><td>varchar (25)</td></tr>
+<tr><td><code>PERSONEL</code></td><td>Staff</td><td>smallint</td></tr>
+<tr><td><code>ODASAYISI</code></td><td>Number of rooms</td><td>smallint</td></tr>
+<tr><td><code>BLODAKODU</code></td><td>Number of the linked record (<code>OTEL_ODA.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>KALAN_KISI</code></td><td>Remaining person</td><td>integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLACENTAKODU</code></td><td><a href="OTEL_ACENTA.html"><code>OTEL_ACENTA</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLTARIFEKODU</code></td><td><a href="OTEL_TARIFE.html"><code>OTEL_TARIFE</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLBLOKAJKODU</code></td><td><a href="OTEL_BLOKAJ.html"><code>OTEL_BLOKAJ</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLODAKODU</code></td><td><a href="OTEL_ODA.html"><code>OTEL_ODA</code></a></td><td>matches BLKODU</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="OTEL_REZERVASYON_ODA.html"><code>OTEL_REZERVASYON_ODA</code></a>, <a href="OTEL_REZERVASYON_MUSTERI.html"><code>OTEL_REZERVASYON_MUSTERI</code></a>, <a href="OTEL_REZERVASYON_EXTRAINDIRIM.html"><code>OTEL_REZERVASYON_EXTRAINDIRIM</code></a>, <a href="OTEL_ONLINE_RZV.html"><code>OTEL_ONLINE_RZV</code></a>, <a href="OTEL_ODAUCRETHR.html"><code>OTEL_ODAUCRETHR</code></a>, <a href="OTEL_FOLIOHR.html"><code>OTEL_FOLIOHR</code></a>, <a href="OTEL_FOLIO_FIS.html"><code>OTEL_FOLIO_FIS</code></a>, <a href="OTEL_HARCAMAHR.html"><code>OTEL_HARCAMAHR</code></a>, <a href="OTEL_PANSIYON_KONSEPT.html"><code>OTEL_PANSIYON_KONSEPT</code></a>, <a href="OTEL_GOREVHR.html"><code>OTEL_GOREVHR</code></a>, <a href="OTEL_SANTRAL.html"><code>OTEL_SANTRAL</code></a></p>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/18-otel.md#otel_rezervasyon">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/OTEL_REZERVASYON.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

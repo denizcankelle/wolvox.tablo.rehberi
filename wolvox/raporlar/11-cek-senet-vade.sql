@@ -1,0 +1,8 @@
+-- Kalan tutarı olan çek ve senetler. EVRAK_TURU: 1 müşteri çeki, 2 müşteri senedi, 3 kendi çekimiz, 4 kendi senedimiz
+SELECT e.EVRAK_TURU, e.VADESI, e.EVRAK_NO, c.TICARI_UNVANI, e.EVRAK_BANKA, e.KPB_TUTARI, e.KALAN_TUTAR
+FROM CEK_SENET e
+LEFT JOIN CARI c ON c.BLKODU = e.BLCRKODU
+WHERE COALESCE(e.SILINDI, 0) = 0
+  AND COALESCE(e.KALAN_TUTAR, e.KPB_TUTARI) > 0
+  AND e.VADESI >= '2026-01-01'
+ORDER BY e.VADESI, e.EVRAK_NO;

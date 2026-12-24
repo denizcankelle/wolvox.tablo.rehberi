@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BANKA_HESAP tablosu: Banka hesapları | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox BANKA_HESAP tablosu: Banka hesapları. 14 alanın Türkçe açıklaması ve tipi: BLKODU, HESAP_NO, HESAP_TURU, MUH_KODU, VADELI, TANIMI.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BANKA_HESAP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BANKA_HESAP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BANKA_HESAP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Tablo Rehberi", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BANKA_HESAP", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BANKA_HESAP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m9">Kasa ve Banka</a></nav>
+<h1><code>BANKA_HESAP</code> tablosu</h1>
+<p>Banka hesapları. Akınsoft Wolvox veritabanında, Kasa ve Banka modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>BLKODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
+<tr><td><code>HESAP_NO</code></td><td>Hesap numarası</td><td>varchar (30)</td></tr>
+<tr><td><code>HESAP_TURU</code></td><td>Hesap türü</td><td>varchar (4)</td></tr>
+<tr><td><code>MUH_KODU</code></td><td>Muhasebe hesap kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>VADELI</code></td><td>Vadeli hesap mı?</td><td>smallint</td></tr>
+<tr><td><code>TANIMI</code></td><td>Tanım</td><td>varchar (30)</td></tr>
+<tr><td><code>KREDI_LIMITI</code></td><td>Kredi limiti</td><td>double precision</td></tr>
+<tr><td><code>CEK_KREDI_HESABI</code></td><td>Çek kredi hesabı mı?</td><td>smallint</td></tr>
+<tr><td><code>IBAN_NO</code></td><td>IBAN</td><td>varchar (40)</td></tr>
+<tr><td><code>ACILIS_TARIHI</code></td><td>Açılış tarihi</td><td>timestamp</td></tr>
+<tr><td><code>KAPANIS_TARIHI</code></td><td>Kapanış tarihi</td><td>timestamp</td></tr>
+<tr><td><code>SWIFT</code></td><td>SWIFT kodu</td><td>varchar (25)</td></tr>
+<tr><td><code>MUH_KODU_CEK_TEMINAT</code></td><td>Teminat çekleri muhasebe hesap kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>NOT_1</code></td><td>Not 1 *</td><td>varchar (150)</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="CARIHR.html"><code>CARIHR</code></a>, <a href="KASAHR.html"><code>KASAHR</code></a>, <a href="BANKAHR.html"><code>BANKAHR</code></a>, <a href="BANKA_POS_DETAY_VADE.html"><code>BANKA_POS_DETAY_VADE</code></a>, <a href="BANKA_KREDI_KUL_DETAY_ODEME.html"><code>BANKA_KREDI_KUL_DETAY_ODEME</code></a>, <a href="FINANSAL_ANALIZ.html"><code>FINANSAL_ANALIZ</code></a>, <a href="CEK_SENET.html"><code>CEK_SENET</code></a>, <a href="CEK_SENET_DT.html"><code>CEK_SENET_DT</code></a>, <a href="HSATIS_KASA_SAYIM.html"><code>HSATIS_KASA_SAYIM</code></a>, <a href="ADISYONODEME.html"><code>ADISYONODEME</code></a>, <a href="ADISYONCARIHR.html"><code>ADISYONCARIHR</code></a>, <a href="OTEL_HESAP_DEPARTMAN.html"><code>OTEL_HESAP_DEPARTMAN</code></a></p>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/10-kasa-banka.md#banka_hesap">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/BANKA_HESAP.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

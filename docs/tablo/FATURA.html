@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FATURA tablosu: Fatura başlıkları | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox FATURA tablosu: Fatura başlıkları. 175 alanın Türkçe açıklaması ve tipi: BLKODU, FATURA_DURUMU, BLCRKODU, CARIKODU, TICARI_UNVANI, ADI_SOYADI.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/FATURA.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/FATURA.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/FATURA.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Tablo Rehberi", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FATURA", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/FATURA.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m5">Fatura</a></nav>
+<h1><code>FATURA</code> tablosu</h1>
+<p>Fatura başlıkları. Akınsoft Wolvox veritabanında, Fatura modülünde yer alır.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>BLKODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
+<tr><td><code>FATURA_DURUMU</code></td><td>Faturanın yönü ve durumu; satış raporlarında 1 satış faturası olarak süzülür, diğer kodları kendi kurulumunuzda kontrol edin</td><td>smallint</td></tr>
+<tr><td><code>BLCRKODU</code></td><td>Bağlı kaydın numarası (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>CARIKODU</code></td><td>Cari kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>TICARI_UNVANI</code></td><td>Ticari unvan</td><td>varchar (250)</td></tr>
+<tr><td><code>ADI_SOYADI</code></td><td>Ad ve soyad</td><td>varchar (101)</td></tr>
+<tr><td><code>VERGI_NO</code></td><td>Vergi numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>VERGI_DAIRESI</code></td><td>Vergi dairesi</td><td>varchar (250)</td></tr>
+<tr><td><code>TEL1</code></td><td>Telefon 1</td><td>varchar (20)</td></tr>
+<tr><td><code>FAKS</code></td><td>Faks</td><td>varchar (20)</td></tr>
+<tr><td><code>ADRESI</code></td><td>Adres</td><td>varchar (250)</td></tr>
+<tr><td><code>ILI</code></td><td>İl</td><td>varchar (25)</td></tr>
+<tr><td><code>ILCESI</code></td><td>İlçe</td><td>varchar (25)</td></tr>
+<tr><td><code>OZEL_KODU</code></td><td>Özel kod</td><td>varchar (20)</td></tr>
+<tr><td><code>KUL_STOK_FIYATI</code></td><td>Kullanılacak stok fiyatı</td><td>smallint</td></tr>
+<tr><td><code>FATURA_NO</code></td><td>Fatura numarası</td><td>varchar (30)</td></tr>
+<tr><td><code>TARIHI</code></td><td>Tarih</td><td>timestamp</td></tr>
+<tr><td><code>VADESI</code></td><td>Vade tarihi</td><td>timestamp</td></tr>
+<tr><td><code>GRUBU</code></td><td>Ana grup</td><td>varchar (35)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (100)</td></tr>
+<tr><td><code>KDV_DURUMU</code></td><td>KDV durumu (dahil veya hariç)</td><td>smallint</td></tr>
+<tr><td><code>KDV_ORANI</code></td><td>KDV oranı</td><td>double precision</td></tr>
+<tr><td><code>EKBILGI_1</code></td><td>Ek bilgi 1</td><td>varchar (50)</td></tr>
+<tr><td><code>EKBILGI_2</code></td><td>Ek bilgi 2</td><td>varchar (50)</td></tr>
+<tr><td><code>OTV_KULLAN</code></td><td>ÖTV kullanılıyor mu?</td><td>smallint</td></tr>
+<tr><td><code>ISK_KUL_CARI</code></td><td>Cari iskontosu uygulansın mı?</td><td>smallint</td></tr>
+<tr><td><code>ISK_ORAN_CARI</code></td><td>Cari iskontosu oranı</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_CARI</code></td><td>Cari iskontosu tutarı</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_1</code></td><td>İskonto uygulansın mı? 1</td><td>smallint</td></tr>
+<tr><td><code>ISK_ORAN_1</code></td><td>İskonto oranı 1</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_1</code></td><td>İskonto tutarı 1</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_2</code></td><td>İskonto uygulansın mı? 2</td><td>smallint</td></tr>
+<tr><td><code>ISK_ORAN_2</code></td><td>İskonto oranı 2</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_2</code></td><td>İskonto tutarı 2</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_3</code></td><td>İskonto uygulansın mı? 3</td><td>smallint</td></tr>
+<tr><td><code>ISK_ORAN_3</code></td><td>İskonto oranı 3</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_3</code></td><td>İskonto tutarı 3</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_STOK</code></td><td>Stok iskontosu uygulansın mı?</td><td>smallint</td></tr>
+<tr><td><code>ISK_TUTAR_STOK</code></td><td>Stok iskontosu tutarı</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_OZEL</code></td><td>Özel iskonto uygulansın mı?</td><td>smallint</td></tr>
+<tr><td><code>ISK_TUTAR_OZEL</code></td><td>Özel iskonto tutarı</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_ALT</code></td><td>Alt iskonto uygulansın mı?</td><td>smallint</td></tr>
+<tr><td><code>ISK_ORAN_ALT</code></td><td>Alt iskonto oranı</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_ALT1</code></td><td>Alt iskonto tutarı 1</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_ALT2</code></td><td>Alt iskonto tutarı 2</td><td>double precision</td></tr>
+<tr><td><code>CARIHRK_ISLE</code></td><td>Cari hareketi oluşsun mu? (1 evet, 0 hayır)</td><td>smallint</td></tr>
+<tr><td><code>STOKHRK_ISLE</code></td><td>Stok hareketi oluşsun mu? (1 evet, 0 hayır)</td><td>smallint</td></tr>
+<tr><td><code>DOVIZ_KULLAN</code></td><td>Döviz kullanılıyor mu?</td><td>smallint</td></tr>
+<tr><td><code>DOVIZ_BIRIMI</code></td><td>Döviz birimi</td><td>varchar (4)</td></tr>
+<tr><td><code>KPBDVZ_CARI</code></td><td>Cari hareket yerel parayla mı dövizle mi işlensin</td><td>smallint</td></tr>
+<tr><td><code>DVZ_HSISLE_STOK</code></td><td>Stok hesabına işlenecek tutar (döviz)</td><td>smallint</td></tr>
+<tr><td><code>DVZ_HSISLE_CARI</code></td><td>Cari hesaba işlenecek tutar (döviz)</td><td>smallint</td></tr>
+<tr><td><code>PAZ_DURUMU</code></td><td>Satış primi durumu</td><td>smallint</td></tr>
+<tr><td><code>PAZ_PERSONEL</code></td><td>Satış elemanı</td><td>varchar (40)</td></tr>
+<tr><td><code>PAZ_PERS_BLKODU</code></td><td>Satış elemanının kayıt numarası</td><td>bigint</td></tr>
+<tr><td><code>PAZ_URUN_TUTARI</code></td><td>Ürüne göre prim tutarı</td><td>double precision</td></tr>
+<tr><td><code>PAZ_URUN_ORANI</code></td><td>Ürüne göre prim oranı</td><td>double precision</td></tr>
+<tr><td><code>PAZ_ISC_ORANI</code></td><td>İşçilik prim oranı</td><td>double precision</td></tr>
+<tr><td><code>PAZ_ISC_TUTARI</code></td><td>İşçilik prim tutarı</td><td>double precision</td></tr>
+<tr><td><code>SEVK_ADRESI</code></td><td>Sevk adresi</td><td>varchar (250)</td></tr>
+<tr><td><code>SEVK_ILI</code></td><td>Sevk ili</td><td>varchar (25)</td></tr>
+<tr><td><code>SEVK_ILCESI</code></td><td>Sevk ilçesi</td><td>varchar (25)</td></tr>
+<tr><td><code>TOPLAM_ALT_KPB</code></td><td>Alt toplam (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_KPB</code></td><td>Toplam iskonto (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ARA_KPB</code></td><td>Ara toplam (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>YUVARLAMA_KPB</code></td><td>Yuvarlama (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_KDV_KPB</code></td><td>Toplam KDV (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_OTV_KPB</code></td><td>Toplam ÖTV (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_GENEL_KPB</code></td><td>Genel toplam (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>MIKTAR1_TOPLAM</code></td><td>Miktar 1 toplamı</td><td>double precision</td></tr>
+<tr><td><code>MIKTAR2_TOPLAM</code></td><td>İkinci birimle miktar toplamı</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ALT_DVZ</code></td><td>Alt toplam (döviz)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_DVZ</code></td><td>Toplam iskonto (döviz)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ARA_DVZ</code></td><td>Ara toplam (döviz)</td><td>double precision</td></tr>
+<tr><td><code>YUVARLAMA_DVZ</code></td><td>Yuvarlama (döviz)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_KDV_DVZ</code></td><td>Toplam KDV (döviz)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_OTV_DVZ</code></td><td>Toplam ÖTV (döviz)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_GENEL_DVZ</code></td><td>Genel toplam (döviz)</td><td>double precision</td></tr>
+<tr><td><code>FATURA_KESILDI</code></td><td>Fatura kesildi mi?</td><td>smallint</td></tr>
+<tr><td><code>TOPLAM_ISK_STOK</code></td><td>Stok iskontoları toplamı</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_FAT</code></td><td>Faturanın alt iskonto toplamı</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_YUZDESI</code></td><td>Toplam iskonto yüzdesi</td><td>double precision</td></tr>
+<tr><td><code>DEGISTIRME_TARIHI</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>KAYDEDEN</code></td><td>Kaydı açan kullanıcı</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISTIREN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (20)</td></tr>
+<tr><td><code>VADE_DURUMU</code></td><td>Vade durumu</td><td>smallint</td></tr>
+<tr><td><code>ORTALAMA_VADE</code></td><td>Ortalama vade</td><td>smallint</td></tr>
+<tr><td><code>IPTAL</code></td><td>İptal edildi mi?</td><td>smallint</td></tr>
+<tr><td><code>SILINDI</code></td><td>Silindi mi? Raporda <code>SILINDI = 0</code> süzün</td><td>smallint</td></tr>
+<tr><td><code>HESAPLANAN_KDV_DVZ</code></td><td>Hesaplanan KDV (döviz)</td><td>double precision</td></tr>
+<tr><td><code>HESAPLANAN_KDV_KPB</code></td><td>Hesaplanan KDV (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>TEVKIFAT_ORANI_1</code></td><td>Tevkifat oranının payı</td><td>smallint</td></tr>
+<tr><td><code>TEVKIFAT_ORANI_2</code></td><td>Tevkifat oranının paydası</td><td>smallint</td></tr>
+<tr><td><code>TEVKIFAT_TUTARI_DVZ</code></td><td>Tevkifat tutarı (döviz)</td><td>double precision</td></tr>
+<tr><td><code>TEVKIFAT_TUTARI_KPB</code></td><td>Tevkifat tutarı (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>FATURA_TIPI</code></td><td>Fatura tipi; bazı kurulumlarda hep aynı değerdedir</td><td>smallint</td></tr>
+<tr><td><code>GM_ENTEGRASYON</code></td><td>Genel muhasebeye aktarım bilgisi</td><td>smallint</td></tr>
+<tr><td><code>TOPLAM_OIV_KPB</code></td><td>Toplam ÖİV (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_OIV_DVZ</code></td><td>Toplam ÖİV (döviz)</td><td>double precision</td></tr>
+<tr><td><code>OIV_KULLAN</code></td><td>ÖİV kullanılıyor mu?</td><td>smallint</td></tr>
+<tr><td><code>ACIKLAMA_2</code></td><td>Açıklama 2</td><td>blob</td></tr>
+<tr><td><code>BLFIRSATKODU</code></td><td>Bağlı kaydın numarası (<code>FIRSAT.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>IHRAC_KAYDI</code></td><td>İhraç kayıtlı mı?</td><td>smallint</td></tr>
+<tr><td><code>ULKESI</code></td><td>Ülke</td><td>varchar (25)</td></tr>
+<tr><td><code>SEVK_ULKESI</code></td><td>Sevk ülkesi</td><td>varchar (25)</td></tr>
+<tr><td><code>ADRESI_FATURA</code></td><td>Fatura adresi</td><td>varchar (250)</td></tr>
+<tr><td><code>ILI_FATURA</code></td><td>Fatura ili</td><td>varchar (25)</td></tr>
+<tr><td><code>ILCESI_FATURA</code></td><td>Fatura ilçesi</td><td>varchar (25)</td></tr>
+<tr><td><code>ULKESI_FATURA</code></td><td>Fatura ülkesi</td><td>varchar (25)</td></tr>
+<tr><td><code>ISK_TUTAR_CARI_DVZ</code></td><td>Cari iskontosu tutarı (döviz)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_1_DVZ</code></td><td>İskonto tutarı 1 (döviz)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_2_DVZ</code></td><td>İskonto tutarı 2 (döviz)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_3_DVZ</code></td><td>İskonto tutarı 3 (döviz)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_STOK_DVZ</code></td><td>Stok iskontosu tutarı (döviz)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_OZEL_DVZ</code></td><td>Özel iskonto tutarı (döviz)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_ALT1_DVZ</code></td><td>Alt iskonto tutarı 1 (döviz)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_ALT2_DVZ</code></td><td>Alt iskonto tutarı 2 (döviz)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_STOK_DVZ</code></td><td>Stok iskontoları toplamı (döviz)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_FAT_DVZ</code></td><td>Faturanın alt iskonto toplamı (döviz)</td><td>double precision</td></tr>
+<tr><td><code>PAZ_URUN_TUTARI_DVZ</code></td><td>Ürüne göre prim tutarı (döviz)</td><td>double precision</td></tr>
+<tr><td><code>PAZ_ISC_TUTARI_DVZ</code></td><td>İşçilik prim tutarı (döviz)</td><td>double precision</td></tr>
+<tr><td><code>EFATURA_KULLAN</code></td><td>e-Fatura kullanılıyor mu?</td><td>smallint</td></tr>
+<tr><td><code>EFATURA_DURUM</code></td><td>e-Fatura gönderim durumu (1 bekliyor, 2 gönderildi)</td><td>smallint</td></tr>
+<tr><td><code>EFATURA_GUID</code></td><td>e-Fatura benzersiz kimliği (ETTN)</td><td>varchar (60)</td></tr>
+<tr><td><code>EFATURA_FATURANO</code></td><td>e-Fatura numarası</td><td>varchar (16)</td></tr>
+<tr><td><code>TOPLAM_KDV_85_KPB</code></td><td>Eski 8/5 kuralıyla toplam KDV (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_KDV_85_DVZ</code></td><td>Eski 8/5 kuralıyla toplam KDV (döviz)</td><td>double precision</td></tr>
+<tr><td><code>KDV85_MATRAHI_KPB</code></td><td>KDV 85 matrahı (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>EK_MALIYET_KPB</code></td><td>Ek maliyet (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>KPB_EKKESINTILER</code></td><td>Ek kesintiler (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>DVZ_EKKESINTILER</code></td><td>Ek kesintiler (döviz)</td><td>double precision</td></tr>
+<tr><td><code>OFFLINE_DURUM</code></td><td>Çevrimdışı eşitleme durumu</td><td>smallint</td></tr>
+<tr><td><code>BLKAMPANYAKODU</code></td><td>Bağlı kaydın numarası (<code>KAMPANYA.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>SOURCE_APP</code></td><td>Kaydı oluşturan uygulama</td><td>varchar (20)</td></tr>
+<tr><td><code>FATURA_SERI</code></td><td>Fatura seri numarası</td><td>varchar (10)</td></tr>
+<tr><td><code>YUVARLAMA_KULLAN</code></td><td>Yuvarlama kullanılıyor mu?</td><td>smallint</td></tr>
+<tr><td><code>CEP_TEL</code></td><td>Cep telefonu</td><td>varchar (20)</td></tr>
+<tr><td><code>KAYIT_TARIHI</code></td><td>Kayıt zamanı</td><td>timestamp</td></tr>
+<tr><td><code>EFATURA_ACIKLAMA</code></td><td>e-Fatura açıklaması</td><td>varchar (100)</td></tr>
+<tr><td><code>EFATURA_GOND_TARIHI</code></td><td>e-Fatura gönderim tarihi</td><td>timestamp</td></tr>
+<tr><td><code>EFATURA_GIB_DURUM</code></td><td>GİB yanıt kodu</td><td>smallint</td></tr>
+<tr><td><code>EFATURA_SENARYO</code></td><td>e-Fatura senaryosu (1 temel, 2 ticari)</td><td>smallint</td></tr>
+<tr><td><code>KARGO_NO</code></td><td>Kargo numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>EDF_BELGE_TURU</code></td><td>e-Defter belge türü</td><td>varchar (30)</td></tr>
+<tr><td><code>EDF_BELGE_TURU_DIG</code></td><td>e-Defter diğer belge türü açıklaması</td><td>varchar (30)</td></tr>
+<tr><td><code>KARGO_FIRMASI</code></td><td>Kargo firması</td><td>varchar (20)</td></tr>
+<tr><td><code>SEVK_TANIMI</code></td><td>Sevk tanımı</td><td>varchar (30)</td></tr>
+<tr><td><code>SEVK_YETKILISI</code></td><td>Sevk yetkilisi</td><td>varchar (101)</td></tr>
+<tr><td><code>SEVK_TEL</code></td><td>Sevk telefonu</td><td>varchar (20)</td></tr>
+<tr><td><code>ISK_TUTAR_PRM</code></td><td>Promosyon iskontosu tutarı</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_PRM_DVZ</code></td><td>Promosyon iskontosu tutarı (döviz)</td><td>double precision</td></tr>
+<tr><td><code>EFATURA_HESAP</code></td><td>e-Fatura hesabı</td><td>smallint</td></tr>
+<tr><td><code>EFATURA_GONDTIPI</code></td><td>e-Fatura gönderim tipi</td><td>smallint</td></tr>
+<tr><td><code>EFATURA_TURU</code></td><td>e-Fatura türü</td><td>smallint</td></tr>
+<tr><td><code>EFATURA_TIPI</code></td><td>e-Fatura tipi</td><td>varchar (15)</td></tr>
+<tr><td><code>BONUS_ODEME_TUTARI</code></td><td>Bonus ödeme tutarı</td><td>double precision</td></tr>
+<tr><td><code>EFATURA_ETICARET</code></td><td>İnternet satışı mı?</td><td>smallint</td></tr>
+<tr><td><code>EFATURA_ODEME_TURU</code></td><td>İnternet satışının ödeme türü</td><td>varchar (4)</td></tr>
+<tr><td><code>EFATURA_ODEME_TURU_DIGER</code></td><td>Diğer ödeme türü açıklaması</td><td>varchar (50)</td></tr>
+<tr><td><code>EFATURA_SITE_ADI</code></td><td>Satışın yapıldığı internet sitesi</td><td>varchar (100)</td></tr>
+<tr><td><code>EFATURA_TFIRMA_VKN</code></td><td>Taşıyıcı firmanın vergi numarası</td><td>varchar (11)</td></tr>
+<tr><td><code>EFATURA_TFIRMA_ADI</code></td><td>Taşıyıcı firmanın adı</td><td>varchar (75)</td></tr>
+<tr><td><code>OFFLINE_GUID</code></td><td>Çevrimdışı eşitleme kimliği</td><td>varchar (40)</td></tr>
+<tr><td><code>EFATURA_ARACI_FIRMA</code></td><td>Ödemeye aracı firma</td><td>varchar (75)</td></tr>
+<tr><td><code>BLITHALATKODU</code></td><td>Bağlı kaydın numarası (<code>ITHALAT.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>EFATURA_POSTA_KUTUSU</code></td><td>e-Fatura posta kutusu etiketi</td><td>varchar (100)</td></tr>
+<tr><td><code>KARGO_TARIHI</code></td><td>Kargo tarihi</td><td>timestamp</td></tr>
+<tr><td><code>TEVKIFAT_LIMIT_KULLAN</code></td><td>Tevkifat alt sınırı uygulansın mı?</td><td>smallint</td></tr>
+<tr><td><code>EK_MALIYET_DVZ</code></td><td>Ek maliyet (döviz)</td><td>double precision</td></tr>
+<tr><td><code>EFATURA_BEDELSIZ</code></td><td>Bedelsiz mi?</td><td>smallint</td></tr>
+<tr><td><code>E_MAIL</code></td><td>E-posta</td><td>varchar (60)</td></tr>
+<tr><td><code>OTO_GONDERIM_HATA</code></td><td>Otomatik gönderim hatası</td><td>varchar (500)</td></tr>
+<tr><td><code>ENTEGRATOR</code></td><td>e-Belge entegratörü</td><td>smallint</td></tr>
+<tr><td><code>EFATURA_SARJ_PLAKA</code></td><td>Şarj edilen aracın plakası *</td><td>varchar (10)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLFIRSATKODU</code></td><td><a href="FIRSAT.html"><code>FIRSAT</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLKAMPANYAKODU</code></td><td><a href="KAMPANYA.html"><code>KAMPANYA</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLITHALATKODU</code></td><td><a href="ITHALAT.html"><code>ITHALAT</code></a></td><td>BLKODU ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="FATURAHR.html"><code>FATURAHR</code></a>, <a href="FATURA_KDV.html"><code>FATURA_KDV</code></a>, <a href="FATURA_KUR.html"><code>FATURA_KUR</code></a>, <a href="FATURA_SERINO.html"><code>FATURA_SERINO</code></a>, <a href="FATURA_ASORTI.html"><code>FATURA_ASORTI</code></a>, <a href="FATURA_IMEI.html"><code>FATURA_IMEI</code></a>, <a href="FATURA_DISMODUL.html"><code>FATURA_DISMODUL</code></a>, <a href="FATURA_TEVKIFAT_IADE.html"><code>FATURA_TEVKIFAT_IADE</code></a>, <a href="FATURA_TIBBICIHAZ.html"><code>FATURA_TIBBICIHAZ</code></a>, <a href="ONODEME_SATIS.html"><code>ONODEME_SATIS</code></a>, <a href="SATIR_IPTAL.html"><code>SATIR_IPTAL</code></a>, <a href="ADISYONFIS.html"><code>ADISYONFIS</code></a>, <a href="EADISYONHR.html"><code>EADISYONHR</code></a>, <a href="OTEL_FOLIOHR.html"><code>OTEL_FOLIOHR</code></a></p>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/06-fatura.md#fatura">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/FATURA.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

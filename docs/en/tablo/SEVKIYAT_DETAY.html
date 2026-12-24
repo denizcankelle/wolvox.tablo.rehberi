@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SEVKIYAT_DETAY table: Lines of a shipment | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox table SEVKIYAT_DETAY: Lines of a shipment. Descriptions and types of its 15 fields: BLKODU, BLMASKODU, BLCRKODU, TICARI_UNVANI, BLSTKODU, STOK_ADI.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SEVKIYAT_DETAY.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SEVKIYAT_DETAY.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SEVKIYAT_DETAY.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Table Guide", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SEVKIYAT_DETAY", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SEVKIYAT_DETAY.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m7">Delivery Notes and Shipping</a></nav>
+<h1><code>SEVKIYAT_DETAY</code> table</h1>
+<p>Lines of a shipment *. Part of the Delivery Notes and Shipping module in the Akınsoft Wolvox database.</p>
+<p class="not">This table was seen in only one source; check its name and fields in your installation.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>BLKODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Record number (primary key)</td><td>bigint</td></tr>
+<tr><td><code>BLMASKODU</code></td><td>Number of the parent record</td><td>bigint</td></tr>
+<tr><td><code>BLCRKODU</code></td><td>Number of the linked record (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>TICARI_UNVANI</code></td><td>Company name</td><td>varchar (250)</td></tr>
+<tr><td><code>BLSTKODU</code></td><td>Number of the linked record (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>STOK_ADI</code></td><td>Item name</td><td>varchar (250)</td></tr>
+<tr><td><code>MODUL</code></td><td>Module</td><td>varchar (10)</td></tr>
+<tr><td><code>EVRAK_NO</code></td><td>Document number</td><td>varchar (30)</td></tr>
+<tr><td><code>MIKTARI</code></td><td>Quantity</td><td>double precision</td></tr>
+<tr><td><code>BLIRSKODU</code></td><td>Number of the linked record (<code>IRSALIYE.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>CARIKODU</code></td><td>Account code</td><td>varchar (30)</td></tr>
+<tr><td><code>STOKKODU</code></td><td>Item code</td><td>varchar (30)</td></tr>
+<tr><td><code>BIRIMI</code></td><td>Unit</td><td>varchar (15)</td></tr>
+<tr><td><code>VARYANT_KODU</code></td><td>Variant code</td><td>varchar (50)</td></tr>
+<tr><td><code>VARYANT_ACIKLAMA</code></td><td>Variant description</td><td>varchar (200)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLMASKODU</code></td><td><a href="SEVKIYAT.html"><code>SEVKIYAT</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLIRSKODU</code></td><td><a href="IRSALIYE.html"><code>IRSALIYE</code></a></td><td>matches BLKODU</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/08-irsaliye.md#sevkiyat_detay">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SEVKIYAT_DETAY.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

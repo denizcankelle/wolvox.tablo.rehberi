@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BASIT_URETIMHR table: Lines of a simple production slip | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox table BASIT_URETIMHR: Lines of a simple production slip. Descriptions and types of its 23 fields: BLKODU, BLMASKODU, BLSTKODU, STOKKODU, STOK_ADI, MIKTARI.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BASIT_URETIMHR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BASIT_URETIMHR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BASIT_URETIMHR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Table Guide", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BASIT_URETIMHR", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BASIT_URETIMHR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m11">Production (MRP)</a></nav>
+<h1><code>BASIT_URETIMHR</code> table</h1>
+<p>Lines of a simple production slip *. Part of the Production (MRP) module in the Akınsoft Wolvox database.</p>
+<p class="not">This table was seen in only one source; check its name and fields in your installation.</p>
+<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
+<p>Primary key: <code>BLKODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Record number (primary key)</td><td>bigint</td></tr>
+<tr><td><code>BLMASKODU</code></td><td>Number of the parent record</td><td>bigint</td></tr>
+<tr><td><code>BLSTKODU</code></td><td>Number of the linked record (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>STOKKODU</code></td><td>Item code</td><td>varchar (30)</td></tr>
+<tr><td><code>STOK_ADI</code></td><td>Item name</td><td>varchar (250)</td></tr>
+<tr><td><code>MIKTARI</code></td><td>Quantity</td><td>double precision</td></tr>
+<tr><td><code>FIRE_MIKTARI</code></td><td>Waste quantity</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_MIKTAR</code></td><td>Total quantity</td><td>double precision</td></tr>
+<tr><td><code>MALIYET_TIPI</code></td><td>Cost type</td><td>smallint</td></tr>
+<tr><td><code>DEPO_ADI</code></td><td>Warehouse name</td><td>varchar (30)</td></tr>
+<tr><td><code>FIYATI</code></td><td>Price</td><td>double precision</td></tr>
+<tr><td><code>MUH_KODU_GENEL</code></td><td>Ledger account code</td><td>varchar (30)</td></tr>
+<tr><td><code>BIRIMI</code></td><td>Unit</td><td>varchar (15)</td></tr>
+<tr><td><code>BIRIMI_2</code></td><td>Second unit</td><td>varchar (15)</td></tr>
+<tr><td><code>BIRIM_CARPANI</code></td><td>Unit conversion factor</td><td>double precision</td></tr>
+<tr><td><code>BIRIMLER</code></td><td>Unit details</td><td>blob</td></tr>
+<tr><td><code>SERINO_KULLAN</code></td><td>Uses serial numbers?</td><td>smallint</td></tr>
+<tr><td><code>HESAP</code></td><td>Account</td><td>varchar (6)</td></tr>
+<tr><td><code>DOVIZ_KURU</code></td><td>Exchange rate</td><td>double precision</td></tr>
+<tr><td><code>KPB_FIYATI</code></td><td>Price (local currency)</td><td>double precision</td></tr>
+<tr><td><code>BLHZMKODU</code></td><td>Number of the linked record (<code>HIZMET.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>EK_MALIYET</code></td><td>Additional cost</td><td>smallint</td></tr>
+<tr><td><code>SIRA_NO</code></td><td>Line number</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLMASKODU</code></td><td><a href="BASIT_URETIM.html"><code>BASIT_URETIM</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLHZMKODU</code></td><td><a href="HIZMET.html"><code>HIZMET</code></a></td><td>matches BLKODU</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/12-uretim.md#basit_uretimhr">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/BASIT_URETIMHR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

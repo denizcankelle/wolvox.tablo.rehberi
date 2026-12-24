@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ITHALAT_GIRIS_SERINO tablosu: İthalat girişinin seri numaraları | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox ITHALAT_GIRIS_SERINO tablosu: İthalat girişinin seri numaraları. 13 alanın Türkçe açıklaması ve tipi: BLKODU, BLSTKODU, TUTAR_TURU, SERINO, ANA_SERINO, TARIHI.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ITHALAT_GIRIS_SERINO.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ITHALAT_GIRIS_SERINO.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ITHALAT_GIRIS_SERINO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Tablo Rehberi", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ITHALAT_GIRIS_SERINO", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ITHALAT_GIRIS_SERINO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m13">İthalat</a></nav>
+<h1><code>ITHALAT_GIRIS_SERINO</code> tablosu</h1>
+<p>İthalat girişinin seri numaraları *. Akınsoft Wolvox veritabanında, İthalat modülünde yer alır.</p>
+<p class="not">Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>BLKODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
+<tr><td><code>BLSTKODU</code></td><td>Bağlı kaydın numarası (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>TUTAR_TURU</code></td><td>Hareketin yönü (1 giriş, 0 çıkış)</td><td>smallint</td></tr>
+<tr><td><code>SERINO</code></td><td>Seri numarası</td><td>varchar (100)</td></tr>
+<tr><td><code>ANA_SERINO</code></td><td>Ana seri numarası</td><td>varchar (100)</td></tr>
+<tr><td><code>TARIHI</code></td><td>Tarih</td><td>timestamp</td></tr>
+<tr><td><code>OZEL_KODU</code></td><td>Özel kod</td><td>varchar (20)</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (60)</td></tr>
+<tr><td><code>GARANTI_TARIHI</code></td><td>Garanti tarihi</td><td>timestamp</td></tr>
+<tr><td><code>SERVIS_NO</code></td><td>Servis fişi numarası</td><td>varchar (30)</td></tr>
+<tr><td><code>MIKTARI</code></td><td>Miktar</td><td>double precision</td></tr>
+<tr><td><code>SON_KULLANMA_TARIHI</code></td><td>Son kullanma tarihi</td><td>timestamp</td></tr>
+<tr><td><code>URETIM_TARIHI</code></td><td>Üretim tarihi</td><td>timestamp</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/14-ithalat.md#ithalat_giris_serino">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ITHALAT_GIRIS_SERINO.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

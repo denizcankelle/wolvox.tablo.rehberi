@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SERVIS_FIS_ISLEMLERI tablosu: Servis fişinde yapılan işlemler | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox SERVIS_FIS_ISLEMLERI tablosu: Servis fişinde yapılan işlemler. 11 alanın Türkçe açıklaması ve tipi: BLKODU, BLMASKODU, ISLEM_KODU, ISLEM_TANIMI, DURUMU, ACIKLAMA.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SERVIS_FIS_ISLEMLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SERVIS_FIS_ISLEMLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SERVIS_FIS_ISLEMLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Tablo Rehberi", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SERVIS_FIS_ISLEMLERI", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SERVIS_FIS_ISLEMLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m14">Teknik Servis</a></nav>
+<h1><code>SERVIS_FIS_ISLEMLERI</code> tablosu</h1>
+<p>Servis fişinde yapılan işlemler *. Akınsoft Wolvox veritabanında, Teknik Servis modülünde yer alır.</p>
+<p class="not">Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.</p>
+<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
+<p>Birincil anahtar: <code>BLKODU</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
+<tr><td><code>BLMASKODU</code></td><td>Bağlı olduğu üst kaydın numarası</td><td>bigint</td></tr>
+<tr><td><code>ISLEM_KODU</code></td><td>İşlem kodu</td><td>varchar (20)</td></tr>
+<tr><td><code>ISLEM_TANIMI</code></td><td>İşlem tanımı</td><td>varchar (150)</td></tr>
+<tr><td><code>DURUMU</code></td><td>Durum</td><td>smallint</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (100)</td></tr>
+<tr><td><code>UCRETI</code></td><td>Ücret</td><td>double precision</td></tr>
+<tr><td><code>BSL_TARIHI</code></td><td>Başlangıç tarihi</td><td>timestamp</td></tr>
+<tr><td><code>BTS_TARIHI</code></td><td>Bitiş tarihi</td><td>timestamp</td></tr>
+<tr><td><code>ISLEM_SAATI</code></td><td>İşlem saati</td><td>double precision</td></tr>
+<tr><td><code>SAATI_UCRETI</code></td><td>Saat ücreti</td><td>double precision</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLMASKODU</code></td><td><a href="SERVIS.html"><code>SERVIS</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/15-servis.md#servis_fis_islemleri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/SERVIS_FIS_ISLEMLERI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>
