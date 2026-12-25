@@ -7,12 +7,12 @@
 | [`IRSALIYE`](#irsaliye) | Delivery note headers |
 | [`IRSALIYEHR`](#irsaliyehr) | Delivery note lines |
 | [`IRSALIYE_KDV`](#irsaliye_kdv) | Delivery note totals by VAT rate |
-| [`IRSALIYE_KUR`](#irsaliye_kur) | Exchange rates used on a delivery note * |
-| [`IRSALIYE_SERINO`](#irsaliye_serino) | Serial numbers of a delivery note line * |
+| [`IRSALIYE_KUR`](#irsaliye_kur) | Exchange rates used on a delivery note |
+| [`IRSALIYE_SERINO`](#irsaliye_serino) | Serial numbers of a delivery note line |
 | [`IRSALIYE_DISMODUL`](#irsaliye_dismodul) | External module links of a delivery note |
-| [`SEVKIYAT`](#sevkiyat) | Shipments * |
-| [`SEVKIYAT_DETAY`](#sevkiyat_detay) | Lines of a shipment * |
-| [`SEVKIYAT_SAYIM`](#sevkiyat_sayim) | Shipment count records * |
+| [`SEVKIYAT`](#sevkiyat) | Shipments |
+| [`SEVKIYAT_DETAY`](#sevkiyat_detay) | Lines of a shipment |
+| [`SEVKIYAT_SAYIM`](#sevkiyat_sayim) | Shipment count records |
 | [`CEKI_LISTESI`](#ceki_listesi) | Packing list (parcels and weights) |
 
 ## IRSALIYE
@@ -347,9 +347,7 @@ Delivery note totals by VAT rate
 
 ## IRSALIYE_KUR
 
-Exchange rates used on a delivery note *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Exchange rates used on a delivery note
 
 **Primary key:** `BLKODU`
 
@@ -372,9 +370,7 @@ Exchange rates used on a delivery note *
 
 ## IRSALIYE_SERINO
 
-Serial numbers of a delivery note line *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Serial numbers of a delivery note line
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -434,9 +430,7 @@ External module links of a delivery note
 
 ## SEVKIYAT
 
-Shipments *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Shipments
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -467,9 +461,7 @@ Shipments *
 
 ## SEVKIYAT_DETAY
 
-Lines of a shipment *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lines of a shipment
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -506,9 +498,7 @@ Lines of a shipment *
 
 ## SEVKIYAT_SAYIM
 
-Shipment count records *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Shipment count records
 
 > The field list is not complete; only fields with a clear meaning are listed.
 

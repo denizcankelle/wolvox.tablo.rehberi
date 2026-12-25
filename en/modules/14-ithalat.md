@@ -4,17 +4,15 @@
 
 | Table | Description |
 |---|---|
-| [`ITHALAT`](#ithalat) | Import files * |
-| [`ITHALAT_GIRIS`](#ithalat_giris) | Import receipts * |
-| [`ITHALAT_GIRIS_STOK`](#ithalat_giris_stok) | Items of an import receipt * |
-| [`ITHALAT_GIRIS_MALIYET`](#ithalat_giris_maliyet) | Additional costs of an import receipt * |
-| [`ITHALAT_GIRIS_SERINO`](#ithalat_giris_serino) | Serial numbers of an import receipt * |
+| [`ITHALAT`](#ithalat) | Import files |
+| [`ITHALAT_GIRIS`](#ithalat_giris) | Import receipts |
+| [`ITHALAT_GIRIS_STOK`](#ithalat_giris_stok) | Items of an import receipt |
+| [`ITHALAT_GIRIS_MALIYET`](#ithalat_giris_maliyet) | Additional costs of an import receipt |
+| [`ITHALAT_GIRIS_SERINO`](#ithalat_giris_serino) | Serial numbers of an import receipt |
 
 ## ITHALAT
 
-Import files *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Import files
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -58,9 +56,7 @@ Import files *
 
 ## ITHALAT_GIRIS
 
-Import receipts *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Import receipts
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -83,9 +79,7 @@ Import receipts *
 
 ## ITHALAT_GIRIS_STOK
 
-Items of an import receipt *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Items of an import receipt
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -119,9 +113,7 @@ Items of an import receipt *
 
 ## ITHALAT_GIRIS_MALIYET
 
-Additional costs of an import receipt *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Additional costs of an import receipt
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -148,9 +140,7 @@ Additional costs of an import receipt *
 
 ## ITHALAT_GIRIS_SERINO
 
-Serial numbers of an import receipt *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Serial numbers of an import receipt
 
 > The field list is not complete; only fields with a clear meaning are listed.
 

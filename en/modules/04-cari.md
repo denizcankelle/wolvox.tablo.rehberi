@@ -6,19 +6,19 @@
 |---|---|
 | [`CARI`](#cari) | Customer and vendor cards |
 | [`CARIHR`](#carihr) | Customer and vendor movements (debit and credit) |
-| [`CARI_ADRES`](#cari_adres) | Addresses of an account * |
-| [`CARI_YETKILI`](#cari_yetkili) | Contact persons of an account * |
-| [`CARI_NOTLAR`](#cari_notlar) | Notes of an account * |
+| [`CARI_ADRES`](#cari_adres) | Addresses of an account |
+| [`CARI_YETKILI`](#cari_yetkili) | Contact persons of an account |
+| [`CARI_NOTLAR`](#cari_notlar) | Notes of an account |
 | [`CARI_DOVIZ`](#cari_doviz) | Currencies used by an account |
 | [`CARI_YASL_DONEM`](#cari_yasl_donem) | Ageing periods |
-| [`CARI_MANUEL_YASLANDIRMA`](#cari_manuel_yaslandirma) | Manual matching of debits and credits * |
-| [`CARIHR_VALOR`](#carihr_valor) | Value dates of account movements * |
-| [`CARI_PAZ_HEDEF`](#cari_paz_hedef) | Sales targets * |
-| [`CARI_EK_KESINTILER`](#cari_ek_kesintiler) | Additional deductions for an account * |
-| [`CARI_SERVIS`](#cari_servis) | Service details of an account * |
-| [`CARI_ZINCIR_PAZARLAMA`](#cari_zincir_pazarlama) | Chain marketing records * |
-| [`TAKSITHR`](#taksithr) | Instalment movements * |
-| [`TASIYICI`](#tasiyici) | Carriers * |
+| [`CARI_MANUEL_YASLANDIRMA`](#cari_manuel_yaslandirma) | Manual matching of debits and credits |
+| [`CARIHR_VALOR`](#carihr_valor) | Value dates of account movements |
+| [`CARI_PAZ_HEDEF`](#cari_paz_hedef) | Sales targets |
+| [`CARI_EK_KESINTILER`](#cari_ek_kesintiler) | Additional deductions for an account |
+| [`CARI_SERVIS`](#cari_servis) | Service details of an account |
+| [`CARI_ZINCIR_PAZARLAMA`](#cari_zincir_pazarlama) | Chain marketing records |
+| [`TAKSITHR`](#taksithr) | Instalment movements |
+| [`TASIYICI`](#tasiyici) | Carriers |
 
 ## CARI
 
@@ -247,9 +247,7 @@ Customer and vendor movements (debit and credit)
 
 ## CARI_ADRES
 
-Addresses of an account *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Addresses of an account
 
 **Primary key:** `BLKODU`
 
@@ -286,9 +284,7 @@ Addresses of an account *
 
 ## CARI_YETKILI
 
-Contact persons of an account *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Contact persons of an account
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -321,9 +317,7 @@ Contact persons of an account *
 
 ## CARI_NOTLAR
 
-Notes of an account *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Notes of an account
 
 **Primary key:** `BLKODU`
 
@@ -410,9 +404,7 @@ Ageing periods
 
 ## CARI_MANUEL_YASLANDIRMA
 
-Manual matching of debits and credits *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Manual matching of debits and credits
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -435,9 +427,7 @@ Manual matching of debits and credits *
 
 ## CARIHR_VALOR
 
-Value dates of account movements *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Value dates of account movements
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -460,9 +450,7 @@ Value dates of account movements *
 
 ## CARI_PAZ_HEDEF
 
-Sales targets *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Sales targets
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -484,9 +472,7 @@ Sales targets *
 
 ## CARI_EK_KESINTILER
 
-Additional deductions for an account *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Additional deductions for an account
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -509,9 +495,7 @@ Additional deductions for an account *
 
 ## CARI_SERVIS
 
-Service details of an account *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Service details of an account
 
 **Primary key:** `BLKODU`
 
@@ -537,9 +521,7 @@ Service details of an account *
 
 ## CARI_ZINCIR_PAZARLAMA
 
-Chain marketing records *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Chain marketing records
 
 **Primary key:** `BLKODU`
 
@@ -554,9 +536,7 @@ Chain marketing records *
 
 ## TAKSITHR
 
-Instalment movements *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Instalment movements
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -585,9 +565,7 @@ Instalment movements *
 
 ## TASIYICI
 
-Carriers *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Carriers
 
 **Primary key:** `BLKODU`
 

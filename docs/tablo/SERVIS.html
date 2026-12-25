@@ -22,114 +22,114 @@
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
-<tr><td><code>SERVIS_DURUMU</code></td><td>Servis durumu *</td><td>smallint</td></tr>
+<tr><td><code>SERVIS_DURUMU</code></td><td>Servis durumu</td><td>smallint</td></tr>
 <tr><td><code>BLCRKODU</code></td><td>Bağlı kaydın numarası (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>CARIKODU</code></td><td>Cari kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>TICARI_UNVANI</code></td><td>Ticari unvan</td><td>varchar (250)</td></tr>
 <tr><td><code>ADI_SOYADI</code></td><td>Ad ve soyad</td><td>varchar (101)</td></tr>
 <tr><td><code>VERGI_NO</code></td><td>Vergi numarası</td><td>varchar (20)</td></tr>
-<tr><td><code>VERGI_DAIRESI</code></td><td>Vergi dairesi *</td><td>varchar (250)</td></tr>
+<tr><td><code>VERGI_DAIRESI</code></td><td>Vergi dairesi</td><td>varchar (250)</td></tr>
 <tr><td><code>TEL1</code></td><td>Telefon 1</td><td>varchar (20)</td></tr>
-<tr><td><code>FAKS</code></td><td>Faks *</td><td>varchar (20)</td></tr>
+<tr><td><code>FAKS</code></td><td>Faks</td><td>varchar (20)</td></tr>
 <tr><td><code>ADRESI</code></td><td>Adres</td><td>varchar (250)</td></tr>
-<tr><td><code>ILI</code></td><td>İl *</td><td>varchar (25)</td></tr>
-<tr><td><code>ILCESI</code></td><td>İlçe *</td><td>varchar (25)</td></tr>
+<tr><td><code>ILI</code></td><td>İl</td><td>varchar (25)</td></tr>
+<tr><td><code>ILCESI</code></td><td>İlçe</td><td>varchar (25)</td></tr>
 <tr><td><code>OZEL_KODU</code></td><td>Özel kod</td><td>varchar (20)</td></tr>
-<tr><td><code>KUL_STOK_FIYATI</code></td><td>Kullanılacak stok fiyatı *</td><td>smallint</td></tr>
-<tr><td><code>SERVIS_NO</code></td><td>Servis fişi numarası *</td><td>varchar (30)</td></tr>
+<tr><td><code>KUL_STOK_FIYATI</code></td><td>Kullanılacak stok fiyatı</td><td>smallint</td></tr>
+<tr><td><code>SERVIS_NO</code></td><td>Servis fişi numarası</td><td>varchar (30)</td></tr>
 <tr><td><code>GRUBU</code></td><td>Ana grup</td><td>varchar (35)</td></tr>
-<tr><td><code>KDV_DURUMU</code></td><td>KDV durumu (dahil veya hariç) *</td><td>smallint</td></tr>
+<tr><td><code>KDV_DURUMU</code></td><td>KDV durumu (dahil veya hariç)</td><td>smallint</td></tr>
 <tr><td><code>KDV_ORANI</code></td><td>KDV oranı</td><td>double precision</td></tr>
 <tr><td><code>DOVIZ_KULLAN</code></td><td>Döviz kullanılıyor mu?</td><td>smallint</td></tr>
 <tr><td><code>DOVIZ_BIRIMI</code></td><td>Döviz birimi</td><td>varchar (4)</td></tr>
 <tr><td><code>KPBDVZ</code></td><td>Belge yerel parayla mı dövizle mi işlendi</td><td>smallint</td></tr>
-<tr><td><code>TOPLAM_ISCILIK_KPB</code></td><td>İşçilik toplamı (yerel para) *</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISCILIK_KPB</code></td><td>İşçilik toplamı (yerel para)</td><td>double precision</td></tr>
 <tr><td><code>TOPLAM_ARA_KPB</code></td><td>Ara toplam (yerel para)</td><td>double precision</td></tr>
-<tr><td><code>YUVARLAMA_KPB</code></td><td>Yuvarlama (yerel para) *</td><td>double precision</td></tr>
+<tr><td><code>YUVARLAMA_KPB</code></td><td>Yuvarlama (yerel para)</td><td>double precision</td></tr>
 <tr><td><code>TOPLAM_KDV_KPB</code></td><td>Toplam KDV (yerel para)</td><td>double precision</td></tr>
 <tr><td><code>TOPLAM_GENEL_KPB</code></td><td>Genel toplam (yerel para)</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_ISCILIK_DVZ</code></td><td>İşçilik toplamı (döviz) *</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_ARA_DVZ</code></td><td>Ara toplam (döviz) *</td><td>double precision</td></tr>
-<tr><td><code>YUVARLAMA_DVZ</code></td><td>Yuvarlama (döviz) *</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_KDV_DVZ</code></td><td>Toplam KDV (döviz) *</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_GENEL_DVZ</code></td><td>Genel toplam (döviz) *</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISCILIK_DVZ</code></td><td>İşçilik toplamı (döviz)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ARA_DVZ</code></td><td>Ara toplam (döviz)</td><td>double precision</td></tr>
+<tr><td><code>YUVARLAMA_DVZ</code></td><td>Yuvarlama (döviz)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_KDV_DVZ</code></td><td>Toplam KDV (döviz)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_GENEL_DVZ</code></td><td>Genel toplam (döviz)</td><td>double precision</td></tr>
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
 <tr><td><code>KAYDEDEN</code></td><td>Kaydı açan kullanıcı</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIREN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (20)</td></tr>
 <tr><td><code>SILINDI</code></td><td>Silindi mi? Raporda <code>SILINDI = 0</code> süzün</td><td>smallint</td></tr>
-<tr><td><code>GELIS_TARIHI</code></td><td>Geliş tarihi *</td><td>timestamp</td></tr>
-<tr><td><code>GELIS_PERSONEL</code></td><td>Teslim alan personel *</td><td>varchar (40)</td></tr>
-<tr><td><code>GELIS_MUSTERI</code></td><td>Getiren müşteri *</td><td>varchar (40)</td></tr>
+<tr><td><code>GELIS_TARIHI</code></td><td>Geliş tarihi</td><td>timestamp</td></tr>
+<tr><td><code>GELIS_PERSONEL</code></td><td>Teslim alan personel</td><td>varchar (40)</td></tr>
+<tr><td><code>GELIS_MUSTERI</code></td><td>Getiren müşteri</td><td>varchar (40)</td></tr>
 <tr><td><code>TESLIM_TARIHI</code></td><td>Teslim tarihi</td><td>timestamp</td></tr>
-<tr><td><code>TESLIM_PERSONEL</code></td><td>Teslim eden personel *</td><td>varchar (40)</td></tr>
-<tr><td><code>TESLIM_MUSTERI</code></td><td>Teslim alan müşteri *</td><td>varchar (40)</td></tr>
-<tr><td><code>GECERLILIK_TARIHI</code></td><td>Geçerlilik tarihi *</td><td>timestamp</td></tr>
-<tr><td><code>MUHASEBELENDI</code></td><td>Muhasebeleşti mi? *</td><td>smallint</td></tr>
-<tr><td><code>MUHASEBE_FISNO</code></td><td>Muhasebe fiş numarası *</td><td>varchar (30)</td></tr>
-<tr><td><code>MUSTERI_ARIZA</code></td><td>Müşterinin bildirdiği arıza *</td><td>blob</td></tr>
-<tr><td><code>PAZ_DURUMU</code></td><td>Satış primi durumu *</td><td>smallint</td></tr>
-<tr><td><code>PAZ_PERSONEL</code></td><td>Satış elemanı *</td><td>varchar (40)</td></tr>
-<tr><td><code>PAZ_PERS_BLKODU</code></td><td>Satış elemanının kayıt numarası *</td><td>bigint</td></tr>
-<tr><td><code>PAZ_ISC_ORANI</code></td><td>İşçilik prim oranı *</td><td>double precision</td></tr>
-<tr><td><code>PAZ_URUN_ORANI</code></td><td>Ürüne göre prim oranı *</td><td>double precision</td></tr>
-<tr><td><code>URUN_ADI</code></td><td>Ürün adı *</td><td>varchar (250)</td></tr>
+<tr><td><code>TESLIM_PERSONEL</code></td><td>Teslim eden personel</td><td>varchar (40)</td></tr>
+<tr><td><code>TESLIM_MUSTERI</code></td><td>Teslim alan müşteri</td><td>varchar (40)</td></tr>
+<tr><td><code>GECERLILIK_TARIHI</code></td><td>Geçerlilik tarihi</td><td>timestamp</td></tr>
+<tr><td><code>MUHASEBELENDI</code></td><td>Muhasebeleşti mi?</td><td>smallint</td></tr>
+<tr><td><code>MUHASEBE_FISNO</code></td><td>Muhasebe fiş numarası</td><td>varchar (30)</td></tr>
+<tr><td><code>MUSTERI_ARIZA</code></td><td>Müşterinin bildirdiği arıza</td><td>blob</td></tr>
+<tr><td><code>PAZ_DURUMU</code></td><td>Satış primi durumu</td><td>smallint</td></tr>
+<tr><td><code>PAZ_PERSONEL</code></td><td>Satış elemanı</td><td>varchar (40)</td></tr>
+<tr><td><code>PAZ_PERS_BLKODU</code></td><td>Satış elemanının kayıt numarası</td><td>bigint</td></tr>
+<tr><td><code>PAZ_ISC_ORANI</code></td><td>İşçilik prim oranı</td><td>double precision</td></tr>
+<tr><td><code>PAZ_URUN_ORANI</code></td><td>Ürüne göre prim oranı</td><td>double precision</td></tr>
+<tr><td><code>URUN_ADI</code></td><td>Ürün adı</td><td>varchar (250)</td></tr>
 <tr><td><code>MARKASI</code></td><td>Marka</td><td>varchar (50)</td></tr>
 <tr><td><code>MODELI</code></td><td>Model</td><td>varchar (50)</td></tr>
-<tr><td><code>SERI_NO</code></td><td>Seri numarası *</td><td>varchar (100)</td></tr>
+<tr><td><code>SERI_NO</code></td><td>Seri numarası</td><td>varchar (100)</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
-<tr><td><code>ISK_KUL_CARI</code></td><td>Cari iskontosu uygulansın mı? *</td><td>smallint</td></tr>
-<tr><td><code>ISK_ORAN_CARI</code></td><td>Cari iskontosu oranı *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_CARI</code></td><td>Cari iskontosu tutarı *</td><td>double precision</td></tr>
-<tr><td><code>ISK_KUL_1</code></td><td>İskonto uygulansın mı? 1 *</td><td>smallint</td></tr>
-<tr><td><code>ISK_ORAN_1</code></td><td>İskonto oranı 1 *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_1</code></td><td>İskonto tutarı 1 *</td><td>double precision</td></tr>
-<tr><td><code>ISK_KUL_2</code></td><td>İskonto uygulansın mı? 2 *</td><td>smallint</td></tr>
-<tr><td><code>ISK_ORAN_2</code></td><td>İskonto oranı 2 *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_2</code></td><td>İskonto tutarı 2 *</td><td>double precision</td></tr>
-<tr><td><code>ISK_KUL_3</code></td><td>İskonto uygulansın mı? 3 *</td><td>smallint</td></tr>
-<tr><td><code>ISK_ORAN_3</code></td><td>İskonto oranı 3 *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_3</code></td><td>İskonto tutarı 3 *</td><td>double precision</td></tr>
-<tr><td><code>ISK_KUL_STOK</code></td><td>Stok iskontosu uygulansın mı? *</td><td>smallint</td></tr>
-<tr><td><code>ISK_TUTAR_STOK</code></td><td>Stok iskontosu tutarı *</td><td>double precision</td></tr>
-<tr><td><code>ISK_KUL_OZEL</code></td><td>Özel iskonto uygulansın mı? *</td><td>smallint</td></tr>
-<tr><td><code>ISK_TUTAR_OZEL</code></td><td>Özel iskonto tutarı *</td><td>double precision</td></tr>
-<tr><td><code>ISK_KUL_ALT</code></td><td>Alt iskonto uygulansın mı? *</td><td>smallint</td></tr>
-<tr><td><code>ISK_ORAN_ALT</code></td><td>Alt iskonto oranı *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_ALT1</code></td><td>Alt iskonto tutarı 1 *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_ALT2</code></td><td>Alt iskonto tutarı 2 *</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_CARI</code></td><td>Cari iskontosu uygulansın mı?</td><td>smallint</td></tr>
+<tr><td><code>ISK_ORAN_CARI</code></td><td>Cari iskontosu oranı</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_CARI</code></td><td>Cari iskontosu tutarı</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_1</code></td><td>İskonto uygulansın mı? 1</td><td>smallint</td></tr>
+<tr><td><code>ISK_ORAN_1</code></td><td>İskonto oranı 1</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_1</code></td><td>İskonto tutarı 1</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_2</code></td><td>İskonto uygulansın mı? 2</td><td>smallint</td></tr>
+<tr><td><code>ISK_ORAN_2</code></td><td>İskonto oranı 2</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_2</code></td><td>İskonto tutarı 2</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_3</code></td><td>İskonto uygulansın mı? 3</td><td>smallint</td></tr>
+<tr><td><code>ISK_ORAN_3</code></td><td>İskonto oranı 3</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_3</code></td><td>İskonto tutarı 3</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_STOK</code></td><td>Stok iskontosu uygulansın mı?</td><td>smallint</td></tr>
+<tr><td><code>ISK_TUTAR_STOK</code></td><td>Stok iskontosu tutarı</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_OZEL</code></td><td>Özel iskonto uygulansın mı?</td><td>smallint</td></tr>
+<tr><td><code>ISK_TUTAR_OZEL</code></td><td>Özel iskonto tutarı</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_ALT</code></td><td>Alt iskonto uygulansın mı?</td><td>smallint</td></tr>
+<tr><td><code>ISK_ORAN_ALT</code></td><td>Alt iskonto oranı</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_ALT1</code></td><td>Alt iskonto tutarı 1</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_ALT2</code></td><td>Alt iskonto tutarı 2</td><td>double precision</td></tr>
 <tr><td><code>TOPLAM_ISK_KPB</code></td><td>Toplam iskonto (yerel para)</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_ARA2_KPB</code></td><td>Ara toplam 2 (yerel para) *</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_ISK_STOK</code></td><td>Stok iskontoları toplamı *</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_ISK_FAT</code></td><td>Faturanın alt iskonto toplamı *</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_ISK_YUZDESI</code></td><td>Toplam iskonto yüzdesi *</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_ISK_DVZ</code></td><td>Toplam iskonto (döviz) *</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_ARA2_DVZ</code></td><td>Ara toplam 2 (döviz) *</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ARA2_KPB</code></td><td>Ara toplam 2 (yerel para)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_STOK</code></td><td>Stok iskontoları toplamı</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_FAT</code></td><td>Faturanın alt iskonto toplamı</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_YUZDESI</code></td><td>Toplam iskonto yüzdesi</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_DVZ</code></td><td>Toplam iskonto (döviz)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ARA2_DVZ</code></td><td>Ara toplam 2 (döviz)</td><td>double precision</td></tr>
 <tr><td><code>CARIHRK_ISLE</code></td><td>Cari hareketi oluşsun mu? (1 evet, 0 hayır)</td><td>smallint</td></tr>
 <tr><td><code>STOKHRK_ISLE</code></td><td>Stok hareketi oluşsun mu? (1 evet, 0 hayır)</td><td>smallint</td></tr>
-<tr><td><code>DVZ_HSISLE_CARI</code></td><td>Cari hesaba işlenecek tutar (döviz) *</td><td>smallint</td></tr>
-<tr><td><code>DVZ_HSISLE_STOK</code></td><td>Stok hesabına işlenecek tutar (döviz) *</td><td>smallint</td></tr>
-<tr><td><code>ISK_TUTAR_CARI_DVZ</code></td><td>Cari iskontosu tutarı (döviz) *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_1_DVZ</code></td><td>İskonto tutarı 1 (döviz) *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_2_DVZ</code></td><td>İskonto tutarı 2 (döviz) *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_3_DVZ</code></td><td>İskonto tutarı 3 (döviz) *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_STOK_DVZ</code></td><td>Stok iskontosu tutarı (döviz) *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_OZEL_DVZ</code></td><td>Özel iskonto tutarı (döviz) *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_ALT1_DVZ</code></td><td>Alt iskonto tutarı 1 (döviz) *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_ALT2_DVZ</code></td><td>Alt iskonto tutarı 2 (döviz) *</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_ISK_STOK_DVZ</code></td><td>Stok iskontoları toplamı (döviz) *</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_ISK_FAT_DVZ</code></td><td>Faturanın alt iskonto toplamı (döviz) *</td><td>double precision</td></tr>
-<tr><td><code>ACIKLAMA</code></td><td>Açıklama *</td><td>varchar (100)</td></tr>
-<tr><td><code>BAG_KODU</code></td><td>Bağlantı kodu *</td><td>varchar (20)</td></tr>
-<tr><td><code>BLSERVISARACKODU</code></td><td>Bağlı kaydın numarası (<code>SERVIS_ARAC.BLKODU</code>) *</td><td>bigint</td></tr>
-<tr><td><code>YUVARLAMA_KULLAN</code></td><td>Yuvarlama kullanılıyor mu? *</td><td>smallint</td></tr>
+<tr><td><code>DVZ_HSISLE_CARI</code></td><td>Cari hesaba işlenecek tutar (döviz)</td><td>smallint</td></tr>
+<tr><td><code>DVZ_HSISLE_STOK</code></td><td>Stok hesabına işlenecek tutar (döviz)</td><td>smallint</td></tr>
+<tr><td><code>ISK_TUTAR_CARI_DVZ</code></td><td>Cari iskontosu tutarı (döviz)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_1_DVZ</code></td><td>İskonto tutarı 1 (döviz)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_2_DVZ</code></td><td>İskonto tutarı 2 (döviz)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_3_DVZ</code></td><td>İskonto tutarı 3 (döviz)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_STOK_DVZ</code></td><td>Stok iskontosu tutarı (döviz)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_OZEL_DVZ</code></td><td>Özel iskonto tutarı (döviz)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_ALT1_DVZ</code></td><td>Alt iskonto tutarı 1 (döviz)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_ALT2_DVZ</code></td><td>Alt iskonto tutarı 2 (döviz)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_STOK_DVZ</code></td><td>Stok iskontoları toplamı (döviz)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_FAT_DVZ</code></td><td>Faturanın alt iskonto toplamı (döviz)</td><td>double precision</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (100)</td></tr>
+<tr><td><code>BAG_KODU</code></td><td>Bağlantı kodu</td><td>varchar (20)</td></tr>
+<tr><td><code>BLSERVISARACKODU</code></td><td>Bağlı kaydın numarası (<code>SERVIS_ARAC.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>YUVARLAMA_KULLAN</code></td><td>Yuvarlama kullanılıyor mu?</td><td>smallint</td></tr>
 <tr><td><code>CEP_TEL</code></td><td>Cep telefonu</td><td>varchar (20)</td></tr>
 <tr><td><code>KAYIT_TARIHI</code></td><td>Kayıt zamanı</td><td>timestamp</td></tr>
-<tr><td><code>GARANTI_DURUMU</code></td><td>Garanti durumu *</td><td>smallint</td></tr>
-<tr><td><code>BLFIRSATKODU</code></td><td>Bağlı kaydın numarası (<code>FIRSAT.BLKODU</code>) *</td><td>bigint</td></tr>
-<tr><td><code>BLKAMPANYAKODU</code></td><td>Bağlı kaydın numarası (<code>KAMPANYA.BLKODU</code>) *</td><td>bigint</td></tr>
-<tr><td><code>ADRES_TANIMI</code></td><td>Adres tanımı *</td><td>varchar (30)</td></tr>
-<tr><td><code>MUSTERI_ARIZA_NOTU</code></td><td>Müşterinin bildirdiği arıza notu *</td><td>blob</td></tr>
-<tr><td><code>ACIKLAMA_2</code></td><td>Açıklama 2 *</td><td>blob</td></tr>
+<tr><td><code>GARANTI_DURUMU</code></td><td>Garanti durumu</td><td>smallint</td></tr>
+<tr><td><code>BLFIRSATKODU</code></td><td>Bağlı kaydın numarası (<code>FIRSAT.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLKAMPANYAKODU</code></td><td>Bağlı kaydın numarası (<code>KAMPANYA.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>ADRES_TANIMI</code></td><td>Adres tanımı</td><td>varchar (30)</td></tr>
+<tr><td><code>MUSTERI_ARIZA_NOTU</code></td><td>Müşterinin bildirdiği arıza notu</td><td>blob</td></tr>
+<tr><td><code>ACIKLAMA_2</code></td><td>Açıklama 2</td><td>blob</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

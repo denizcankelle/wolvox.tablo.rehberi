@@ -8,21 +8,21 @@
 | [`STOK_BARKOD`](#stok_barkod) | Additional barcodes of an item |
 | [`STOK_BIRIMLERI`](#stok_birimleri) | Additional units of an item and their conversion factors |
 | [`STOK_TEDARIKCI`](#stok_tedarikci) | Suppliers of an item |
-| [`STOK_ALTERNATIF`](#stok_alternatif) | Alternative items * |
-| [`STOK_ALT_URUNLER`](#stok_alt_urunler) | Sub-products of an item * |
-| [`STOK_UYUMLU_MARKALAR`](#stok_uyumlu_markalar) | Brands and models an item is compatible with * |
-| [`STOK_KATEGORI`](#stok_kategori) | Item categories * |
-| [`STOK_EK_DETAY`](#stok_ek_detay) | Extra details of an item card * |
-| [`STOK_OZELLIK_TANIM`](#stok_ozellik_tanim) | Item feature definitions * |
-| [`STOK_OZELLIK_TANIM_DT`](#stok_ozellik_tanim_dt) | Values of an item feature definition * |
-| [`STOK_KAREKOD_TANIM`](#stok_karekod_tanim) | QR code reading definitions * |
-| [`STOK_ETICVARYANT`](#stok_eticvaryant) | E-commerce variants of an item * |
+| [`STOK_ALTERNATIF`](#stok_alternatif) | Alternative items |
+| [`STOK_ALT_URUNLER`](#stok_alt_urunler) | Sub-products of an item |
+| [`STOK_UYUMLU_MARKALAR`](#stok_uyumlu_markalar) | Brands and models an item is compatible with |
+| [`STOK_KATEGORI`](#stok_kategori) | Item categories |
+| [`STOK_EK_DETAY`](#stok_ek_detay) | Extra details of an item card |
+| [`STOK_OZELLIK_TANIM`](#stok_ozellik_tanim) | Item feature definitions |
+| [`STOK_OZELLIK_TANIM_DT`](#stok_ozellik_tanim_dt) | Values of an item feature definition |
+| [`STOK_KAREKOD_TANIM`](#stok_karekod_tanim) | QR code reading definitions |
+| [`STOK_ETICVARYANT`](#stok_eticvaryant) | E-commerce variants of an item |
 | [`STOK_PAKET`](#stok_paket) | Package (set) item definitions |
-| [`STOK_PAKET_DT`](#stok_paket_dt) | Items inside a package * |
-| [`STOK_PAKET_DT_SRV`](#stok_paket_dt_srv) | Service lines of a package * |
-| [`STOK_GMUHASEBE`](#stok_gmuhasebe) | General ledger account links of an item * |
+| [`STOK_PAKET_DT`](#stok_paket_dt) | Items inside a package |
+| [`STOK_PAKET_DT_SRV`](#stok_paket_dt_srv) | Service lines of a package |
+| [`STOK_GMUHASEBE`](#stok_gmuhasebe) | General ledger account links of an item |
 | [`VARYANT`](#varyant) | Variant definitions (colour, size and so on) |
-| [`VARYANT_GRP`](#varyant_grp) | Variant groups * |
+| [`VARYANT_GRP`](#varyant_grp) | Variant groups |
 | [`GRUP`](#grup) | Main groups (items, accounts and other modules) |
 | [`GRUP_ARA`](#grup_ara) | Middle groups |
 | [`GRUP_ALT`](#grup_alt) | Sub groups |
@@ -30,10 +30,10 @@
 | [`MODEL`](#model) | Models |
 | [`RENK_TANIM`](#renk_tanim) | Colours |
 | [`BEDEN_TANIM`](#beden_tanim) | Sizes |
-| [`BARKOD_TIPI`](#barkod_tipi) | Barcode types * |
+| [`BARKOD_TIPI`](#barkod_tipi) | Barcode types |
 | [`HIZMET`](#hizmet) | Service cards |
-| [`ENBOY_FORMUL_TANIM`](#enboy_formul_tanim) | Width and length formulas * |
-| [`ENBOY_FORMUL_DETAY`](#enboy_formul_detay) | Details of a width and length formula * |
+| [`ENBOY_FORMUL_TANIM`](#enboy_formul_tanim) | Width and length formulas |
+| [`ENBOY_FORMUL_DETAY`](#enboy_formul_detay) | Details of a width and length formula |
 
 ## STOK
 
@@ -148,7 +148,7 @@ Item cards
 | `OZEL_MATRAH_KODU` | varchar | 6 | Special tax base code |
 | `VARYANT_GRUPKODU` | varchar | 50 | Variant group code |
 | `IADE_EDILEMEZ_URUN` | smallint |  | Is non-returnable? |
-| `GTIN_NO` | varchar | 30 | GTIN number * |
+| `GTIN_NO` | varchar | 30 | GTIN number |
 
 ## STOK_BARKOD
 
@@ -164,7 +164,7 @@ Additional barcodes of an item
 | `BLSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
 | `BARKODU` | varchar | 100 | Barcode |
 | `BIRIMI` | varchar | 15 | Unit |
-| `MIKTAR_FATURA` | double precision |  | Invoice quantity * |
+| `MIKTAR_FATURA` | double precision |  | Invoice quantity |
 | `OFFLINE_GUID` | varchar | 40 | Offline synchronisation ID |
 | `VARYANT_KODU` | varchar | 50 | Variant code |
 
@@ -216,9 +216,7 @@ Suppliers of an item
 
 ## STOK_ALTERNATIF
 
-Alternative items *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Alternative items
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -240,9 +238,7 @@ Alternative items *
 
 ## STOK_ALT_URUNLER
 
-Sub-products of an item *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Sub-products of an item
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -268,9 +264,7 @@ Sub-products of an item *
 
 ## STOK_UYUMLU_MARKALAR
 
-Brands and models an item is compatible with *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Brands and models an item is compatible with
 
 **Primary key:** `BLKODU`
 
@@ -293,9 +287,7 @@ Brands and models an item is compatible with *
 
 ## STOK_KATEGORI
 
-Item categories *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Item categories
 
 **Primary key:** `BLKODU`
 
@@ -317,9 +309,7 @@ Item categories *
 
 ## STOK_EK_DETAY
 
-Extra details of an item card *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Extra details of an item card
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -341,9 +331,7 @@ Extra details of an item card *
 
 ## STOK_OZELLIK_TANIM
 
-Item feature definitions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Item feature definitions
 
 **Primary key:** `BLKODU`
 
@@ -357,9 +345,7 @@ Item feature definitions *
 
 ## STOK_OZELLIK_TANIM_DT
 
-Values of an item feature definition *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Values of an item feature definition
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -383,9 +369,7 @@ Values of an item feature definition *
 
 ## STOK_KAREKOD_TANIM
 
-QR code reading definitions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+QR code reading definitions
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -402,9 +386,7 @@ QR code reading definitions *
 
 ## STOK_ETICVARYANT
 
-E-commerce variants of an item *
-
-> This table was seen in only one source; check its name and fields in your installation.
+E-commerce variants of an item
 
 **Primary key:** `BLKODU`
 
@@ -435,23 +417,23 @@ Package (set) item definitions
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `BLKODU` | bigint |  | Record number (primary key) |
-| `PAKET_KODU` | varchar | 20 | Package code * |
-| `PAKET_ADI` | varchar | 250 | Package name * |
+| `PAKET_KODU` | varchar | 20 | Package code |
+| `PAKET_ADI` | varchar | 250 | Package name |
 | `KAYDEDEN` | varchar | 20 | User who created the record |
 | `DEGISTIREN` | varchar | 20 | User who last changed the record |
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
 | `BARKODU` | varchar | 100 | Barcode |
-| `MODUL_KODU` | varchar | 4 | Module code * |
+| `MODUL_KODU` | varchar | 4 | Module code |
 | `OZEL_KODU` | varchar | 20 | Special code |
 | `KAYIT_TARIHI` | timestamp |  | Creation time |
 | `BLSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
-| `FIYAT_TIPI` | smallint |  | Price type * |
-| `PARA_BIRIMI` | varchar | 4 | Currency * |
+| `FIYAT_TIPI` | smallint |  | Price type |
+| `PARA_BIRIMI` | varchar | 4 | Currency |
 | `FIYATI` | double precision |  | Price |
-| `BARKOD_TIPI` | smallint |  | Barcode type * |
-| `OZEL_KODU_2` | varchar | 20 | Special code 2 * |
-| `OZEL_KODU_3` | varchar | 20 | Special code 3 * |
-| `WEBDE_GORUNSUN` | smallint |  | Show on the web site? * |
+| `BARKOD_TIPI` | smallint |  | Barcode type |
+| `OZEL_KODU_2` | varchar | 20 | Special code 2 |
+| `OZEL_KODU_3` | varchar | 20 | Special code 3 |
+| `WEBDE_GORUNSUN` | smallint |  | Show on the web site? |
 | `AKTIF` | smallint |  | Is active? (1 active, 0 inactive) |
 | `GRUBU` | varchar | 35 | Main group |
 | `ARA_GRUBU` | varchar | 35 | Middle group |
@@ -465,9 +447,7 @@ Package (set) item definitions
 
 ## STOK_PAKET_DT
 
-Items inside a package *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Items inside a package
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -497,9 +477,7 @@ Items inside a package *
 
 ## STOK_PAKET_DT_SRV
 
-Service lines of a package *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Service lines of a package
 
 **Primary key:** `BLKODU`
 
@@ -522,9 +500,7 @@ Service lines of a package *
 
 ## STOK_GMUHASEBE
 
-General ledger account links of an item *
-
-> This table was seen in only one source; check its name and fields in your installation.
+General ledger account links of an item
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -561,18 +537,16 @@ Variant definitions (colour, size and so on)
 |---|---|---|---|
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `BLMASKODU` | bigint |  | Number of the parent record |
-| `KOD` | varchar | 10 | Code * |
-| `ACIKLAMA` | varchar | 200 | Description * |
+| `KOD` | varchar | 10 | Code |
+| `ACIKLAMA` | varchar | 200 | Description |
 | `AKTIF` | smallint |  | Is active? (1 active, 0 inactive) |
-| `WEB_AKTIF` | smallint |  | Is active on the web site? * |
+| `WEB_AKTIF` | smallint |  | Is active on the web site? |
 | `OFFLINE_DURUM` | smallint |  | Offline synchronisation status |
 | `OFFLINE_GUID` | varchar | 40 | Offline synchronisation ID |
 
 ## VARYANT_GRP
 
-Variant groups *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Variant groups
 
 **Primary key:** `BLKODU`
 
@@ -700,8 +674,8 @@ Colours
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `BLKODU` | bigint |  | Record number (primary key) |
-| `SIRA_NO` | integer |  | Line number * |
-| `RENK` | varchar | 50 | Colour * |
+| `SIRA_NO` | integer |  | Line number |
+| `RENK` | varchar | 50 | Colour |
 
 ## BEDEN_TANIM
 
@@ -715,14 +689,12 @@ Sizes
 |---|---|---|---|
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `GRUBU` | varchar | 20 | Main group |
-| `BEDEN` | varchar | 20 | Size * |
-| `SIRA_NO` | integer |  | Line number * |
+| `BEDEN` | varchar | 20 | Size |
+| `SIRA_NO` | integer |  | Line number |
 
 ## BARKOD_TIPI
 
-Barcode types *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Barcode types
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -773,9 +745,7 @@ Service cards
 
 ## ENBOY_FORMUL_TANIM
 
-Width and length formulas *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Width and length formulas
 
 **Primary key:** `BLKODU`
 
@@ -791,9 +761,7 @@ Width and length formulas *
 
 ## ENBOY_FORMUL_DETAY
 
-Details of a width and length formula *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Details of a width and length formula
 
 > The field list is not complete; only fields with a clear meaning are listed.
 

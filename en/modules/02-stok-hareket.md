@@ -5,21 +5,21 @@
 | Table | Description |
 |---|---|
 | [`STOKHR`](#stokhr) | Stock movements (in and out) |
-| [`STOKHR_MALIYET`](#stokhr_maliyet) | Costs of stock movements * |
-| [`STOK_DETAY_HAREKET`](#stok_detay_hareket) | Detailed stock movements * |
+| [`STOKHR_MALIYET`](#stokhr_maliyet) | Costs of stock movements |
+| [`STOK_DETAY_HAREKET`](#stok_detay_hareket) | Detailed stock movements |
 | [`DEPO`](#depo) | Warehouses |
 | [`STOK_DEPO`](#stok_depo) | Location and minimum, maximum quantities of an item in a warehouse |
-| [`DEPO_LOKASYON_TANIM`](#depo_lokasyon_tanim) | Locations (shelf, bin) inside a warehouse * |
-| [`DEPO_LOKASYONHR`](#depo_lokasyonhr) | Warehouse location movements * |
+| [`DEPO_LOKASYON_TANIM`](#depo_lokasyon_tanim) | Locations (shelf, bin) inside a warehouse |
+| [`DEPO_LOKASYONHR`](#depo_lokasyonhr) | Warehouse location movements |
 | [`STOK_BLOKE`](#stok_bloke) | Blocked (reserved) stock quantities |
 | [`STOK_SAYIM_SONUC`](#stok_sayim_sonuc) | Stock count slips |
 | [`STOK_SAYIM_SONUC_DT`](#stok_sayim_sonuc_dt) | Lines of a stock count slip |
-| [`STOKDEPO_SAYIM`](#stokdepo_sayim) | Warehouse count records * |
-| [`SERI_NO`](#seri_no) | Serial numbers * |
-| [`SERILOT_NUMARA_TANIM`](#serilot_numara_tanim) | Serial and lot numbering definitions * |
-| [`SARFMLZM_FISI`](#sarfmlzm_fisi) | Consumable slips * |
-| [`SARFMLZM_FISI_DETAY`](#sarfmlzm_fisi_detay) | Lines of a consumable slip * |
-| [`STOK_SIPARIS_LISTESI`](#stok_siparis_listesi) | List of items to be ordered * |
+| [`STOKDEPO_SAYIM`](#stokdepo_sayim) | Warehouse count records |
+| [`SERI_NO`](#seri_no) | Serial numbers |
+| [`SERILOT_NUMARA_TANIM`](#serilot_numara_tanim) | Serial and lot numbering definitions |
+| [`SARFMLZM_FISI`](#sarfmlzm_fisi) | Consumable slips |
+| [`SARFMLZM_FISI_DETAY`](#sarfmlzm_fisi_detay) | Lines of a consumable slip |
+| [`STOK_SIPARIS_LISTESI`](#stok_siparis_listesi) | List of items to be ordered |
 
 ## STOKHR
 
@@ -97,9 +97,7 @@ Stock movements (in and out)
 
 ## STOKHR_MALIYET
 
-Costs of stock movements *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Costs of stock movements
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -126,9 +124,7 @@ Costs of stock movements *
 
 ## STOK_DETAY_HAREKET
 
-Detailed stock movements *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Detailed stock movements
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -216,9 +212,7 @@ Location and minimum, maximum quantities of an item in a warehouse
 
 ## DEPO_LOKASYON_TANIM
 
-Locations (shelf, bin) inside a warehouse *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Locations (shelf, bin) inside a warehouse
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -244,9 +238,7 @@ Locations (shelf, bin) inside a warehouse *
 
 ## DEPO_LOKASYONHR
 
-Warehouse location movements *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Warehouse location movements
 
 **Primary key:** `BLKODU`
 
@@ -363,9 +355,7 @@ Lines of a stock count slip
 
 ## STOKDEPO_SAYIM
 
-Warehouse count records *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Warehouse count records
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -395,9 +385,7 @@ Warehouse count records *
 
 ## SERI_NO
 
-Serial numbers *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Serial numbers
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -446,9 +434,7 @@ Serial numbers *
 
 ## SERILOT_NUMARA_TANIM
 
-Serial and lot numbering definitions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Serial and lot numbering definitions
 
 **Primary key:** `BLKODU`
 
@@ -462,9 +448,7 @@ Serial and lot numbering definitions *
 
 ## SARFMLZM_FISI
 
-Consumable slips *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Consumable slips
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -493,9 +477,7 @@ Consumable slips *
 
 ## SARFMLZM_FISI_DETAY
 
-Lines of a consumable slip *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lines of a consumable slip
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -542,9 +524,7 @@ Lines of a consumable slip *
 
 ## STOK_SIPARIS_LISTESI
 
-List of items to be ordered *
-
-> This table was seen in only one source; check its name and fields in your installation.
+List of items to be ordered
 
 > The field list is not complete; only fields with a clear meaning are listed.
 

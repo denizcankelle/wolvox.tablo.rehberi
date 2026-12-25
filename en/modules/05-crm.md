@@ -4,30 +4,28 @@
 
 | Table | Description |
 |---|---|
-| [`FIRSAT`](#firsat) | Sales opportunities * |
-| [`CRM_CARI_LISTE`](#crm_cari_liste) | CRM account lists * |
-| [`CRM_CARI_LISTE_DETAY`](#crm_cari_liste_detay) | Lines of a CRM account list * |
-| [`CRM_DURUM_TANIM`](#crm_durum_tanim) | CRM status definitions * |
-| [`ANKET`](#anket) | Surveys * |
-| [`ANKET_DT`](#anket_dt) | Survey questions * |
-| [`ANKET_DTCVP`](#anket_dtcvp) | Answer options of a survey question * |
-| [`ANKET_SONUC`](#anket_sonuc) | Survey results * |
-| [`MMERKEZI_HR`](#mmerkezi_hr) | Customer centre call records * |
-| [`CALLERID_LISTE`](#callerid_liste) | Caller ID records * |
-| [`ROTA_PLANLAMA`](#rota_planlama) | Visit route plans * |
-| [`ROTA_HAREKET`](#rota_hareket) | Visit route movements * |
+| [`FIRSAT`](#firsat) | Sales opportunities |
+| [`CRM_CARI_LISTE`](#crm_cari_liste) | CRM account lists |
+| [`CRM_CARI_LISTE_DETAY`](#crm_cari_liste_detay) | Lines of a CRM account list |
+| [`CRM_DURUM_TANIM`](#crm_durum_tanim) | CRM status definitions |
+| [`ANKET`](#anket) | Surveys |
+| [`ANKET_DT`](#anket_dt) | Survey questions |
+| [`ANKET_DTCVP`](#anket_dtcvp) | Answer options of a survey question |
+| [`ANKET_SONUC`](#anket_sonuc) | Survey results |
+| [`MMERKEZI_HR`](#mmerkezi_hr) | Customer centre call records |
+| [`CALLERID_LISTE`](#callerid_liste) | Caller ID records |
+| [`ROTA_PLANLAMA`](#rota_planlama) | Visit route plans |
+| [`ROTA_HAREKET`](#rota_hareket) | Visit route movements |
 | [`UYARI_HATIRLATMA`](#uyari_hatirlatma) | Alerts and reminders |
-| [`MAIL_SMS_SABLON`](#mail_sms_sablon) | E-mail and SMS templates * |
-| [`MAIL_SMS_LOG`](#mail_sms_log) | Log of e-mails and SMS messages sent * |
-| [`KEYWORDS_TANIM`](#keywords_tanim) | Keyword definitions * |
-| [`KEYWORDS_KAYIT`](#keywords_kayit) | Keywords given to records * |
-| [`NOT_TANIMLARI`](#not_tanimlari) | Ready-made note definitions * |
+| [`MAIL_SMS_SABLON`](#mail_sms_sablon) | E-mail and SMS templates |
+| [`MAIL_SMS_LOG`](#mail_sms_log) | Log of e-mails and SMS messages sent |
+| [`KEYWORDS_TANIM`](#keywords_tanim) | Keyword definitions |
+| [`KEYWORDS_KAYIT`](#keywords_kayit) | Keywords given to records |
+| [`NOT_TANIMLARI`](#not_tanimlari) | Ready-made note definitions |
 
 ## FIRSAT
 
-Sales opportunities *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Sales opportunities
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -61,9 +59,7 @@ Sales opportunities *
 
 ## CRM_CARI_LISTE
 
-CRM account lists *
-
-> This table was seen in only one source; check its name and fields in your installation.
+CRM account lists
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -79,9 +75,7 @@ CRM account lists *
 
 ## CRM_CARI_LISTE_DETAY
 
-Lines of a CRM account list *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lines of a CRM account list
 
 **Primary key:** `BLKODU`
 
@@ -104,9 +98,7 @@ Lines of a CRM account list *
 
 ## CRM_DURUM_TANIM
 
-CRM status definitions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+CRM status definitions
 
 **Primary key:** `BLKODU`
 
@@ -123,9 +115,7 @@ CRM status definitions *
 
 ## ANKET
 
-Surveys *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Surveys
 
 **Primary key:** `BLKODU`
 
@@ -149,9 +139,7 @@ Surveys *
 
 ## ANKET_DT
 
-Survey questions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Survey questions
 
 **Primary key:** `BLKODU`
 
@@ -176,9 +164,7 @@ Survey questions *
 
 ## ANKET_DTCVP
 
-Answer options of a survey question *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Answer options of a survey question
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -197,9 +183,7 @@ Answer options of a survey question *
 
 ## ANKET_SONUC
 
-Survey results *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Survey results
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -228,9 +212,7 @@ Survey results *
 
 ## MMERKEZI_HR
 
-Customer centre call records *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Customer centre call records
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -248,9 +230,7 @@ Customer centre call records *
 
 ## CALLERID_LISTE
 
-Caller ID records *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Caller ID records
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -272,9 +252,7 @@ Caller ID records *
 
 ## ROTA_PLANLAMA
 
-Visit route plans *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Visit route plans
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -302,9 +280,7 @@ Visit route plans *
 
 ## ROTA_HAREKET
 
-Visit route movements *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Visit route movements
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -347,9 +323,7 @@ Alerts and reminders
 
 ## MAIL_SMS_SABLON
 
-E-mail and SMS templates *
-
-> This table was seen in only one source; check its name and fields in your installation.
+E-mail and SMS templates
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -370,9 +344,7 @@ E-mail and SMS templates *
 
 ## MAIL_SMS_LOG
 
-Log of e-mails and SMS messages sent *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Log of e-mails and SMS messages sent
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -394,9 +366,7 @@ Log of e-mails and SMS messages sent *
 
 ## KEYWORDS_TANIM
 
-Keyword definitions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Keyword definitions
 
 **Primary key:** `BLKODU`
 
@@ -410,9 +380,7 @@ Keyword definitions *
 
 ## KEYWORDS_KAYIT
 
-Keywords given to records *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Keywords given to records
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -428,9 +396,7 @@ Keywords given to records *
 
 ## NOT_TANIMLARI
 
-Ready-made note definitions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Ready-made note definitions
 
 **Primary key:** `BLKODU`
 

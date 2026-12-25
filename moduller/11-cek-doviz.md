@@ -10,7 +10,7 @@
 | [`GM_CEKSENET`](#gm_ceksenet) | Çek ve senet muhasebe bağlantıları | 2 |
 | [`DOVIZ`](#doviz) | Döviz tanımları ve kurlar | 13 |
 | [`DOVIZ_HAREKET`](#doviz_hareket) | Döviz hareketleri | 12 |
-| [`DOVIZ_BUROSU`](#doviz_burosu) | Döviz bürosu işlemleri * | 14 |
+| [`DOVIZ_BUROSU`](#doviz_burosu) | Döviz bürosu işlemleri | 14 |
 
 ## CEK_SENET
 
@@ -193,8 +193,8 @@ Döviz tanımları ve kurlar
 | `SATIS_FIYATI` | double precision |  | Satış fiyatı |
 | `OZEL_KODU` | varchar | 15 | Özel kod |
 | `PARA_ORANI` | smallint |  | Kurun kaç birim için verildiği (100 birimlik dövizlerde böl) |
-| `NOT_1` | varchar | 60 | Not 1 * |
-| `NOT_2` | varchar | 60 | Not 2 * |
+| `NOT_1` | varchar | 60 | Not 1 |
+| `NOT_2` | varchar | 60 | Not 2 |
 | `KAYDEDEN` | varchar | 20 | Kaydı açan kullanıcı |
 | `DEGISTIREN` | varchar | 20 | Son değiştiren kullanıcı |
 | `DEGISTIRME_TARIHI` | timestamp |  | Son değişiklik zamanı |
@@ -215,7 +215,7 @@ Döviz hareketleri
 | `SATIS_FIYATI` | double precision |  | Satış fiyatı |
 | `TARIHI` | timestamp |  | Tarih |
 | `OZEL_KODU` | varchar | 20 | Özel kod |
-| `ACIKLAMA` | varchar | 60 | Açıklama * |
+| `ACIKLAMA` | varchar | 60 | Açıklama |
 | `KAYDEDEN` | varchar | 20 | Kaydı açan kullanıcı |
 | `DEGISTIREN` | varchar | 20 | Son değiştiren kullanıcı |
 | `DEGISTIRME_TARIHI` | timestamp |  | Son değişiklik zamanı |
@@ -224,9 +224,7 @@ Döviz hareketleri
 
 ## DOVIZ_BUROSU
 
-Döviz bürosu işlemleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Döviz bürosu işlemleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 

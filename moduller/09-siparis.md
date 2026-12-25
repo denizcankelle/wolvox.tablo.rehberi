@@ -10,15 +10,15 @@
 | [`SIPARIS_DURUM_TANIM`](#siparis_durum_tanim) | Sipariş durum tanımları | 10 |
 | [`SIPARIS_KDV`](#siparis_kdv) | Siparişin KDV oranına göre toplamları | 9 |
 | [`SIPARIS_KUR`](#siparis_kur) | Siparişte kullanılan kurlar | 5 |
-| [`SIPARIS_SERINO`](#siparis_serino) | Sipariş satırının seri numaraları * | 14 |
-| [`SIPARISHR_URETIM_DETAY`](#siparishr_uretim_detay) | Sipariş satırının üretim ayrıntıları * | 5 |
+| [`SIPARIS_SERINO`](#siparis_serino) | Sipariş satırının seri numaraları | 14 |
+| [`SIPARISHR_URETIM_DETAY`](#siparishr_uretim_detay) | Sipariş satırının üretim ayrıntıları | 5 |
 | [`TEKLIF`](#teklif) | Teklif başlıkları | 116 |
 | [`TEKLIFHR`](#teklifhr) | Teklif satırları | 94 |
-| [`TEKLIF_BILGI`](#teklif_bilgi) | Teklifin ek bilgileri * | 3 |
+| [`TEKLIF_BILGI`](#teklif_bilgi) | Teklifin ek bilgileri | 3 |
 | [`TEKLIF_DURUM_TANIM`](#teklif_durum_tanim) | Teklif durum tanımları | 9 |
 | [`TEKLIF_KDV`](#teklif_kdv) | Teklifin KDV oranına göre toplamları | 9 |
-| [`TEKLIF_KUR`](#teklif_kur) | Teklifte kullanılan kurlar * | 5 |
-| [`TEKLIF_ODEME`](#teklif_odeme) | Teklifin ödeme planı * | 7 |
+| [`TEKLIF_KUR`](#teklif_kur) | Teklifte kullanılan kurlar | 5 |
+| [`TEKLIF_ODEME`](#teklif_odeme) | Teklifin ödeme planı | 7 |
 
 ## SIPARIS
 
@@ -411,9 +411,7 @@ Siparişte kullanılan kurlar
 
 ## SIPARIS_SERINO
 
-Sipariş satırının seri numaraları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Sipariş satırının seri numaraları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -446,9 +444,7 @@ Sipariş satırının seri numaraları *
 
 ## SIPARISHR_URETIM_DETAY
 
-Sipariş satırının üretim ayrıntıları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Sipariş satırının üretim ayrıntıları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -724,9 +720,7 @@ Teklif satırları
 
 ## TEKLIF_BILGI
 
-Teklifin ek bilgileri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Teklifin ek bilgileri
 
 **Birincil anahtar:** `BLKODU`
 
@@ -794,9 +788,7 @@ Teklifin KDV oranına göre toplamları
 
 ## TEKLIF_KUR
 
-Teklifte kullanılan kurlar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Teklifte kullanılan kurlar
 
 **Birincil anahtar:** `BLKODU`
 
@@ -818,9 +810,7 @@ Teklifte kullanılan kurlar *
 
 ## TEKLIF_ODEME
 
-Teklifin ödeme planı *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Teklifin ödeme planı
 
 **Birincil anahtar:** `BLKODU`
 

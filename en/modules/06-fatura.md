@@ -8,19 +8,19 @@
 | [`FATURAHR`](#faturahr) | Invoice lines |
 | [`FATURA_KDV`](#fatura_kdv) | Invoice totals by VAT rate |
 | [`FATURA_KUR`](#fatura_kur) | Exchange rates used on an invoice |
-| [`FATURA_SERINO`](#fatura_serino) | Serial numbers of an invoice line * |
-| [`FATURA_ASORTI`](#fatura_asorti) | Assortment breakdown of an invoice line * |
-| [`FATURA_IMEI`](#fatura_imei) | IMEI numbers of an invoice line * |
+| [`FATURA_SERINO`](#fatura_serino) | Serial numbers of an invoice line |
+| [`FATURA_ASORTI`](#fatura_asorti) | Assortment breakdown of an invoice line |
+| [`FATURA_IMEI`](#fatura_imei) | IMEI numbers of an invoice line |
 | [`FATURA_DISMODUL`](#fatura_dismodul) | External module links of an invoice |
-| [`FATURA_KESINTI_TANIM`](#fatura_kesinti_tanim) | Invoice deduction definitions * |
+| [`FATURA_KESINTI_TANIM`](#fatura_kesinti_tanim) | Invoice deduction definitions |
 | [`FATURA_TEVKIFAT_IADE`](#fatura_tevkifat_iade) | Return records of invoices with VAT withholding |
-| [`FATURA_TIBBICIHAZ`](#fatura_tibbicihaz) | Medical device details of an invoice line * |
+| [`FATURA_TIBBICIHAZ`](#fatura_tibbicihaz) | Medical device details of an invoice line |
 | [`FATURAFISSAYAC`](#faturafissayac) | Invoice and slip number counters |
-| [`BEKLEME_LISTESI`](#bekleme_listesi) | Documents put on hold * |
-| [`BELGE_ONAY_TANIM`](#belge_onay_tanim) | Document approval definitions * |
-| [`BELGE_ONAY_TANIM_DETAY`](#belge_onay_tanim_detay) | Steps of a document approval definition * |
-| [`BELGE_ONAY_HRK`](#belge_onay_hrk) | Document approval movements * |
-| [`SATINALMA_ENTEGRASYON`](#satinalma_entegrasyon) | Purchasing integration records * |
+| [`BEKLEME_LISTESI`](#bekleme_listesi) | Documents put on hold |
+| [`BELGE_ONAY_TANIM`](#belge_onay_tanim) | Document approval definitions |
+| [`BELGE_ONAY_TANIM_DETAY`](#belge_onay_tanim_detay) | Steps of a document approval definition |
+| [`BELGE_ONAY_HRK`](#belge_onay_hrk) | Document approval movements |
+| [`SATINALMA_ENTEGRASYON`](#satinalma_entegrasyon) | Purchasing integration records |
 
 ## FATURA
 
@@ -208,7 +208,7 @@ Invoice headers
 | `E_MAIL` | varchar | 60 | E-mail |
 | `OTO_GONDERIM_HATA` | varchar | 500 | Automatic sending error |
 | `ENTEGRATOR` | smallint |  | E-document service provider |
-| `EFATURA_SARJ_PLAKA` | varchar | 10 | Plate of the charged vehicle * |
+| `EFATURA_SARJ_PLAKA` | varchar | 10 | Plate of the charged vehicle |
 
 **Related tables**
 
@@ -363,7 +363,7 @@ Invoice lines
 | `EFATURA_OZEL_MATRAH_KODU` | smallint |  | Special tax base code |
 | `VARYANT_KODU` | varchar | 50 | Variant code |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Variant description |
-| `EFATURA_SATIR_KODU` | varchar | 11 | E-invoice line code * |
+| `EFATURA_SATIR_KODU` | varchar | 11 | E-invoice line code |
 
 **Related tables**
 
@@ -426,9 +426,7 @@ Exchange rates used on an invoice
 
 ## FATURA_SERINO
 
-Serial numbers of an invoice line *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Serial numbers of an invoice line
 
 **Primary key:** `BLKODU`
 
@@ -462,9 +460,7 @@ Serial numbers of an invoice line *
 
 ## FATURA_ASORTI
 
-Assortment breakdown of an invoice line *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Assortment breakdown of an invoice line
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -494,9 +490,7 @@ Assortment breakdown of an invoice line *
 
 ## FATURA_IMEI
 
-IMEI numbers of an invoice line *
-
-> This table was seen in only one source; check its name and fields in your installation.
+IMEI numbers of an invoice line
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -544,9 +538,7 @@ External module links of an invoice
 
 ## FATURA_KESINTI_TANIM
 
-Invoice deduction definitions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Invoice deduction definitions
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -593,9 +585,7 @@ Return records of invoices with VAT withholding
 
 ## FATURA_TIBBICIHAZ
 
-Medical device details of an invoice line *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Medical device details of an invoice line
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -642,9 +632,7 @@ Invoice and slip number counters
 
 ## BEKLEME_LISTESI
 
-Documents put on hold *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Documents put on hold
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -673,9 +661,7 @@ Documents put on hold *
 
 ## BELGE_ONAY_TANIM
 
-Document approval definitions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Document approval definitions
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -696,9 +682,7 @@ Document approval definitions *
 
 ## BELGE_ONAY_TANIM_DETAY
 
-Steps of a document approval definition *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Steps of a document approval definition
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -729,9 +713,7 @@ Steps of a document approval definition *
 
 ## BELGE_ONAY_HRK
 
-Document approval movements *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Document approval movements
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -753,9 +735,7 @@ Document approval movements *
 
 ## SATINALMA_ENTEGRASYON
 
-Purchasing integration records *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Purchasing integration records
 
 > The field list is not complete; only fields with a clear meaning are listed.
 

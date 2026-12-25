@@ -48,14 +48,14 @@ Claude gibi yapay zekâ araçları tablo ve alan adlarını doğrudan bu rehberd
 
 ## Okuma notları
 
-- **İşaretler:** `*` tek kaynakta görülen tablo veya alandır; kendi kurulumunuzda kontrol edin. İşaretsiz tablolar en az iki ayrı kaynakta geçer.
+- **İşaretler:** `*` tek kaynakta görülen tablo veya alandır; kendi kurulumunuzda kontrol edin. İşaretsiz tablolar en az iki ayrı kaynakta geçer. İlişkilerde `*`, bağın tablo adından çıkarıldığını gösterir.
 - **Tipler** Firebird tipleridir. SQL Server kurulumunda karşılıkları kullanılır (`timestamp` yerine `datetime` gibi).
 - **Alınmayanlar:** geçici tablolar (`PTMP_` ile başlayanlar), otel ayar tabloları ve anlamı adından anlaşılmayan alanlar.
 - Örnek sorgular yalnızca okuma yapar.
 
 ## Nasıl hazırlandı?
 
-Tablo, alan ve tip adları bir demo veritabanının herkese açık alan listesinden okundu, ayrı bir Wolvox kurulumunu anlatan MIT lisanslı iki depoyla karşılaştırıldı. 84 tablo en az iki kaynakta geçiyor. Açıklamalar bu rehber için yazıldı. Hazır raporlar gerçek bir Wolvox veritabanında değil, uydurma veriyle DuckDB üzerinde çalıştırıldı ve sonuçlar elle hesaplanan değerlerle karşılaştırıldı.
+Tablo, alan ve tip adları bir demo veritabanının herkese açık alan listesinden okundu, ayrı bir Wolvox kurulumunu anlatan MIT lisanslı iki depoyla karşılaştırıldı. Adlar ayrıca bir Wolvox 9 kurulumunun sütun listesiyle karşılaştırıldı. 373 tablo en az iki kaynakta geçiyor. Açıklamalar bu rehber için yazıldı. Hazır raporlar gerçek bir Wolvox veritabanında değil, uydurma veriyle DuckDB üzerinde çalıştırıldı ve sonuçlar elle hesaplanan değerlerle karşılaştırıldı.
 
 ## Kaynaklar
 
@@ -63,7 +63,7 @@ Tablo, alan ve tip adları bir demo veritabanının herkese açık alan listesin
 - [Ozcelik-Anil/akinsofterp](https://github.com/Ozcelik-Anil/akinsofterp), MIT: ana tablolar, ad kuralları ve kodlar
 - [Birikim Teknoloji: fiyat listesine göre satış raporu](http://www.birikimteknoloji.com/index.php/kurumsal/ak%C4%B1nsoft-wolvox-efaturadestek-ear%C5%9Fiv-destek-eirsaliye-destek/110-wolvox-erp-program%C4%B1-fiyat-listesine-g%C3%B6re-sat%C4%B1%C5%9F-raporu.html): fiyat listesi tablolarının adları
 
-Lisansı belirtilmemiş, herkese açık bir demo veritabanı incelemesinden yalnızca tablo, alan ve tip adları alındı. Akınsoft'un belgelerinden metin kopyalanmadı.
+Lisansı belirtilmemiş, herkese açık bir demo veritabanı incelemesinden yalnızca tablo, alan ve tip adları alındı. Lisansı belirtilmemiş, herkese açık bir Wolvox 9 fatura entegrasyonu projesinde ise yalnızca adların varlığına bakıldı; veri veya kod alınmadı. Akınsoft'un belgelerinden metin kopyalanmadı.
 
 ## Katkı
 

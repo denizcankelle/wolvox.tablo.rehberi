@@ -8,19 +8,19 @@
 | [`FATURAHR`](#faturahr) | Fatura satırları | 133 |
 | [`FATURA_KDV`](#fatura_kdv) | Faturanın KDV oranına göre toplamları | 9 |
 | [`FATURA_KUR`](#fatura_kur) | Faturada kullanılan kurlar | 5 |
-| [`FATURA_SERINO`](#fatura_serino) | Fatura satırının seri numaraları * | 15 |
-| [`FATURA_ASORTI`](#fatura_asorti) | Fatura satırının asorti dağılımı * | 10 |
-| [`FATURA_IMEI`](#fatura_imei) | Fatura satırının IMEI numaraları * | 3 |
+| [`FATURA_SERINO`](#fatura_serino) | Fatura satırının seri numaraları | 15 |
+| [`FATURA_ASORTI`](#fatura_asorti) | Fatura satırının asorti dağılımı | 10 |
+| [`FATURA_IMEI`](#fatura_imei) | Fatura satırının IMEI numaraları | 3 |
 | [`FATURA_DISMODUL`](#fatura_dismodul) | Faturanın dış modül bağlantıları | 6 |
-| [`FATURA_KESINTI_TANIM`](#fatura_kesinti_tanim) | Fatura kesinti tanımları * | 7 |
+| [`FATURA_KESINTI_TANIM`](#fatura_kesinti_tanim) | Fatura kesinti tanımları | 7 |
 | [`FATURA_TEVKIFAT_IADE`](#fatura_tevkifat_iade) | Tevkifatlı fatura iade kayıtları | 4 |
-| [`FATURA_TIBBICIHAZ`](#fatura_tibbicihaz) | Fatura satırının tıbbi cihaz bilgileri * | 6 |
+| [`FATURA_TIBBICIHAZ`](#fatura_tibbicihaz) | Fatura satırının tıbbi cihaz bilgileri | 6 |
 | [`FATURAFISSAYAC`](#faturafissayac) | Fatura ve fiş numara sayaçları | 8 |
-| [`BEKLEME_LISTESI`](#bekleme_listesi) | Beklemeye alınan belgeler * | 16 |
-| [`BELGE_ONAY_TANIM`](#belge_onay_tanim) | Belge onay tanımları * | 8 |
-| [`BELGE_ONAY_TANIM_DETAY`](#belge_onay_tanim_detay) | Belge onay tanımının adımları * | 12 |
-| [`BELGE_ONAY_HRK`](#belge_onay_hrk) | Belge onay hareketleri * | 9 |
-| [`SATINALMA_ENTEGRASYON`](#satinalma_entegrasyon) | Satınalma aktarım kayıtları * | 5 |
+| [`BEKLEME_LISTESI`](#bekleme_listesi) | Beklemeye alınan belgeler | 16 |
+| [`BELGE_ONAY_TANIM`](#belge_onay_tanim) | Belge onay tanımları | 8 |
+| [`BELGE_ONAY_TANIM_DETAY`](#belge_onay_tanim_detay) | Belge onay tanımının adımları | 12 |
+| [`BELGE_ONAY_HRK`](#belge_onay_hrk) | Belge onay hareketleri | 9 |
+| [`SATINALMA_ENTEGRASYON`](#satinalma_entegrasyon) | Satınalma aktarım kayıtları | 5 |
 
 ## FATURA
 
@@ -208,7 +208,7 @@ Fatura başlıkları
 | `E_MAIL` | varchar | 60 | E-posta |
 | `OTO_GONDERIM_HATA` | varchar | 500 | Otomatik gönderim hatası |
 | `ENTEGRATOR` | smallint |  | e-Belge entegratörü |
-| `EFATURA_SARJ_PLAKA` | varchar | 10 | Şarj edilen aracın plakası * |
+| `EFATURA_SARJ_PLAKA` | varchar | 10 | Şarj edilen aracın plakası |
 
 **İlişkiler**
 
@@ -363,7 +363,7 @@ Fatura satırları
 | `EFATURA_OZEL_MATRAH_KODU` | smallint |  | Özel matrah kodu |
 | `VARYANT_KODU` | varchar | 50 | Varyant kodu |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Varyant açıklaması |
-| `EFATURA_SATIR_KODU` | varchar | 11 | e-Fatura satır kodu * |
+| `EFATURA_SATIR_KODU` | varchar | 11 | e-Fatura satır kodu |
 
 **İlişkiler**
 
@@ -426,9 +426,7 @@ Faturada kullanılan kurlar
 
 ## FATURA_SERINO
 
-Fatura satırının seri numaraları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Fatura satırının seri numaraları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -462,9 +460,7 @@ Fatura satırının seri numaraları *
 
 ## FATURA_ASORTI
 
-Fatura satırının asorti dağılımı *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Fatura satırının asorti dağılımı
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -494,9 +490,7 @@ Fatura satırının asorti dağılımı *
 
 ## FATURA_IMEI
 
-Fatura satırının IMEI numaraları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Fatura satırının IMEI numaraları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -544,9 +538,7 @@ Faturanın dış modül bağlantıları
 
 ## FATURA_KESINTI_TANIM
 
-Fatura kesinti tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Fatura kesinti tanımları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -593,9 +585,7 @@ Tevkifatlı fatura iade kayıtları
 
 ## FATURA_TIBBICIHAZ
 
-Fatura satırının tıbbi cihaz bilgileri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Fatura satırının tıbbi cihaz bilgileri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -642,9 +632,7 @@ Fatura ve fiş numara sayaçları
 
 ## BEKLEME_LISTESI
 
-Beklemeye alınan belgeler *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Beklemeye alınan belgeler
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -673,9 +661,7 @@ Beklemeye alınan belgeler *
 
 ## BELGE_ONAY_TANIM
 
-Belge onay tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Belge onay tanımları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -696,9 +682,7 @@ Belge onay tanımları *
 
 ## BELGE_ONAY_TANIM_DETAY
 
-Belge onay tanımının adımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Belge onay tanımının adımları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -729,9 +713,7 @@ Belge onay tanımının adımları *
 
 ## BELGE_ONAY_HRK
 
-Belge onay hareketleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Belge onay hareketleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -753,9 +735,7 @@ Belge onay hareketleri *
 
 ## SATINALMA_ENTEGRASYON
 
-Satınalma aktarım kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Satınalma aktarım kayıtları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 

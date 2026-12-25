@@ -4,17 +4,15 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`ITHALAT`](#ithalat) | İthalat dosyaları * | 25 |
-| [`ITHALAT_GIRIS`](#ithalat_giris) | İthalat girişleri * | 10 |
-| [`ITHALAT_GIRIS_STOK`](#ithalat_giris_stok) | İthalat girişindeki stoklar * | 14 |
-| [`ITHALAT_GIRIS_MALIYET`](#ithalat_giris_maliyet) | İthalat girişinin ek maliyetleri * | 6 |
-| [`ITHALAT_GIRIS_SERINO`](#ithalat_giris_serino) | İthalat girişinin seri numaraları * | 13 |
+| [`ITHALAT`](#ithalat) | İthalat dosyaları | 25 |
+| [`ITHALAT_GIRIS`](#ithalat_giris) | İthalat girişleri | 10 |
+| [`ITHALAT_GIRIS_STOK`](#ithalat_giris_stok) | İthalat girişindeki stoklar | 14 |
+| [`ITHALAT_GIRIS_MALIYET`](#ithalat_giris_maliyet) | İthalat girişinin ek maliyetleri | 6 |
+| [`ITHALAT_GIRIS_SERINO`](#ithalat_giris_serino) | İthalat girişinin seri numaraları | 13 |
 
 ## ITHALAT
 
-İthalat dosyaları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İthalat dosyaları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -58,9 +56,7 @@
 
 ## ITHALAT_GIRIS
 
-İthalat girişleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İthalat girişleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -83,9 +79,7 @@
 
 ## ITHALAT_GIRIS_STOK
 
-İthalat girişindeki stoklar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İthalat girişindeki stoklar
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -119,9 +113,7 @@
 
 ## ITHALAT_GIRIS_MALIYET
 
-İthalat girişinin ek maliyetleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İthalat girişinin ek maliyetleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -148,9 +140,7 @@
 
 ## ITHALAT_GIRIS_SERINO
 
-İthalat girişinin seri numaraları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İthalat girişinin seri numaraları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 

@@ -4,29 +4,27 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`HSATIS_KASA_SAYIM`](#hsatis_kasa_sayim) | Hızlı satış kasa sayımları * | 14 |
+| [`HSATIS_KASA_SAYIM`](#hsatis_kasa_sayim) | Hızlı satış kasa sayımları | 14 |
 | [`GUN_SONU`](#gun_sonu) | Gün sonu kapanışları | 6 |
-| [`GUNSONUHR`](#gunsonuhr) | Gün sonu kapanışının satırları * | 8 |
-| [`VARDIYAHR`](#vardiyahr) | Vardiya hareketleri * | 7 |
+| [`GUNSONUHR`](#gunsonuhr) | Gün sonu kapanışının satırları | 8 |
+| [`VARDIYAHR`](#vardiyahr) | Vardiya hareketleri | 7 |
 | [`OKC_ANDROID_SATIS`](#okc_android_satis) | Android yazarkasa satışları * | 11 |
-| [`KREDILIKART`](#kredilikart) | Kredili (ön ödemeli) kartlar * | 26 |
-| [`KREDILIKARTHR`](#kredilikarthr) | Kredili kart hareketleri * | 10 |
-| [`KREDILIKARTKONTOR`](#kredilikartkontor) | Kredili kart kontör yüklemeleri * | 6 |
-| [`KREDILIKART_ADETLIHR`](#kredilikart_adetlihr) | Adetli kredili kart hareketleri * | 4 |
-| [`ONODEME_TANIM`](#onodeme_tanim) | Ön ödeme tanımları * | 8 |
-| [`ONODEME_SATIS`](#onodeme_satis) | Ön ödemeli satışlar * | 14 |
-| [`ONODEME_DETAY`](#onodeme_detay) | Ön ödemenin satırları * | 6 |
-| [`TUPSU`](#tupsu) | Tüp ve su satış siparişleri * | 15 |
-| [`TUPSU_DT`](#tupsu_dt) | Tüp ve su siparişinin satırları * | 11 |
-| [`TUPSU_DEGISIM`](#tupsu_degisim) | Tüp değişim kayıtları * | 7 |
-| [`TUPSU_STOK_ESLESTIRME`](#tupsu_stok_eslestirme) | Dolu ve boş tüp stok eşleştirmeleri * | 3 |
-| [`SATIR_IPTAL`](#satir_iptal) | İptal edilen satış satırları * | 10 |
+| [`KREDILIKART`](#kredilikart) | Kredili (ön ödemeli) kartlar | 26 |
+| [`KREDILIKARTHR`](#kredilikarthr) | Kredili kart hareketleri | 10 |
+| [`KREDILIKARTKONTOR`](#kredilikartkontor) | Kredili kart kontör yüklemeleri | 6 |
+| [`KREDILIKART_ADETLIHR`](#kredilikart_adetlihr) | Adetli kredili kart hareketleri | 4 |
+| [`ONODEME_TANIM`](#onodeme_tanim) | Ön ödeme tanımları | 8 |
+| [`ONODEME_SATIS`](#onodeme_satis) | Ön ödemeli satışlar | 14 |
+| [`ONODEME_DETAY`](#onodeme_detay) | Ön ödemenin satırları | 6 |
+| [`TUPSU`](#tupsu) | Tüp ve su satış siparişleri | 15 |
+| [`TUPSU_DT`](#tupsu_dt) | Tüp ve su siparişinin satırları | 11 |
+| [`TUPSU_DEGISIM`](#tupsu_degisim) | Tüp değişim kayıtları | 7 |
+| [`TUPSU_STOK_ESLESTIRME`](#tupsu_stok_eslestirme) | Dolu ve boş tüp stok eşleştirmeleri | 3 |
+| [`SATIR_IPTAL`](#satir_iptal) | İptal edilen satış satırları | 10 |
 
 ## HSATIS_KASA_SAYIM
 
-Hızlı satış kasa sayımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Hızlı satış kasa sayımları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -76,9 +74,7 @@ Gün sonu kapanışları
 
 ## GUNSONUHR
 
-Gün sonu kapanışının satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Gün sonu kapanışının satırları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -99,9 +95,7 @@ Gün sonu kapanışının satırları *
 
 ## VARDIYAHR
 
-Vardiya hareketleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Vardiya hareketleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -154,9 +148,7 @@ Android yazarkasa satışları *
 
 ## KREDILIKART
 
-Kredili (ön ödemeli) kartlar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Kredili (ön ödemeli) kartlar
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -201,9 +193,7 @@ Kredili (ön ödemeli) kartlar *
 
 ## KREDILIKARTHR
 
-Kredili kart hareketleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Kredili kart hareketleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -234,9 +224,7 @@ Kredili kart hareketleri *
 
 ## KREDILIKARTKONTOR
 
-Kredili kart kontör yüklemeleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Kredili kart kontör yüklemeleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -261,9 +249,7 @@ Kredili kart kontör yüklemeleri *
 
 ## KREDILIKART_ADETLIHR
 
-Adetli kredili kart hareketleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Adetli kredili kart hareketleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -280,9 +266,7 @@ Adetli kredili kart hareketleri *
 
 ## ONODEME_TANIM
 
-Ön ödeme tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Ön ödeme tanımları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -307,9 +291,7 @@ Adetli kredili kart hareketleri *
 
 ## ONODEME_SATIS
 
-Ön ödemeli satışlar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Ön ödemeli satışlar
 
 **Birincil anahtar:** `BLKODU`
 
@@ -342,9 +324,7 @@ Adetli kredili kart hareketleri *
 
 ## ONODEME_DETAY
 
-Ön ödemenin satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Ön ödemenin satırları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -361,9 +341,7 @@ Adetli kredili kart hareketleri *
 
 ## TUPSU
 
-Tüp ve su satış siparişleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Tüp ve su satış siparişleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -397,9 +375,7 @@ Tüp ve su satış siparişleri *
 
 ## TUPSU_DT
 
-Tüp ve su siparişinin satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Tüp ve su siparişinin satırları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -430,9 +406,7 @@ Tüp ve su siparişinin satırları *
 
 ## TUPSU_DEGISIM
 
-Tüp değişim kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Tüp değişim kayıtları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -458,9 +432,7 @@ Tüp değişim kayıtları *
 
 ## TUPSU_STOK_ESLESTIRME
 
-Dolu ve boş tüp stok eşleştirmeleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Dolu ve boş tüp stok eşleştirmeleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -476,9 +448,7 @@ Dolu ve boş tüp stok eşleştirmeleri *
 
 ## SATIR_IPTAL
 
-İptal edilen satış satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İptal edilen satış satırları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 

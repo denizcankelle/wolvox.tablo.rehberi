@@ -5,22 +5,22 @@
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`AYAR`](#ayar) | Program ayarları | 30 |
-| [`SUBE_AYAR`](#sube_ayar) | Şube tanımları ve ayarları * | 5 |
+| [`SUBE_AYAR`](#sube_ayar) | Şube tanımları ve ayarları | 5 |
 | [`ZORUNLU_ALANLAR`](#zorunlu_alanlar) | Zorunlu alan tanımları | 5 |
 | [`OZELALANGRUP`](#ozelalangrup) | Özel alan grupları | 5 |
 | [`OZELALANTANIM`](#ozelalantanim) | Özel alan tanımları | 5 |
-| [`KULLANICI_OZELRAPOR`](#kullanici_ozelrapor) | Kullanıcının özel raporları * | 6 |
+| [`KULLANICI_OZELRAPOR`](#kullanici_ozelrapor) | Kullanıcının özel raporları | 6 |
 | [`LANG_CUSTOMIZE`](#lang_customize) | Ekran yazılarının özel çevirileri | 3 |
 | [`DEGISIM_LOG`](#degisim_log) | Kayıt değişiklik günlüğü | 5 |
-| [`BELGELOG`](#belgelog) | Belge işlem günlüğü * | 7 |
-| [`BELGEKILIT`](#belgekilit) | Açık belgelerin kilitleri * | 3 |
-| [`USERLOGIN_LOG`](#userlogin_log) | Kullanıcı giriş günlüğü * | 3 |
+| [`BELGELOG`](#belgelog) | Belge işlem günlüğü | 7 |
+| [`BELGEKILIT`](#belgekilit) | Açık belgelerin kilitleri | 3 |
+| [`USERLOGIN_LOG`](#userlogin_log) | Kullanıcı giriş günlüğü | 3 |
 | [`WEBENT_LOG_TABLE`](#webent_log_table) | Web entegrasyonu değişiklik günlüğü | 5 |
-| [`OFFLINE_UPDATE_LOG`](#offline_update_log) | Çevrimdışı eşitleme günlüğü * | 5 |
-| [`FRANCHISESYNC`](#franchisesync) | Bayi (franchise) eşitleme kayıtları * | 2 |
-| [`DOKUMAN_KAYIT`](#dokuman_kayit) | Kayıtlara eklenen dokümanlar * | 18 |
-| [`EVENTS`](#events) | Takvim etkinlikleri * | 17 |
-| [`RESOURCES`](#resources) | Takvim kaynakları (kişi, araç gibi) * | 2 |
+| [`OFFLINE_UPDATE_LOG`](#offline_update_log) | Çevrimdışı eşitleme günlüğü | 5 |
+| [`FRANCHISESYNC`](#franchisesync) | Bayi (franchise) eşitleme kayıtları | 2 |
+| [`DOKUMAN_KAYIT`](#dokuman_kayit) | Kayıtlara eklenen dokümanlar | 18 |
+| [`EVENTS`](#events) | Takvim etkinlikleri | 17 |
+| [`RESOURCES`](#resources) | Takvim kaynakları (kişi, araç gibi) | 2 |
 
 ## AYAR
 
@@ -67,9 +67,7 @@ Program ayarları
 
 ## SUBE_AYAR
 
-Şube tanımları ve ayarları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Şube tanımları ve ayarları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -137,9 +135,7 @@ Zorunlu alan tanımları
 
 ## KULLANICI_OZELRAPOR
 
-Kullanıcının özel raporları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Kullanıcının özel raporları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -190,9 +186,7 @@ Kayıt değişiklik günlüğü
 
 ## BELGELOG
 
-Belge işlem günlüğü *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Belge işlem günlüğü
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -212,9 +206,7 @@ Belge işlem günlüğü *
 
 ## BELGEKILIT
 
-Açık belgelerin kilitleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Açık belgelerin kilitleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -230,9 +222,7 @@ Açık belgelerin kilitleri *
 
 ## USERLOGIN_LOG
 
-Kullanıcı giriş günlüğü *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Kullanıcı giriş günlüğü
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -266,9 +256,7 @@ Web entegrasyonu değişiklik günlüğü
 
 ## OFFLINE_UPDATE_LOG
 
-Çevrimdışı eşitleme günlüğü *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Çevrimdışı eşitleme günlüğü
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -286,9 +274,7 @@ Web entegrasyonu değişiklik günlüğü
 
 ## FRANCHISESYNC
 
-Bayi (franchise) eşitleme kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Bayi (franchise) eşitleme kayıtları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -303,9 +289,7 @@ Bayi (franchise) eşitleme kayıtları *
 
 ## DOKUMAN_KAYIT
 
-Kayıtlara eklenen dokümanlar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Kayıtlara eklenen dokümanlar
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -343,9 +327,7 @@ Kayıtlara eklenen dokümanlar *
 
 ## EVENTS
 
-Takvim etkinlikleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Takvim etkinlikleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -382,9 +364,7 @@ Takvim etkinlikleri *
 
 ## RESOURCES
 
-Takvim kaynakları (kişi, araç gibi) *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Takvim kaynakları (kişi, araç gibi)
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 

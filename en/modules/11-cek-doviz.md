@@ -10,7 +10,7 @@
 | [`GM_CEKSENET`](#gm_ceksenet) | General ledger links of cheques and notes |
 | [`DOVIZ`](#doviz) | Currencies and rates |
 | [`DOVIZ_HAREKET`](#doviz_hareket) | Currency movements |
-| [`DOVIZ_BUROSU`](#doviz_burosu) | Exchange office transactions * |
+| [`DOVIZ_BUROSU`](#doviz_burosu) | Exchange office transactions |
 
 ## CEK_SENET
 
@@ -193,8 +193,8 @@ Currencies and rates
 | `SATIS_FIYATI` | double precision |  | Sales price |
 | `OZEL_KODU` | varchar | 15 | Special code |
 | `PARA_ORANI` | smallint |  | Number of units the rate is given for (divide for currencies quoted per 100) |
-| `NOT_1` | varchar | 60 | Note 1 * |
-| `NOT_2` | varchar | 60 | Note 2 * |
+| `NOT_1` | varchar | 60 | Note 1 |
+| `NOT_2` | varchar | 60 | Note 2 |
 | `KAYDEDEN` | varchar | 20 | User who created the record |
 | `DEGISTIREN` | varchar | 20 | User who last changed the record |
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
@@ -215,7 +215,7 @@ Currency movements
 | `SATIS_FIYATI` | double precision |  | Sales price |
 | `TARIHI` | timestamp |  | Date |
 | `OZEL_KODU` | varchar | 20 | Special code |
-| `ACIKLAMA` | varchar | 60 | Description * |
+| `ACIKLAMA` | varchar | 60 | Description |
 | `KAYDEDEN` | varchar | 20 | User who created the record |
 | `DEGISTIREN` | varchar | 20 | User who last changed the record |
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
@@ -224,9 +224,7 @@ Currency movements
 
 ## DOVIZ_BUROSU
 
-Exchange office transactions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Exchange office transactions
 
 > The field list is not complete; only fields with a clear meaning are listed.
 

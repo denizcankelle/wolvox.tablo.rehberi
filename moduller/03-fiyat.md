@@ -8,24 +8,24 @@
 | [`STOK_FIYAT_TANIM`](#stok_fiyat_tanim) | Fiyat tanımları (fiyat 1, fiyat 2 gibi) | 4 |
 | [`STOK_FIYAT_LISTE`](#stok_fiyat_liste) | Tarihli fiyat listeleri | 47 |
 | [`STOK_FIYAT_LISTE_DT`](#stok_fiyat_liste_dt) | Fiyat listesinin stok satırları | 17 |
-| [`STOK_FIYAT_LISTE_VARSAYILAN`](#stok_fiyat_liste_varsayilan) | Varsayılan fiyat listesi seçimleri * | 4 |
+| [`STOK_FIYAT_LISTE_VARSAYILAN`](#stok_fiyat_liste_varsayilan) | Varsayılan fiyat listesi seçimleri | 4 |
 | [`STOK_FIYAT_DEGISIM_LOG`](#stok_fiyat_degisim_log) | Fiyat değişikliği geçmişi | 8 |
-| [`STOK_ISKONTO`](#stok_iskonto) | İskonto tanımları * | 16 |
-| [`STOK_ISKONTO_DETAY`](#stok_iskonto_detay) | İskonto tanımının satırları * | 15 |
-| [`STOK_ISK_KIST`](#stok_isk_kist) | İskonto kısıtları * | 15 |
-| [`STOK_ISK_KIST_DETAY`](#stok_isk_kist_detay) | İskonto kısıtının satırları * | 10 |
-| [`KAMPANYA`](#kampanya) | Kampanya tanımları * | 11 |
-| [`KAMPANYA_MUSTERI`](#kampanya_musteri) | Kampanyanın geçerli olduğu müşteriler * | 3 |
-| [`PROMOSYON_TANIM`](#promosyon_tanim) | Promosyon tanımları * | 42 |
-| [`PROMOSYON_TANIM_URUN`](#promosyon_tanim_urun) | Promosyonda verilen ürünler * | 13 |
-| [`PROMOSYON_TANIM_SATIS_SART`](#promosyon_tanim_satis_sart) | Promosyonun satış şartları * | 10 |
-| [`PROMOSYON_SATIS`](#promosyon_satis) | Promosyon uygulanan satışlar * | 5 |
-| [`PROMOSYON_SATIS_DT`](#promosyon_satis_dt) | Promosyonlu satışın satırları * | 4 |
-| [`BONUS_TANIM`](#bonus_tanim) | Bonus (puan) tanımları * | 11 |
-| [`BONUS_TANIM_KADEME`](#bonus_tanim_kademe) | Bonus tanımının kademeleri * | 5 |
-| [`BONUSHR`](#bonushr) | Bonus kazanma ve harcama hareketleri * | 17 |
-| [`HEDIYE_KART`](#hediye_kart) | Hediye kartları * | 13 |
-| [`VADEORANLARI`](#vadeoranlari) | Vade farkı oranları * | 4 |
+| [`STOK_ISKONTO`](#stok_iskonto) | İskonto tanımları | 16 |
+| [`STOK_ISKONTO_DETAY`](#stok_iskonto_detay) | İskonto tanımının satırları | 15 |
+| [`STOK_ISK_KIST`](#stok_isk_kist) | İskonto kısıtları | 15 |
+| [`STOK_ISK_KIST_DETAY`](#stok_isk_kist_detay) | İskonto kısıtının satırları | 10 |
+| [`KAMPANYA`](#kampanya) | Kampanya tanımları | 11 |
+| [`KAMPANYA_MUSTERI`](#kampanya_musteri) | Kampanyanın geçerli olduğu müşteriler | 3 |
+| [`PROMOSYON_TANIM`](#promosyon_tanim) | Promosyon tanımları | 42 |
+| [`PROMOSYON_TANIM_URUN`](#promosyon_tanim_urun) | Promosyonda verilen ürünler | 13 |
+| [`PROMOSYON_TANIM_SATIS_SART`](#promosyon_tanim_satis_sart) | Promosyonun satış şartları | 10 |
+| [`PROMOSYON_SATIS`](#promosyon_satis) | Promosyon uygulanan satışlar | 5 |
+| [`PROMOSYON_SATIS_DT`](#promosyon_satis_dt) | Promosyonlu satışın satırları | 4 |
+| [`BONUS_TANIM`](#bonus_tanim) | Bonus (puan) tanımları | 11 |
+| [`BONUS_TANIM_KADEME`](#bonus_tanim_kademe) | Bonus tanımının kademeleri | 5 |
+| [`BONUSHR`](#bonushr) | Bonus kazanma ve harcama hareketleri | 17 |
+| [`HEDIYE_KART`](#hediye_kart) | Hediye kartları | 13 |
+| [`VADEORANLARI`](#vadeoranlari) | Vade farkı oranları | 4 |
 
 ## STOK_FIYAT
 
@@ -80,8 +80,6 @@ Fiyat tanımları (fiyat 1, fiyat 2 gibi)
 ## STOK_FIYAT_LISTE
 
 Tarihli fiyat listeleri
-
-> Tablonun adı ikinci bir kaynakta da geçiyor; alanlarının çoğu tek kaynakta görüldü.
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -143,8 +141,6 @@ Tarihli fiyat listeleri
 
 Fiyat listesinin stok satırları
 
-> Tablonun adı ikinci bir kaynakta da geçiyor; alanlarının çoğu tek kaynakta görüldü.
-
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
@@ -180,9 +176,7 @@ Fiyat listesinin stok satırları
 
 ## STOK_FIYAT_LISTE_VARSAYILAN
 
-Varsayılan fiyat listesi seçimleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Varsayılan fiyat listesi seçimleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -226,9 +220,7 @@ Fiyat değişikliği geçmişi
 
 ## STOK_ISKONTO
 
-İskonto tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İskonto tanımları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -257,9 +249,7 @@ Fiyat değişikliği geçmişi
 
 ## STOK_ISKONTO_DETAY
 
-İskonto tanımının satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İskonto tanımının satırları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -292,9 +282,7 @@ Fiyat değişikliği geçmişi
 
 ## STOK_ISK_KIST
 
-İskonto kısıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İskonto kısıtları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -322,9 +310,7 @@ Fiyat değişikliği geçmişi
 
 ## STOK_ISK_KIST_DETAY
 
-İskonto kısıtının satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İskonto kısıtının satırları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -352,9 +338,7 @@ Fiyat değişikliği geçmişi
 
 ## KAMPANYA
 
-Kampanya tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Kampanya tanımları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -378,9 +362,7 @@ Kampanya tanımları *
 
 ## KAMPANYA_MUSTERI
 
-Kampanyanın geçerli olduğu müşteriler *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Kampanyanın geçerli olduğu müşteriler
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -403,9 +385,7 @@ Kampanyanın geçerli olduğu müşteriler *
 
 ## PROMOSYON_TANIM
 
-Promosyon tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Promosyon tanımları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -460,9 +440,7 @@ Promosyon tanımları *
 
 ## PROMOSYON_TANIM_URUN
 
-Promosyonda verilen ürünler *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Promosyonda verilen ürünler
 
 **Birincil anahtar:** `BLKODU`
 
@@ -493,9 +471,7 @@ Promosyonda verilen ürünler *
 
 ## PROMOSYON_TANIM_SATIS_SART
 
-Promosyonun satış şartları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Promosyonun satış şartları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -523,9 +499,7 @@ Promosyonun satış şartları *
 
 ## PROMOSYON_SATIS
 
-Promosyon uygulanan satışlar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Promosyon uygulanan satışlar
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -543,9 +517,7 @@ Promosyon uygulanan satışlar *
 
 ## PROMOSYON_SATIS_DT
 
-Promosyonlu satışın satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Promosyonlu satışın satırları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -569,9 +541,7 @@ Promosyonlu satışın satırları *
 
 ## BONUS_TANIM
 
-Bonus (puan) tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Bonus (puan) tanımları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -595,9 +565,7 @@ Bonus (puan) tanımları *
 
 ## BONUS_TANIM_KADEME
 
-Bonus tanımının kademeleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Bonus tanımının kademeleri
 
 **Birincil anahtar:** `BLKODU`
 
@@ -619,9 +587,7 @@ Bonus tanımının kademeleri *
 
 ## BONUSHR
 
-Bonus kazanma ve harcama hareketleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Bonus kazanma ve harcama hareketleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -658,9 +624,7 @@ Bonus kazanma ve harcama hareketleri *
 
 ## HEDIYE_KART
 
-Hediye kartları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Hediye kartları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -692,9 +656,7 @@ Hediye kartları *
 
 ## VADEORANLARI
 
-Vade farkı oranları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Vade farkı oranları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 

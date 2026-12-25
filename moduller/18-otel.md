@@ -4,69 +4,67 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`OTEL_REZERVASYON`](#otel_rezervasyon) | Rezervasyonlar * | 36 |
-| [`OTEL_REZERVASYON_ODA`](#otel_rezervasyon_oda) | Rezervasyonun odaları * | 3 |
-| [`OTEL_REZERVASYON_MUSTERI`](#otel_rezervasyon_musteri) | Rezervasyondaki müşteriler * | 5 |
-| [`OTEL_REZERVASYON_EXTRAINDIRIM`](#otel_rezervasyon_extraindirim) | Rezervasyonun ek ücret ve indirimleri * | 2 |
-| [`OTEL_GRUP_REZERVASYON`](#otel_grup_rezervasyon) | Grup rezervasyonları * | 15 |
-| [`OTEL_ONLINE_RZV`](#otel_online_rzv) | İnternetten gelen rezervasyonlar * | 6 |
-| [`OTEL_MUSTERI`](#otel_musteri) | Otel müşterileri * | 55 |
-| [`OTEL_ODA`](#otel_oda) | Odalar * | 14 |
-| [`OTEL_ODAUCRETHR`](#otel_odaucrethr) | Oda ücreti hareketleri * | 24 |
-| [`OTEL_FOLIOHR`](#otel_foliohr) | Folyo hareketleri * | 21 |
-| [`OTEL_FOLIO_FIS`](#otel_folio_fis) | Folyo fişleri * | 3 |
-| [`OTEL_HARCAMA`](#otel_harcama) | Müşteri harcama fişleri * | 5 |
-| [`OTEL_HARCAMAHR`](#otel_harcamahr) | Harcama fişinin satırları * | 3 |
-| [`OTEL_ACENTA`](#otel_acenta) | Acentalar * | 39 |
-| [`OTEL_ACENTA_KONTENJAN`](#otel_acenta_kontenjan) | Acenta kontenjanları * | 9 |
-| [`OTEL_ACENTA_STOPSALE`](#otel_acenta_stopsale) | Acenta satış durdurmaları * | 7 |
-| [`OTEL_AKSIYON`](#otel_aksiyon) | Aksiyon (özel dönem) tanımları * | 12 |
-| [`OTEL_BLOKAJ`](#otel_blokaj) | Oda blokajları * | 11 |
-| [`OTEL_BLOKAJHR`](#otel_blokajhr) | Oda blokajının satırları * | 14 |
-| [`OTEL_BLOKAJ_ODA`](#otel_blokaj_oda) | Blokajdaki odalar * | 3 |
-| [`OTEL_DONEM`](#otel_donem) | Fiyat dönemleri * | 17 |
-| [`OTEL_DONEM_UCRET`](#otel_donem_ucret) | Dönem oda ücretleri * | 3 |
-| [`OTEL_DONEM_PAN_FARK`](#otel_donem_pan_fark) | Dönem pansiyon farkları * | 5 |
-| [`OTEL_DONEM_EXTRA_INDIRIM`](#otel_donem_extra_indirim) | Dönemin ek ücret ve indirimleri * | 2 |
-| [`OTEL_EXTRA_INDIRIM`](#otel_extra_indirim) | Ek ücret ve indirim tanımları * | 5 |
-| [`OTEL_TARIFE`](#otel_tarife) | Oda tarifeleri * | 15 |
-| [`OTEL_TARIFE_MUSTERI`](#otel_tarife_musteri) | Tarifenin müşterileri * | 2 |
-| [`OTEL_PANSIYON_KONSEPT`](#otel_pansiyon_konsept) | Pansiyon ve konsept tanımları * | 24 |
-| [`OTEL_PANSIYON_KONSEPT_STOK`](#otel_pansiyon_konsept_stok) | Konsepte dahil stoklar * | 6 |
-| [`OTEL_HESAP_DEPARTMAN`](#otel_hesap_departman) | Hesap departmanları * | 13 |
-| [`OTEL_DOVIZ_HAREKET`](#otel_doviz_hareket) | Otel döviz bozma işlemleri * | 12 |
-| [`OTEL_ENVANTER`](#otel_envanter) | Oda envanteri (minibar gibi) * | 8 |
-| [`OTEL_ENVANTER_FIYAT`](#otel_envanter_fiyat) | Envanter fiyatları * | 8 |
-| [`OTEL_ENVANTER_HAREKET`](#otel_envanter_hareket) | Envanter hareketleri * | 14 |
-| [`OTEL_ETKINLIK`](#otel_etkinlik) | Etkinlikler * | 16 |
-| [`OTEL_GOREVLER`](#otel_gorevler) | Görev tanımları * | 4 |
-| [`OTEL_GOREVHR`](#otel_gorevhr) | Görev hareketleri * | 9 |
-| [`OTEL_GOREV_ATAMA`](#otel_gorev_atama) | Personele görev atamaları * | 4 |
-| [`OTEL_GOREV_SABLON`](#otel_gorev_sablon) | Görev şablonları * | 2 |
-| [`OTEL_KAPIKILIT`](#otel_kapikilit) | Kapı kilit kayıtları * | 3 |
-| [`OTEL_KAYIP_ESYA`](#otel_kayip_esya) | Kayıp eşya kayıtları * | 6 |
-| [`OTEL_KIMBIL`](#otel_kimbil) | Kimlik bildirim fişleri * | 3 |
-| [`OTEL_KIMBILHR`](#otel_kimbilhr) | Kimlik bildiriminin satırları * | 3 |
-| [`OTEL_MESAJ`](#otel_mesaj) | Müşteri mesajları * | 8 |
-| [`OTEL_PERSONEL`](#otel_personel) | Otel personeli * | 18 |
-| [`OTEL_SALON`](#otel_salon) | Salonlar * | 15 |
-| [`OTEL_SALONHR`](#otel_salonhr) | Salon kullanım hareketleri * | 7 |
-| [`OTEL_SALON_BAKIM`](#otel_salon_bakim) | Salon bakım kayıtları * | 5 |
-| [`OTEL_SALON_DUZEN`](#otel_salon_duzen) | Salon düzenleri * | 6 |
-| [`OTEL_SALON_FIYAT`](#otel_salon_fiyat) | Salon fiyatları * | 8 |
-| [`OTEL_SALON_ILETISIM`](#otel_salon_iletisim) | Salon iletişim bilgileri * | 3 |
-| [`OTEL_SANTRAL`](#otel_santral) | Santral görüşme kayıtları * | 9 |
-| [`OTEL_SERVIS`](#otel_servis) | Otel servis (transfer) kayıtları * | 10 |
-| [`OTEL_SIKAYET`](#otel_sikayet) | Şikâyet kayıtları * | 13 |
-| [`OTEL_UYANDIRMA`](#otel_uyandirma) | Uyandırma kayıtları * | 7 |
-| [`OTEL_YEMEK_HIZMET`](#otel_yemek_hizmet) | Yemek hizmeti kayıtları * | 5 |
-| [`OTEL_LOG`](#otel_log) | Otel işlem günlüğü * | 9 |
+| [`OTEL_REZERVASYON`](#otel_rezervasyon) | Rezervasyonlar | 36 |
+| [`OTEL_REZERVASYON_ODA`](#otel_rezervasyon_oda) | Rezervasyonun odaları | 3 |
+| [`OTEL_REZERVASYON_MUSTERI`](#otel_rezervasyon_musteri) | Rezervasyondaki müşteriler | 5 |
+| [`OTEL_REZERVASYON_EXTRAINDIRIM`](#otel_rezervasyon_extraindirim) | Rezervasyonun ek ücret ve indirimleri | 2 |
+| [`OTEL_GRUP_REZERVASYON`](#otel_grup_rezervasyon) | Grup rezervasyonları | 15 |
+| [`OTEL_ONLINE_RZV`](#otel_online_rzv) | İnternetten gelen rezervasyonlar | 6 |
+| [`OTEL_MUSTERI`](#otel_musteri) | Otel müşterileri | 55 |
+| [`OTEL_ODA`](#otel_oda) | Odalar | 14 |
+| [`OTEL_ODAUCRETHR`](#otel_odaucrethr) | Oda ücreti hareketleri | 24 |
+| [`OTEL_FOLIOHR`](#otel_foliohr) | Folyo hareketleri | 21 |
+| [`OTEL_FOLIO_FIS`](#otel_folio_fis) | Folyo fişleri | 3 |
+| [`OTEL_HARCAMA`](#otel_harcama) | Müşteri harcama fişleri | 5 |
+| [`OTEL_HARCAMAHR`](#otel_harcamahr) | Harcama fişinin satırları | 3 |
+| [`OTEL_ACENTA`](#otel_acenta) | Acentalar | 39 |
+| [`OTEL_ACENTA_KONTENJAN`](#otel_acenta_kontenjan) | Acenta kontenjanları | 9 |
+| [`OTEL_ACENTA_STOPSALE`](#otel_acenta_stopsale) | Acenta satış durdurmaları | 7 |
+| [`OTEL_AKSIYON`](#otel_aksiyon) | Aksiyon (özel dönem) tanımları | 12 |
+| [`OTEL_BLOKAJ`](#otel_blokaj) | Oda blokajları | 11 |
+| [`OTEL_BLOKAJHR`](#otel_blokajhr) | Oda blokajının satırları | 14 |
+| [`OTEL_BLOKAJ_ODA`](#otel_blokaj_oda) | Blokajdaki odalar | 3 |
+| [`OTEL_DONEM`](#otel_donem) | Fiyat dönemleri | 17 |
+| [`OTEL_DONEM_UCRET`](#otel_donem_ucret) | Dönem oda ücretleri | 3 |
+| [`OTEL_DONEM_PAN_FARK`](#otel_donem_pan_fark) | Dönem pansiyon farkları | 5 |
+| [`OTEL_DONEM_EXTRA_INDIRIM`](#otel_donem_extra_indirim) | Dönemin ek ücret ve indirimleri | 2 |
+| [`OTEL_EXTRA_INDIRIM`](#otel_extra_indirim) | Ek ücret ve indirim tanımları | 5 |
+| [`OTEL_TARIFE`](#otel_tarife) | Oda tarifeleri | 15 |
+| [`OTEL_TARIFE_MUSTERI`](#otel_tarife_musteri) | Tarifenin müşterileri | 2 |
+| [`OTEL_PANSIYON_KONSEPT`](#otel_pansiyon_konsept) | Pansiyon ve konsept tanımları | 24 |
+| [`OTEL_PANSIYON_KONSEPT_STOK`](#otel_pansiyon_konsept_stok) | Konsepte dahil stoklar | 6 |
+| [`OTEL_HESAP_DEPARTMAN`](#otel_hesap_departman) | Hesap departmanları | 13 |
+| [`OTEL_DOVIZ_HAREKET`](#otel_doviz_hareket) | Otel döviz bozma işlemleri | 12 |
+| [`OTEL_ENVANTER`](#otel_envanter) | Oda envanteri (minibar gibi) | 8 |
+| [`OTEL_ENVANTER_FIYAT`](#otel_envanter_fiyat) | Envanter fiyatları | 8 |
+| [`OTEL_ENVANTER_HAREKET`](#otel_envanter_hareket) | Envanter hareketleri | 14 |
+| [`OTEL_ETKINLIK`](#otel_etkinlik) | Etkinlikler | 16 |
+| [`OTEL_GOREVLER`](#otel_gorevler) | Görev tanımları | 4 |
+| [`OTEL_GOREVHR`](#otel_gorevhr) | Görev hareketleri | 9 |
+| [`OTEL_GOREV_ATAMA`](#otel_gorev_atama) | Personele görev atamaları | 4 |
+| [`OTEL_GOREV_SABLON`](#otel_gorev_sablon) | Görev şablonları | 2 |
+| [`OTEL_KAPIKILIT`](#otel_kapikilit) | Kapı kilit kayıtları | 3 |
+| [`OTEL_KAYIP_ESYA`](#otel_kayip_esya) | Kayıp eşya kayıtları | 6 |
+| [`OTEL_KIMBIL`](#otel_kimbil) | Kimlik bildirim fişleri | 3 |
+| [`OTEL_KIMBILHR`](#otel_kimbilhr) | Kimlik bildiriminin satırları | 3 |
+| [`OTEL_MESAJ`](#otel_mesaj) | Müşteri mesajları | 8 |
+| [`OTEL_PERSONEL`](#otel_personel) | Otel personeli | 18 |
+| [`OTEL_SALON`](#otel_salon) | Salonlar | 15 |
+| [`OTEL_SALONHR`](#otel_salonhr) | Salon kullanım hareketleri | 7 |
+| [`OTEL_SALON_BAKIM`](#otel_salon_bakim) | Salon bakım kayıtları | 5 |
+| [`OTEL_SALON_DUZEN`](#otel_salon_duzen) | Salon düzenleri | 6 |
+| [`OTEL_SALON_FIYAT`](#otel_salon_fiyat) | Salon fiyatları | 8 |
+| [`OTEL_SALON_ILETISIM`](#otel_salon_iletisim) | Salon iletişim bilgileri | 3 |
+| [`OTEL_SANTRAL`](#otel_santral) | Santral görüşme kayıtları | 9 |
+| [`OTEL_SERVIS`](#otel_servis) | Otel servis (transfer) kayıtları | 10 |
+| [`OTEL_SIKAYET`](#otel_sikayet) | Şikâyet kayıtları | 13 |
+| [`OTEL_UYANDIRMA`](#otel_uyandirma) | Uyandırma kayıtları | 7 |
+| [`OTEL_YEMEK_HIZMET`](#otel_yemek_hizmet) | Yemek hizmeti kayıtları | 5 |
+| [`OTEL_LOG`](#otel_log) | Otel işlem günlüğü | 9 |
 
 ## OTEL_REZERVASYON
 
-Rezervasyonlar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Rezervasyonlar
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -124,9 +122,7 @@ Rezervasyonlar *
 
 ## OTEL_REZERVASYON_ODA
 
-Rezervasyonun odaları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Rezervasyonun odaları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -147,9 +143,7 @@ Rezervasyonun odaları *
 
 ## OTEL_REZERVASYON_MUSTERI
 
-Rezervasyondaki müşteriler *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Rezervasyondaki müşteriler
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -174,9 +168,7 @@ Rezervasyondaki müşteriler *
 
 ## OTEL_REZERVASYON_EXTRAINDIRIM
 
-Rezervasyonun ek ücret ve indirimleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Rezervasyonun ek ücret ve indirimleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -197,9 +189,7 @@ Rezervasyonun ek ücret ve indirimleri *
 
 ## OTEL_GRUP_REZERVASYON
 
-Grup rezervasyonları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Grup rezervasyonları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -234,9 +224,7 @@ Grup rezervasyonları *
 
 ## OTEL_ONLINE_RZV
 
-İnternetten gelen rezervasyonlar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İnternetten gelen rezervasyonlar
 
 **Birincil anahtar:** `BLKODU`
 
@@ -259,9 +247,7 @@ Grup rezervasyonları *
 
 ## OTEL_MUSTERI
 
-Otel müşterileri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Otel müşterileri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -335,9 +321,7 @@ Otel müşterileri *
 
 ## OTEL_ODA
 
-Odalar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Odalar
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -364,9 +348,7 @@ Odalar *
 
 ## OTEL_ODAUCRETHR
 
-Oda ücreti hareketleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Oda ücreti hareketleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -410,9 +392,7 @@ Oda ücreti hareketleri *
 
 ## OTEL_FOLIOHR
 
-Folyo hareketleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Folyo hareketleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -454,9 +434,7 @@ Folyo hareketleri *
 
 ## OTEL_FOLIO_FIS
 
-Folyo fişleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Folyo fişleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -478,9 +456,7 @@ Folyo fişleri *
 
 ## OTEL_HARCAMA
 
-Müşteri harcama fişleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Müşteri harcama fişleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -498,9 +474,7 @@ Müşteri harcama fişleri *
 
 ## OTEL_HARCAMAHR
 
-Harcama fişinin satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Harcama fişinin satırları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -522,9 +496,7 @@ Harcama fişinin satırları *
 
 ## OTEL_ACENTA
 
-Acentalar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Acentalar
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -582,9 +554,7 @@ Acentalar *
 
 ## OTEL_ACENTA_KONTENJAN
 
-Acenta kontenjanları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Acenta kontenjanları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -612,9 +582,7 @@ Acenta kontenjanları *
 
 ## OTEL_ACENTA_STOPSALE
 
-Acenta satış durdurmaları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Acenta satış durdurmaları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -638,9 +606,7 @@ Acenta satış durdurmaları *
 
 ## OTEL_AKSIYON
 
-Aksiyon (özel dönem) tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Aksiyon (özel dönem) tanımları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -671,9 +637,7 @@ Aksiyon (özel dönem) tanımları *
 
 ## OTEL_BLOKAJ
 
-Oda blokajları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Oda blokajları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -697,9 +661,7 @@ Oda blokajları *
 
 ## OTEL_BLOKAJHR
 
-Oda blokajının satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Oda blokajının satırları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -731,9 +693,7 @@ Oda blokajının satırları *
 
 ## OTEL_BLOKAJ_ODA
 
-Blokajdaki odalar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Blokajdaki odalar
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -756,9 +716,7 @@ Blokajdaki odalar *
 
 ## OTEL_DONEM
 
-Fiyat dönemleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Fiyat dönemleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -794,9 +752,7 @@ Fiyat dönemleri *
 
 ## OTEL_DONEM_UCRET
 
-Dönem oda ücretleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Dönem oda ücretleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -812,9 +768,7 @@ Dönem oda ücretleri *
 
 ## OTEL_DONEM_PAN_FARK
 
-Dönem pansiyon farkları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Dönem pansiyon farkları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -832,9 +786,7 @@ Dönem pansiyon farkları *
 
 ## OTEL_DONEM_EXTRA_INDIRIM
 
-Dönemin ek ücret ve indirimleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Dönemin ek ücret ve indirimleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -849,9 +801,7 @@ Dönemin ek ücret ve indirimleri *
 
 ## OTEL_EXTRA_INDIRIM
 
-Ek ücret ve indirim tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Ek ücret ve indirim tanımları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -869,9 +819,7 @@ Ek ücret ve indirim tanımları *
 
 ## OTEL_TARIFE
 
-Oda tarifeleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Oda tarifeleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -905,9 +853,7 @@ Oda tarifeleri *
 
 ## OTEL_TARIFE_MUSTERI
 
-Tarifenin müşterileri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Tarifenin müşterileri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -928,9 +874,7 @@ Tarifenin müşterileri *
 
 ## OTEL_PANSIYON_KONSEPT
 
-Pansiyon ve konsept tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Pansiyon ve konsept tanımları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -973,9 +917,7 @@ Pansiyon ve konsept tanımları *
 
 ## OTEL_PANSIYON_KONSEPT_STOK
 
-Konsepte dahil stoklar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Konsepte dahil stoklar
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -994,9 +936,7 @@ Konsepte dahil stoklar *
 
 ## OTEL_HESAP_DEPARTMAN
 
-Hesap departmanları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Hesap departmanları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1028,9 +968,7 @@ Hesap departmanları *
 
 ## OTEL_DOVIZ_HAREKET
 
-Otel döviz bozma işlemleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Otel döviz bozma işlemleri
 
 **Birincil anahtar:** `BLKODU`
 
@@ -1053,9 +991,7 @@ Otel döviz bozma işlemleri *
 
 ## OTEL_ENVANTER
 
-Oda envanteri (minibar gibi) *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Oda envanteri (minibar gibi)
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1076,9 +1012,7 @@ Oda envanteri (minibar gibi) *
 
 ## OTEL_ENVANTER_FIYAT
 
-Envanter fiyatları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Envanter fiyatları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1105,9 +1039,7 @@ Envanter fiyatları *
 
 ## OTEL_ENVANTER_HAREKET
 
-Envanter hareketleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Envanter hareketleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1140,9 +1072,7 @@ Envanter hareketleri *
 
 ## OTEL_ETKINLIK
 
-Etkinlikler *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Etkinlikler
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1177,9 +1107,7 @@ Etkinlikler *
 
 ## OTEL_GOREVLER
 
-Görev tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Görev tanımları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1196,9 +1124,7 @@ Görev tanımları *
 
 ## OTEL_GOREVHR
 
-Görev hareketleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Görev hareketleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1227,9 +1153,7 @@ Görev hareketleri *
 
 ## OTEL_GOREV_ATAMA
 
-Personele görev atamaları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Personele görev atamaları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1246,9 +1170,7 @@ Personele görev atamaları *
 
 ## OTEL_GOREV_SABLON
 
-Görev şablonları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Görev şablonları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1263,9 +1185,7 @@ Görev şablonları *
 
 ## OTEL_KAPIKILIT
 
-Kapı kilit kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Kapı kilit kayıtları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1281,9 +1201,7 @@ Kapı kilit kayıtları *
 
 ## OTEL_KAYIP_ESYA
 
-Kayıp eşya kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Kayıp eşya kayıtları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1302,9 +1220,7 @@ Kayıp eşya kayıtları *
 
 ## OTEL_KIMBIL
 
-Kimlik bildirim fişleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Kimlik bildirim fişleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1320,9 +1236,7 @@ Kimlik bildirim fişleri *
 
 ## OTEL_KIMBILHR
 
-Kimlik bildiriminin satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Kimlik bildiriminin satırları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -1336,9 +1250,7 @@ Kimlik bildiriminin satırları *
 
 ## OTEL_MESAJ
 
-Müşteri mesajları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Müşteri mesajları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1359,9 +1271,7 @@ Müşteri mesajları *
 
 ## OTEL_PERSONEL
 
-Otel personeli *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Otel personeli
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1392,9 +1302,7 @@ Otel personeli *
 
 ## OTEL_SALON
 
-Salonlar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Salonlar
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1422,9 +1330,7 @@ Salonlar *
 
 ## OTEL_SALONHR
 
-Salon kullanım hareketleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Salon kullanım hareketleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1450,9 +1356,7 @@ Salon kullanım hareketleri *
 
 ## OTEL_SALON_BAKIM
 
-Salon bakım kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Salon bakım kayıtları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -1474,9 +1378,7 @@ Salon bakım kayıtları *
 
 ## OTEL_SALON_DUZEN
 
-Salon düzenleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Salon düzenleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1501,9 +1403,7 @@ Salon düzenleri *
 
 ## OTEL_SALON_FIYAT
 
-Salon fiyatları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Salon fiyatları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1530,9 +1430,7 @@ Salon fiyatları *
 
 ## OTEL_SALON_ILETISIM
 
-Salon iletişim bilgileri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Salon iletişim bilgileri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1554,9 +1452,7 @@ Salon iletişim bilgileri *
 
 ## OTEL_SANTRAL
 
-Santral görüşme kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Santral görüşme kayıtları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1584,9 +1480,7 @@ Santral görüşme kayıtları *
 
 ## OTEL_SERVIS
 
-Otel servis (transfer) kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Otel servis (transfer) kayıtları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1609,9 +1503,7 @@ Otel servis (transfer) kayıtları *
 
 ## OTEL_SIKAYET
 
-Şikâyet kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Şikâyet kayıtları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1637,9 +1529,7 @@ Otel servis (transfer) kayıtları *
 
 ## OTEL_UYANDIRMA
 
-Uyandırma kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Uyandırma kayıtları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1659,9 +1549,7 @@ Uyandırma kayıtları *
 
 ## OTEL_YEMEK_HIZMET
 
-Yemek hizmeti kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Yemek hizmeti kayıtları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1679,9 +1567,7 @@ Yemek hizmeti kayıtları *
 
 ## OTEL_LOG
 
-Otel işlem günlüğü *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Otel işlem günlüğü
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1699,4 +1585,4 @@ Otel işlem günlüğü *
 | `TABLO` | varchar | 50 | Tablo |
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
 | `ODA_ADI` | varchar | 25 | Oda adı |
-| `ESKI_ODA_ADI` | varchar | 25 | Eski oda adı |
+| `ESKI_ODA_ADI` | varchar | 25 | Eski oda adı * |

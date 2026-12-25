@@ -5,21 +5,21 @@
 | Table | Description |
 |---|---|
 | [`SERVIS`](#servis) | Service slips |
-| [`SERVISHR`](#servishr) | Lines of a service slip * |
-| [`SERVIS_ISLEM`](#servis_islem) | Service operation definitions * |
-| [`SERVIS_FIS_ISLEMLERI`](#servis_fis_islemleri) | Operations done on a service slip * |
-| [`SERVIS_FIS_PERSONEL`](#servis_fis_personel) | Staff on a service slip * |
+| [`SERVISHR`](#servishr) | Lines of a service slip |
+| [`SERVIS_ISLEM`](#servis_islem) | Service operation definitions |
+| [`SERVIS_FIS_ISLEMLERI`](#servis_fis_islemleri) | Operations done on a service slip |
+| [`SERVIS_FIS_PERSONEL`](#servis_fis_personel) | Staff on a service slip |
 | [`SERVIS_FISDURUMU`](#servis_fisdurumu) | Service slip status definitions |
-| [`SERVIS_ARAC`](#servis_arac) | Service vehicles * |
-| [`SERVIS_URUN`](#servis_urun) | Products in service * |
-| [`SERVIS_SOZLESME`](#servis_sozlesme) | Service contracts * |
-| [`SERVIS_SOZLESME_URUN`](#servis_sozlesme_urun) | Products in a service contract * |
-| [`SERVIS_DISSRV`](#servis_dissrv) | Items sent to external service * |
-| [`SERVIS_DISMODUL`](#servis_dismodul) | External module links of a service slip * |
-| [`SERVIS_KDV`](#servis_kdv) | Service slip totals by VAT rate * |
-| [`SERVIS_KUR`](#servis_kur) | Exchange rates used on a service slip * |
-| [`SERVIS_SERINO`](#servis_serino) | Serial numbers of a service line * |
-| [`TEKNIKDESTEK`](#teknikdestek) | Technical support records * |
+| [`SERVIS_ARAC`](#servis_arac) | Service vehicles |
+| [`SERVIS_URUN`](#servis_urun) | Products in service |
+| [`SERVIS_SOZLESME`](#servis_sozlesme) | Service contracts |
+| [`SERVIS_SOZLESME_URUN`](#servis_sozlesme_urun) | Products in a service contract |
+| [`SERVIS_DISSRV`](#servis_dissrv) | Items sent to external service |
+| [`SERVIS_DISMODUL`](#servis_dismodul) | External module links of a service slip |
+| [`SERVIS_KDV`](#servis_kdv) | Service slip totals by VAT rate |
+| [`SERVIS_KUR`](#servis_kur) | Exchange rates used on a service slip |
+| [`SERVIS_SERINO`](#servis_serino) | Serial numbers of a service line |
+| [`TEKNIKDESTEK`](#teknikdestek) | Technical support records |
 
 ## SERVIS
 
@@ -34,114 +34,114 @@ Service slips
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `BLKODU` | bigint |  | Record number (primary key) |
-| `SERVIS_DURUMU` | smallint |  | Service status * |
+| `SERVIS_DURUMU` | smallint |  | Service status |
 | `BLCRKODU` | bigint |  | Number of the linked record (`CARI.BLKODU`) |
 | `CARIKODU` | varchar | 30 | Account code |
 | `TICARI_UNVANI` | varchar | 250 | Company name |
 | `ADI_SOYADI` | varchar | 101 | Full name |
 | `VERGI_NO` | varchar | 20 | Tax number |
-| `VERGI_DAIRESI` | varchar | 250 | Tax office * |
+| `VERGI_DAIRESI` | varchar | 250 | Tax office |
 | `TEL1` | varchar | 20 | Phone 1 |
-| `FAKS` | varchar | 20 | Fax * |
+| `FAKS` | varchar | 20 | Fax |
 | `ADRESI` | varchar | 250 | Address |
-| `ILI` | varchar | 25 | Province * |
-| `ILCESI` | varchar | 25 | District * |
+| `ILI` | varchar | 25 | Province |
+| `ILCESI` | varchar | 25 | District |
 | `OZEL_KODU` | varchar | 20 | Special code |
-| `KUL_STOK_FIYATI` | smallint |  | Item price to use * |
-| `SERVIS_NO` | varchar | 30 | Service slip number * |
+| `KUL_STOK_FIYATI` | smallint |  | Item price to use |
+| `SERVIS_NO` | varchar | 30 | Service slip number |
 | `GRUBU` | varchar | 35 | Main group |
-| `KDV_DURUMU` | smallint |  | VAT status (included or excluded) * |
+| `KDV_DURUMU` | smallint |  | VAT status (included or excluded) |
 | `KDV_ORANI` | double precision |  | VAT rate |
 | `DOVIZ_KULLAN` | smallint |  | Uses foreign currency? |
 | `DOVIZ_BIRIMI` | varchar | 4 | Currency |
 | `KPBDVZ` | smallint |  | Whether the document is in local or foreign currency |
-| `TOPLAM_ISCILIK_KPB` | double precision |  | Labour total (local currency) * |
+| `TOPLAM_ISCILIK_KPB` | double precision |  | Labour total (local currency) |
 | `TOPLAM_ARA_KPB` | double precision |  | Subtotal (local currency) |
-| `YUVARLAMA_KPB` | double precision |  | Rounding (local currency) * |
+| `YUVARLAMA_KPB` | double precision |  | Rounding (local currency) |
 | `TOPLAM_KDV_KPB` | double precision |  | Total VAT (local currency) |
 | `TOPLAM_GENEL_KPB` | double precision |  | Grand total (local currency) |
-| `TOPLAM_ISCILIK_DVZ` | double precision |  | Labour total (foreign currency) * |
-| `TOPLAM_ARA_DVZ` | double precision |  | Subtotal (foreign currency) * |
-| `YUVARLAMA_DVZ` | double precision |  | Rounding (foreign currency) * |
-| `TOPLAM_KDV_DVZ` | double precision |  | Total VAT (foreign currency) * |
-| `TOPLAM_GENEL_DVZ` | double precision |  | Grand total (foreign currency) * |
+| `TOPLAM_ISCILIK_DVZ` | double precision |  | Labour total (foreign currency) |
+| `TOPLAM_ARA_DVZ` | double precision |  | Subtotal (foreign currency) |
+| `YUVARLAMA_DVZ` | double precision |  | Rounding (foreign currency) |
+| `TOPLAM_KDV_DVZ` | double precision |  | Total VAT (foreign currency) |
+| `TOPLAM_GENEL_DVZ` | double precision |  | Grand total (foreign currency) |
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
 | `KAYDEDEN` | varchar | 20 | User who created the record |
 | `DEGISTIREN` | varchar | 20 | User who last changed the record |
 | `SILINDI` | smallint |  | Is deleted? Filter with `SILINDI = 0` in reports |
-| `GELIS_TARIHI` | timestamp |  | Arrival date * |
-| `GELIS_PERSONEL` | varchar | 40 | Staff who received it * |
-| `GELIS_MUSTERI` | varchar | 40 | Customer who brought it * |
+| `GELIS_TARIHI` | timestamp |  | Arrival date |
+| `GELIS_PERSONEL` | varchar | 40 | Staff who received it |
+| `GELIS_MUSTERI` | varchar | 40 | Customer who brought it |
 | `TESLIM_TARIHI` | timestamp |  | Delivery date |
-| `TESLIM_PERSONEL` | varchar | 40 | Staff who delivered it * |
-| `TESLIM_MUSTERI` | varchar | 40 | Customer who collected it * |
-| `GECERLILIK_TARIHI` | timestamp |  | Valid until * |
-| `MUHASEBELENDI` | smallint |  | Has it been posted? * |
-| `MUHASEBE_FISNO` | varchar | 30 | Ledger slip number * |
-| `MUSTERI_ARIZA` | blob |  | Fault reported by the customer * |
-| `PAZ_DURUMU` | smallint |  | Sales commission status * |
-| `PAZ_PERSONEL` | varchar | 40 | Salesperson * |
-| `PAZ_PERS_BLKODU` | bigint |  | Record number of the salesperson * |
-| `PAZ_ISC_ORANI` | double precision |  | Labour commission rate * |
-| `PAZ_URUN_ORANI` | double precision |  | Commission rate by product * |
-| `URUN_ADI` | varchar | 250 | Product name * |
+| `TESLIM_PERSONEL` | varchar | 40 | Staff who delivered it |
+| `TESLIM_MUSTERI` | varchar | 40 | Customer who collected it |
+| `GECERLILIK_TARIHI` | timestamp |  | Valid until |
+| `MUHASEBELENDI` | smallint |  | Has it been posted? |
+| `MUHASEBE_FISNO` | varchar | 30 | Ledger slip number |
+| `MUSTERI_ARIZA` | blob |  | Fault reported by the customer |
+| `PAZ_DURUMU` | smallint |  | Sales commission status |
+| `PAZ_PERSONEL` | varchar | 40 | Salesperson |
+| `PAZ_PERS_BLKODU` | bigint |  | Record number of the salesperson |
+| `PAZ_ISC_ORANI` | double precision |  | Labour commission rate |
+| `PAZ_URUN_ORANI` | double precision |  | Commission rate by product |
+| `URUN_ADI` | varchar | 250 | Product name |
 | `MARKASI` | varchar | 50 | Brand |
 | `MODELI` | varchar | 50 | Model |
-| `SERI_NO` | varchar | 100 | Serial number * |
+| `SERI_NO` | varchar | 100 | Serial number |
 | `SUBE_KODU` | varchar | 30 | Branch code |
-| `ISK_KUL_CARI` | smallint |  | Apply account discount? * |
-| `ISK_ORAN_CARI` | double precision |  | Account discount rate * |
-| `ISK_TUTAR_CARI` | double precision |  | Account discount amount * |
-| `ISK_KUL_1` | smallint |  | Apply discount? 1 * |
-| `ISK_ORAN_1` | double precision |  | Discount rate 1 * |
-| `ISK_TUTAR_1` | double precision |  | Discount amount 1 * |
-| `ISK_KUL_2` | smallint |  | Apply discount? 2 * |
-| `ISK_ORAN_2` | double precision |  | Discount rate 2 * |
-| `ISK_TUTAR_2` | double precision |  | Discount amount 2 * |
-| `ISK_KUL_3` | smallint |  | Apply discount? 3 * |
-| `ISK_ORAN_3` | double precision |  | Discount rate 3 * |
-| `ISK_TUTAR_3` | double precision |  | Discount amount 3 * |
-| `ISK_KUL_STOK` | smallint |  | Apply item discount? * |
-| `ISK_TUTAR_STOK` | double precision |  | Item discount amount * |
-| `ISK_KUL_OZEL` | smallint |  | Apply special discount? * |
-| `ISK_TUTAR_OZEL` | double precision |  | Special discount amount * |
-| `ISK_KUL_ALT` | smallint |  | Apply bottom discount? * |
-| `ISK_ORAN_ALT` | double precision |  | Bottom discount rate * |
-| `ISK_TUTAR_ALT1` | double precision |  | Bottom discount amount 1 * |
-| `ISK_TUTAR_ALT2` | double precision |  | Bottom discount amount 2 * |
+| `ISK_KUL_CARI` | smallint |  | Apply account discount? |
+| `ISK_ORAN_CARI` | double precision |  | Account discount rate |
+| `ISK_TUTAR_CARI` | double precision |  | Account discount amount |
+| `ISK_KUL_1` | smallint |  | Apply discount? 1 |
+| `ISK_ORAN_1` | double precision |  | Discount rate 1 |
+| `ISK_TUTAR_1` | double precision |  | Discount amount 1 |
+| `ISK_KUL_2` | smallint |  | Apply discount? 2 |
+| `ISK_ORAN_2` | double precision |  | Discount rate 2 |
+| `ISK_TUTAR_2` | double precision |  | Discount amount 2 |
+| `ISK_KUL_3` | smallint |  | Apply discount? 3 |
+| `ISK_ORAN_3` | double precision |  | Discount rate 3 |
+| `ISK_TUTAR_3` | double precision |  | Discount amount 3 |
+| `ISK_KUL_STOK` | smallint |  | Apply item discount? |
+| `ISK_TUTAR_STOK` | double precision |  | Item discount amount |
+| `ISK_KUL_OZEL` | smallint |  | Apply special discount? |
+| `ISK_TUTAR_OZEL` | double precision |  | Special discount amount |
+| `ISK_KUL_ALT` | smallint |  | Apply bottom discount? |
+| `ISK_ORAN_ALT` | double precision |  | Bottom discount rate |
+| `ISK_TUTAR_ALT1` | double precision |  | Bottom discount amount 1 |
+| `ISK_TUTAR_ALT2` | double precision |  | Bottom discount amount 2 |
 | `TOPLAM_ISK_KPB` | double precision |  | Total discount (local currency) |
-| `TOPLAM_ARA2_KPB` | double precision |  | Subtotal 2 (local currency) * |
-| `TOPLAM_ISK_STOK` | double precision |  | Total item discounts * |
-| `TOPLAM_ISK_FAT` | double precision |  | Total bottom discount of the invoice * |
-| `TOPLAM_ISK_YUZDESI` | double precision |  | Total discount percentage * |
-| `TOPLAM_ISK_DVZ` | double precision |  | Total discount (foreign currency) * |
-| `TOPLAM_ARA2_DVZ` | double precision |  | Subtotal 2 (foreign currency) * |
+| `TOPLAM_ARA2_KPB` | double precision |  | Subtotal 2 (local currency) |
+| `TOPLAM_ISK_STOK` | double precision |  | Total item discounts |
+| `TOPLAM_ISK_FAT` | double precision |  | Total bottom discount of the invoice |
+| `TOPLAM_ISK_YUZDESI` | double precision |  | Total discount percentage |
+| `TOPLAM_ISK_DVZ` | double precision |  | Total discount (foreign currency) |
+| `TOPLAM_ARA2_DVZ` | double precision |  | Subtotal 2 (foreign currency) |
 | `CARIHRK_ISLE` | smallint |  | Create an account movement? (1 yes, 0 no) |
 | `STOKHRK_ISLE` | smallint |  | Create a stock movement? (1 yes, 0 no) |
-| `DVZ_HSISLE_CARI` | smallint |  | Amount to post to the customer or vendor account (foreign currency) * |
-| `DVZ_HSISLE_STOK` | smallint |  | Amount to post to the item account (foreign currency) * |
-| `ISK_TUTAR_CARI_DVZ` | double precision |  | Account discount amount (foreign currency) * |
-| `ISK_TUTAR_1_DVZ` | double precision |  | Discount amount 1 (foreign currency) * |
-| `ISK_TUTAR_2_DVZ` | double precision |  | Discount amount 2 (foreign currency) * |
-| `ISK_TUTAR_3_DVZ` | double precision |  | Discount amount 3 (foreign currency) * |
-| `ISK_TUTAR_STOK_DVZ` | double precision |  | Item discount amount (foreign currency) * |
-| `ISK_TUTAR_OZEL_DVZ` | double precision |  | Special discount amount (foreign currency) * |
-| `ISK_TUTAR_ALT1_DVZ` | double precision |  | Bottom discount amount 1 (foreign currency) * |
-| `ISK_TUTAR_ALT2_DVZ` | double precision |  | Bottom discount amount 2 (foreign currency) * |
-| `TOPLAM_ISK_STOK_DVZ` | double precision |  | Total item discounts (foreign currency) * |
-| `TOPLAM_ISK_FAT_DVZ` | double precision |  | Total bottom discount of the invoice (foreign currency) * |
-| `ACIKLAMA` | varchar | 100 | Description * |
-| `BAG_KODU` | varchar | 20 | Link code * |
-| `BLSERVISARACKODU` | bigint |  | Number of the linked record (`SERVIS_ARAC.BLKODU`) * |
-| `YUVARLAMA_KULLAN` | smallint |  | Uses rounding? * |
+| `DVZ_HSISLE_CARI` | smallint |  | Amount to post to the customer or vendor account (foreign currency) |
+| `DVZ_HSISLE_STOK` | smallint |  | Amount to post to the item account (foreign currency) |
+| `ISK_TUTAR_CARI_DVZ` | double precision |  | Account discount amount (foreign currency) |
+| `ISK_TUTAR_1_DVZ` | double precision |  | Discount amount 1 (foreign currency) |
+| `ISK_TUTAR_2_DVZ` | double precision |  | Discount amount 2 (foreign currency) |
+| `ISK_TUTAR_3_DVZ` | double precision |  | Discount amount 3 (foreign currency) |
+| `ISK_TUTAR_STOK_DVZ` | double precision |  | Item discount amount (foreign currency) |
+| `ISK_TUTAR_OZEL_DVZ` | double precision |  | Special discount amount (foreign currency) |
+| `ISK_TUTAR_ALT1_DVZ` | double precision |  | Bottom discount amount 1 (foreign currency) |
+| `ISK_TUTAR_ALT2_DVZ` | double precision |  | Bottom discount amount 2 (foreign currency) |
+| `TOPLAM_ISK_STOK_DVZ` | double precision |  | Total item discounts (foreign currency) |
+| `TOPLAM_ISK_FAT_DVZ` | double precision |  | Total bottom discount of the invoice (foreign currency) |
+| `ACIKLAMA` | varchar | 100 | Description |
+| `BAG_KODU` | varchar | 20 | Link code |
+| `BLSERVISARACKODU` | bigint |  | Number of the linked record (`SERVIS_ARAC.BLKODU`) |
+| `YUVARLAMA_KULLAN` | smallint |  | Uses rounding? |
 | `CEP_TEL` | varchar | 20 | Mobile phone |
 | `KAYIT_TARIHI` | timestamp |  | Creation time |
-| `GARANTI_DURUMU` | smallint |  | Warranty status * |
-| `BLFIRSATKODU` | bigint |  | Number of the linked record (`FIRSAT.BLKODU`) * |
-| `BLKAMPANYAKODU` | bigint |  | Number of the linked record (`KAMPANYA.BLKODU`) * |
-| `ADRES_TANIMI` | varchar | 30 | Address definition * |
-| `MUSTERI_ARIZA_NOTU` | blob |  | Fault reported by the customer note * |
-| `ACIKLAMA_2` | blob |  | Description 2 * |
+| `GARANTI_DURUMU` | smallint |  | Warranty status |
+| `BLFIRSATKODU` | bigint |  | Number of the linked record (`FIRSAT.BLKODU`) |
+| `BLKAMPANYAKODU` | bigint |  | Number of the linked record (`KAMPANYA.BLKODU`) |
+| `ADRES_TANIMI` | varchar | 30 | Address definition |
+| `MUSTERI_ARIZA_NOTU` | blob |  | Fault reported by the customer note |
+| `ACIKLAMA_2` | blob |  | Description 2 |
 
 **Related tables**
 
@@ -154,9 +154,7 @@ Service slips
 
 ## SERVISHR
 
-Lines of a service slip *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lines of a service slip
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -259,9 +257,7 @@ Lines of a service slip *
 
 ## SERVIS_ISLEM
 
-Service operation definitions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Service operation definitions
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -278,9 +274,7 @@ Service operation definitions *
 
 ## SERVIS_FIS_ISLEMLERI
 
-Operations done on a service slip *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Operations done on a service slip
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -310,9 +304,7 @@ Operations done on a service slip *
 
 ## SERVIS_FIS_PERSONEL
 
-Staff on a service slip *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Staff on a service slip
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -358,9 +350,7 @@ Service slip status definitions
 
 ## SERVIS_ARAC
 
-Service vehicles *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Service vehicles
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -392,9 +382,7 @@ Service vehicles *
 
 ## SERVIS_URUN
 
-Products in service *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Products in service
 
 **Primary key:** `BLKODU`
 
@@ -408,9 +396,7 @@ Products in service *
 
 ## SERVIS_SOZLESME
 
-Service contracts *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Service contracts
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -448,9 +434,7 @@ Service contracts *
 
 ## SERVIS_SOZLESME_URUN
 
-Products in a service contract *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Products in a service contract
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -471,9 +455,7 @@ Products in a service contract *
 
 ## SERVIS_DISSRV
 
-Items sent to external service *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Items sent to external service
 
 **Primary key:** `BLKODU`
 
@@ -510,9 +492,7 @@ Items sent to external service *
 
 ## SERVIS_DISMODUL
 
-External module links of a service slip *
-
-> This table was seen in only one source; check its name and fields in your installation.
+External module links of a service slip
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -530,9 +510,7 @@ External module links of a service slip *
 
 ## SERVIS_KDV
 
-Service slip totals by VAT rate *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Service slip totals by VAT rate
 
 **Primary key:** `BLKODU`
 
@@ -554,9 +532,7 @@ Service slip totals by VAT rate *
 
 ## SERVIS_KUR
 
-Exchange rates used on a service slip *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Exchange rates used on a service slip
 
 **Primary key:** `BLKODU`
 
@@ -578,9 +554,7 @@ Exchange rates used on a service slip *
 
 ## SERVIS_SERINO
 
-Serial numbers of a service line *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Serial numbers of a service line
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -611,9 +585,7 @@ Serial numbers of a service line *
 
 ## TEKNIKDESTEK
 
-Technical support records *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Technical support records
 
 > The field list is not complete; only fields with a clear meaning are listed.
 

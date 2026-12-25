@@ -4,26 +4,24 @@
 
 | Table | Description |
 |---|---|
-| [`MLYMUH_DONEM`](#mlymuh_donem) | Cost accounting periods * |
-| [`MLYMUH_DAGITIM`](#mlymuh_dagitim) | Expense allocation definitions * |
-| [`MLYMUH_DAGITIM_DETAY`](#mlymuh_dagitim_detay) | Lines of an expense allocation * |
-| [`MLYMUH_GENEL_GIDER`](#mlymuh_genel_gider) | Production overheads * |
-| [`MLYMUH_GENEL_GIDER_HESKODU`](#mlymuh_genel_gider_heskodu) | Ledger accounts of an overhead * |
-| [`MM_DONEM`](#mm_donem) | Cost centre periods * |
-| [`MM_GIDER`](#mm_gider) | Cost centre expenses * |
-| [`MM_GIDER_DETAY`](#mm_gider_detay) | Lines of a cost centre expense * |
-| [`MM_DAGITIM_GIDER`](#mm_dagitim_gider) | Allocated expenses * |
-| [`MM_DAGITIM_URETIM`](#mm_dagitim_uretim) | Allocation of expenses to production * |
-| [`MM_DAGITIM_YEVMIYE`](#mm_dagitim_yevmiye) | Journal entries of an expense allocation * |
-| [`MM_ILKMADDE`](#mm_ilkmadde) | Raw material slips * |
-| [`MM_ILKMADDE_DETAY`](#mm_ilkmadde_detay) | Lines of a raw material slip * |
-| [`MM_ILKMADDE_SERINO`](#mm_ilkmadde_serino) | Serial numbers of a raw material line * |
+| [`MLYMUH_DONEM`](#mlymuh_donem) | Cost accounting periods |
+| [`MLYMUH_DAGITIM`](#mlymuh_dagitim) | Expense allocation definitions |
+| [`MLYMUH_DAGITIM_DETAY`](#mlymuh_dagitim_detay) | Lines of an expense allocation |
+| [`MLYMUH_GENEL_GIDER`](#mlymuh_genel_gider) | Production overheads |
+| [`MLYMUH_GENEL_GIDER_HESKODU`](#mlymuh_genel_gider_heskodu) | Ledger accounts of an overhead |
+| [`MM_DONEM`](#mm_donem) | Cost centre periods |
+| [`MM_GIDER`](#mm_gider) | Cost centre expenses |
+| [`MM_GIDER_DETAY`](#mm_gider_detay) | Lines of a cost centre expense |
+| [`MM_DAGITIM_GIDER`](#mm_dagitim_gider) | Allocated expenses |
+| [`MM_DAGITIM_URETIM`](#mm_dagitim_uretim) | Allocation of expenses to production |
+| [`MM_DAGITIM_YEVMIYE`](#mm_dagitim_yevmiye) | Journal entries of an expense allocation |
+| [`MM_ILKMADDE`](#mm_ilkmadde) | Raw material slips |
+| [`MM_ILKMADDE_DETAY`](#mm_ilkmadde_detay) | Lines of a raw material slip |
+| [`MM_ILKMADDE_SERINO`](#mm_ilkmadde_serino) | Serial numbers of a raw material line |
 
 ## MLYMUH_DONEM
 
-Cost accounting periods *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Cost accounting periods
 
 **Primary key:** `BLKODU`
 
@@ -38,9 +36,7 @@ Cost accounting periods *
 
 ## MLYMUH_DAGITIM
 
-Expense allocation definitions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Expense allocation definitions
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -58,9 +54,7 @@ Expense allocation definitions *
 
 ## MLYMUH_DAGITIM_DETAY
 
-Lines of an expense allocation *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lines of an expense allocation
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -83,9 +77,7 @@ Lines of an expense allocation *
 
 ## MLYMUH_GENEL_GIDER
 
-Production overheads *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Production overheads
 
 **Primary key:** `BLKODU`
 
@@ -105,9 +97,7 @@ Production overheads *
 
 ## MLYMUH_GENEL_GIDER_HESKODU
 
-Ledger accounts of an overhead *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Ledger accounts of an overhead
 
 **Primary key:** `BLKODU`
 
@@ -129,9 +119,7 @@ Ledger accounts of an overhead *
 
 ## MM_DONEM
 
-Cost centre periods *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Cost centre periods
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -149,9 +137,7 @@ Cost centre periods *
 
 ## MM_GIDER
 
-Cost centre expenses *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Cost centre expenses
 
 **Primary key:** `BLKODU`
 
@@ -167,9 +153,7 @@ Cost centre expenses *
 
 ## MM_GIDER_DETAY
 
-Lines of a cost centre expense *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lines of a cost centre expense
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -186,9 +170,7 @@ Lines of a cost centre expense *
 
 ## MM_DAGITIM_GIDER
 
-Allocated expenses *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Allocated expenses
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -218,9 +200,7 @@ Allocated expenses *
 
 ## MM_DAGITIM_URETIM
 
-Allocation of expenses to production *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Allocation of expenses to production
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -256,9 +236,7 @@ Allocation of expenses to production *
 
 ## MM_DAGITIM_YEVMIYE
 
-Journal entries of an expense allocation *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Journal entries of an expense allocation
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -278,9 +256,7 @@ Journal entries of an expense allocation *
 
 ## MM_ILKMADDE
 
-Raw material slips *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Raw material slips
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -304,9 +280,7 @@ Raw material slips *
 
 ## MM_ILKMADDE_DETAY
 
-Lines of a raw material slip *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lines of a raw material slip
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -346,9 +320,7 @@ Lines of a raw material slip *
 
 ## MM_ILKMADDE_SERINO
 
-Serial numbers of a raw material line *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Serial numbers of a raw material line
 
 > The field list is not complete; only fields with a clear meaning are listed.
 

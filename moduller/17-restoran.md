@@ -4,41 +4,39 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`ADISYONFIS`](#adisyonfis) | Adisyon fişleri * | 40 |
-| [`ADISYONHAREKET`](#adisyonhareket) | Adisyonun ürün satırları * | 31 |
-| [`ADISYONODEME`](#adisyonodeme) | Adisyon ödemeleri * | 13 |
-| [`ADISYONODEMEHR`](#adisyonodemehr) | Adisyon ödemesinin satırları * | 3 |
-| [`ADISYONCARIHR`](#adisyoncarihr) | Adisyonun cari hareketleri * | 20 |
-| [`ADISYONSTOKDETAY`](#adisyonstokdetay) | Restoran ürünlerinin ayrıntıları * | 12 |
-| [`ADISYONBUTON`](#adisyonbuton) | Satış ekranı ürün düğmeleri * | 14 |
-| [`ADISYONHAREKETPRINT`](#adisyonhareketprint) | Adisyon satırlarının yazdırma kuyruğu * | 9 |
-| [`ADISYONMUTFAKPRINT`](#adisyonmutfakprint) | Mutfak yazıcı tanımları * | 5 |
-| [`ADISYON_MUTFAK`](#adisyon_mutfak) | Mutfak ekranı kayıtları * | 6 |
-| [`ADISYON_MUTFAK_MESAJ`](#adisyon_mutfak_mesaj) | Mutfağa gönderilen mesajlar * | 4 |
-| [`ADISYON_FISTIPI`](#adisyon_fistipi) | Adisyon fiş tipleri * | 12 |
-| [`ADISYON_BOLUM_ESLESME`](#adisyon_bolum_eslesme) | Bölüm eşleştirmeleri * | 3 |
-| [`ADISYON_DISKO_FIYAT`](#adisyon_disko_fiyat) | Saate veya güne göre özel fiyatlar * | 28 |
-| [`ADISYON_REZERVASYON`](#adisyon_rezervasyon) | Masa rezervasyonları * | 14 |
-| [`ADISYON_REZERVASYON_MASA`](#adisyon_rezervasyon_masa) | Rezervasyonun masaları * | 3 |
-| [`MASA`](#masa) | Masa tanımları * | 9 |
-| [`MASA_SURE_TARIFE`](#masa_sure_tarife) | Süreli masa tarifeleri * | 15 |
-| [`HHOURS_TANIM`](#hhours_tanim) | İndirimli saat (happy hour) tanımları * | 37 |
-| [`HHOURS_INDIRIM`](#hhours_indirim) | İndirimli saat indirimleri * | 6 |
-| [`HHOURS_FISKOSUL`](#hhours_fiskosul) | İndirimli saatin fiş koşulları * | 6 |
-| [`HHOURS_KAMPKOSUL`](#hhours_kampkosul) | İndirimli saatin kampanya koşulları * | 5 |
-| [`HHOURS_HAREKET`](#hhours_hareket) | İndirimli saat hareketleri * | 7 |
-| [`EADISYONHR`](#eadisyonhr) | e-Adisyon hareketleri * | 10 |
-| [`KURYEHAKEDIS`](#kuryehakedis) | Kurye hakedişleri * | 4 |
-| [`KURYEPARATESLIM`](#kuryeparateslim) | Kuryenin teslim ettiği paralar * | 4 |
-| [`YSURUN`](#ysurun) | Yemek sitesi ürünleri * | 7 |
-| [`YSURUNDETAY`](#ysurundetay) | Yemek sitesi ürün ayrıntıları * | 4 |
-| [`YSURUNESLESME`](#ysuruneslesme) | Yemek sitesi ürün eşleştirmeleri * | 6 |
+| [`ADISYONFIS`](#adisyonfis) | Adisyon fişleri | 40 |
+| [`ADISYONHAREKET`](#adisyonhareket) | Adisyonun ürün satırları | 31 |
+| [`ADISYONODEME`](#adisyonodeme) | Adisyon ödemeleri | 13 |
+| [`ADISYONODEMEHR`](#adisyonodemehr) | Adisyon ödemesinin satırları | 3 |
+| [`ADISYONCARIHR`](#adisyoncarihr) | Adisyonun cari hareketleri | 20 |
+| [`ADISYONSTOKDETAY`](#adisyonstokdetay) | Restoran ürünlerinin ayrıntıları | 12 |
+| [`ADISYONBUTON`](#adisyonbuton) | Satış ekranı ürün düğmeleri | 14 |
+| [`ADISYONHAREKETPRINT`](#adisyonhareketprint) | Adisyon satırlarının yazdırma kuyruğu | 9 |
+| [`ADISYONMUTFAKPRINT`](#adisyonmutfakprint) | Mutfak yazıcı tanımları | 5 |
+| [`ADISYON_MUTFAK`](#adisyon_mutfak) | Mutfak ekranı kayıtları | 6 |
+| [`ADISYON_MUTFAK_MESAJ`](#adisyon_mutfak_mesaj) | Mutfağa gönderilen mesajlar | 4 |
+| [`ADISYON_FISTIPI`](#adisyon_fistipi) | Adisyon fiş tipleri | 12 |
+| [`ADISYON_BOLUM_ESLESME`](#adisyon_bolum_eslesme) | Bölüm eşleştirmeleri | 3 |
+| [`ADISYON_DISKO_FIYAT`](#adisyon_disko_fiyat) | Saate veya güne göre özel fiyatlar | 28 |
+| [`ADISYON_REZERVASYON`](#adisyon_rezervasyon) | Masa rezervasyonları | 14 |
+| [`ADISYON_REZERVASYON_MASA`](#adisyon_rezervasyon_masa) | Rezervasyonun masaları | 3 |
+| [`MASA`](#masa) | Masa tanımları | 9 |
+| [`MASA_SURE_TARIFE`](#masa_sure_tarife) | Süreli masa tarifeleri | 15 |
+| [`HHOURS_TANIM`](#hhours_tanim) | İndirimli saat (happy hour) tanımları | 37 |
+| [`HHOURS_INDIRIM`](#hhours_indirim) | İndirimli saat indirimleri | 6 |
+| [`HHOURS_FISKOSUL`](#hhours_fiskosul) | İndirimli saatin fiş koşulları | 6 |
+| [`HHOURS_KAMPKOSUL`](#hhours_kampkosul) | İndirimli saatin kampanya koşulları | 5 |
+| [`HHOURS_HAREKET`](#hhours_hareket) | İndirimli saat hareketleri | 7 |
+| [`EADISYONHR`](#eadisyonhr) | e-Adisyon hareketleri | 10 |
+| [`KURYEHAKEDIS`](#kuryehakedis) | Kurye hakedişleri | 4 |
+| [`KURYEPARATESLIM`](#kuryeparateslim) | Kuryenin teslim ettiği paralar | 4 |
+| [`YSURUN`](#ysurun) | Yemek sitesi ürünleri | 7 |
+| [`YSURUNDETAY`](#ysurundetay) | Yemek sitesi ürün ayrıntıları | 4 |
+| [`YSURUNESLESME`](#ysuruneslesme) | Yemek sitesi ürün eşleştirmeleri | 6 |
 
 ## ADISYONFIS
 
-Adisyon fişleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Adisyon fişleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -99,9 +97,7 @@ Adisyon fişleri *
 
 ## ADISYONHAREKET
 
-Adisyonun ürün satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Adisyonun ürün satırları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -152,9 +148,7 @@ Adisyonun ürün satırları *
 
 ## ADISYONODEME
 
-Adisyon ödemeleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Adisyon ödemeleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -187,9 +181,7 @@ Adisyon ödemeleri *
 
 ## ADISYONODEMEHR
 
-Adisyon ödemesinin satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Adisyon ödemesinin satırları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -211,9 +203,7 @@ Adisyon ödemesinin satırları *
 
 ## ADISYONCARIHR
 
-Adisyonun cari hareketleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Adisyonun cari hareketleri
 
 **Birincil anahtar:** `BLKODU`
 
@@ -252,9 +242,7 @@ Adisyonun cari hareketleri *
 
 ## ADISYONSTOKDETAY
 
-Restoran ürünlerinin ayrıntıları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Restoran ürünlerinin ayrıntıları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -285,9 +273,7 @@ Restoran ürünlerinin ayrıntıları *
 
 ## ADISYONBUTON
 
-Satış ekranı ürün düğmeleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Satış ekranı ürün düğmeleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -320,9 +306,7 @@ Satış ekranı ürün düğmeleri *
 
 ## ADISYONHAREKETPRINT
 
-Adisyon satırlarının yazdırma kuyruğu *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Adisyon satırlarının yazdırma kuyruğu
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -350,9 +334,7 @@ Adisyon satırlarının yazdırma kuyruğu *
 
 ## ADISYONMUTFAKPRINT
 
-Mutfak yazıcı tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Mutfak yazıcı tanımları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -376,9 +358,7 @@ Mutfak yazıcı tanımları *
 
 ## ADISYON_MUTFAK
 
-Mutfak ekranı kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Mutfak ekranı kayıtları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -403,9 +383,7 @@ Mutfak ekranı kayıtları *
 
 ## ADISYON_MUTFAK_MESAJ
 
-Mutfağa gönderilen mesajlar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Mutfağa gönderilen mesajlar
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -428,9 +406,7 @@ Mutfağa gönderilen mesajlar *
 
 ## ADISYON_FISTIPI
 
-Adisyon fiş tipleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Adisyon fiş tipleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -461,9 +437,7 @@ Adisyon fiş tipleri *
 
 ## ADISYON_BOLUM_ESLESME
 
-Bölüm eşleştirmeleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Bölüm eşleştirmeleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -479,9 +453,7 @@ Bölüm eşleştirmeleri *
 
 ## ADISYON_DISKO_FIYAT
 
-Saate veya güne göre özel fiyatlar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Saate veya güne göre özel fiyatlar
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -518,7 +490,7 @@ Saate veya güne göre özel fiyatlar *
 | `GRUP_8` | varchar | 20 | Grup 8 |
 | `GRUP_9` | varchar | 20 | Grup 9 |
 | `GRUP_10` | varchar | 20 | Grup 10 |
-| `BLSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
+| `BLSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) * |
 
 **İlişkiler**
 
@@ -528,9 +500,7 @@ Saate veya güne göre özel fiyatlar *
 
 ## ADISYON_REZERVASYON
 
-Masa rezervasyonları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Masa rezervasyonları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -563,9 +533,7 @@ Masa rezervasyonları *
 
 ## ADISYON_REZERVASYON_MASA
 
-Rezervasyonun masaları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Rezervasyonun masaları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -587,9 +555,7 @@ Rezervasyonun masaları *
 
 ## MASA
 
-Masa tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Masa tanımları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -617,9 +583,7 @@ Masa tanımları *
 
 ## MASA_SURE_TARIFE
 
-Süreli masa tarifeleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Süreli masa tarifeleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -653,9 +617,7 @@ Süreli masa tarifeleri *
 
 ## HHOURS_TANIM
 
-İndirimli saat (happy hour) tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İndirimli saat (happy hour) tanımları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -705,9 +667,7 @@ Süreli masa tarifeleri *
 
 ## HHOURS_INDIRIM
 
-İndirimli saat indirimleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İndirimli saat indirimleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -726,9 +686,7 @@ Süreli masa tarifeleri *
 
 ## HHOURS_FISKOSUL
 
-İndirimli saatin fiş koşulları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İndirimli saatin fiş koşulları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -747,9 +705,7 @@ Süreli masa tarifeleri *
 
 ## HHOURS_KAMPKOSUL
 
-İndirimli saatin kampanya koşulları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İndirimli saatin kampanya koşulları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -767,9 +723,7 @@ Süreli masa tarifeleri *
 
 ## HHOURS_HAREKET
 
-İndirimli saat hareketleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İndirimli saat hareketleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -795,9 +749,7 @@ Süreli masa tarifeleri *
 
 ## EADISYONHR
 
-e-Adisyon hareketleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+e-Adisyon hareketleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -828,9 +780,7 @@ e-Adisyon hareketleri *
 
 ## KURYEHAKEDIS
 
-Kurye hakedişleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Kurye hakedişleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -847,9 +797,7 @@ Kurye hakedişleri *
 
 ## KURYEPARATESLIM
 
-Kuryenin teslim ettiği paralar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Kuryenin teslim ettiği paralar
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -866,9 +814,7 @@ Kuryenin teslim ettiği paralar *
 
 ## YSURUN
 
-Yemek sitesi ürünleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Yemek sitesi ürünleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -888,9 +834,7 @@ Yemek sitesi ürünleri *
 
 ## YSURUNDETAY
 
-Yemek sitesi ürün ayrıntıları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Yemek sitesi ürün ayrıntıları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -913,9 +857,7 @@ Yemek sitesi ürün ayrıntıları *
 
 ## YSURUNESLESME
 
-Yemek sitesi ürün eşleştirmeleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Yemek sitesi ürün eşleştirmeleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 

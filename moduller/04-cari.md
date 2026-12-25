@@ -6,19 +6,19 @@
 |---|---|---|
 | [`CARI`](#cari) | Cari kartlar (müşteri ve tedarikçi) | 131 |
 | [`CARIHR`](#carihr) | Cari hareketler (borç ve alacak) | 54 |
-| [`CARI_ADRES`](#cari_adres) | Cari adresleri * | 20 |
-| [`CARI_YETKILI`](#cari_yetkili) | Carinin yetkili kişileri * | 14 |
-| [`CARI_NOTLAR`](#cari_notlar) | Cari notları * | 11 |
+| [`CARI_ADRES`](#cari_adres) | Cari adresleri | 20 |
+| [`CARI_YETKILI`](#cari_yetkili) | Carinin yetkili kişileri | 14 |
+| [`CARI_NOTLAR`](#cari_notlar) | Cari notları | 11 |
 | [`CARI_DOVIZ`](#cari_doviz) | Carinin çalıştığı dövizler | 10 |
 | [`CARI_YASL_DONEM`](#cari_yasl_donem) | Cari yaşlandırma dönemleri | 19 |
-| [`CARI_MANUEL_YASLANDIRMA`](#cari_manuel_yaslandirma) | Elle yapılan borç alacak eşleştirmeleri * | 4 |
-| [`CARIHR_VALOR`](#carihr_valor) | Cari hareketlerin valör bilgileri * | 4 |
-| [`CARI_PAZ_HEDEF`](#cari_paz_hedef) | Pazarlama (satış) hedefleri * | 3 |
-| [`CARI_EK_KESINTILER`](#cari_ek_kesintiler) | Cariye özel ek kesintiler * | 4 |
-| [`CARI_SERVIS`](#cari_servis) | Carinin servis bilgileri * | 8 |
-| [`CARI_ZINCIR_PAZARLAMA`](#cari_zincir_pazarlama) | Zincir pazarlama kayıtları * | 4 |
-| [`TAKSITHR`](#taksithr) | Taksit hareketleri * | 10 |
-| [`TASIYICI`](#tasiyici) | Taşıyıcı firmalar * | 6 |
+| [`CARI_MANUEL_YASLANDIRMA`](#cari_manuel_yaslandirma) | Elle yapılan borç alacak eşleştirmeleri | 4 |
+| [`CARIHR_VALOR`](#carihr_valor) | Cari hareketlerin valör bilgileri | 4 |
+| [`CARI_PAZ_HEDEF`](#cari_paz_hedef) | Pazarlama (satış) hedefleri | 3 |
+| [`CARI_EK_KESINTILER`](#cari_ek_kesintiler) | Cariye özel ek kesintiler | 4 |
+| [`CARI_SERVIS`](#cari_servis) | Carinin servis bilgileri | 8 |
+| [`CARI_ZINCIR_PAZARLAMA`](#cari_zincir_pazarlama) | Zincir pazarlama kayıtları | 4 |
+| [`TAKSITHR`](#taksithr) | Taksit hareketleri | 10 |
+| [`TASIYICI`](#tasiyici) | Taşıyıcı firmalar | 6 |
 
 ## CARI
 
@@ -247,9 +247,7 @@ Cari hareketler (borç ve alacak)
 
 ## CARI_ADRES
 
-Cari adresleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Cari adresleri
 
 **Birincil anahtar:** `BLKODU`
 
@@ -286,9 +284,7 @@ Cari adresleri *
 
 ## CARI_YETKILI
 
-Carinin yetkili kişileri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Carinin yetkili kişileri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -321,9 +317,7 @@ Carinin yetkili kişileri *
 
 ## CARI_NOTLAR
 
-Cari notları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Cari notları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -410,9 +404,7 @@ Cari yaşlandırma dönemleri
 
 ## CARI_MANUEL_YASLANDIRMA
 
-Elle yapılan borç alacak eşleştirmeleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Elle yapılan borç alacak eşleştirmeleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -435,9 +427,7 @@ Elle yapılan borç alacak eşleştirmeleri *
 
 ## CARIHR_VALOR
 
-Cari hareketlerin valör bilgileri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Cari hareketlerin valör bilgileri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -460,9 +450,7 @@ Cari hareketlerin valör bilgileri *
 
 ## CARI_PAZ_HEDEF
 
-Pazarlama (satış) hedefleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Pazarlama (satış) hedefleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -484,9 +472,7 @@ Pazarlama (satış) hedefleri *
 
 ## CARI_EK_KESINTILER
 
-Cariye özel ek kesintiler *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Cariye özel ek kesintiler
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -509,9 +495,7 @@ Cariye özel ek kesintiler *
 
 ## CARI_SERVIS
 
-Carinin servis bilgileri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Carinin servis bilgileri
 
 **Birincil anahtar:** `BLKODU`
 
@@ -537,9 +521,7 @@ Carinin servis bilgileri *
 
 ## CARI_ZINCIR_PAZARLAMA
 
-Zincir pazarlama kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Zincir pazarlama kayıtları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -554,9 +536,7 @@ Zincir pazarlama kayıtları *
 
 ## TAKSITHR
 
-Taksit hareketleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Taksit hareketleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -585,9 +565,7 @@ Taksit hareketleri *
 
 ## TASIYICI
 
-Taşıyıcı firmalar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Taşıyıcı firmalar
 
 **Birincil anahtar:** `BLKODU`
 

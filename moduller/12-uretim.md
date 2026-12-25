@@ -4,52 +4,50 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`BASIT_URETIM`](#basit_uretim) | Basit üretim fişleri * | 21 |
-| [`BASIT_URETIMHR`](#basit_uretimhr) | Basit üretim fişinin satırları * | 23 |
-| [`BASIT_URETIM_PRC`](#basit_uretim_prc) | Basit üretimde parçalama fişleri * | 18 |
-| [`BASIT_URETIM_PRC_KAYNAK`](#basit_uretim_prc_kaynak) | Parçalanan (kaynak) stoklar * | 17 |
-| [`BASIT_URETIM_PRC_HEDEF`](#basit_uretim_prc_hedef) | Parçalama sonucu çıkan stoklar * | 16 |
-| [`MRP_EMIRLERI`](#mrp_emirleri) | Üretim emirleri * | 21 |
-| [`MRP_EMIRLERI_DETAY`](#mrp_emirleri_detay) | Üretim emrinin satırları * | 31 |
-| [`MRP_EMIRLERI_DETAY_ESLESTIRME`](#mrp_emirleri_detay_eslestirme) | Üretim emri satır eşleştirmeleri * | 2 |
-| [`MRP_EMIRLERI_SIPARIS_DETAY`](#mrp_emirleri_siparis_detay) | Üretim emrinin sipariş bağlantıları * | 4 |
-| [`MRP_EMIRLERI_OPERASYON`](#mrp_emirleri_operasyon) | Üretim emrinin operasyonları * | 10 |
-| [`MRP_EMIRLERI_MAKINE`](#mrp_emirleri_makine) | Üretim emrinde kullanılan makineler * | 14 |
-| [`MRP_EMIRLERI_IS_EMRI`](#mrp_emirleri_is_emri) | İş emirleri * | 9 |
-| [`MRP_EMIRLERI_IS_EMRI_DETAY`](#mrp_emirleri_is_emri_detay) | İş emrinin satırları * | 28 |
-| [`MRP_EMIRLERI_EKMALIYET`](#mrp_emirleri_ekmaliyet) | Üretim emrinin ek maliyetleri * | 4 |
-| [`MRP_EMIRLERI_FASON`](#mrp_emirleri_fason) | Fason üretim kayıtları * | 14 |
-| [`MRP_EMIRLERI_FASON_GIDEN`](#mrp_emirleri_fason_giden) | Fasona gönderilenler * | 9 |
-| [`MRP_EMIRLERI_FASON_GELEN`](#mrp_emirleri_fason_gelen) | Fasondan gelenler * | 9 |
-| [`MRP_EMIRLERI_FASON_STOK`](#mrp_emirleri_fason_stok) | Fasondaki stoklar * | 12 |
-| [`MRP_EMIRLERI_GANTT`](#mrp_emirleri_gantt) | Üretim planı (Gantt) * | 20 |
-| [`MRP_EMIRLERI_GANTT_DETAY`](#mrp_emirleri_gantt_detay) | Üretim planının satırları * | 16 |
-| [`MRP_EMIRLERI_GANTT_KZAMAN`](#mrp_emirleri_gantt_kzaman) | Üretim planındaki kayıp zamanlar * | 4 |
-| [`MRP_EMIRLERI_HURDA`](#mrp_emirleri_hurda) | Üretim emrinde öngörülen hurda * | 7 |
-| [`MRP_EMIRLERI_HURDA_SONUC`](#mrp_emirleri_hurda_sonuc) | Üretim emrinde gerçekleşen hurda * | 11 |
-| [`MRP_EMIRLERI_KALITE`](#mrp_emirleri_kalite) | Üretim emrinin kalite kontrolleri * | 9 |
-| [`MRP_EMIRLERI_KALITE_SONUCLAR`](#mrp_emirleri_kalite_sonuclar) | Kalite kontrol sonuçları * | 5 |
-| [`MRP_EMIRLERI_VERSIYON`](#mrp_emirleri_versiyon) | Üretim emri sürümleri * | 9 |
-| [`MRP_HAMMADDE_GIRIS`](#mrp_hammadde_giris) | Üretime ham madde girişleri * | 9 |
-| [`MRP_IS_MERKEZI`](#mrp_is_merkezi) | İş merkezleri * | 4 |
-| [`MRP_MAKINE`](#mrp_makine) | Makineler * | 7 |
-| [`MRP_MAKINE_PERSONEL`](#mrp_makine_personel) | Makinede çalışan personel * | 5 |
-| [`MRP_MAKINE_STOK`](#mrp_makine_stok) | Makinede üretilen stoklar * | 9 |
-| [`MRP_MAKINE_BAKIM_TANIM`](#mrp_makine_bakim_tanim) | Makine bakım tanımları * | 6 |
-| [`MRP_MAKINE_BAKIM_HRK`](#mrp_makine_bakim_hrk) | Makine bakım kayıtları * | 8 |
-| [`MRP_OPERASYON`](#mrp_operasyon) | Operasyon tanımları * | 5 |
-| [`MRP_DURUS_TANIMLARI`](#mrp_durus_tanimlari) | Duruş nedeni tanımları * | 2 |
-| [`MRP_KAYIP_ZAMAN`](#mrp_kayip_zaman) | Kayıp zaman kayıtları * | 5 |
-| [`MRP_MESAI_TAKVIMI`](#mrp_mesai_takvimi) | Çalışma takvimi * | 4 |
-| [`MRP_MOLA`](#mrp_mola) | Mola tanımları * | 4 |
-| [`STOK_MRP_KK`](#stok_mrp_kk) | Stokun üretim kalite kontrol tanımları * | 5 |
-| [`URETIM_SERILOT`](#uretim_serilot) | Üretimin seri ve lot numaraları * | 7 |
+| [`BASIT_URETIM`](#basit_uretim) | Basit üretim fişleri | 21 |
+| [`BASIT_URETIMHR`](#basit_uretimhr) | Basit üretim fişinin satırları | 23 |
+| [`BASIT_URETIM_PRC`](#basit_uretim_prc) | Basit üretimde parçalama fişleri | 18 |
+| [`BASIT_URETIM_PRC_KAYNAK`](#basit_uretim_prc_kaynak) | Parçalanan (kaynak) stoklar | 17 |
+| [`BASIT_URETIM_PRC_HEDEF`](#basit_uretim_prc_hedef) | Parçalama sonucu çıkan stoklar | 16 |
+| [`MRP_EMIRLERI`](#mrp_emirleri) | Üretim emirleri | 21 |
+| [`MRP_EMIRLERI_DETAY`](#mrp_emirleri_detay) | Üretim emrinin satırları | 31 |
+| [`MRP_EMIRLERI_DETAY_ESLESTIRME`](#mrp_emirleri_detay_eslestirme) | Üretim emri satır eşleştirmeleri | 2 |
+| [`MRP_EMIRLERI_SIPARIS_DETAY`](#mrp_emirleri_siparis_detay) | Üretim emrinin sipariş bağlantıları | 4 |
+| [`MRP_EMIRLERI_OPERASYON`](#mrp_emirleri_operasyon) | Üretim emrinin operasyonları | 10 |
+| [`MRP_EMIRLERI_MAKINE`](#mrp_emirleri_makine) | Üretim emrinde kullanılan makineler | 14 |
+| [`MRP_EMIRLERI_IS_EMRI`](#mrp_emirleri_is_emri) | İş emirleri | 9 |
+| [`MRP_EMIRLERI_IS_EMRI_DETAY`](#mrp_emirleri_is_emri_detay) | İş emrinin satırları | 28 |
+| [`MRP_EMIRLERI_EKMALIYET`](#mrp_emirleri_ekmaliyet) | Üretim emrinin ek maliyetleri | 4 |
+| [`MRP_EMIRLERI_FASON`](#mrp_emirleri_fason) | Fason üretim kayıtları | 14 |
+| [`MRP_EMIRLERI_FASON_GIDEN`](#mrp_emirleri_fason_giden) | Fasona gönderilenler | 9 |
+| [`MRP_EMIRLERI_FASON_GELEN`](#mrp_emirleri_fason_gelen) | Fasondan gelenler | 9 |
+| [`MRP_EMIRLERI_FASON_STOK`](#mrp_emirleri_fason_stok) | Fasondaki stoklar | 12 |
+| [`MRP_EMIRLERI_GANTT`](#mrp_emirleri_gantt) | Üretim planı (Gantt) | 20 |
+| [`MRP_EMIRLERI_GANTT_DETAY`](#mrp_emirleri_gantt_detay) | Üretim planının satırları | 16 |
+| [`MRP_EMIRLERI_GANTT_KZAMAN`](#mrp_emirleri_gantt_kzaman) | Üretim planındaki kayıp zamanlar | 4 |
+| [`MRP_EMIRLERI_HURDA`](#mrp_emirleri_hurda) | Üretim emrinde öngörülen hurda | 7 |
+| [`MRP_EMIRLERI_HURDA_SONUC`](#mrp_emirleri_hurda_sonuc) | Üretim emrinde gerçekleşen hurda | 11 |
+| [`MRP_EMIRLERI_KALITE`](#mrp_emirleri_kalite) | Üretim emrinin kalite kontrolleri | 9 |
+| [`MRP_EMIRLERI_KALITE_SONUCLAR`](#mrp_emirleri_kalite_sonuclar) | Kalite kontrol sonuçları | 5 |
+| [`MRP_EMIRLERI_VERSIYON`](#mrp_emirleri_versiyon) | Üretim emri sürümleri | 9 |
+| [`MRP_HAMMADDE_GIRIS`](#mrp_hammadde_giris) | Üretime ham madde girişleri | 9 |
+| [`MRP_IS_MERKEZI`](#mrp_is_merkezi) | İş merkezleri | 4 |
+| [`MRP_MAKINE`](#mrp_makine) | Makineler | 7 |
+| [`MRP_MAKINE_PERSONEL`](#mrp_makine_personel) | Makinede çalışan personel | 5 |
+| [`MRP_MAKINE_STOK`](#mrp_makine_stok) | Makinede üretilen stoklar | 9 |
+| [`MRP_MAKINE_BAKIM_TANIM`](#mrp_makine_bakim_tanim) | Makine bakım tanımları | 6 |
+| [`MRP_MAKINE_BAKIM_HRK`](#mrp_makine_bakim_hrk) | Makine bakım kayıtları | 8 |
+| [`MRP_OPERASYON`](#mrp_operasyon) | Operasyon tanımları | 5 |
+| [`MRP_DURUS_TANIMLARI`](#mrp_durus_tanimlari) | Duruş nedeni tanımları | 2 |
+| [`MRP_KAYIP_ZAMAN`](#mrp_kayip_zaman) | Kayıp zaman kayıtları | 5 |
+| [`MRP_MESAI_TAKVIMI`](#mrp_mesai_takvimi) | Çalışma takvimi | 4 |
+| [`MRP_MOLA`](#mrp_mola) | Mola tanımları | 4 |
+| [`STOK_MRP_KK`](#stok_mrp_kk) | Stokun üretim kalite kontrol tanımları | 5 |
+| [`URETIM_SERILOT`](#uretim_serilot) | Üretimin seri ve lot numaraları | 7 |
 
 ## BASIT_URETIM
 
-Basit üretim fişleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Basit üretim fişleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -89,9 +87,7 @@ Basit üretim fişleri *
 
 ## BASIT_URETIMHR
 
-Basit üretim fişinin satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Basit üretim fişinin satırları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -135,9 +131,7 @@ Basit üretim fişinin satırları *
 
 ## BASIT_URETIM_PRC
 
-Basit üretimde parçalama fişleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Basit üretimde parçalama fişleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -168,9 +162,7 @@ Basit üretimde parçalama fişleri *
 
 ## BASIT_URETIM_PRC_KAYNAK
 
-Parçalanan (kaynak) stoklar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Parçalanan (kaynak) stoklar
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -207,9 +199,7 @@ Parçalanan (kaynak) stoklar *
 
 ## BASIT_URETIM_PRC_HEDEF
 
-Parçalama sonucu çıkan stoklar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Parçalama sonucu çıkan stoklar
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -245,9 +235,7 @@ Parçalama sonucu çıkan stoklar *
 
 ## MRP_EMIRLERI
 
-Üretim emirleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Üretim emirleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -289,9 +277,7 @@ Parçalama sonucu çıkan stoklar *
 
 ## MRP_EMIRLERI_DETAY
 
-Üretim emrinin satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Üretim emrinin satırları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -342,9 +328,7 @@ Parçalama sonucu çıkan stoklar *
 
 ## MRP_EMIRLERI_DETAY_ESLESTIRME
 
-Üretim emri satır eşleştirmeleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Üretim emri satır eşleştirmeleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -365,9 +349,7 @@ Parçalama sonucu çıkan stoklar *
 
 ## MRP_EMIRLERI_SIPARIS_DETAY
 
-Üretim emrinin sipariş bağlantıları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Üretim emrinin sipariş bağlantıları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -389,9 +371,7 @@ Parçalama sonucu çıkan stoklar *
 
 ## MRP_EMIRLERI_OPERASYON
 
-Üretim emrinin operasyonları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Üretim emrinin operasyonları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -414,9 +394,7 @@ Parçalama sonucu çıkan stoklar *
 
 ## MRP_EMIRLERI_MAKINE
 
-Üretim emrinde kullanılan makineler *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Üretim emrinde kullanılan makineler
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -451,9 +429,7 @@ Parçalama sonucu çıkan stoklar *
 
 ## MRP_EMIRLERI_IS_EMRI
 
-İş emirleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İş emirleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -475,9 +451,7 @@ Parçalama sonucu çıkan stoklar *
 
 ## MRP_EMIRLERI_IS_EMRI_DETAY
 
-İş emrinin satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İş emrinin satırları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -528,9 +502,7 @@ Parçalama sonucu çıkan stoklar *
 
 ## MRP_EMIRLERI_EKMALIYET
 
-Üretim emrinin ek maliyetleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Üretim emrinin ek maliyetleri
 
 **Birincil anahtar:** `BLKODU`
 
@@ -551,9 +523,7 @@ Parçalama sonucu çıkan stoklar *
 
 ## MRP_EMIRLERI_FASON
 
-Fason üretim kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Fason üretim kayıtları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -587,9 +557,7 @@ Fason üretim kayıtları *
 
 ## MRP_EMIRLERI_FASON_GIDEN
 
-Fasona gönderilenler *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Fasona gönderilenler
 
 **Birincil anahtar:** `BLKODU`
 
@@ -617,9 +585,7 @@ Fasona gönderilenler *
 
 ## MRP_EMIRLERI_FASON_GELEN
 
-Fasondan gelenler *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Fasondan gelenler
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -648,9 +614,7 @@ Fasondan gelenler *
 
 ## MRP_EMIRLERI_FASON_STOK
 
-Fasondaki stoklar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Fasondaki stoklar
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -682,9 +646,7 @@ Fasondaki stoklar *
 
 ## MRP_EMIRLERI_GANTT
 
-Üretim planı (Gantt) *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Üretim planı (Gantt)
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -724,9 +686,7 @@ Fasondaki stoklar *
 
 ## MRP_EMIRLERI_GANTT_DETAY
 
-Üretim planının satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Üretim planının satırları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -763,9 +723,7 @@ Fasondaki stoklar *
 
 ## MRP_EMIRLERI_GANTT_KZAMAN
 
-Üretim planındaki kayıp zamanlar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Üretim planındaki kayıp zamanlar
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -789,9 +747,7 @@ Fasondaki stoklar *
 
 ## MRP_EMIRLERI_HURDA
 
-Üretim emrinde öngörülen hurda *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Üretim emrinde öngörülen hurda
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -818,9 +774,7 @@ Fasondaki stoklar *
 
 ## MRP_EMIRLERI_HURDA_SONUC
 
-Üretim emrinde gerçekleşen hurda *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Üretim emrinde gerçekleşen hurda
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -851,9 +805,7 @@ Fasondaki stoklar *
 
 ## MRP_EMIRLERI_KALITE
 
-Üretim emrinin kalite kontrolleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Üretim emrinin kalite kontrolleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -881,9 +833,7 @@ Fasondaki stoklar *
 
 ## MRP_EMIRLERI_KALITE_SONUCLAR
 
-Kalite kontrol sonuçları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Kalite kontrol sonuçları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -908,9 +858,7 @@ Kalite kontrol sonuçları *
 
 ## MRP_EMIRLERI_VERSIYON
 
-Üretim emri sürümleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Üretim emri sürümleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -938,9 +886,7 @@ Kalite kontrol sonuçları *
 
 ## MRP_HAMMADDE_GIRIS
 
-Üretime ham madde girişleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Üretime ham madde girişleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -968,9 +914,7 @@ Kalite kontrol sonuçları *
 
 ## MRP_IS_MERKEZI
 
-İş merkezleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İş merkezleri
 
 **Birincil anahtar:** `BLKODU`
 
@@ -985,9 +929,7 @@ Kalite kontrol sonuçları *
 
 ## MRP_MAKINE
 
-Makineler *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Makineler
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1007,9 +949,7 @@ Makineler *
 
 ## MRP_MAKINE_PERSONEL
 
-Makinede çalışan personel *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Makinede çalışan personel
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1033,9 +973,7 @@ Makinede çalışan personel *
 
 ## MRP_MAKINE_STOK
 
-Makinede üretilen stoklar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Makinede üretilen stoklar
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1064,9 +1002,7 @@ Makinede üretilen stoklar *
 
 ## MRP_MAKINE_BAKIM_TANIM
 
-Makine bakım tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Makine bakım tanımları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1091,9 +1027,7 @@ Makine bakım tanımları *
 
 ## MRP_MAKINE_BAKIM_HRK
 
-Makine bakım kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Makine bakım kayıtları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -1119,9 +1053,7 @@ Makine bakım kayıtları *
 
 ## MRP_OPERASYON
 
-Operasyon tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Operasyon tanımları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -1137,9 +1069,7 @@ Operasyon tanımları *
 
 ## MRP_DURUS_TANIMLARI
 
-Duruş nedeni tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Duruş nedeni tanımları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -1152,9 +1082,7 @@ Duruş nedeni tanımları *
 
 ## MRP_KAYIP_ZAMAN
 
-Kayıp zaman kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Kayıp zaman kayıtları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1172,9 +1100,7 @@ Kayıp zaman kayıtları *
 
 ## MRP_MESAI_TAKVIMI
 
-Çalışma takvimi *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Çalışma takvimi
 
 **Birincil anahtar:** `BLKODU`
 
@@ -1189,9 +1115,7 @@ Kayıp zaman kayıtları *
 
 ## MRP_MOLA
 
-Mola tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Mola tanımları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -1206,9 +1130,7 @@ Mola tanımları *
 
 ## STOK_MRP_KK
 
-Stokun üretim kalite kontrol tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Stokun üretim kalite kontrol tanımları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -1232,9 +1154,7 @@ Stokun üretim kalite kontrol tanımları *
 
 ## URETIM_SERILOT
 
-Üretimin seri ve lot numaraları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Üretimin seri ve lot numaraları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
