@@ -36,8 +36,8 @@ Akınsoft Wolvox ERP 8 ve 9 veritabanı (Firebird veya SQL Server) için modüll
 
 - [Bütün tabloların listesi](https://denizcankelle.github.io/wolvox.tablo.rehberi/tablolar.html): her tablo için ayrı sayfa
 - [Hızlı başlangıç: en çok kullanılan tablolar, temel kavramlar ve kodlar](wolvox/tablolar.md)
-- [Hazır raporlar](wolvox/raporlar/README.md): cari yaşlandırma, bakiye, ekstre, stok, satış, açık sipariş, fiyat listesi, kasa, çek ve senet, KDV
-- [Tablo ilişki şeması](wolvox/iliski-semasi.md)
+- [Hazır raporlar](wolvox/raporlar/README.md): cari yaşlandırma, bakiye, ekstre, stok, satış, açık sipariş, fiyat listesi, kasa, çek ve senet, KDV, asgari stok, faturalanmamış irsaliye, satış elemanı, banka, taksit, adisyon, otel
+- [Tablo ilişki şeması](wolvox/iliski-semasi.md) ([sitede görün](https://denizcankelle.github.io/erp.tablo.rehberi/sema/akinsoft-wolvox.html))
 - [Sık yapılan hatalar](wolvox/sik-yapilan-hatalar.md)
 - [Kendi sisteminizle doğrulama](dogrulama/README.md)
 - [Sürüm ve değişiklikler](DEGISIKLIKLER.md)

@@ -2,6 +2,11 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.4.0 (2026-12-25)
+
+- 9 new ready-made reports: minimum stock, dispatch notes not invoiced, salespeople, banks, instalments, restaurant, hotel; 21 in total
+- The relationship diagrams are now on the site too, with the linking field and a description of each table
+
 ## 1.3.1 (2026-12-25)
 
 - 226 field descriptions were reviewed and corrected; the number of fields with an unknown meaning went down from 70 to 11
