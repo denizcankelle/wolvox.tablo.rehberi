@@ -226,13 +226,14 @@ Price change history
 | `ALIS_SATIS` | smallint |  | Purchase or sales? (1 purchase, 2 sales) |
 | `KAYDEDEN` | varchar | 20 | User who created the record |
 | `KAYIT_TARIHI` | timestamp |  | Creation time |
-| `BLGFDTKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLGFDTKODU` | bigint |  | Number of the linked record (`STOK_FIYAT_LISTE_DT.BLKODU`) |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
+| `BLGFDTKODU` | [`STOK_FIYAT_LISTE_DT`](#stok_fiyat_liste_dt) | matches BLKODU |
 
 ## STOK_ISKONTO
 
@@ -608,7 +609,7 @@ Bonus (points) definitions
 | `BASLANGIC_TARIHI` | timestamp |  | Start date |
 | `BITIS_TARIHI` | timestamp |  | End date |
 | `KPB_KARSILIGI` | double precision |  | Equivalent in the main currency |
-| `DURUMU_C` | integer |  | Meaning not known |
+| `DURUMU_C` | integer |  | Status (computed from other fields) |
 | `KUSURATLI_BONUS_MIKTARI` | double precision |  | Bonus quantity with decimals |
 
 ## BONUS_TANIM_KADEME

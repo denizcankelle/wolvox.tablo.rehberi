@@ -173,11 +173,13 @@ Serial numbers of an import receipt
 | `MIKTARI` | double precision |  | Quantity |
 | `SON_KULLANMA_TARIHI` | timestamp |  | Expiry date |
 | `URETIM_TARIHI` | timestamp |  | Production date |
-| `BLIHKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLIGKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLIHKODU` | bigint |  | Number of the linked record (`ITHALAT_GIRIS_STOK.BLKODU`) |
+| `BLIGKODU` | bigint |  | Number of the linked record (`ITHALAT_GIRIS.BLKODU`) |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
+| `BLIGKODU` | [`ITHALAT_GIRIS`](#ithalat_giris) | matches BLKODU * |
+| `BLIHKODU` | [`ITHALAT_GIRIS_STOK`](#ithalat_giris_stok) | matches BLKODU * |

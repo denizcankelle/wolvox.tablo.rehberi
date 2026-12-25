@@ -100,7 +100,7 @@ Cash movements
 | `EDF_BELGE_TURU` | varchar | 30 | E-ledger document type |
 | `EDF_BELGE_TURU_DIG` | varchar | 30 | E-ledger other document type note |
 | `OFFLINE_GUID` | varchar | 40 | Offline synchronisation ID |
-| `BLTRANSFERKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLTRANSFERKODU` | bigint |  | Number of the opposite transaction in a transfer |
 
 **Related tables**
 
@@ -198,7 +198,7 @@ Bank accounts
 | `API_REMOTEPATH` | varchar | 400 | Bank service remote path |
 | `API_PORT` | integer |  | Bank service port |
 | `API_SERVICEID` | varchar | 10 | Bank service ID |
-| `FIN_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `FIN_BLKODU` | bigint |  | Record number in the finance integration |
 
 **Related tables**
 
@@ -247,7 +247,7 @@ Bank movements
 | `DOVIZ_ALIS` | double precision |  | Buying rate at document time |
 | `DOVIZ_SATIS` | double precision |  | Selling rate at document time |
 | `SOURCE_APP` | varchar | 20 | Application that created the record |
-| `BLTRSKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLTRSKODU` | bigint |  | Number of the opposite transaction in a transfer |
 
 **Related tables**
 
@@ -306,7 +306,7 @@ Account movements imported from the bank
 | `ERP_HESAP_TURU` | varchar | 6 | Type of the matched account |
 | `ERP_KAYNAK_BANKA_TANIM` | varchar | 250 | Name of the source bank |
 | `ERP_ESLESTIRME_MODUL` | smallint |  | Matched module |
-| `ERP_ESLESTIRME_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `ERP_ESLESTIRME_BLKODU` | bigint |  | Number of the matched record; the module is in the `ERP_ESLESTIRME_MODUL` field |
 | `ERP_ESLESTIRME_TANIM` | varchar | 250 | Name of the matched record |
 
 **Related tables**
@@ -341,9 +341,9 @@ Description matching for imported bank movements
 | `BANKA_HESAP_KODU` | varchar | 30 | Bank account code |
 | `BANKA_IBAN` | varchar | 30 | Bank IBAN |
 | `BLCARIKODU` | bigint |  | Number of the linked record (`CARI.BLKODU`) |
-| `BLBANKAKODU_VIRMAN` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLHRKKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `TRANSFERKODU` | bigint |  | Meaning not known |
+| `BLBANKAKODU_VIRMAN` | bigint |  | Record number of the bank on the other side of the transfer |
+| `BLHRKKODU` | bigint |  | Record number of the transaction |
+| `TRANSFERKODU` | bigint |  | Record number of the transfer |
 | `TRANSFER_TARIHI` | timestamp |  | Transfer date |
 | `GELEN_VERGI_NO` | varchar | 20 | Tax number on the incoming transaction |
 | `GELEN_IBAN` | varchar | 40 | IBAN on the incoming transaction |
@@ -462,7 +462,7 @@ Credit cards
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
 | `KAYIT_TARIHI` | timestamp |  | Creation time |
 | `BLBNKODU` | bigint |  | Number of the linked record (`BANKA_ADI.BLKODU`) |
-| `BLKKKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLKKKODU` | bigint |  | Number of the linked record (`BANKA_KK_DETAY.BLKODU`) |
 | `SONODEME_TARIHI` | timestamp |  | Payment due date |
 
 **Related tables**
@@ -470,6 +470,7 @@ Credit cards
 | Field | Table | Condition |
 |---|---|---|
 | `BLBNKODU` | [`BANKA_ADI`](#banka_adi) | matches BLKODU * |
+| `BLKKKODU` | [`BANKA_KK_DETAY`](#banka_kk_detay) | matches BLKODU * |
 
 ## BANKA_CEKSENET
 
@@ -584,7 +585,7 @@ Loan instalment payments
 | `ODEME_TURU` | smallint |  | Payment type |
 | `KASA_ADI` | varchar | 20 | Cash account name |
 | `BLBNHSKODU` | bigint |  | Number of the linked record (`BANKA_HESAP.BLKODU`) |
-| `BLPLANKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLPLANKODU` | bigint |  | Number of the linked record (`BANKA_KREDI_KUL_DETAY.BLKODU`) |
 
 **Related tables**
 
@@ -592,6 +593,7 @@ Loan instalment payments
 |---|---|---|
 | `BLMASKODU` | [`BANKA_KREDI_KUL_DETAY`](#banka_kredi_kul_detay) | matches BLKODU * |
 | `BLBNHSKODU` | [`BANKA_HESAP`](#banka_hesap) | matches BLKODU |
+| `BLPLANKODU` | [`BANKA_KREDI_KUL_DETAY`](#banka_kredi_kul_detay) | matches BLKODU * |
 
 ## BANKA_TATIL
 
@@ -638,7 +640,7 @@ Financial orders
 | `DURUM` | smallint |  | Status |
 | `ISLEM_TARIHI` | timestamp |  | Transaction date |
 | `ODEME_ADI` | varchar | 80 | Payment name |
-| `FIN_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `FIN_BLKODU` | bigint |  | Record number (primary key) |
 | `CARIHR_BLKODU` | bigint |  | Number of the linked record (`CARIHR.BLKODU`) |
 | `BANKAHR_BLKODU` | bigint |  | Number of the linked record (`BANKAHR.BLKODU`) |
 

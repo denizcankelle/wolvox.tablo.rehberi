@@ -124,10 +124,10 @@
 <tr><td><code>VARYANT_KODU</code></td><td>Varyant kodu</td><td>varchar (50)</td></tr>
 <tr><td><code>VARYANT_ACIKLAMA</code></td><td>Varyant açıklaması</td><td>varchar (200)</td></tr>
 <tr><td><code>PAZ_URUN_BF</code></td><td>Pazarlamacının ürün birim fiyatı</td><td>double precision</td></tr>
-<tr><td><code>BLEKOZELLIK_KODU</code></td><td>Açıklaması bilinmiyor</td><td>bigint</td></tr>
-<tr><td><code>BLBURTKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLEKOZELLIK_KODU</code></td><td>Ek özellik kaydının numarası</td><td>bigint</td></tr>
+<tr><td><code>BLBURTKODU</code></td><td>Bağlı kaydın numarası (<code>BASIT_URETIM.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>DEPOZITO_BLSTKODU</code></td><td>Bağlı kaydın numarası (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>DEPOZITO_BLMASTERKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>DEPOZITO_BLMASTERKODU</code></td><td>Depozitonun ait olduğu ana satırın numarası</td><td>bigint</td></tr>
 <tr><td><code>BLPAKETKODU</code></td><td>Bağlı kaydın numarası (<code>STOK_PAKET.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
@@ -139,6 +139,7 @@
 <tr><td><code>BLITHALATKODU</code></td><td><a href="ITHALAT.html"><code>ITHALAT</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>DEPOZITO_BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 <tr><td><code>BLPAKETKODU</code></td><td><a href="STOK_PAKET.html"><code>STOK_PAKET</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLBURTKODU</code></td><td><a href="BASIT_URETIM.html"><code>BASIT_URETIM</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="BASIT_URETIM.html"><code>BASIT_URETIM</code></a></p>

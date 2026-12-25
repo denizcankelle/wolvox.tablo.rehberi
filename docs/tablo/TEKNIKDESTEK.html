@@ -51,13 +51,14 @@
 <tr><td><code>ENTEGRASYON</code></td><td>Hareketi oluşturan modülün bağlantı bilgisi</td><td>varchar (30)</td></tr>
 <tr><td><code>ADRESI</code></td><td>Adres</td><td>varchar (250)</td></tr>
 <tr><td><code>BILDIRIMSEKLI</code></td><td>Bildirim şekli</td><td>smallint</td></tr>
-<tr><td><code>BLCRSRKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLCRSRKODU</code></td><td>Bağlı kaydın numarası (<code>CARI_SERVIS.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>DESTEK_SURESI</code></td><td>Destek süresi</td><td>smallint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLCRSRKODU</code></td><td><a href="CARI_SERVIS.html"><code>CARI_SERVIS</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="EVENTS.html"><code>EVENTS</code></a></p>

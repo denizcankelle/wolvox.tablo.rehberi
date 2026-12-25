@@ -29,12 +29,13 @@
 <tr><td><code>OPERASYON_TANIMI</code></td><td>Operation definition</td><td>varchar (50)</td></tr>
 <tr><td><code>BIRIMI</code></td><td>Unit</td><td>varchar (15)</td></tr>
 <tr><td><code>STOKKODU</code></td><td>Item code</td><td>varchar (30)</td></tr>
-<tr><td><code>BLOPERASYONKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLOPERASYONKODU</code></td><td>Number of the linked record (<code>MRP_OPERASYON.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLMASKODU</code></td><td><a href="MRP_MAKINE.html"><code>MRP_MAKINE</code></a></td><td>matches BLKODU *</td></tr>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLOPERASYONKODU</code></td><td><a href="MRP_OPERASYON.html"><code>MRP_OPERASYON</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/12-uretim.md#mrp_makine_stok">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

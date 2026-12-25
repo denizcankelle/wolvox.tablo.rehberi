@@ -88,12 +88,12 @@ Restaurant bills
 | `BLGRKODU` | bigint |  | Number of the linked group record |
 | `ALARMTARIH` | timestamp |  | Alarm time |
 | `INDIRIMVAR` | smallint |  | Whether there is a discount |
-| `RESMIADISYONSONSATIR` | smallint |  | Meaning not known |
+| `RESMIADISYONSONSATIR` | smallint |  | Last line on the official check |
 | `OTOMATIKEKSTRA` | double precision |  | Automatic extra amount |
 | `KREDIKARTBLKODU` | bigint |  | Number of the linked record (`KREDILIKART.BLKODU`) |
 | `ADISYONNO_GORUNTU` | varchar | 20 | Displayed check number |
 | `IPTALTOPLAM` | double precision |  | Cancelled total |
-| `PAKETICDIS` | smallint |  | Meaning not known |
+| `PAKETICDIS` | smallint |  | Whether the takeaway is internal or external |
 | `CARIGRUBU` | varchar | 35 | Account group |
 | `ADISYONNO_PRINT` | varchar | 20 | Printed check number |
 | `IPTALTOPLAM_DVZ` | double precision |  | Cancelled total, foreign currency |
@@ -106,8 +106,8 @@ Restaurant bills
 | `TSM_DURUMU` | smallint |  | TSM status |
 | `YSEPETI_DURUMU` | smallint |  | Yemeksepeti status |
 | `FISTIPIKODU` | bigint |  | Number of the linked record (`ADISYON_FISTIPI.BLKODU`) |
-| `PRINTSESSIONID` | bigint |  | Meaning not known |
-| `TSM_IDKODU` | bigint |  | Meaning not known |
+| `PRINTSESSIONID` | bigint |  | Print session number |
+| `TSM_IDKODU` | bigint |  | TSM record number |
 | `TIPTOPLAMI` | double precision |  | Tip total |
 | `TIPTOPLAMI_DVZ` | double precision |  | Tip total, foreign currency |
 | `SON_YAZDIRMA_TARIHI` | timestamp |  | Last print time |
@@ -198,14 +198,14 @@ Item lines of a restaurant bill
 | `GRUP_ADI_ALT` | varchar | 35 | Lower group name |
 | `SURE_MIKTARI` | integer |  | Duration quantity |
 | `SURE_ACILIS_TOPLAM` | double precision |  | Duration opening total |
-| `ACIKLAMAHRKODU` | bigint |  | Meaning not known |
+| `ACIKLAMAHRKODU` | bigint |  | Number of the line the note belongs to |
 | `TEMELFIYAT` | double precision |  | Base price |
-| `ACIKLAMABLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `ACIKLAMABLKODU` | bigint |  | Number of the note record |
 | `YAZDIRILAN_MIKTAR` | double precision |  | Printed quantity |
 | `SUREBASLAMATARIHI` | timestamp |  | Start time of the duration |
 | `SUREBITISTARIHI` | timestamp |  | End time of the duration |
-| `BLONODEMEKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLMUTFAKPRINTKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLONODEMEKODU` | bigint |  | Number of the linked record (`ONODEME_SATIS.BLKODU`) |
+| `BLMUTFAKPRINTKODU` | bigint |  | Number of the linked record (`ADISYONMUTFAKPRINT.BLKODU`) |
 | `IKRAMDURUM` | smallint |  | Complimentary status |
 | `IKRAMFIYAT` | double precision |  | Complimentary price |
 | `IPTALEDEN` | varchar | 101 | Who cancelled it |
@@ -213,12 +213,12 @@ Item lines of a restaurant bill
 | `TESLIMZAMAN` | timestamp |  | Delivery time |
 | `SERVISSURESI` | integer |  | Service time |
 | `TESLIMGECENSURE` | integer |  | Time until delivery |
-| `ACIKLAMAHRKODU2` | bigint |  | Meaning not known |
-| `BLGARSONKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLPRINTHRKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `ACIKLAMAHRKODU2` | bigint |  | Number of the second line the note belongs to |
+| `BLGARSONKODU` | bigint |  | Record number of the waiter |
+| `BLPRINTHRKODU` | bigint |  | Number of the linked record (`ADISYONHAREKETPRINT.BLKODU`) |
 | `URUNADI_YD` | varchar | 250 | Product name in a foreign language |
 | `MARSZAMAN` | timestamp |  | Time the kitchen was told to start |
-| `PRINTSESSIONID` | bigint |  | Meaning not known |
+| `PRINTSESSIONID` | bigint |  | Print session number |
 | `HRTIPI` | smallint |  | Movement type |
 | `MIKTARGIRISIPASIF` | smallint |  | Option to turn off quantity entry |
 | `KDV_ISTISNA_KODU` | varchar | 6 | VAT exemption code |
@@ -235,6 +235,9 @@ Item lines of a restaurant bill
 |---|---|---|
 | `BLFISKODU` | [`ADISYONFIS`](#adisyonfis) | matches BLKODU |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
+| `BLONODEMEKODU` | [`ONODEME_SATIS`](16-perakende.md#onodeme_satis) | matches BLKODU * |
+| `BLMUTFAKPRINTKODU` | [`ADISYONMUTFAKPRINT`](#adisyonmutfakprint) | matches BLKODU * |
+| `BLPRINTHRKODU` | [`ADISYONHAREKETPRINT`](#adisyonhareketprint) | matches BLKODU * |
 
 ## ADISYONODEME
 
@@ -505,14 +508,16 @@ Messages sent to the kitchen
 | `ZAMAN` | timestamp |  | Time |
 | `MUTFAKNO` | smallint |  | Kitchen number |
 | `KIME` | varchar | 50 | Message recipient |
-| `BLFISHRKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLORJFISHRKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLFISHRKODU` | bigint |  | Number of the linked record (`ADISYONHAREKET.BLKODU`) |
+| `BLORJFISHRKODU` | bigint |  | Number of the linked record (`ADISYONHAREKET.BLKODU`) |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLFISKODU` | [`ADISYONFIS`](#adisyonfis) | matches BLKODU |
+| `BLFISHRKODU` | [`ADISYONHAREKET`](#adisyonhareket) | matches BLKODU * |
+| `BLORJFISHRKODU` | [`ADISYONHAREKET`](#adisyonhareket) | matches BLKODU * |
 
 ## ADISYON_FISTIPI
 
@@ -537,7 +542,7 @@ Restaurant bill types
 | `TUTAR_YUZDE` | smallint |  | Amount percentage |
 | `SUBE_KODU` | varchar | 30 | Branch code |
 | `SERVIS_BEDELI_KULLAN` | smallint |  | Option to use a service charge |
-| `KISIBASI_GENEL` | smallint |  | Meaning not known |
+| `KISIBASI_GENEL` | smallint |  | Whether it is per person or general |
 
 **Related tables**
 
@@ -558,8 +563,8 @@ Section matching
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `TIP` | varchar | 5 | Type |
 | `SUBE_KODU` | varchar | 30 | Branch code |
-| `BLKODU_MASTER` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLKODU_BOLUM` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLKODU_MASTER` | bigint |  | Number of the main record |
+| `BLKODU_BOLUM` | bigint |  | Number of the matched section |
 
 ## ADISYON_DISKO_FIYAT
 
@@ -806,7 +811,7 @@ Time-based table tariffs
 | `UCRET24` | double precision |  | Charge of slot 24 |
 | `SONRAKIHERSAAT` | double precision |  | Charge for each further hour |
 | `SONRAKIDILIM` | smallint |  | Next time slot |
-| `BLMASTERKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLMASTERKODU` | bigint |  | Number of the main tariff |
 | `TARIFETIPI` | smallint |  | Tariff type |
 | `ACILISUCRETI` | double precision |  | Opening charge |
 | `ARTISUCRETI` | double precision |  | Increment charge |
@@ -1134,7 +1139,7 @@ Food delivery site item details
 | `SIRA` | integer |  | Order |
 | `FIYATI` | double precision |  | Price |
 | `REFERANSTIPI` | smallint |  | Reference type |
-| `REFERANSBLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `REFERANSBLKODU` | bigint |  | Number of the referenced record; its type is in the `REFERANSTIPI` field |
 | `REFERANSADI` | varchar | 250 | Reference name |
 | `YSGUID` | varchar | 40 | Yemeksepeti identifier |
 | `YSREFERENCEGUID` | varchar | 50 | Yemeksepeti reference identifier |
@@ -1167,14 +1172,15 @@ Food delivery site item matching
 | `YSGUID2` | varchar | 40 | Second Yemeksepeti identifier |
 | `YSGUID3` | varchar | 40 | Third Yemeksepeti identifier |
 | `URUN_ERPTIPI` | smallint |  | Product type in the program |
-| `DETAY_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `DETAY_ACKBLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `DETAY_BLKODU` | bigint |  | Number of the linked record (`YSURUNDETAY.BLKODU`) |
+| `DETAY_ACKBLKODU` | bigint |  | Record number of the detail note |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
+| `DETAY_BLKODU` | [`YSURUNDETAY`](#ysurundetay) | matches BLKODU * |
 
 ## TSMLOG
 

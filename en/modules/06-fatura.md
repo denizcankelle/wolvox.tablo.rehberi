@@ -46,7 +46,7 @@ Invoice headers
 | `ILI` | varchar | 25 | Province |
 | `ILCESI` | varchar | 25 | District |
 | `OZEL_KODU` | varchar | 20 | Special code |
-| `KUL_STOK_FIYATI` | smallint |  | Item price to use |
+| `KUL_STOK_FIYATI` | smallint |  | Number of the stock price to use |
 | `FATURA_NO` | varchar | 30 | Invoice number |
 | `TARIHI` | timestamp |  | Date |
 | `VADESI` | timestamp |  | Due date |
@@ -225,7 +225,7 @@ Invoice headers
 | `GM_FAT_IND_DONEMI` | varchar | 6 | Deduction period of the invoice |
 | `GM_ARACI_VRTC` | varchar | 11 | Tax or national ID number of the intermediary |
 | `YEVMIYE_BELGETURU` | varchar | 10 | Journal document type |
-| `SEVK_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `SEVK_BLKODU` | bigint |  | Number of the record the shipping data comes from |
 | `EFATURA_SABLONKODU` | varchar | 20 | e-Invoice template code |
 | `EFATURA_MAILGOND` | smallint |  | Status of sending the e-Invoice by email |
 | `EFATURA_MAPCODE` | varchar | 30 | e-Invoice mapping code |
@@ -420,14 +420,14 @@ Invoice lines
 | `PAZ_URUN_BF` | double precision |  | Salesperson unit price of the product |
 | `BONUS_BRFYT` | double precision |  | Bonus amount per unit |
 | `DEPOZITO_BLSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
-| `DEPOZITO_BLMASTERKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `KAYNAKFH_BLKODU` | varchar | 25 | Number of the linked record; the target table is not certain |
+| `DEPOZITO_BLMASTERKODU` | bigint |  | Number of the main line the deposit belongs to |
+| `KAYNAKFH_BLKODU` | varchar | 25 | Number of the source invoice line |
 | `BLPAKETKODU` | bigint |  | Number of the linked record (`STOK_PAKET.BLKODU`) |
-| `BLDMHRKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLDMHRKODU` | bigint |  | Number of the line in the external module |
 | `SCR_KNVR_ORANI` | double precision |  | Meaning not known * |
 | `SCR_KNVR_TUTARI` | double precision |  | Meaning not known * |
 | `SCR_KNVR_DURUMU` | smallint |  | Meaning not known * |
-| `TIADE_FATURA_MIKTARI` | double precision |  | Meaning not known |
+| `TIADE_FATURA_MIKTARI` | double precision |  | Invoice quantity in a withholding return |
 | `EFATURA_TEKNOLOJIK_CIHAZTURU` | varchar | 20 | Technological device type |
 | `EFATURA_SARJ_UNITESERIAL` | varchar | 15 | Serial number of the charging unit |
 | `EFATURA_SATIR_KODU_SATICI` | varchar | 11 | Seller code on the line |
@@ -598,7 +598,7 @@ External module links of an invoice
 | `EVRAK_NO` | varchar | 30 | Document number |
 | `BLFTKODU` | bigint |  | Number of the linked record (`FATURA.BLKODU`) |
 | `MODUL_ADI` | varchar | 20 | Module name |
-| `BLDMKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLDMKODU` | bigint |  | Number of the document in the external module; the module is in the `MODUL` field |
 
 **Related tables**
 
@@ -791,8 +791,8 @@ Steps of a document approval definition
 | `ONAY_SAYI_1` | integer |  | Approval count 1 |
 | `ONAY_SAYI_2` | integer |  | Approval count 2 |
 | `ONAY_SAYI_3` | integer |  | Approval count 3 |
-| `ONAY_KULLANICI_1_1` | varchar | 500 | Meaning not known |
-| `ONAY_KULLANICI_2_2` | varchar | 500 | Meaning not known |
+| `ONAY_KULLANICI_1_1` | varchar | 500 | First users of approval step 1 |
+| `ONAY_KULLANICI_2_2` | varchar | 500 | Second users of approval step 2 |
 
 **Related tables**
 
@@ -839,5 +839,11 @@ Purchasing integration records
 | `MODUL_KODU` | varchar | 10 | Module code |
 | `KAYDEDEN` | varchar | 20 | User who created the record |
 | `SILINDI` | smallint |  | Is deleted? Filter with `SILINDI = 0` in reports |
-| `BLSAKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLSAKODU` | bigint |  | Number of the linked record (`STOK_SIPARIS_LISTESI.BLKODU`) |
 | `BLHRKODU` | bigint |  | Number of the linked transaction line |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BLSAKODU` | [`STOK_SIPARIS_LISTESI`](02-stok-hareket.md#stok_siparis_listesi) | matches BLKODU |

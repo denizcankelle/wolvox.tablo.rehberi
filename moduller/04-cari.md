@@ -177,17 +177,17 @@ Cari kartlar (müşteri ve tedarikçi)
 | `WEB_USER_NAME` | varchar | 50 | Web kullanıcı adı |
 | `WEB_USER_PASSW` | varchar | 32 | Web kullanıcı şifresi |
 | `PDA_ENTEGRASYON` | varchar | 50 | El terminali entegrasyon bilgisi |
-| `PAZ_BLCRKODU` | bigint |  | Aynı tablodaki bağlı kaydın numarası |
+| `PAZ_BLCRKODU` | bigint |  | Pazarlamacının cari kayıt numarası |
 | `SERVIS_PERSONELI` | smallint |  | Servis personeli olma seçeneği |
 | `POTANSIYELMUSTERIDURUMU` | smallint |  | Potansiyel müşteri durumu |
 | `POTANSIYELMUSTERIKAYNAGI` | smallint |  | Potansiyel müşterinin kaynağı |
 | `YILLIKKAZANC` | double precision |  | Yıllık kazanç |
 | `CALISANSAYISI` | smallint |  | Çalışan sayısı |
 | `RATING` | smallint |  | Değerlendirme derecesi |
-| `USTPAZ_BLKODU` | bigint |  | Aynı tablodaki bağlı kaydın numarası |
+| `USTPAZ_BLKODU` | bigint |  | Üst pazarlamacının cari kayıt numarası |
 | `USTPAZ_BAGTARIHI` | timestamp |  | Üst pazarlamacıya bağlanma tarihi |
 | `KAN_GRUBU` | varchar | 10 | Kan grubu |
-| `ZP_UYE_PRIMI_VERILDI` | smallint |  | Üye priminin verilme durumu |
+| `ZP_UYE_PRIMI_VERILDI` | smallint |  | Zincir pazarlama üye priminin verilme durumu |
 | `OFFLINEBLCRKODU` | bigint |  | Çevrim dışı çalışmadaki kayıt numarası |
 | `KAREKOD_TRSALAN` | varchar | 32 | Karekod transfer alanı |
 | `ALICI_GRUBU` | smallint |  | Alıcı grubu |
@@ -277,13 +277,13 @@ Cari hareketler (borç ve alacak)
 | `EDF_BELGE_TURU_DIG` | varchar | 30 | e-Defter diğer belge türü açıklaması |
 | `OFFLINE_GUID` | varchar | 40 | Çevrimdışı eşitleme kimliği |
 | `BLITHALATKODU` | bigint |  | Bağlı kaydın numarası (`ITHALAT.BLKODU`) |
-| `BLTRANSFERKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `TEMINAT_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLTRANSFERKODU` | bigint |  | Transferdeki karşı hareketin numarası |
+| `TEMINAT_BLKODU` | bigint |  | Teminat kaydının numarası |
 | `KK_VADE_ERTELEME` | smallint |  | Kredi kartı vade erteleme |
 | `ENT_GRUBU` | varchar | 35 | Entegrasyon grubu |
 | `ENT_ARA_GRUBU` | varchar | 35 | Entegrasyon ara grubu |
 | `ENT_ALT_GRUBU` | varchar | 35 | Entegrasyon alt grubu |
-| `FIN_TRANSEFER_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `FIN_TRANSEFER_BLKODU` | bigint |  | Finans transferi kaydının numarası |
 
 **İlişkiler**
 
@@ -452,7 +452,7 @@ Cari yaşlandırma dönemleri
 | `BTS_TARIHI9` | timestamp |  | Bitiş tarihi 9 |
 | `BSL_TARIHI10` | timestamp |  | Başlangıç tarihi 10 |
 | `BTS_TARIHI10` | timestamp |  | Bitiş tarihi 10 |
-| `USERID` | bigint |  | Açıklaması bilinmiyor |
+| `USERID` | bigint |  | Kullanıcının numarası |
 | `BSL_TARIHI11` | timestamp |  | 11. dönemin başlangıcı |
 | `BTS_TARIHI11` | timestamp |  | 11. dönemin bitişi |
 | `BSL_TARIHI12` | timestamp |  | 12. dönemin başlangıcı |
@@ -603,13 +603,14 @@ Cariye özel ek kesintiler
 | `BLMASKODU` | bigint |  | Bağlı olduğu üst kaydın numarası |
 | `KESINTI_ORANI` | double precision |  | Kesinti oranı |
 | `KESINTI_SABIT_TUTAR` | double precision |  | Sabit kesinti tutarı |
-| `BLTNMKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLTNMKODU` | bigint |  | Bağlı kaydın numarası (`FATURA_KESINTI_TANIM.BLKODU`) |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLMASKODU` | [`CARI`](#cari) | BLKODU ile eşleşir * |
+| `BLTNMKODU` | [`FATURA_KESINTI_TANIM`](06-fatura.md#fatura_kesinti_tanim) | BLKODU ile eşleşir * |
 
 ## CARI_SERVIS
 

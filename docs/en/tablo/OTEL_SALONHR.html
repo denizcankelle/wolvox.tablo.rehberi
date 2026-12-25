@@ -28,13 +28,14 @@
 <tr><td><code>BITIS_TARIHI</code></td><td>End date</td><td>timestamp</td></tr>
 <tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (500)</td></tr>
 <tr><td><code>BLETKINLIKKODU</code></td><td>Number of the linked record (<code>OTEL_ETKINLIK.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>BLOTURMADUZENI</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>BLFIYATKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLOTURMADUZENI</code></td><td>Number of the seating layout definition</td><td>bigint</td></tr>
+<tr><td><code>BLFIYATKODU</code></td><td>Number of the linked record (<code>OTEL_SALON_FIYAT.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLSALONKODU</code></td><td><a href="OTEL_SALON.html"><code>OTEL_SALON</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLETKINLIKKODU</code></td><td><a href="OTEL_ETKINLIK.html"><code>OTEL_ETKINLIK</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLFIYATKODU</code></td><td><a href="OTEL_SALON_FIYAT.html"><code>OTEL_SALON_FIYAT</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/18-otel.md#otel_salonhr">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

@@ -56,7 +56,7 @@
 <tr><td><code>EDF_BELGE_TURU</code></td><td>e-Defter belge türü</td><td>varchar (30)</td></tr>
 <tr><td><code>EDF_BELGE_TURU_DIG</code></td><td>e-Defter diğer belge türü açıklaması</td><td>varchar (30)</td></tr>
 <tr><td><code>OFFLINE_GUID</code></td><td>Çevrimdışı eşitleme kimliği</td><td>varchar (40)</td></tr>
-<tr><td><code>BLTRANSFERKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLTRANSFERKODU</code></td><td>Transferdeki karşı hareketin numarası</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -65,6 +65,8 @@
 <tr><td><code>BLBNHSKODU</code></td><td><a href="BANKA_HESAP.html"><code>BANKA_HESAP</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="DOVIZ_BUROSU.html"><code>DOVIZ_BUROSU</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/10-kasa-banka.md#kasahr">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

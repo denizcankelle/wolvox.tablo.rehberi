@@ -32,10 +32,10 @@
 <tr><td><code>SIRALAMA</code></td><td>Sort order</td><td>integer</td></tr>
 <tr><td><code>SEVIYE</code></td><td>Level</td><td>integer</td></tr>
 <tr><td><code>BLDNMKODU</code></td><td>Number of the linked record (<code>MM_DONEM.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>BLURTKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>BLURTDTKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLURTKODU</code></td><td>Number of the production record</td><td>bigint</td></tr>
+<tr><td><code>BLURTDTKODU</code></td><td>Number of the production line</td><td>bigint</td></tr>
 <tr><td><code>BLPARENTKODU</code></td><td>Number of the parent record</td><td>bigint</td></tr>
-<tr><td><code>BLGIDERKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLGIDERKODU</code></td><td>Number of the linked record (<code>MM_GIDER.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>GIDER_TUTARI_ORJ</code></td><td>Original expense amount</td><td>double precision</td></tr>
 <tr><td><code>CKGIDER_TUTARI</code></td><td>Idle capacity expense amount</td><td>double precision</td></tr>
 </tbody></table>
@@ -43,6 +43,7 @@
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLDNMKODU</code></td><td><a href="MM_DONEM.html"><code>MM_DONEM</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLGIDERKODU</code></td><td><a href="MM_GIDER.html"><code>MM_GIDER</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/13-maliyet.md#mm_dagitim_gider">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

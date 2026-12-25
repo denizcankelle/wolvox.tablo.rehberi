@@ -22,11 +22,12 @@
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>BLKODU</code></td><td>Record number (primary key)</td><td>bigint</td></tr>
 <tr><td><code>BLREZERVASYONKODU</code></td><td>Number of the linked record (<code>OTEL_REZERVASYON.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>BLTANIMKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLTANIMKODU</code></td><td>Number of the linked record (<code>OTEL_EXTRA_INDIRIM.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLREZERVASYONKODU</code></td><td><a href="OTEL_REZERVASYON.html"><code>OTEL_REZERVASYON</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLTANIMKODU</code></td><td><a href="OTEL_EXTRA_INDIRIM.html"><code>OTEL_EXTRA_INDIRIM</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/18-otel.md#otel_rezervasyon_extraindirim">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

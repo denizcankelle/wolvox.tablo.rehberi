@@ -37,8 +37,8 @@
 <tr><td><code>HESAPKODU_IPTALNOSHOW</code></td><td>İptal ve gelmeme gelirinin hesap kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>KONTURUCRET</code></td><td>Kontör ücreti</td><td>double precision</td></tr>
 <tr><td><code>PANSIYONSISTEMI</code></td><td>Pansiyon sistemi</td><td>smallint</td></tr>
-<tr><td><code>WOLVOXESLEME_OTELMUSTERI</code></td><td>Açıklaması bilinmiyor</td><td>varchar (30)</td></tr>
-<tr><td><code>WOLVOXESLEME_WOLVOXCARI</code></td><td>Açıklaması bilinmiyor</td><td>varchar (30)</td></tr>
+<tr><td><code>WOLVOXESLEME_OTELMUSTERI</code></td><td>Eşleştirmede kullanılan otel müşterisi alanı</td><td>varchar (30)</td></tr>
+<tr><td><code>WOLVOXESLEME_WOLVOXCARI</code></td><td>Eşleştirmede kullanılan Wolvox cari alanı</td><td>varchar (30)</td></tr>
 <tr><td><code>HESAPKODU_OTELMUSTERI_ALIS</code></td><td>Otel müşterisi alış hesap kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>HESAPKODU_OTELMUSTERI</code></td><td>Otel müşterisi hesap kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>MUSTERI_KAYIT_ZORUNLU_ALAN</code></td><td>Müşteri kaydında zorunlu alan seçeneği</td><td>smallint</td></tr>
@@ -54,7 +54,7 @@
 <tr><td><code>RZV_MUSTERI_GRUBU</code></td><td>Rezervasyon müşterisinin grubu</td><td>varchar (35)</td></tr>
 <tr><td><code>CALISMA_SISTEMI</code></td><td>Çalışma sistemi</td><td>smallint</td></tr>
 <tr><td><code>ARTIN_AKTIF</code></td><td>Artin sistemi aktiflik seçeneği</td><td>smallint</td></tr>
-<tr><td><code>ARTIN_KONTROL</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
+<tr><td><code>ARTIN_KONTROL</code></td><td>Artin sistemi kontrol seçeneği</td><td>smallint</td></tr>
 <tr><td><code>ARTIN_SERVER</code></td><td>Artin sunucusu</td><td>varchar (50)</td></tr>
 <tr><td><code>ARTIN_DATABASE</code></td><td>Artin veritabanı</td><td>varchar (500)</td></tr>
 <tr><td><code>ARTIN_DB_USERNAME</code></td><td>Artin veritabanı kullanıcı adı</td><td>varchar (50)</td></tr>
@@ -70,19 +70,19 @@
 <tr><td><code>UYARI_EVLILIKGUNU</code></td><td>Evlilik yıl dönümü uyarısı seçeneği</td><td>smallint</td></tr>
 <tr><td><code>KISI_TC_ZORUNLU_ALAN</code></td><td>T.C. vatandaşı için zorunlu alanlar</td><td>blob</td></tr>
 <tr><td><code>KISI_ZORUNLU_ALAN</code></td><td>Kişi kaydında zorunlu alanlar</td><td>blob</td></tr>
-<tr><td><code>RZV_KISI_HESAP</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
+<tr><td><code>RZV_KISI_HESAP</code></td><td>Rezervasyonda kişi hesabı seçeneği</td><td>smallint</td></tr>
 <tr><td><code>ACENTA_SOZLESME_UYARI</code></td><td>Acenta sözleşmesi uyarısı seçeneği</td><td>smallint</td></tr>
 <tr><td><code>ACENTA_SOZLESME_UYARI_GUN</code></td><td>Acenta sözleşmesi uyarısının gün sayısı</td><td>smallint</td></tr>
 <tr><td><code>KARALISTE_BELIRT</code></td><td>Kara listeyi belirtme seçeneği</td><td>smallint</td></tr>
 <tr><td><code>SORUNLU_BELIRT</code></td><td>Sorunlu müşteriyi belirtme seçeneği</td><td>smallint</td></tr>
-<tr><td><code>ODAKONAKLAMA_KODU</code></td><td>Açıklaması bilinmiyor</td><td>double precision</td></tr>
-<tr><td><code>ODAKAHVALTI_KODU</code></td><td>Açıklaması bilinmiyor</td><td>double precision</td></tr>
+<tr><td><code>ODAKONAKLAMA_KODU</code></td><td>Oda konaklama hesabının kodu</td><td>double precision</td></tr>
+<tr><td><code>ODAKAHVALTI_KODU</code></td><td>Oda kahvaltı hesabının kodu</td><td>double precision</td></tr>
 <tr><td><code>VRS_RZV_KONTRAT</code></td><td>Rezervasyonda varsayılan kontrat</td><td>bigint</td></tr>
 <tr><td><code>VRS_BANKA</code></td><td>Varsayılan banka bilgisi</td><td>blob</td></tr>
-<tr><td><code>REZMUSTERIKAYIT</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
+<tr><td><code>REZMUSTERIKAYIT</code></td><td>Rezervasyonda müşteri kaydı seçeneği</td><td>smallint</td></tr>
 <tr><td><code>MUKERER_ENGELLE</code></td><td>Mükerrer kaydı engelleme seçeneği</td><td>smallint</td></tr>
 <tr><td><code>REZ_FIYAT_DUZENLE</code></td><td>Rezervasyon fiyatını düzenleme seçeneği</td><td>smallint</td></tr>
-<tr><td><code>ROOMPOSTONAY</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
+<tr><td><code>ROOMPOSTONAY</code></td><td>Odaya hesap yazmada onay seçeneği</td><td>smallint</td></tr>
 <tr><td><code>OTOMATIK_KIRLIYE_AL</code></td><td>Odayı otomatik kirliye alma seçeneği</td><td>smallint</td></tr>
 <tr><td><code>CHECKIN_SADECE_TEMIZ_ODA</code></td><td>Yalnızca temiz odaya giriş yapma seçeneği</td><td>smallint</td></tr>
 <tr><td><code>OTO_VOUCHER_NO</code></td><td>Voucher numarasını otomatik verme seçeneği</td><td>smallint</td></tr>
@@ -92,7 +92,7 @@
 <tr><td><code>KONAKLAMA_VERGI_HESAPKODU</code></td><td>Konaklama vergisi hesap kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>ETKINLIK_SALON_UYARI</code></td><td>Etkinlik salonu uyarısı seçeneği</td><td>smallint</td></tr>
 <tr><td><code>EFATURAOTOGONDERIM</code></td><td>e-Faturayı otomatik gönderme seçeneği</td><td>smallint</td></tr>
-<tr><td><code>VOUCHER_ENGELLE</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
+<tr><td><code>VOUCHER_ENGELLE</code></td><td>Voucher engelleme seçeneği</td><td>smallint</td></tr>
 <tr><td><code>KONAKLAMA_UCRET_DAHIL</code></td><td>Konaklama vergisinin ücrete dahil olma seçeneği</td><td>smallint</td></tr>
 <tr><td><code>KONAKLAMA_VERGI_HESAPKODU_ALIS</code></td><td>Konaklama vergisi alış hesap kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>FOLIOHR_OTO_YAZDIR</code></td><td>Folyo hareketini otomatik yazdırma seçeneği</td><td>smallint</td></tr>
@@ -100,13 +100,13 @@
 <tr><td><code>FATURA_NOT_ODEMETURLERI</code></td><td>Fatura notuna ödeme türlerini yazma seçeneği</td><td>smallint</td></tr>
 <tr><td><code>OTO_MAKBUZ_NO</code></td><td>Makbuz numarasını otomatik verme seçeneği</td><td>smallint</td></tr>
 <tr><td><code>ODA_KARTI_AC</code></td><td>Oda kartı açma seçeneği</td><td>smallint</td></tr>
-<tr><td><code>ODAOGLENYEMEK_KODU</code></td><td>Açıklaması bilinmiyor</td><td>double precision</td></tr>
-<tr><td><code>ODAAKSAMYEMEK_KODU</code></td><td>Açıklaması bilinmiyor</td><td>double precision</td></tr>
-<tr><td><code>BANKETGELIRI_KODU</code></td><td>Açıklaması bilinmiyor</td><td>double precision</td></tr>
+<tr><td><code>ODAOGLENYEMEK_KODU</code></td><td>Oda öğle yemeği hesabının kodu</td><td>double precision</td></tr>
+<tr><td><code>ODAAKSAMYEMEK_KODU</code></td><td>Oda akşam yemeği hesabının kodu</td><td>double precision</td></tr>
+<tr><td><code>BANKETGELIRI_KODU</code></td><td>Banket geliri hesabının kodu</td><td>double precision</td></tr>
 <tr><td><code>FISABC_KULLAN</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
-<tr><td><code>NOSHOW_AKTIF_FOLIO</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
+<tr><td><code>NOSHOW_AKTIF_FOLIO</code></td><td>Gelmeyen misafirde folyoyu açık tutma seçeneği</td><td>smallint</td></tr>
 <tr><td><code>HITAP_TANIM_KULLAN</code></td><td>Hitap tanımlarını kullanma seçeneği</td><td>smallint</td></tr>
-<tr><td><code>MISAFIR_KULLAN</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
+<tr><td><code>MISAFIR_KULLAN</code></td><td>Misafir kaydı kullanma seçeneği</td><td>smallint</td></tr>
 <tr><td><code>ODEMESIZ_FATURA_KULLAN</code></td><td>Ödemesiz faturaya izin verme seçeneği</td><td>smallint</td></tr>
 <tr><td><code>VRS_MUSTERI</code></td><td>Varsayılan müşteri</td><td>bigint</td></tr>
 <tr><td><code>VRS_MUSTERI_ADI</code></td><td>Varsayılan müşterinin adı</td><td>varchar (250)</td></tr>

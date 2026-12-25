@@ -42,7 +42,7 @@
 <tr><td><code>ENTEGRASYON_KODU</code></td><td>Integration code</td><td>bigint</td></tr>
 <tr><td><code>ENTEGRASYON_ADI</code></td><td>Integration name</td><td>varchar (30)</td></tr>
 <tr><td><code>BLADISYONKODU</code></td><td>Number of the linked record (<code>ADISYONFIS.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>HRSAHIBI</code></td><td>Meaning not known</td><td>bigint</td></tr>
+<tr><td><code>HRSAHIBI</code></td><td>Owner of the transaction</td><td>bigint</td></tr>
 <tr><td><code>HESAPTARIHI</code></td><td>Account date</td><td>timestamp</td></tr>
 <tr><td><code>DUZELTILENHESAP</code></td><td>Corrected account</td><td>double precision</td></tr>
 <tr><td><code>KDV_ORANI_FLT</code></td><td>VAT rate</td><td>double precision</td></tr>
@@ -53,7 +53,7 @@
 <tr><td><code>IC_ENTEGRASYON</code></td><td>Internal integration data</td><td>varchar (30)</td></tr>
 <tr><td><code>SISTEM_ACIKLAMA</code></td><td>System note</td><td>varchar (500)</td></tr>
 <tr><td><code>BLOUHRKODU</code></td><td>Number of the linked record (<code>OTEL_ODAUCRETHR.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>CALC_HRSAHIBIKODU</code></td><td>Meaning not known</td><td>bigint</td></tr>
+<tr><td><code>CALC_HRSAHIBIKODU</code></td><td>Owner of the transaction (computed field)</td><td>bigint</td></tr>
 <tr><td><code>SILINDI_ACIKLAMA</code></td><td>Deletion note</td><td>varchar (500)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>

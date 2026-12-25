@@ -2,6 +2,12 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.3.1 (2026-12-25)
+
+- 226 field descriptions were reviewed and corrected; the number of fields with an unknown meaning went down from 70 to 11
+- Link fields with an uncertain target now say what they hold, and 48 new relationships were added; the stock count, purchase list and price log links were confirmed in the sources
+- All descriptions were compared with the field types
+
 ## 1.3.0 (2026-12-25)
 
 - 15 new tables: 9 hotel tables (settings, AKBS notifications, switchboard, department messages and others), production cost, cash register log and system tables

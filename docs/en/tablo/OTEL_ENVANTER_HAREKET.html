@@ -34,11 +34,12 @@
 <tr><td><code>TOPLAM_TUTAR</code></td><td>Total amount</td><td>double precision</td></tr>
 <tr><td><code>ISK_ORANI</code></td><td>Discount rate</td><td>double precision</td></tr>
 <tr><td><code>ISK_TUTARI</code></td><td>Discount amount</td><td>double precision</td></tr>
-<tr><td><code>BLHESAPKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLHESAPKODU</code></td><td>Number of the linked record (<code>OTEL_HESAP_DEPARTMAN.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLENVANTERKODU</code></td><td><a href="OTEL_ENVANTER.html"><code>OTEL_ENVANTER</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLHESAPKODU</code></td><td><a href="OTEL_HESAP_DEPARTMAN.html"><code>OTEL_HESAP_DEPARTMAN</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="OTEL_FOLIOHR.html"><code>OTEL_FOLIOHR</code></a></p>

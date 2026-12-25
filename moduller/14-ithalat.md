@@ -173,11 +173,13 @@
 | `MIKTARI` | double precision |  | Miktar |
 | `SON_KULLANMA_TARIHI` | timestamp |  | Son kullanma tarihi |
 | `URETIM_TARIHI` | timestamp |  | Üretim tarihi |
-| `BLIHKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLIGKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLIHKODU` | bigint |  | Bağlı kaydın numarası (`ITHALAT_GIRIS_STOK.BLKODU`) |
+| `BLIGKODU` | bigint |  | Bağlı kaydın numarası (`ITHALAT_GIRIS.BLKODU`) |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
+| `BLIGKODU` | [`ITHALAT_GIRIS`](#ithalat_giris) | BLKODU ile eşleşir * |
+| `BLIHKODU` | [`ITHALAT_GIRIS_STOK`](#ithalat_giris_stok) | BLKODU ile eşleşir * |

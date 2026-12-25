@@ -63,12 +63,12 @@
 <tr><td><code>BLGRKODU</code></td><td>Number of the linked group record</td><td>bigint</td></tr>
 <tr><td><code>ALARMTARIH</code></td><td>Alarm time</td><td>timestamp</td></tr>
 <tr><td><code>INDIRIMVAR</code></td><td>Whether there is a discount</td><td>smallint</td></tr>
-<tr><td><code>RESMIADISYONSONSATIR</code></td><td>Meaning not known</td><td>smallint</td></tr>
+<tr><td><code>RESMIADISYONSONSATIR</code></td><td>Last line on the official check</td><td>smallint</td></tr>
 <tr><td><code>OTOMATIKEKSTRA</code></td><td>Automatic extra amount</td><td>double precision</td></tr>
 <tr><td><code>KREDIKARTBLKODU</code></td><td>Number of the linked record (<code>KREDILIKART.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>ADISYONNO_GORUNTU</code></td><td>Displayed check number</td><td>varchar (20)</td></tr>
 <tr><td><code>IPTALTOPLAM</code></td><td>Cancelled total</td><td>double precision</td></tr>
-<tr><td><code>PAKETICDIS</code></td><td>Meaning not known</td><td>smallint</td></tr>
+<tr><td><code>PAKETICDIS</code></td><td>Whether the takeaway is internal or external</td><td>smallint</td></tr>
 <tr><td><code>CARIGRUBU</code></td><td>Account group</td><td>varchar (35)</td></tr>
 <tr><td><code>ADISYONNO_PRINT</code></td><td>Printed check number</td><td>varchar (20)</td></tr>
 <tr><td><code>IPTALTOPLAM_DVZ</code></td><td>Cancelled total, foreign currency</td><td>double precision</td></tr>
@@ -81,8 +81,8 @@
 <tr><td><code>TSM_DURUMU</code></td><td>TSM status</td><td>smallint</td></tr>
 <tr><td><code>YSEPETI_DURUMU</code></td><td>Yemeksepeti status</td><td>smallint</td></tr>
 <tr><td><code>FISTIPIKODU</code></td><td>Number of the linked record (<code>ADISYON_FISTIPI.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>PRINTSESSIONID</code></td><td>Meaning not known</td><td>bigint</td></tr>
-<tr><td><code>TSM_IDKODU</code></td><td>Meaning not known</td><td>bigint</td></tr>
+<tr><td><code>PRINTSESSIONID</code></td><td>Print session number</td><td>bigint</td></tr>
+<tr><td><code>TSM_IDKODU</code></td><td>TSM record number</td><td>bigint</td></tr>
 <tr><td><code>TIPTOPLAMI</code></td><td>Tip total</td><td>double precision</td></tr>
 <tr><td><code>TIPTOPLAMI_DVZ</code></td><td>Tip total, foreign currency</td><td>double precision</td></tr>
 <tr><td><code>SON_YAZDIRMA_TARIHI</code></td><td>Last print time</td><td>timestamp</td></tr>

@@ -74,8 +74,8 @@
 <tr><td><code>KAYIT_TARIHI</code></td><td>Creation time</td><td>timestamp</td></tr>
 <tr><td><code>VARYANT_KODU</code></td><td>Variant code</td><td>varchar (50)</td></tr>
 <tr><td><code>VARYANT_ACIKLAMA</code></td><td>Variant description</td><td>varchar (200)</td></tr>
-<tr><td><code>BLDEPOTRS_KODU</code></td><td>Meaning not known</td><td>bigint</td></tr>
-<tr><td><code>BLSAYIMKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLDEPOTRS_KODU</code></td><td>Number of the warehouse transfer record</td><td>bigint</td></tr>
+<tr><td><code>BLSAYIMKODU</code></td><td>Number of the linked record (<code>STOK_SAYIM_SONUC.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>KPB_GMIK_M</code></td><td>Quantity in, in the main currency calculation</td><td>double precision</td></tr>
 <tr><td><code>KPB_GFYT_M</code></td><td>Inbound price in the main currency</td><td>double precision</td></tr>
 <tr><td><code>KPB_CMIK_M</code></td><td>Quantity out, in the main currency calculation</td><td>double precision</td></tr>
@@ -89,6 +89,7 @@
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLFHKODU</code></td><td><a href="FATURAHR.html"><code>FATURAHR</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLSAYIMKODU</code></td><td><a href="STOK_SAYIM_SONUC.html"><code>STOK_SAYIM_SONUC</code></a></td><td>matches BLKODU</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="SERI_NO.html"><code>SERI_NO</code></a>, <a href="SIPARISHR_URETIM_DETAY.html"><code>SIPARISHR_URETIM_DETAY</code></a></p>

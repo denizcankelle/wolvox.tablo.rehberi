@@ -118,48 +118,48 @@ Rezervasyonlar
 | `BLODAKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_ODA.BLKODU`) |
 | `KALAN_KISI` | integer |  | Kalan kişi |
 | `VOUCHER` | varchar | 30 | Voucher numarası |
-| `BLMUSTERIFATURAKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLACENTAFATURAKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLMUSTERIFATURAKODU` | bigint |  | Müşteri faturası için kullanılan kaydın numarası |
+| `BLACENTAFATURAKODU` | bigint |  | Acenta faturası için kullanılan kaydın numarası |
 | `BLGRUPKODU` | bigint |  | Bağlı grup kaydının numarası |
-| `BLMUSTERIFATURAKODU2` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLMALISFATURAKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLMUSTERIFATURAKODU2` | bigint |  | İkinci müşteri faturası için kullanılan kaydın numarası |
+| `BLMALISFATURAKODU` | bigint |  | Mali sorumlu faturası için kullanılan kaydın numarası |
 | `REZERVASYONUYAPTIRAN` | varchar | 50 | Rezervasyonu yaptıran |
 | `REZERVASYONUYAPTIRANTEL` | varchar | 20 | Rezervasyonu yaptıranın telefonu |
-| `BLMALISORUMLUKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLMALISORUMLUKODU` | bigint |  | Mali sorumlunun kayıt numarası |
 | `SORUMLULUKKAPSAMI` | smallint |  | Mali sorumluluğun kapsamı |
 | `KOMISYON_EKSTRA` | double precision |  | Ekstralardan alınan komisyon |
 | `KOMISYON_KAPSAM` | smallint |  | Komisyonun kapsamı |
 | `RZVTIPI` | smallint |  | Rezervasyon tipi |
 | `PESIN_BLMUSTERIKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_MUSTERI.BLKODU`) |
-| `BAG_REZKODU` | bigint |  | Aynı tablodaki bağlı kaydın numarası |
-| `BAG_ENT_KODU` | bigint |  | Açıklaması bilinmiyor |
-| `BAG_HESAP_KODU` | blob |  | Bağlı hesabın kodu |
+| `BAG_REZKODU` | bigint |  | Bağlı rezervasyonun numarası |
+| `BAG_ENT_KODU` | bigint |  | Bağlı entegrasyonun kodu |
+| `BAG_HESAP_KODU` | blob |  | Bağlı hesapların kodları |
 | `BAG_ENT_ADI` | varchar | 30 | Bağlı entegrasyonun adı |
 | `HARCAMA_BLKODLARI` | blob |  | Harcama kayıtlarının numaraları |
 | `REZERVE_TARIHI` | timestamp |  | Rezerve edilme zamanı |
-| `BLPAZARKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLKAYNAKKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLULKEKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLPAZARKODU` | bigint |  | Pazar tanımının numarası |
+| `BLKAYNAKKODU` | bigint |  | Kaynak tanımının numarası |
+| `BLULKEKODU` | bigint |  | Ülke tanımının numarası |
 | `OLDCIKISTARIHI` | timestamp |  | Eski çıkış tarihi |
 | `BLAKSIYONKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_AKSIYON.BLKODU`) |
-| `BLREZTRSFKODU` | bigint |  | Aynı tablodaki bağlı kaydın numarası |
+| `BLREZTRSFKODU` | bigint |  | Transfer edilen rezervasyonun numarası |
 | `REZTRSFTURU` | smallint |  | Rezervasyon transfer türü |
 | `HISTORY` | blob |  | Geçmiş |
-| `BLODASAHIBIKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLPROFORMAFTKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLKOMISYONHRKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLODASAHIBIKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_MUSTERI.BLKODU`) |
+| `BLPROFORMAFTKODU` | bigint |  | Proforma faturanın kayıt numarası |
+| `BLKOMISYONHRKODU` | bigint |  | Komisyon hareketinin numarası |
 | `REZ_HATIRLATMA_ZAMANI` | timestamp |  | Rezervasyon hatırlatma zamanı |
-| `BLKNKSEKLI` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLREZTIPI` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLKNKSEKLI` | bigint |  | Konaklama şekli tanımının numarası |
+| `BLREZTIPI` | bigint |  | Rezervasyon tipi tanımının numarası |
 | `KONTRAT_NOTU` | varchar | 1000 | Kontrat notu |
-| `AHESAPODA` | smallint |  | Açıklaması bilinmiyor |
+| `AHESAPODA` | smallint |  | Açık hesap odası seçeneği |
 | `ODATIPLERI` | blob |  | Oda tipleri |
 | `OPSURE` | smallint |  | Opsiyon süresi |
 | `OPSURE_UYARI` | smallint |  | Opsiyon süresi uyarısı |
 | `ONLRZV` | smallint |  | Çevrim içi rezervasyon seçeneği |
 | `RZV_SMS_DURUM` | smallint |  | Rezervasyon SMS durumu |
 | `MAKBUZ` | varchar | 30 | Makbuz numarası |
-| `BLODASIZHESAPKODU` | integer |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLODASIZHESAPKODU` | integer |  | Odasız hesabın numarası |
 
 **İlişkiler**
 
@@ -171,6 +171,7 @@ Rezervasyonlar
 | `BLODAKODU` | [`OTEL_ODA`](#otel_oda) | BLKODU ile eşleşir |
 | `PESIN_BLMUSTERIKODU` | [`OTEL_MUSTERI`](#otel_musteri) | BLKODU ile eşleşir * |
 | `BLAKSIYONKODU` | [`OTEL_AKSIYON`](#otel_aksiyon) | BLKODU ile eşleşir * |
+| `BLODASAHIBIKODU` | [`OTEL_MUSTERI`](#otel_musteri) | BLKODU ile eşleşir * |
 
 ## OTEL_REZERVASYON_ODA
 
@@ -231,13 +232,14 @@ Rezervasyonun ek ücret ve indirimleri
 |---|---|---|---|
 | `BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
 | `BLREZERVASYONKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_REZERVASYON.BLKODU`) |
-| `BLTANIMKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLTANIMKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_EXTRA_INDIRIM.BLKODU`) |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLREZERVASYONKODU` | [`OTEL_REZERVASYON`](#otel_rezervasyon) | BLKODU ile eşleşir |
+| `BLTANIMKODU` | [`OTEL_EXTRA_INDIRIM`](#otel_extra_indirim) | BLKODU ile eşleşir * |
 
 ## OTEL_GRUP_REZERVASYON
 
@@ -267,14 +269,14 @@ Grup rezervasyonları
 | `GRUPADI` | varchar | 50 | Grup adı |
 | `STDUYRUK` | varchar | 20 | Standart uyruk |
 | `STDPANSIYON` | smallint |  | Standart pansiyon |
-| `BLACENTAFATURAKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLACENTAFATURAKODU` | bigint |  | Acenta faturası için kullanılan kaydın numarası |
 | `CHECKINMESAJI` | varchar | 250 | Giriş mesajı |
 | `CHECKOUTMESAJI` | varchar | 250 | Çıkış mesajı |
-| `BLULKEKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLPAZARKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLKAYNAKKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLKNKSEKLI` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLMALISORUMLUKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLULKEKODU` | bigint |  | Ülke tanımının numarası |
+| `BLPAZARKODU` | bigint |  | Pazar tanımının numarası |
+| `BLKAYNAKKODU` | bigint |  | Kaynak tanımının numarası |
+| `BLKNKSEKLI` | bigint |  | Konaklama şekli tanımının numarası |
+| `BLMALISORUMLUKODU` | bigint |  | Mali sorumlunun kayıt numarası |
 
 **İlişkiler**
 
@@ -400,10 +402,10 @@ Otel müşterileri
 | `KREDIKARTCVC` | varchar | 10 | Kredi kartı güvenlik kodu |
 | `KALE_KILIT_KARTI` | varchar | 20 | Kale kilit kartı |
 | `EVLILIK_TARIHI` | timestamp |  | Evlilik tarihi |
-| `KARTGUNCELLE` | bigint |  | Açıklaması bilinmiyor |
+| `KARTGUNCELLE` | bigint |  | Kart güncelleme bilgisi |
 | `SORUNLU` | smallint |  | Sorunlu müşteri seçeneği |
 | `SORUNLUACIKLAMA` | varchar | 150 | Sorunun açıklaması |
-| `BLMALISORUMLUKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLMALISORUMLUKODU` | bigint |  | Mali sorumlunun kayıt numarası |
 | `HES_KODU` | varchar | 12 | HES kodu |
 | `EFATURA_ADR_ID` | varchar | 10 | e-Fatura adres numarası |
 | `BRASSCO_KILIT_KARTI` | varchar | 20 | Brassco kilit kartı |
@@ -481,7 +483,7 @@ Oda ücreti hareketleri
 | `BLDONEMKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_DONEM.BLKODU`) |
 | `BLAKSIYONKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_AKSIYON.BLKODU`) |
 | `BURUT_TUTAR` | double precision |  | Brüt tutar |
-| `BLKNKSEKLI` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLKNKSEKLI` | bigint |  | Konaklama şekli tanımının numarası |
 | `ACIKHESAP` | smallint |  | Açık hesap seçeneği |
 
 **İlişkiler**
@@ -525,7 +527,7 @@ Folyo hareketleri
 | `ENTEGRASYON_KODU` | bigint |  | Aktarım kodu |
 | `ENTEGRASYON_ADI` | varchar | 30 | Aktarım adı |
 | `BLADISYONKODU` | bigint |  | Bağlı kaydın numarası (`ADISYONFIS.BLKODU`) |
-| `HRSAHIBI` | bigint |  | Açıklaması bilinmiyor |
+| `HRSAHIBI` | bigint |  | Hareketin sahibi |
 | `HESAPTARIHI` | timestamp |  | Hesap tarihi |
 | `DUZELTILENHESAP` | double precision |  | Düzeltilen hesap |
 | `KDV_ORANI_FLT` | double precision |  | KDV oranı |
@@ -536,7 +538,7 @@ Folyo hareketleri
 | `IC_ENTEGRASYON` | varchar | 30 | İç entegrasyon bilgisi |
 | `SISTEM_ACIKLAMA` | varchar | 500 | Sistem açıklaması |
 | `BLOUHRKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_ODAUCRETHR.BLKODU`) |
-| `CALC_HRSAHIBIKODU` | bigint |  | Açıklaması bilinmiyor |
+| `CALC_HRSAHIBIKODU` | bigint |  | Hareketin sahibi (hesaplanan alan) |
 | `SILINDI_ACIKLAMA` | varchar | 500 | Silinme açıklaması |
 
 **İlişkiler**
@@ -564,7 +566,7 @@ Folyo fişleri
 | `BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
 | `BLREZERVASYONKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_REZERVASYON.BLKODU`) |
 | `KODU` | integer |  | Kod |
-| `BLFOLIOHRFISKODU` | smallint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLFOLIOHRFISKODU` | smallint |  | Folyo hareketinin fiş numarası |
 | `BLFOLIOHRKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_FOLIOHR.BLKODU`) |
 
 **İlişkiler**
@@ -674,8 +676,8 @@ Acentalar
 | `KOMISYONKAPSAM` | smallint |  | Komisyonun kapsamı |
 | `ODAKOMISYONORAN` | double precision |  | Oda komisyon oranı |
 | `EKSTRAKOMISYONORAN` | double precision |  | Ekstra komisyon oranı |
-| `BLPAZARKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLMARKETKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLPAZARKODU` | bigint |  | Pazar tanımının numarası |
+| `BLMARKETKODU` | bigint |  | Market tanımının numarası |
 | `ACENTAKODU` | varchar | 30 | Acenta kodu |
 | `EFATURA_ADR_ID` | varchar | 10 | e-Fatura adres numarası |
 | `RENK_BEKLEME` | integer |  | Bekleyen rezervasyonun rengi |
@@ -776,12 +778,12 @@ Aksiyon (özel dönem) tanımları
 | `ODE2` | integer |  | 2. kuralda ödenen gece |
 | `ODE3` | integer |  | 3. kuralda ödenen gece |
 | `ODE4` | integer |  | 4. kuralda ödenen gece |
-| `KIRILMADA` | smallint |  | Açıklaması bilinmiyor |
-| `TAM_ESLESEN` | smallint |  | Açıklaması bilinmiyor |
+| `KIRILMADA` | smallint |  | Kırılmada uygulama seçeneği |
+| `TAM_ESLESEN` | smallint |  | Tam eşleşme arama seçeneği |
 | `IND_ISL_TUR` | smallint |  | İndirim işlem türü |
 | `IND_ISL_TIP` | smallint |  | İndirim işlem tipi |
 | `IND_GUN` | integer |  | İndirim günü |
-| `ISL_TARIHI` | smallint |  | Açıklaması bilinmiyor |
+| `ISL_TARIHI` | smallint |  | İşlem tarihi seçeneği |
 | `BLDONEMKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_DONEM.BLKODU`) |
 
 **İlişkiler**
@@ -934,7 +936,7 @@ Fiyat dönemleri
 | `FARK_C3_DIGER` | double precision |  | Pansiyon farkı: 3. çocuk, diğer pansiyon |
 | `REZ_BASLANGIC` | timestamp |  | Rezervasyon başlangıcı |
 | `REZ_BITIS` | timestamp |  | Rezervasyon bitişi |
-| `BLERRZDONEMI` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLERRZDONEMI` | bigint |  | Erken rezervasyon döneminin numarası |
 | `KONTRATNO` | varchar | 100 | Kontrat numarası |
 | `GIRIS_GUNLERI` | blob |  | Giriş yapılabilen günler |
 | `CIKIS_GUNLERI` | blob |  | Çıkış yapılabilen günler |
@@ -985,13 +987,14 @@ Dönem pansiyon farkları
 | `COCUK2` | double precision |  | Çocuk 2 |
 | `COCUK3` | double precision |  | Çocuk 3 |
 | `BLDONEMKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_DONEM.BLKODU`) |
-| `BLPANKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLPANKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_PANSIYON_KONSEPT.BLKODU`) |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLDONEMKODU` | [`OTEL_DONEM`](#otel_donem) | BLKODU ile eşleşir * |
+| `BLPANKODU` | [`OTEL_PANSIYON_KONSEPT`](#otel_pansiyon_konsept) | BLKODU ile eşleşir * |
 
 ## OTEL_DONEM_EXTRA_INDIRIM
 
@@ -1156,7 +1159,7 @@ Konsepte dahil stoklar
 | `ARA_GRUBU` | varchar | 35 | Ara grup |
 | `ALT_GRUBU` | varchar | 35 | Alt grup |
 | `AKTIF` | smallint |  | Aktif mi? (1 aktif, 0 pasif) |
-| `BLPKKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLPKKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_PANSIYON_KONSEPT.BLKODU`) |
 | `BLSTOKKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
 
 **İlişkiler**
@@ -1164,6 +1167,7 @@ Konsepte dahil stoklar
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLSTOKKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir * |
+| `BLPKKODU` | [`OTEL_PANSIYON_KONSEPT`](#otel_pansiyon_konsept) | BLKODU ile eşleşir * |
 
 ## OTEL_HESAP_DEPARTMAN
 
@@ -1239,14 +1243,20 @@ Oda envanteri (minibar gibi)
 | `KAYDEDEN` | varchar | 20 | Kaydı açan kullanıcı |
 | `DEGISTIREN` | varchar | 20 | Son değiştiren kullanıcı |
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
-| `BLBIRIMKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLKATEGORIKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLHESAPKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLBIRIMKODU` | bigint |  | Sorumlu birim tanımının numarası |
+| `BLKATEGORIKODU` | bigint |  | Kategori tanımının numarası |
+| `BLHESAPKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_HESAP_DEPARTMAN.BLKODU`) |
 | `ADETI` | integer |  | Adet |
 | `HAZIRLANMA_ZAMANI` | integer |  | Hazırlanma süresi |
 | `TOPLANMA_ZAMANI` | integer |  | Toplanma süresi |
 | `REZERVASYON_ENVANTER` | smallint |  | Rezervasyon envanteri seçeneği |
 | `ENVANTER_ADI` | varchar | 100 | Envanter adı |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `BLHESAPKODU` | [`OTEL_HESAP_DEPARTMAN`](#otel_hesap_departman) | BLKODU ile eşleşir * |
 
 ## OTEL_ENVANTER_FIYAT
 
@@ -1266,7 +1276,7 @@ Envanter fiyatları
 | `SAATLIK_CALISTIR` | smallint |  | Saatlik çalıştırılsın mı? |
 | `AKTIF` | smallint |  | Aktif mi? (1 aktif, 0 pasif) |
 | `ACIKLAMA` | varchar | 500 | Açıklama |
-| `BLFIYATGRUPKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLFIYATGRUPKODU` | bigint |  | Fiyat grubu tanımının numarası |
 
 **İlişkiler**
 
@@ -1298,13 +1308,14 @@ Envanter hareketleri
 | `TOPLAM_TUTAR` | double precision |  | Toplam tutar |
 | `ISK_ORANI` | double precision |  | İskonto oranı |
 | `ISK_TUTARI` | double precision |  | İskonto tutarı |
-| `BLHESAPKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLHESAPKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_HESAP_DEPARTMAN.BLKODU`) |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLENVANTERKODU` | [`OTEL_ENVANTER`](#otel_envanter) | BLKODU ile eşleşir |
+| `BLHESAPKODU` | [`OTEL_HESAP_DEPARTMAN`](#otel_hesap_departman) | BLKODU ile eşleşir * |
 
 ## OTEL_ETKINLIK
 
@@ -1326,23 +1337,23 @@ Etkinlikler
 | `DEGISTIRME_TARIHI` | timestamp |  | Son değişiklik zamanı |
 | `PARA_BIRIMI` | varchar | 4 | Para birimi |
 | `HAZIR` | smallint |  | Hazır mı? |
-| `HESAP_KODU` | blob |  | Hesap kodu |
+| `HESAP_KODU` | blob |  | Hesap kodları |
 | `ETKINLIK_ADI` | varchar | 100 | Etkinlik adı |
 | `KAYDEDEN` | varchar | 20 | Kaydı açan kullanıcı |
 | `DEGISTIREN` | varchar | 20 | Son değiştiren kullanıcı |
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
 | `ACIKLAMA` | varchar | 500 | Açıklama |
 | `BLMUSKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_MUSTERI.BLKODU`) |
-| `BLKONTAKMUSKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLKONTAKMUSKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_MUSTERI.BLKODU`) |
 | `BLPERKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_PERSONEL.BLKODU`) |
-| `BLPAZAR_SGMKODU` | bigint |  | Açıklaması bilinmiyor |
-| `BLKAYNAKKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLSTATUSKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLPAZAR_SGMKODU` | bigint |  | Pazar segmenti tanımının numarası |
+| `BLKAYNAKKODU` | bigint |  | Kaynak tanımının numarası |
+| `BLSTATUSKODU` | bigint |  | Durum tanımının numarası |
 | `KATILIM_SAYISI` | integer |  | Katılımcı sayısı |
 | `OPSIYON_TARIHI` | timestamp |  | Opsiyon tarihi |
 | `KONTRAT_TARIHI` | timestamp |  | Kontrat tarihi |
 | `KESIN_TARIH` | timestamp |  | Kesinleşme tarihi |
-| `BLETKTIPKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLETKTIPKODU` | bigint |  | Etkinlik tipi tanımının numarası |
 | `KONTROL_EDILDI` | smallint |  | Kontrol edilme durumu |
 | `KONTRAT_NUMARASI` | varchar | 40 | Kontrat numarası |
 | `TAMAMLANDI` | smallint |  | Tamamlanma durumu |
@@ -1355,6 +1366,7 @@ Etkinlikler
 | `BLACENTAKODU` | [`OTEL_ACENTA`](#otel_acenta) | BLKODU ile eşleşir |
 | `BLMUSKODU` | [`OTEL_MUSTERI`](#otel_musteri) | BLKODU ile eşleşir * |
 | `BLPERKODU` | [`OTEL_PERSONEL`](#otel_personel) | BLKODU ile eşleşir * |
+| `BLKONTAKMUSKODU` | [`OTEL_MUSTERI`](#otel_musteri) | BLKODU ile eşleşir * |
 
 ## OTEL_GOREVLER
 
@@ -1402,7 +1414,7 @@ Görev hareketleri
 | `ODATIPI` | varchar | 100 | Oda tipi |
 | `BLGOREVATAMAKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_GOREV_ATAMA.BLKODU`) |
 | `BLGOREVKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_GOREVLER.BLKODU`) |
-| `BLGOREVTANIMKODU` | integer |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLGOREVTANIMKODU` | integer |  | Görev tanımının numarası |
 | `GOREVTANIM` | varchar | 10 | Görev tanımı |
 | `BLOKELI` | smallint |  | Oda bloke durumu |
 | `ARIZALI` | smallint |  | Arızalı olma durumu |
@@ -1613,11 +1625,11 @@ Salonlar
 | `KAYDEDEN` | varchar | 20 | Kaydı açan kullanıcı |
 | `DEGISTIREN` | varchar | 20 | Son değiştiren kullanıcı |
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
-| `BLHESAPKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLKULLANIMKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLKAPASITEKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLHESAPKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_HESAP_DEPARTMAN.BLKODU`) |
+| `BLKULLANIMKODU` | bigint |  | Kullanım şekli tanımının numarası |
+| `BLKAPASITEKODU` | bigint |  | Kapasite tanımının numarası |
 | `BOLUNEBILIR_SALON` | blob |  | Bölünebilen salonlar |
-| `BLANASALONKODU` | bigint |  | Aynı tablodaki bağlı kaydın numarası |
+| `BLANASALONKODU` | bigint |  | Ana salonun kayıt numarası |
 | `PAYLASILABILIR` | smallint |  | Paylaşılabilir olma seçeneği |
 | `SALON_TOPLAM_BUYUKLUK` | integer |  | Salonun toplam büyüklüğü |
 | `KAPI_SAYISI` | integer |  | Kapı sayısı |
@@ -1625,6 +1637,12 @@ Salonlar
 | `KAPI_MIN_YUKSEKLIK` | integer |  | En alçak kapının yüksekliği |
 | `KAPI_MAX_GENISLIK` | integer |  | En geniş kapının genişliği |
 | `KAPI_MIN_GENISLIK` | integer |  | En dar kapının genişliği |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `BLHESAPKODU` | [`OTEL_HESAP_DEPARTMAN`](#otel_hesap_departman) | BLKODU ile eşleşir * |
 
 ## OTEL_SALONHR
 
@@ -1644,8 +1662,8 @@ Salon kullanım hareketleri
 | `BITIS_TARIHI` | timestamp |  | Bitiş tarihi |
 | `ACIKLAMA` | varchar | 500 | Açıklama |
 | `BLETKINLIKKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_ETKINLIK.BLKODU`) |
-| `BLOTURMADUZENI` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLFIYATKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLOTURMADUZENI` | bigint |  | Oturma düzeni tanımının numarası |
+| `BLFIYATKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_SALON_FIYAT.BLKODU`) |
 
 **İlişkiler**
 
@@ -1653,6 +1671,7 @@ Salon kullanım hareketleri
 |---|---|---|
 | `BLSALONKODU` | [`OTEL_SALON`](#otel_salon) | BLKODU ile eşleşir |
 | `BLETKINLIKKODU` | [`OTEL_ETKINLIK`](#otel_etkinlik) | BLKODU ile eşleşir * |
+| `BLFIYATKODU` | [`OTEL_SALON_FIYAT`](#otel_salon_fiyat) | BLKODU ile eşleşir * |
 
 ## OTEL_SALON_BAKIM
 
@@ -1692,7 +1711,7 @@ Salon düzenleri
 | `MAX_KAPASITE` | integer |  | En çok kapasite |
 | `VARSAYILAN` | smallint |  | Varsayılan mı? |
 | `AKTIF` | smallint |  | Aktif mi? (1 aktif, 0 pasif) |
-| `BLOTURMADUZENIKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLOTURMADUZENIKODU` | bigint |  | Oturma düzeni tanımının numarası |
 | `HAZIRLANMA_ZAMANI` | integer |  | Hazırlanma süresi |
 | `TOPLANMA_ZAMANI` | integer |  | Toplanma süresi |
 
@@ -1720,7 +1739,7 @@ Salon fiyatları
 | `SAATLIK_CALISTIR` | smallint |  | Saatlik çalıştırılsın mı? |
 | `VARSAYILAN` | smallint |  | Varsayılan mı? |
 | `AKTIF` | smallint |  | Aktif mi? (1 aktif, 0 pasif) |
-| `BLFIYATGRUPKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLFIYATGRUPKODU` | bigint |  | Fiyat grubu tanımının numarası |
 
 **İlişkiler**
 
@@ -1741,7 +1760,7 @@ Salon iletişim bilgileri
 | `BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
 | `BLSALONKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_SALON.BLKODU`) |
 | `NUMARA` | varchar | 30 | Numara |
-| `BLILETISIMTURUKODU` | smallint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLILETISIMTURUKODU` | smallint |  | İletişim türü tanımının numarası |
 
 **İlişkiler**
 
@@ -1872,7 +1891,7 @@ Yemek hizmeti kayıtları
 | `HIZMET` | varchar | 50 | Hizmet |
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
 | `BLRZKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_REZERVASYON.BLKODU`) |
-| `BLHIZKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLHIZKODU` | bigint |  | Hizmet kaydının numarası |
 
 **İlişkiler**
 
@@ -1937,8 +1956,8 @@ Otel ayarları
 | `HESAPKODU_IPTALNOSHOW` | varchar | 30 | İptal ve gelmeme gelirinin hesap kodu |
 | `KONTURUCRET` | double precision |  | Kontör ücreti |
 | `PANSIYONSISTEMI` | smallint |  | Pansiyon sistemi |
-| `WOLVOXESLEME_OTELMUSTERI` | varchar | 30 | Açıklaması bilinmiyor |
-| `WOLVOXESLEME_WOLVOXCARI` | varchar | 30 | Açıklaması bilinmiyor |
+| `WOLVOXESLEME_OTELMUSTERI` | varchar | 30 | Eşleştirmede kullanılan otel müşterisi alanı |
+| `WOLVOXESLEME_WOLVOXCARI` | varchar | 30 | Eşleştirmede kullanılan Wolvox cari alanı |
 | `HESAPKODU_OTELMUSTERI_ALIS` | varchar | 30 | Otel müşterisi alış hesap kodu |
 | `HESAPKODU_OTELMUSTERI` | varchar | 30 | Otel müşterisi hesap kodu |
 | `MUSTERI_KAYIT_ZORUNLU_ALAN` | smallint |  | Müşteri kaydında zorunlu alan seçeneği |
@@ -1954,7 +1973,7 @@ Otel ayarları
 | `RZV_MUSTERI_GRUBU` | varchar | 35 | Rezervasyon müşterisinin grubu |
 | `CALISMA_SISTEMI` | smallint |  | Çalışma sistemi |
 | `ARTIN_AKTIF` | smallint |  | Artin sistemi aktiflik seçeneği |
-| `ARTIN_KONTROL` | smallint |  | Açıklaması bilinmiyor |
+| `ARTIN_KONTROL` | smallint |  | Artin sistemi kontrol seçeneği |
 | `ARTIN_SERVER` | varchar | 50 | Artin sunucusu |
 | `ARTIN_DATABASE` | varchar | 500 | Artin veritabanı |
 | `ARTIN_DB_USERNAME` | varchar | 50 | Artin veritabanı kullanıcı adı |
@@ -1970,19 +1989,19 @@ Otel ayarları
 | `UYARI_EVLILIKGUNU` | smallint |  | Evlilik yıl dönümü uyarısı seçeneği |
 | `KISI_TC_ZORUNLU_ALAN` | blob |  | T.C. vatandaşı için zorunlu alanlar |
 | `KISI_ZORUNLU_ALAN` | blob |  | Kişi kaydında zorunlu alanlar |
-| `RZV_KISI_HESAP` | smallint |  | Açıklaması bilinmiyor |
+| `RZV_KISI_HESAP` | smallint |  | Rezervasyonda kişi hesabı seçeneği |
 | `ACENTA_SOZLESME_UYARI` | smallint |  | Acenta sözleşmesi uyarısı seçeneği |
 | `ACENTA_SOZLESME_UYARI_GUN` | smallint |  | Acenta sözleşmesi uyarısının gün sayısı |
 | `KARALISTE_BELIRT` | smallint |  | Kara listeyi belirtme seçeneği |
 | `SORUNLU_BELIRT` | smallint |  | Sorunlu müşteriyi belirtme seçeneği |
-| `ODAKONAKLAMA_KODU` | double precision |  | Açıklaması bilinmiyor |
-| `ODAKAHVALTI_KODU` | double precision |  | Açıklaması bilinmiyor |
+| `ODAKONAKLAMA_KODU` | double precision |  | Oda konaklama hesabının kodu |
+| `ODAKAHVALTI_KODU` | double precision |  | Oda kahvaltı hesabının kodu |
 | `VRS_RZV_KONTRAT` | bigint |  | Rezervasyonda varsayılan kontrat |
 | `VRS_BANKA` | blob |  | Varsayılan banka bilgisi |
-| `REZMUSTERIKAYIT` | smallint |  | Açıklaması bilinmiyor |
+| `REZMUSTERIKAYIT` | smallint |  | Rezervasyonda müşteri kaydı seçeneği |
 | `MUKERER_ENGELLE` | smallint |  | Mükerrer kaydı engelleme seçeneği |
 | `REZ_FIYAT_DUZENLE` | smallint |  | Rezervasyon fiyatını düzenleme seçeneği |
-| `ROOMPOSTONAY` | smallint |  | Açıklaması bilinmiyor |
+| `ROOMPOSTONAY` | smallint |  | Odaya hesap yazmada onay seçeneği |
 | `OTOMATIK_KIRLIYE_AL` | smallint |  | Odayı otomatik kirliye alma seçeneği |
 | `CHECKIN_SADECE_TEMIZ_ODA` | smallint |  | Yalnızca temiz odaya giriş yapma seçeneği |
 | `OTO_VOUCHER_NO` | smallint |  | Voucher numarasını otomatik verme seçeneği |
@@ -1992,7 +2011,7 @@ Otel ayarları
 | `KONAKLAMA_VERGI_HESAPKODU` | varchar | 30 | Konaklama vergisi hesap kodu |
 | `ETKINLIK_SALON_UYARI` | smallint |  | Etkinlik salonu uyarısı seçeneği |
 | `EFATURAOTOGONDERIM` | smallint |  | e-Faturayı otomatik gönderme seçeneği |
-| `VOUCHER_ENGELLE` | smallint |  | Açıklaması bilinmiyor |
+| `VOUCHER_ENGELLE` | smallint |  | Voucher engelleme seçeneği |
 | `KONAKLAMA_UCRET_DAHIL` | smallint |  | Konaklama vergisinin ücrete dahil olma seçeneği |
 | `KONAKLAMA_VERGI_HESAPKODU_ALIS` | varchar | 30 | Konaklama vergisi alış hesap kodu |
 | `FOLIOHR_OTO_YAZDIR` | smallint |  | Folyo hareketini otomatik yazdırma seçeneği |
@@ -2000,13 +2019,13 @@ Otel ayarları
 | `FATURA_NOT_ODEMETURLERI` | smallint |  | Fatura notuna ödeme türlerini yazma seçeneği |
 | `OTO_MAKBUZ_NO` | smallint |  | Makbuz numarasını otomatik verme seçeneği |
 | `ODA_KARTI_AC` | smallint |  | Oda kartı açma seçeneği |
-| `ODAOGLENYEMEK_KODU` | double precision |  | Açıklaması bilinmiyor |
-| `ODAAKSAMYEMEK_KODU` | double precision |  | Açıklaması bilinmiyor |
-| `BANKETGELIRI_KODU` | double precision |  | Açıklaması bilinmiyor |
+| `ODAOGLENYEMEK_KODU` | double precision |  | Oda öğle yemeği hesabının kodu |
+| `ODAAKSAMYEMEK_KODU` | double precision |  | Oda akşam yemeği hesabının kodu |
+| `BANKETGELIRI_KODU` | double precision |  | Banket geliri hesabının kodu |
 | `FISABC_KULLAN` | smallint |  | Açıklaması bilinmiyor |
-| `NOSHOW_AKTIF_FOLIO` | smallint |  | Açıklaması bilinmiyor |
+| `NOSHOW_AKTIF_FOLIO` | smallint |  | Gelmeyen misafirde folyoyu açık tutma seçeneği |
 | `HITAP_TANIM_KULLAN` | smallint |  | Hitap tanımlarını kullanma seçeneği |
-| `MISAFIR_KULLAN` | smallint |  | Açıklaması bilinmiyor |
+| `MISAFIR_KULLAN` | smallint |  | Misafir kaydı kullanma seçeneği |
 | `ODEMESIZ_FATURA_KULLAN` | smallint |  | Ödemesiz faturaya izin verme seçeneği |
 | `VRS_MUSTERI` | bigint |  | Varsayılan müşteri |
 | `VRS_MUSTERI_ADI` | varchar | 250 | Varsayılan müşterinin adı |
@@ -2059,7 +2078,7 @@ Otel genel tanımları (pansiyon, renk, görev gibi)
 | `KOD` | varchar | 10 | Kod |
 | `TIP` | varchar | 30 | Tip |
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
-| `HRUNNER_ODAKODU` | varchar | 30 | Açıklaması bilinmiyor |
+| `HRUNNER_ODAKODU` | varchar | 30 | HRunner sistemindeki oda kodu |
 | `RENK_KODU` | integer |  | Renk kodu |
 | `SABAH_FREE` | smallint |  | Sabah yemeği ücretsiz seçeneği |
 | `OGLEN_FREE` | smallint |  | Öğle yemeği ücretsiz seçeneği |
@@ -2163,7 +2182,7 @@ Departman haberleşme tanımları
 |---|---|---|---|
 | `BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
 | `BLPERKODU` | bigint |  | Bağlı kaydın numarası (`OTEL_PERSONEL.BLKODU`) |
-| `DEPARTMAN` | blob |  | Departman |
+| `DEPARTMAN` | blob |  | Departmanlar |
 
 **İlişkiler**
 
@@ -2210,7 +2229,7 @@ Otel santral ayarları
 |---|---|---|---|
 | `BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
 | `SANTRAL_AKTIF` | smallint |  | Santralin aktiflik durumu |
-| `SANTRAL_KONTROL` | smallint |  | Açıklaması bilinmiyor |
+| `SANTRAL_KONTROL` | smallint |  | Santral kontrol seçeneği |
 | `SANTRAL_TUR` | integer |  | Santral türü |
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
 | `SANTRAL_SERVER` | varchar | 50 | Santral sunucusu |

@@ -39,7 +39,7 @@
 | `ILI` | varchar | 25 | İl |
 | `ILCESI` | varchar | 25 | İlçe |
 | `OZEL_KODU` | varchar | 20 | Özel kod |
-| `KUL_STOK_FIYATI` | smallint |  | Kullanılacak stok fiyatı |
+| `KUL_STOK_FIYATI` | smallint |  | Kullanılacak stok fiyatının numarası |
 | `IRSALIYE_NO` | varchar | 30 | İrsaliye numarası |
 | `TARIHI` | timestamp |  | Tarih |
 | `VADESI` | timestamp |  | Vade tarihi |
@@ -190,7 +190,7 @@
 | `ENTEGRATOR` | smallint |  | e-Belge entegratörü |
 | `TRS_KAYNAK_PERSONEL` | varchar | 40 | Transferi veren personel |
 | `TRS_HEDEF_PERSONEL` | varchar | 40 | Transferi alan personel |
-| `SEVK_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `SEVK_BLKODU` | bigint |  | Sevk bilgisinin bağlı olduğu kaydın numarası |
 | `IRSALIYE_NO_ERP` | varchar | 30 | Programdaki irsaliye numarası |
 | `EIRSALIYE_MAPCODE` | varchar | 30 | e-İrsaliye eşleme kodu |
 | `EIRSALIYE_SABLONKODU` | varchar | 20 | e-İrsaliye şablon kodu |
@@ -323,9 +323,9 @@
 | `VARYANT_ACIKLAMA` | varchar | 200 | Varyant açıklaması |
 | `PAZ_URUN_BF` | double precision |  | Pazarlamacının ürün birim fiyatı |
 | `DEPOZITO_BLSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
-| `DEPOZITO_BLMASTERKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `DEPOZITO_BLMASTERKODU` | bigint |  | Depozitonun ait olduğu ana satırın numarası |
 | `BLPAKETKODU` | bigint |  | Bağlı kaydın numarası (`STOK_PAKET.BLKODU`) |
-| `BLTRSTLPKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLTRSTLPKODU` | bigint |  | Transfer talebi satırının numarası |
 | `EIRSALIYE_IDIS_ETIKETNO` | varchar | 9 | e-İrsaliyede İDİS etiket numarası |
 
 **İlişkiler**
@@ -439,7 +439,7 @@
 | `EVRAK_NO` | varchar | 30 | Evrak numarası |
 | `BLIRKODU` | bigint |  | Bağlı kaydın numarası (`IRSALIYE.BLKODU`) |
 | `MODUL_ADI` | varchar | 20 | Modül adı |
-| `BLDMKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLDMKODU` | bigint |  | Dış modüldeki belgenin numarası, modül `MODUL` alanında yazar |
 
 **İlişkiler**
 
@@ -503,8 +503,8 @@ Sevkiyatın satırları
 | `BIRIMI` | varchar | 15 | Birim |
 | `VARYANT_KODU` | varchar | 50 | Varyant kodu |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Varyant açıklaması |
-| `BLMODULKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLMODULHRKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLMODULKODU` | bigint |  | Sevk edilen belgenin numarası |
+| `BLMODULHRKODU` | bigint |  | Sevk edilen belge satırının numarası |
 | `YM_MIKTARI` | double precision |  | Yarı mamul miktarı |
 
 **İlişkiler**
@@ -537,7 +537,7 @@ Sevkiyat sayım kayıtları
 | `VARYANT_KODU` | varchar | 50 | Varyant kodu |
 | `BLDTKODU` | bigint |  | Bağlı detay satırının numarası |
 | `ALTURUN_KAYNAK` | varchar | 10 | Alt ürünün kaynağı |
-| `ALTURUN_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `ALTURUN_BLKODU` | bigint |  | Alt ürün kaydının numarası |
 | `ALTURUN_BLSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
 | `YM_MIKTARI` | double precision |  | Yarı mamul miktarı |
 

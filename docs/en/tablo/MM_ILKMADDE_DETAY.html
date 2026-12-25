@@ -41,16 +41,19 @@
 <tr><td><code>MALIYET_TIPI</code></td><td>Cost type</td><td>smallint</td></tr>
 <tr><td><code>MALIYET_EK</code></td><td>Additional cost</td><td>smallint</td></tr>
 <tr><td><code>MALIYET_TUTARI</code></td><td>Cost amount</td><td>double precision</td></tr>
-<tr><td><code>BLIMKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>BLURTKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>BLURTDTKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLIMKODU</code></td><td>Number of the linked record (<code>MM_ILKMADDE.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLURTKODU</code></td><td>Number of the production record</td><td>bigint</td></tr>
+<tr><td><code>BLURTDTKODU</code></td><td>Number of the production line</td><td>bigint</td></tr>
 <tr><td><code>BLPARENTKODU</code></td><td>Number of the parent record</td><td>bigint</td></tr>
 <tr><td><code>SERILOT_MALIYET_ESLESTIR</code></td><td>Option to match cost by serial or lot</td><td>smallint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLIMKODU</code></td><td><a href="MM_ILKMADDE.html"><code>MM_ILKMADDE</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="MM_ILKMADDE_SERINO.html"><code>MM_ILKMADDE_SERINO</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/13-maliyet.md#mm_ilkmadde_detay">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

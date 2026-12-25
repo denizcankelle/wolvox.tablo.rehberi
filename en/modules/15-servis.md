@@ -45,7 +45,7 @@ Service slips
 | `ILI` | varchar | 25 | Province |
 | `ILCESI` | varchar | 25 | District |
 | `OZEL_KODU` | varchar | 20 | Special code |
-| `KUL_STOK_FIYATI` | smallint |  | Item price to use |
+| `KUL_STOK_FIYATI` | smallint |  | Number of the stock price to use |
 | `SERVIS_NO` | varchar | 30 | Service slip number |
 | `GRUBU` | varchar | 35 | Main group |
 | `KDV_DURUMU` | smallint |  | VAT status (included or excluded) |
@@ -467,13 +467,14 @@ Products in a service contract
 |---|---|---|---|
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `BLMASKODU` | bigint |  | Number of the parent record |
-| `BLCARISERVISKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLCARISERVISKODU` | bigint |  | Number of the linked record (`CARI_SERVIS.BLKODU`) |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLMASKODU` | [`SERVIS_SOZLESME`](#servis_sozlesme) | matches BLKODU * |
+| `BLCARISERVISKODU` | [`CARI_SERVIS`](04-cari.md#cari_servis) | matches BLKODU * |
 
 ## SERVIS_DISSRV
 
@@ -528,7 +529,7 @@ External module links of a service slip
 | `EVRAK_NO` | varchar | 30 | Document number |
 | `MODUL_ADI` | varchar | 20 | Module name |
 | `BLSRVKODU` | bigint |  | Number of the linked record (`SERVIS.BLKODU`) |
-| `BLDMKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLDMKODU` | bigint |  | Number of the document in the external module; the module is in the `MODUL` field |
 
 **Related tables**
 
@@ -652,7 +653,7 @@ Technical support records
 | `ENTEGRASYON` | varchar | 30 | Link to the module that created the movement |
 | `ADRESI` | varchar | 250 | Address |
 | `BILDIRIMSEKLI` | smallint |  | How it was reported |
-| `BLCRSRKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLCRSRKODU` | bigint |  | Number of the linked record (`CARI_SERVIS.BLKODU`) |
 | `DESTEK_SURESI` | smallint |  | Support duration |
 
 **Related tables**
@@ -661,3 +662,4 @@ Technical support records
 |---|---|---|
 | `BLCRKODU` | [`CARI`](04-cari.md#cari) | matches BLKODU |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
+| `BLCRSRKODU` | [`CARI_SERVIS`](04-cari.md#cari_servis) | matches BLKODU * |

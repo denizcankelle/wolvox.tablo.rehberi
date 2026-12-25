@@ -177,17 +177,17 @@ Customer and vendor cards
 | `WEB_USER_NAME` | varchar | 50 | Web user name |
 | `WEB_USER_PASSW` | varchar | 32 | Web user password |
 | `PDA_ENTEGRASYON` | varchar | 50 | Handheld terminal integration data |
-| `PAZ_BLCRKODU` | bigint |  | Number of the linked record in the same table |
+| `PAZ_BLCRKODU` | bigint |  | Account record number of the salesperson |
 | `SERVIS_PERSONELI` | smallint |  | Service staff option |
 | `POTANSIYELMUSTERIDURUMU` | smallint |  | Lead status |
 | `POTANSIYELMUSTERIKAYNAGI` | smallint |  | Lead source |
 | `YILLIKKAZANC` | double precision |  | Annual earnings |
 | `CALISANSAYISI` | smallint |  | Number of employees |
 | `RATING` | smallint |  | Rating |
-| `USTPAZ_BLKODU` | bigint |  | Number of the linked record in the same table |
+| `USTPAZ_BLKODU` | bigint |  | Account record number of the senior salesperson |
 | `USTPAZ_BAGTARIHI` | timestamp |  | Date linked to the senior salesperson |
 | `KAN_GRUBU` | varchar | 10 | Blood type |
-| `ZP_UYE_PRIMI_VERILDI` | smallint |  | Whether the member bonus was given |
+| `ZP_UYE_PRIMI_VERILDI` | smallint |  | Whether the chain marketing member bonus was given |
 | `OFFLINEBLCRKODU` | bigint |  | Record number in offline work |
 | `KAREKOD_TRSALAN` | varchar | 32 | QR code transfer field |
 | `ALICI_GRUBU` | smallint |  | Buyer group |
@@ -277,13 +277,13 @@ Customer and vendor movements (debit and credit)
 | `EDF_BELGE_TURU_DIG` | varchar | 30 | E-ledger other document type note |
 | `OFFLINE_GUID` | varchar | 40 | Offline synchronisation ID |
 | `BLITHALATKODU` | bigint |  | Number of the linked record (`ITHALAT.BLKODU`) |
-| `BLTRANSFERKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `TEMINAT_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLTRANSFERKODU` | bigint |  | Number of the opposite transaction in a transfer |
+| `TEMINAT_BLKODU` | bigint |  | Number of the collateral record |
 | `KK_VADE_ERTELEME` | smallint |  | Credit card payment deferral |
 | `ENT_GRUBU` | varchar | 35 | Integration group |
 | `ENT_ARA_GRUBU` | varchar | 35 | Integration middle group |
 | `ENT_ALT_GRUBU` | varchar | 35 | Integration subgroup |
-| `FIN_TRANSEFER_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `FIN_TRANSEFER_BLKODU` | bigint |  | Number of the finance transfer record |
 
 **Related tables**
 
@@ -452,7 +452,7 @@ Ageing periods
 | `BTS_TARIHI9` | timestamp |  | End date 9 |
 | `BSL_TARIHI10` | timestamp |  | Start date 10 |
 | `BTS_TARIHI10` | timestamp |  | End date 10 |
-| `USERID` | bigint |  | Meaning not known |
+| `USERID` | bigint |  | User number |
 | `BSL_TARIHI11` | timestamp |  | Start of period 11 |
 | `BTS_TARIHI11` | timestamp |  | End of period 11 |
 | `BSL_TARIHI12` | timestamp |  | Start of period 12 |
@@ -603,13 +603,14 @@ Additional deductions for an account
 | `BLMASKODU` | bigint |  | Number of the parent record |
 | `KESINTI_ORANI` | double precision |  | Deduction rate |
 | `KESINTI_SABIT_TUTAR` | double precision |  | Fixed deduction amount |
-| `BLTNMKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLTNMKODU` | bigint |  | Number of the linked record (`FATURA_KESINTI_TANIM.BLKODU`) |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLMASKODU` | [`CARI`](#cari) | matches BLKODU * |
+| `BLTNMKODU` | [`FATURA_KESINTI_TANIM`](06-fatura.md#fatura_kesinti_tanim) | matches BLKODU * |
 
 ## CARI_SERVIS
 

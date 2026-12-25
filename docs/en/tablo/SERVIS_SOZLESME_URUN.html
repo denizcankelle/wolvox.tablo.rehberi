@@ -22,11 +22,12 @@
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>BLKODU</code></td><td>Record number (primary key)</td><td>bigint</td></tr>
 <tr><td><code>BLMASKODU</code></td><td>Number of the parent record</td><td>bigint</td></tr>
-<tr><td><code>BLCARISERVISKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLCARISERVISKODU</code></td><td>Number of the linked record (<code>CARI_SERVIS.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLMASKODU</code></td><td><a href="SERVIS_SOZLESME.html"><code>SERVIS_SOZLESME</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLCARISERVISKODU</code></td><td><a href="CARI_SERVIS.html"><code>CARI_SERVIS</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/15-servis.md#servis_sozlesme_urun">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

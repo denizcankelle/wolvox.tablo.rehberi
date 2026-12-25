@@ -34,7 +34,7 @@
 <tr><td><code>ILI</code></td><td>Province</td><td>varchar (25)</td></tr>
 <tr><td><code>ILCESI</code></td><td>District</td><td>varchar (25)</td></tr>
 <tr><td><code>OZEL_KODU</code></td><td>Special code</td><td>varchar (20)</td></tr>
-<tr><td><code>KUL_STOK_FIYATI</code></td><td>Item price to use</td><td>smallint</td></tr>
+<tr><td><code>KUL_STOK_FIYATI</code></td><td>Number of the stock price to use</td><td>smallint</td></tr>
 <tr><td><code>FATURA_NO</code></td><td>Invoice number</td><td>varchar (30)</td></tr>
 <tr><td><code>TARIHI</code></td><td>Date</td><td>timestamp</td></tr>
 <tr><td><code>VADESI</code></td><td>Due date</td><td>timestamp</td></tr>
@@ -213,7 +213,7 @@
 <tr><td><code>GM_FAT_IND_DONEMI</code></td><td>Deduction period of the invoice</td><td>varchar (6)</td></tr>
 <tr><td><code>GM_ARACI_VRTC</code></td><td>Tax or national ID number of the intermediary</td><td>varchar (11)</td></tr>
 <tr><td><code>YEVMIYE_BELGETURU</code></td><td>Journal document type</td><td>varchar (10)</td></tr>
-<tr><td><code>SEVK_BLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>SEVK_BLKODU</code></td><td>Number of the record the shipping data comes from</td><td>bigint</td></tr>
 <tr><td><code>EFATURA_SABLONKODU</code></td><td>e-Invoice template code</td><td>varchar (20)</td></tr>
 <tr><td><code>EFATURA_MAILGOND</code></td><td>Status of sending the e-Invoice by email</td><td>smallint</td></tr>
 <tr><td><code>EFATURA_MAPCODE</code></td><td>e-Invoice mapping code</td><td>varchar (30)</td></tr>

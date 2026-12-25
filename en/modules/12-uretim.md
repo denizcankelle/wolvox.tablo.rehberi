@@ -92,11 +92,11 @@ Simple production slips
 | `S_TPL_TOPLAM_MALIYET` | double precision |  | Grand total cost in the result |
 | `S_FIRE_ORANI` | double precision |  | Waste rate in the result |
 | `S_NET_URETILEN` | double precision |  | Net quantity produced in the result |
-| `S_BRM_URETIM_FIREMLYT` | double precision |  | Meaning not known |
+| `S_BRM_URETIM_FIREMLYT` | double precision |  | Unit production waste cost in the result |
 | `S_URETIM_TARIHI` | timestamp |  | Production date in the result |
 | `S_URETIM_ACIKLAMA` | varchar | 100 | Production note in the result |
 | `SUBE_ORTAK` | smallint |  | Option to share between branches |
-| `BLRECETEKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLRECETEKODU` | bigint |  | Number of the recipe record |
 | `ENTEGRASYON_YAPILDI` | smallint |  | Whether the integration was done |
 | `BLSPHRKODU` | bigint |  | Number of the linked record (`SIPARISHR.BLKODU`) |
 
@@ -181,7 +181,7 @@ Splitting slips in simple production
 | `DEGISTIREN` | varchar | 20 | User who last changed the record |
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
 | `DIGER_MALIYETLER` | double precision |  | Other costs |
-| `BLRECETEKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLRECETEKODU` | bigint |  | Number of the recipe record |
 
 ## BASIT_URETIM_PRC_KAYNAK
 
@@ -274,8 +274,8 @@ Production orders
 | `BITIS_TARIHI` | timestamp |  | End date |
 | `BASLAMA_TARIHI` | timestamp |  | Start date |
 | `TESLIM_TARIHI` | timestamp |  | Delivery date |
-| `RESMI_TATIL` | varchar | 30 | Is a public holiday? |
-| `ISEMRI_ZAMAN` | smallint |  | Work order time |
+| `RESMI_TATIL` | varchar | 30 | Public holiday definition |
+| `ISEMRI_ZAMAN` | smallint |  | Time choice on work orders |
 | `ISEMRI_TOLERANS` | smallint |  | Work order tolerance |
 | `URETIM_ADI` | varchar | 50 | Production name |
 | `OZEL_KODU` | varchar | 20 | Special code |
@@ -371,8 +371,8 @@ Lines of a production order
 | `MIKTARI_STOK_KULLAN` | double precision |  | Quantity to use from stock |
 | `MALIYET_GERIDONUSUM_PLN` | double precision |  | Planned recycling cost |
 | `SERILOT_MALIYET_ESLESTIR` | smallint |  | Option to match cost by serial or lot |
-| `BLSTOKEKOZL_KODU` | bigint |  | Meaning not known |
-| `RCTEDT_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLSTOKEKOZL_KODU` | bigint |  | Number of the extra attribute record |
+| `RCTEDT_BLKODU` | bigint |  | Number of the recipe record |
 | `AGAC_FONT_RENK` | integer |  | Font colour in the product tree |
 | `AGAC_ZEMIN_RENK` | integer |  | Background colour in the product tree |
 
@@ -451,18 +451,19 @@ Operations of a production order
 | `ACIKLAMA_2` | varchar | 100 | Description 2 |
 | `SIRA_NO` | integer |  | Line number |
 | `KALITE_KONTROL` | smallint |  | Quality check |
-| `BLOPERASYONKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLOPERASYONKODU` | bigint |  | Number of the linked record (`MRP_OPERASYON.BLKODU`) |
 | `BLURKODU` | bigint |  | Number of the linked record (`MRP_EMIRLERI.BLKODU`) |
 | `BLHRKODU` | bigint |  | Number of the linked transaction line |
 | `FIRE_ALTURUN` | double precision |  | Waste on the sub-product |
 | `MIKTARI_URETILEBILIR` | double precision |  | Quantity that can be produced |
-| `HAMMADDE_BLKODU` | blob |  | Number of the linked record; the target table is not certain |
+| `HAMMADDE_BLKODU` | blob |  | Record numbers of the raw materials used |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLURKODU` | [`MRP_EMIRLERI`](#mrp_emirleri) | matches BLKODU * |
+| `BLOPERASYONKODU` | [`MRP_OPERASYON`](#mrp_operasyon) | matches BLKODU * |
 
 ## MRP_EMIRLERI_MAKINE
 
@@ -574,7 +575,7 @@ Lines of a work order
 | `BLURHRKODU` | bigint |  | Number of the linked record (`MRP_EMIRLERI_DETAY.BLKODU`) |
 | `BLOPRKODU` | bigint |  | Number of the linked record (`MRP_EMIRLERI_OPERASYON.BLKODU`) |
 | `OTO_UYARI` | smallint |  | Automatic alert option |
-| `BLMKZKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLMKZKODU` | bigint |  | Number of the lost time record |
 
 **Related tables**
 
@@ -963,8 +964,8 @@ Quality checks of a production order
 | `OLCULEN_MIKTAR` | double precision |  | Measured quantity |
 | `BLURKODU` | bigint |  | Number of the linked record (`MRP_EMIRLERI.BLKODU`) |
 | `MAX_RED_MIKTARI` | double precision |  | Maximum rejected quantity |
-| `BLSTKKKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLRESIMKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLSTKKKODU` | bigint |  | Number of the linked record (`STOK_MRP_KK.BLKODU`) |
+| `BLRESIMKODU` | bigint |  | Number of the picture record |
 
 **Related tables**
 
@@ -973,6 +974,7 @@ Quality checks of a production order
 | `BLISEMRIKODU` | [`MRP_EMIRLERI_IS_EMRI`](#mrp_emirleri_is_emri) | matches BLKODU |
 | `BLISDTKODU` | [`MRP_EMIRLERI_IS_EMRI_DETAY`](#mrp_emirleri_is_emri_detay) | matches BLKODU * |
 | `BLURKODU` | [`MRP_EMIRLERI`](#mrp_emirleri) | matches BLKODU * |
+| `BLSTKKKODU` | [`STOK_MRP_KK`](#stok_mrp_kk) | matches BLKODU * |
 
 ## MRP_EMIRLERI_KALITE_SONUCLAR
 
@@ -1020,7 +1022,7 @@ Production order versions
 | `KAYDEDEN` | varchar | 20 | User who created the record |
 | `ONAY_TARIHI` | timestamp |  | Approval date |
 | `ONAYLAYAN` | varchar | 20 | Approver |
-| `BLMASPARENTKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLMASPARENTKODU` | bigint |  | Number of the main parent line |
 
 **Related tables**
 
@@ -1096,8 +1098,14 @@ Machines
 | `YETKILI_PERSONELLER` | blob |  | Authorised staff |
 | `ELEKTRIK_TUKETIMI` | double precision |  | Electricity consumption |
 | `DOGALGAZ_TUKETIMI` | double precision |  | Natural gas consumption |
-| `IM_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `IM_BLKODU` | bigint |  | Number of the linked record (`MRP_IS_MERKEZI.BLKODU`) |
 | `MESAI_GRUBU` | varchar | 300 | Shift group |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `IM_BLKODU` | [`MRP_IS_MERKEZI`](#mrp_is_merkezi) | matches BLKODU * |
 
 ## MRP_MAKINE_PERSONEL
 
@@ -1144,7 +1152,7 @@ Items produced on a machine
 | `OPERASYON_TANIMI` | varchar | 50 | Operation definition |
 | `BIRIMI` | varchar | 15 | Unit |
 | `STOKKODU` | varchar | 30 | Item code |
-| `BLOPERASYONKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLOPERASYONKODU` | bigint |  | Number of the linked record (`MRP_OPERASYON.BLKODU`) |
 
 **Related tables**
 
@@ -1152,6 +1160,7 @@ Items produced on a machine
 |---|---|---|
 | `BLMASKODU` | [`MRP_MAKINE`](#mrp_makine) | matches BLKODU * |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
+| `BLOPERASYONKODU` | [`MRP_OPERASYON`](#mrp_operasyon) | matches BLKODU * |
 
 ## MRP_MAKINE_BAKIM_TANIM
 
@@ -1168,7 +1177,7 @@ Machine maintenance definitions
 | `TANIMI` | varchar | 30 | Definition |
 | `PERSONEL` | varchar | 30 | Staff |
 | `ACIKLAMA` | varchar | 150 | Description |
-| `RESMI_TATIL` | varchar | 30 | Is a public holiday? |
+| `RESMI_TATIL` | varchar | 30 | Public holiday definition |
 | `BAKIM_ARALIGI_GUN` | smallint |  | Maintenance interval in days |
 | `BAKIM_ARALIGI_AY` | smallint |  | Maintenance interval in months |
 
@@ -1298,7 +1307,7 @@ Production quality check definitions of an item
 | `OLCUM_YONTEMI` | varchar | 40 | Measurement method |
 | `OLCUM_TIPI` | smallint |  | Measurement type |
 | `STANDART_DEGER` | double precision |  | Standard value |
-| `OPRS_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `OPRS_BLKODU` | bigint |  | Number of the linked record (`MRP_OPERASYON.BLKODU`) |
 | `OPRS_TANIMI` | varchar | 50 | Operation name |
 
 **Related tables**
@@ -1306,6 +1315,7 @@ Production quality check definitions of an item
 | Field | Table | Condition |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
+| `OPRS_BLKODU` | [`MRP_OPERASYON`](#mrp_operasyon) | matches BLKODU * |
 
 ## URETIM_SERILOT
 
@@ -1347,7 +1357,7 @@ Temporary calculation lines for production order cost
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `BLURKODU` | bigint |  | Number of the linked record (`MRP_EMIRLERI.BLKODU`) |
 | `BLURHRKODU` | bigint |  | Number of the linked record (`MRP_EMIRLERI_DETAY.BLKODU`) |
-| `USER_ID` | bigint |  | Meaning not known |
+| `USER_ID` | bigint |  | User number |
 | `YARIMAMUL_MALIYETI` | double precision |  | Semi-finished product cost |
 | `ELEKTRIK_MALIYETI` | double precision |  | Electricity cost |
 | `PERSONEL_MALIYETI` | double precision |  | Staff cost |

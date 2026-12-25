@@ -85,8 +85,8 @@ Stok hareketleri (giriş ve çıkış)
 | `KAYIT_TARIHI` | timestamp |  | Kayıt zamanı |
 | `VARYANT_KODU` | varchar | 50 | Varyant kodu |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Varyant açıklaması |
-| `BLDEPOTRS_KODU` | bigint |  | Açıklaması bilinmiyor |
-| `BLSAYIMKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLDEPOTRS_KODU` | bigint |  | Depo transferi kaydının numarası |
+| `BLSAYIMKODU` | bigint |  | Bağlı kaydın numarası (`STOK_SAYIM_SONUC.BLKODU`) |
 | `KPB_GMIK_M` | double precision |  | Ana para birimi hesabında giren miktar |
 | `KPB_GFYT_M` | double precision |  | Ana para biriminde giriş fiyatı |
 | `KPB_CMIK_M` | double precision |  | Ana para birimi hesabında çıkan miktar |
@@ -102,6 +102,7 @@ Stok hareketleri (giriş ve çıkış)
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
 | `BLFHKODU` | [`FATURAHR`](06-fatura.md#faturahr) | BLKODU ile eşleşir |
+| `BLSAYIMKODU` | [`STOK_SAYIM_SONUC`](#stok_sayim_sonuc) | BLKODU ile eşleşir |
 
 ## STOKHR_MALIYET
 
@@ -154,9 +155,9 @@ Stok ayrıntı hareketleri
 | `BIRIM_FIYATI` | double precision |  | Birim fiyatı |
 | `MIKTARI` | double precision |  | Miktar |
 | `BLHRKODU` | bigint |  | Bağlı hareket satırının numarası |
-| `BLDETAY_KODU` | smallint |  | Açıklaması bilinmiyor |
-| `BLDETAY_PARENTKODU` | bigint |  | Açıklaması bilinmiyor |
-| `OZEL_DEGER_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLDETAY_KODU` | smallint |  | Ek detay kaydının numarası |
+| `BLDETAY_PARENTKODU` | bigint |  | Üst ek detay kaydının numarası |
+| `OZEL_DEGER_BLKODU` | bigint |  | Özel değer kaydının numarası |
 | `ZORUNLU_TANIM` | smallint |  | Zorunlu tanım seçeneği |
 | `PARENT_TANIMI` | varchar | 50 | Üst kaydın tanımı |
 
@@ -385,13 +386,14 @@ Depo sayım kayıtları
 | `ACIKLAMA` | varchar | 50 | Açıklama |
 | `SERINO` | varchar | 40 | Seri numarası |
 | `SOURCE_APP` | varchar | 20 | Kaydı oluşturan uygulama |
-| `BLSAYIMKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLSAYIMKODU` | bigint |  | Bağlı kaydın numarası (`STOK_SAYIM_SONUC.BLKODU`) |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
+| `BLSAYIMKODU` | [`STOK_SAYIM_SONUC`](#stok_sayim_sonuc) | BLKODU ile eşleşir |
 
 ## SERI_NO
 
@@ -576,7 +578,7 @@ Sipariş edilecek stokların listesi
 | `OZEL_KODU` | varchar | 20 | Özel kod |
 | `BIRIMI` | varchar | 15 | Birim |
 | `VARYANT_KODU` | varchar | 50 | Varyant kodu |
-| `BLTEDKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLTEDKODU` | bigint |  | Tedarikçinin kayıt numarası |
 | `TLP_DEPO_ADI` | varchar | 30 | Talep eden deponun adı |
 | `HDF_SUBE_KODU` | varchar | 30 | Hedef şube kodu |
 | `HDF_DEPO_ADI` | varchar | 30 | Hedef deponun adı |

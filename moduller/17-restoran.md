@@ -88,12 +88,12 @@ Adisyon fişleri
 | `BLGRKODU` | bigint |  | Bağlı grup kaydının numarası |
 | `ALARMTARIH` | timestamp |  | Alarm zamanı |
 | `INDIRIMVAR` | smallint |  | İndirim olma durumu |
-| `RESMIADISYONSONSATIR` | smallint |  | Açıklaması bilinmiyor |
+| `RESMIADISYONSONSATIR` | smallint |  | Resmî adisyonda son satır |
 | `OTOMATIKEKSTRA` | double precision |  | Otomatik ekstra tutarı |
 | `KREDIKARTBLKODU` | bigint |  | Bağlı kaydın numarası (`KREDILIKART.BLKODU`) |
 | `ADISYONNO_GORUNTU` | varchar | 20 | Adisyon numarasının görünen biçimi |
 | `IPTALTOPLAM` | double precision |  | İptal toplamı |
-| `PAKETICDIS` | smallint |  | Açıklaması bilinmiyor |
+| `PAKETICDIS` | smallint |  | Paketin iç veya dış ayrımı |
 | `CARIGRUBU` | varchar | 35 | Cari grubu |
 | `ADISYONNO_PRINT` | varchar | 20 | Adisyon numarasının yazdırılan biçimi |
 | `IPTALTOPLAM_DVZ` | double precision |  | İptal toplamı, döviz |
@@ -106,8 +106,8 @@ Adisyon fişleri
 | `TSM_DURUMU` | smallint |  | TSM durumu |
 | `YSEPETI_DURUMU` | smallint |  | Yemeksepeti durumu |
 | `FISTIPIKODU` | bigint |  | Bağlı kaydın numarası (`ADISYON_FISTIPI.BLKODU`) |
-| `PRINTSESSIONID` | bigint |  | Açıklaması bilinmiyor |
-| `TSM_IDKODU` | bigint |  | Açıklaması bilinmiyor |
+| `PRINTSESSIONID` | bigint |  | Yazdırma oturumunun numarası |
+| `TSM_IDKODU` | bigint |  | TSM kaydının numarası |
 | `TIPTOPLAMI` | double precision |  | Bahşiş toplamı |
 | `TIPTOPLAMI_DVZ` | double precision |  | Bahşiş toplamı, döviz |
 | `SON_YAZDIRMA_TARIHI` | timestamp |  | Son yazdırma zamanı |
@@ -144,8 +144,8 @@ Adisyon fişleri
 | `KIOSK` | smallint |  | Kiosk siparişi seçeneği |
 | `TSMGUID` | varchar | 40 | TSM kayıt kimliği |
 | `TSMSEND` | smallint |  | TSM'ye gönderilme durumu |
-| `HH_INDIRIM` | double precision |  | Mutlu saat indirimi |
-| `HH_INDIRIM_DVZ` | double precision |  | Mutlu saat indirimi, döviz |
+| `HH_INDIRIM` | double precision |  | İndirimli saat indirimi |
+| `HH_INDIRIM_DVZ` | double precision |  | İndirimli saat indirimi, döviz |
 
 **İlişkiler**
 
@@ -198,14 +198,14 @@ Adisyonun ürün satırları
 | `GRUP_ADI_ALT` | varchar | 35 | Alt grup adı |
 | `SURE_MIKTARI` | integer |  | Süre miktarı |
 | `SURE_ACILIS_TOPLAM` | double precision |  | Süre açılış toplamı |
-| `ACIKLAMAHRKODU` | bigint |  | Açıklaması bilinmiyor |
+| `ACIKLAMAHRKODU` | bigint |  | Açıklamanın bağlı olduğu satırın numarası |
 | `TEMELFIYAT` | double precision |  | Temel fiyat |
-| `ACIKLAMABLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `ACIKLAMABLKODU` | bigint |  | Açıklama kaydının numarası |
 | `YAZDIRILAN_MIKTAR` | double precision |  | Yazdırılan miktar |
 | `SUREBASLAMATARIHI` | timestamp |  | Sürenin başlama zamanı |
 | `SUREBITISTARIHI` | timestamp |  | Sürenin bitiş zamanı |
-| `BLONODEMEKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLMUTFAKPRINTKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLONODEMEKODU` | bigint |  | Bağlı kaydın numarası (`ONODEME_SATIS.BLKODU`) |
+| `BLMUTFAKPRINTKODU` | bigint |  | Bağlı kaydın numarası (`ADISYONMUTFAKPRINT.BLKODU`) |
 | `IKRAMDURUM` | smallint |  | İkram durumu |
 | `IKRAMFIYAT` | double precision |  | İkram fiyatı |
 | `IPTALEDEN` | varchar | 101 | İptal eden |
@@ -213,12 +213,12 @@ Adisyonun ürün satırları
 | `TESLIMZAMAN` | timestamp |  | Teslim zamanı |
 | `SERVISSURESI` | integer |  | Servis süresi |
 | `TESLIMGECENSURE` | integer |  | Teslime kadar geçen süre |
-| `ACIKLAMAHRKODU2` | bigint |  | Açıklaması bilinmiyor |
-| `BLGARSONKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLPRINTHRKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `ACIKLAMAHRKODU2` | bigint |  | Açıklamanın bağlı olduğu ikinci satırın numarası |
+| `BLGARSONKODU` | bigint |  | Garsonun kayıt numarası |
+| `BLPRINTHRKODU` | bigint |  | Bağlı kaydın numarası (`ADISYONHAREKETPRINT.BLKODU`) |
 | `URUNADI_YD` | varchar | 250 | Ürünün yabancı dildeki adı |
 | `MARSZAMAN` | timestamp |  | Marş zamanı |
-| `PRINTSESSIONID` | bigint |  | Açıklaması bilinmiyor |
+| `PRINTSESSIONID` | bigint |  | Yazdırma oturumunun numarası |
 | `HRTIPI` | smallint |  | Hareket tipi |
 | `MIKTARGIRISIPASIF` | smallint |  | Miktar girişini kapatma seçeneği |
 | `KDV_ISTISNA_KODU` | varchar | 6 | KDV istisna kodu |
@@ -227,7 +227,7 @@ Adisyonun ürün satırları
 | `MASAAKTARIM` | smallint |  | Masa aktarımı durumu |
 | `IKRAMTARIHI` | timestamp |  | İkram zamanı |
 | `SRVROBOT_MIKTARI` | double precision |  | Servis robotuna verilen miktar |
-| `HH_INDIRIMORANI` | double precision |  | Mutlu saat indirim oranı |
+| `HH_INDIRIMORANI` | double precision |  | İndirimli saat indirim oranı |
 
 **İlişkiler**
 
@@ -235,6 +235,9 @@ Adisyonun ürün satırları
 |---|---|---|
 | `BLFISKODU` | [`ADISYONFIS`](#adisyonfis) | BLKODU ile eşleşir |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
+| `BLONODEMEKODU` | [`ONODEME_SATIS`](16-perakende.md#onodeme_satis) | BLKODU ile eşleşir * |
+| `BLMUTFAKPRINTKODU` | [`ADISYONMUTFAKPRINT`](#adisyonmutfakprint) | BLKODU ile eşleşir * |
+| `BLPRINTHRKODU` | [`ADISYONHAREKETPRINT`](#adisyonhareketprint) | BLKODU ile eşleşir * |
 
 ## ADISYONODEME
 
@@ -505,14 +508,16 @@ Mutfağa gönderilen mesajlar
 | `ZAMAN` | timestamp |  | Zaman |
 | `MUTFAKNO` | smallint |  | Mutfak numarası |
 | `KIME` | varchar | 50 | Mesajın alıcısı |
-| `BLFISHRKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLORJFISHRKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLFISHRKODU` | bigint |  | Bağlı kaydın numarası (`ADISYONHAREKET.BLKODU`) |
+| `BLORJFISHRKODU` | bigint |  | Bağlı kaydın numarası (`ADISYONHAREKET.BLKODU`) |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLFISKODU` | [`ADISYONFIS`](#adisyonfis) | BLKODU ile eşleşir |
+| `BLFISHRKODU` | [`ADISYONHAREKET`](#adisyonhareket) | BLKODU ile eşleşir * |
+| `BLORJFISHRKODU` | [`ADISYONHAREKET`](#adisyonhareket) | BLKODU ile eşleşir * |
 
 ## ADISYON_FISTIPI
 
@@ -537,7 +542,7 @@ Adisyon fiş tipleri
 | `TUTAR_YUZDE` | smallint |  | Tutar yüzdesi |
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
 | `SERVIS_BEDELI_KULLAN` | smallint |  | Servis bedeli kullanma seçeneği |
-| `KISIBASI_GENEL` | smallint |  | Açıklaması bilinmiyor |
+| `KISIBASI_GENEL` | smallint |  | Kişi başı veya genel ayrımı |
 
 **İlişkiler**
 
@@ -558,8 +563,8 @@ Bölüm eşleştirmeleri
 | `BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
 | `TIP` | varchar | 5 | Tip |
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
-| `BLKODU_MASTER` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLKODU_BOLUM` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLKODU_MASTER` | bigint |  | Ana kaydın numarası |
+| `BLKODU_BOLUM` | bigint |  | Eşleşen bölümün numarası |
 
 ## ADISYON_DISKO_FIYAT
 
@@ -806,7 +811,7 @@ Süreli masa tarifeleri
 | `UCRET24` | double precision |  | 24. dilimin ücreti |
 | `SONRAKIHERSAAT` | double precision |  | Sonraki her saatin ücreti |
 | `SONRAKIDILIM` | smallint |  | Sonraki dilim |
-| `BLMASTERKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLMASTERKODU` | bigint |  | Ana tarifenin numarası |
 | `TARIFETIPI` | smallint |  | Tarife tipi |
 | `ACILISUCRETI` | double precision |  | Açılış ücreti |
 | `ARTISUCRETI` | double precision |  | Artış ücreti |
@@ -867,7 +872,7 @@ Süreli masa tarifeleri
 | `GECERLI_MASA_GRUPLAR` | blob |  | Geçerli masa grupları |
 | `GECERLI_MASALAR` | blob |  | Geçerli masalar |
 | `CARI_BLKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
-| `HHOURS_BIRLESTIR` | smallint |  | Mutlu saatleri birleştirme seçeneği |
+| `HHOURS_BIRLESTIR` | smallint |  | İndirimli saatleri birleştirme seçeneği |
 | `CRON_FORMUL` | varchar | 100 | Zamanlama formülü (cron) |
 | `FISKOSUL_ANDOR` | smallint |  | Fiş koşullarını ve/veya ile bağlama |
 | `KAMPKOSUL_ANDOR` | smallint |  | Kampanya koşullarını ve/veya ile bağlama |
@@ -1134,7 +1139,7 @@ Yemek sitesi ürün ayrıntıları
 | `SIRA` | integer |  | Sıra |
 | `FIYATI` | double precision |  | Fiyat |
 | `REFERANSTIPI` | smallint |  | Referans tipi |
-| `REFERANSBLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `REFERANSBLKODU` | bigint |  | Referans kaydın numarası, türü `REFERANSTIPI` alanında yazar |
 | `REFERANSADI` | varchar | 250 | Referansın adı |
 | `YSGUID` | varchar | 40 | Yemeksepeti kimliği |
 | `YSREFERENCEGUID` | varchar | 50 | Yemeksepeti referans kimliği |
@@ -1167,14 +1172,15 @@ Yemek sitesi ürün eşleştirmeleri
 | `YSGUID2` | varchar | 40 | İkinci Yemeksepeti kimliği |
 | `YSGUID3` | varchar | 40 | Üçüncü Yemeksepeti kimliği |
 | `URUN_ERPTIPI` | smallint |  | Ürünün programdaki tipi |
-| `DETAY_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `DETAY_ACKBLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `DETAY_BLKODU` | bigint |  | Bağlı kaydın numarası (`YSURUNDETAY.BLKODU`) |
+| `DETAY_ACKBLKODU` | bigint |  | Detay açıklamasının kayıt numarası |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
+| `DETAY_BLKODU` | [`YSURUNDETAY`](#ysurundetay) | BLKODU ile eşleşir * |
 
 ## TSMLOG
 

@@ -63,12 +63,12 @@
 <tr><td><code>BLGRKODU</code></td><td>Bağlı grup kaydının numarası</td><td>bigint</td></tr>
 <tr><td><code>ALARMTARIH</code></td><td>Alarm zamanı</td><td>timestamp</td></tr>
 <tr><td><code>INDIRIMVAR</code></td><td>İndirim olma durumu</td><td>smallint</td></tr>
-<tr><td><code>RESMIADISYONSONSATIR</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
+<tr><td><code>RESMIADISYONSONSATIR</code></td><td>Resmî adisyonda son satır</td><td>smallint</td></tr>
 <tr><td><code>OTOMATIKEKSTRA</code></td><td>Otomatik ekstra tutarı</td><td>double precision</td></tr>
 <tr><td><code>KREDIKARTBLKODU</code></td><td>Bağlı kaydın numarası (<code>KREDILIKART.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>ADISYONNO_GORUNTU</code></td><td>Adisyon numarasının görünen biçimi</td><td>varchar (20)</td></tr>
 <tr><td><code>IPTALTOPLAM</code></td><td>İptal toplamı</td><td>double precision</td></tr>
-<tr><td><code>PAKETICDIS</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
+<tr><td><code>PAKETICDIS</code></td><td>Paketin iç veya dış ayrımı</td><td>smallint</td></tr>
 <tr><td><code>CARIGRUBU</code></td><td>Cari grubu</td><td>varchar (35)</td></tr>
 <tr><td><code>ADISYONNO_PRINT</code></td><td>Adisyon numarasının yazdırılan biçimi</td><td>varchar (20)</td></tr>
 <tr><td><code>IPTALTOPLAM_DVZ</code></td><td>İptal toplamı, döviz</td><td>double precision</td></tr>
@@ -81,8 +81,8 @@
 <tr><td><code>TSM_DURUMU</code></td><td>TSM durumu</td><td>smallint</td></tr>
 <tr><td><code>YSEPETI_DURUMU</code></td><td>Yemeksepeti durumu</td><td>smallint</td></tr>
 <tr><td><code>FISTIPIKODU</code></td><td>Bağlı kaydın numarası (<code>ADISYON_FISTIPI.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>PRINTSESSIONID</code></td><td>Açıklaması bilinmiyor</td><td>bigint</td></tr>
-<tr><td><code>TSM_IDKODU</code></td><td>Açıklaması bilinmiyor</td><td>bigint</td></tr>
+<tr><td><code>PRINTSESSIONID</code></td><td>Yazdırma oturumunun numarası</td><td>bigint</td></tr>
+<tr><td><code>TSM_IDKODU</code></td><td>TSM kaydının numarası</td><td>bigint</td></tr>
 <tr><td><code>TIPTOPLAMI</code></td><td>Bahşiş toplamı</td><td>double precision</td></tr>
 <tr><td><code>TIPTOPLAMI_DVZ</code></td><td>Bahşiş toplamı, döviz</td><td>double precision</td></tr>
 <tr><td><code>SON_YAZDIRMA_TARIHI</code></td><td>Son yazdırma zamanı</td><td>timestamp</td></tr>
@@ -119,8 +119,8 @@
 <tr><td><code>KIOSK</code></td><td>Kiosk siparişi seçeneği</td><td>smallint</td></tr>
 <tr><td><code>TSMGUID</code></td><td>TSM kayıt kimliği</td><td>varchar (40)</td></tr>
 <tr><td><code>TSMSEND</code></td><td>TSM&#x27;ye gönderilme durumu</td><td>smallint</td></tr>
-<tr><td><code>HH_INDIRIM</code></td><td>Mutlu saat indirimi</td><td>double precision</td></tr>
-<tr><td><code>HH_INDIRIM_DVZ</code></td><td>Mutlu saat indirimi, döviz</td><td>double precision</td></tr>
+<tr><td><code>HH_INDIRIM</code></td><td>İndirimli saat indirimi</td><td>double precision</td></tr>
+<tr><td><code>HH_INDIRIM_DVZ</code></td><td>İndirimli saat indirimi, döviz</td><td>double precision</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

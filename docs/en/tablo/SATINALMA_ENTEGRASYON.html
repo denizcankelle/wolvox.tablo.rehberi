@@ -25,8 +25,12 @@
 <tr><td><code>MODUL_KODU</code></td><td>Module code</td><td>varchar (10)</td></tr>
 <tr><td><code>KAYDEDEN</code></td><td>User who created the record</td><td>varchar (20)</td></tr>
 <tr><td><code>SILINDI</code></td><td>Is deleted? Filter with <code>SILINDI = 0</code> in reports</td><td>smallint</td></tr>
-<tr><td><code>BLSAKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLSAKODU</code></td><td>Number of the linked record (<code>STOK_SIPARIS_LISTESI.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>BLHRKODU</code></td><td>Number of the linked transaction line</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLSAKODU</code></td><td><a href="STOK_SIPARIS_LISTESI.html"><code>STOK_SIPARIS_LISTESI</code></a></td><td>matches BLKODU</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/06-fatura.md#satinalma_entegrasyon">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

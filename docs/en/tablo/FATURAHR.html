@@ -156,14 +156,14 @@
 <tr><td><code>PAZ_URUN_BF</code></td><td>Salesperson unit price of the product</td><td>double precision</td></tr>
 <tr><td><code>BONUS_BRFYT</code></td><td>Bonus amount per unit</td><td>double precision</td></tr>
 <tr><td><code>DEPOZITO_BLSTKODU</code></td><td>Number of the linked record (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>DEPOZITO_BLMASTERKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>KAYNAKFH_BLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>varchar (25)</td></tr>
+<tr><td><code>DEPOZITO_BLMASTERKODU</code></td><td>Number of the main line the deposit belongs to</td><td>bigint</td></tr>
+<tr><td><code>KAYNAKFH_BLKODU</code></td><td>Number of the source invoice line</td><td>varchar (25)</td></tr>
 <tr><td><code>BLPAKETKODU</code></td><td>Number of the linked record (<code>STOK_PAKET.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>BLDMHRKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLDMHRKODU</code></td><td>Number of the line in the external module</td><td>bigint</td></tr>
 <tr><td><code>SCR_KNVR_ORANI</code></td><td>Meaning not known *</td><td>double precision</td></tr>
 <tr><td><code>SCR_KNVR_TUTARI</code></td><td>Meaning not known *</td><td>double precision</td></tr>
 <tr><td><code>SCR_KNVR_DURUMU</code></td><td>Meaning not known *</td><td>smallint</td></tr>
-<tr><td><code>TIADE_FATURA_MIKTARI</code></td><td>Meaning not known</td><td>double precision</td></tr>
+<tr><td><code>TIADE_FATURA_MIKTARI</code></td><td>Invoice quantity in a withholding return</td><td>double precision</td></tr>
 <tr><td><code>EFATURA_TEKNOLOJIK_CIHAZTURU</code></td><td>Technological device type</td><td>varchar (20)</td></tr>
 <tr><td><code>EFATURA_SARJ_UNITESERIAL</code></td><td>Serial number of the charging unit</td><td>varchar (15)</td></tr>
 <tr><td><code>EFATURA_SATIR_KODU_SATICI</code></td><td>Seller code on the line</td><td>varchar (11)</td></tr>

@@ -24,12 +24,13 @@
 <tr><td><code>BLMASKODU</code></td><td>Number of the parent record</td><td>bigint</td></tr>
 <tr><td><code>MODUL_KODU</code></td><td>Module code</td><td>varchar (15)</td></tr>
 <tr><td><code>TUTAR</code></td><td>Amount</td><td>double precision</td></tr>
-<tr><td><code>BLDSTKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>BLDNMKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLDSTKODU</code></td><td>Number of the record receiving the share; the module is in the <code>MODUL_KODU</code> field</td><td>bigint</td></tr>
+<tr><td><code>BLDNMKODU</code></td><td>Number of the linked record (<code>MLYMUH_DONEM.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLMASKODU</code></td><td><a href="MLYMUH_DAGITIM.html"><code>MLYMUH_DAGITIM</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLDNMKODU</code></td><td><a href="MLYMUH_DONEM.html"><code>MLYMUH_DONEM</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/13-maliyet.md#mlymuh_dagitim_detay">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

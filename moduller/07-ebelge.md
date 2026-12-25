@@ -82,17 +82,17 @@ e-Belge (e-Fatura, e-Arşiv, e-İrsaliye) ayarları
 | `IRSALIYEHRSORT` | varchar | 40 | İrsaliye satırlarının sıralama alanı |
 | `IRSALIYEHRSORT_DESC` | smallint |  | İrsaliye satırlarını azalan sıralama seçeneği |
 | `IRSALIYEDEN_BILGI_AL` | smallint |  | Bilgiyi irsaliyeden alma seçeneği |
-| `DISMODUL_IRS_DESPATCH` | smallint |  | Açıklaması bilinmiyor |
+| `DISMODUL_IRS_DESPATCH` | smallint |  | Dış modüldeki irsaliyeyi e-belgeye yazma seçeneği |
 | `IRSALIYE_FIYAT_SIFIR` | smallint |  | İrsaliye fiyatını sıfır gönderme seçeneği |
 | `ADIS_DOSYA_OLARAK_EKLE` | smallint |  | Adisyonu dosya olarak ekleme seçeneği |
 | `ADIS_OPS_YAZI_ILE` | smallint |  | Adisyonda tutarı yazıyla ekleme seçeneği |
 | `ADIS_HRK_ACIKLAMA` | smallint |  | Adisyon satırında açıklama seçeneği |
 | `ADISYON_NO_GUNCELLE` | smallint |  | Adisyon numarasını güncelleme seçeneği |
-| `EMUH_GVSTOPAJ_BOS` | smallint |  | Açıklaması bilinmiyor |
+| `EMUH_GVSTOPAJ_BOS` | smallint |  | e-Müstahsilde gelir vergisi stopajını boş bırakma seçeneği |
 | `ADIS_ODEME_ACIKLAMA` | smallint |  | Adisyonda ödeme açıklaması seçeneği |
 | `EARS_TEKNOLOJIK_SERI` | smallint |  | e-Arşivde teknolojik cihaz seri numarası seçeneği |
 | `EFAT_TIBBICIHAZ_SERI` | smallint |  | e-Faturada tıbbi cihaz seri numarası seçeneği |
-| `IRS_MAIL_BOS` | smallint |  | Açıklaması bilinmiyor |
+| `IRS_MAIL_BOS` | smallint |  | İrsaliyede e-postayı boş bırakma seçeneği |
 | `EKLE_MUSTAHSIL_ADVEUNVAN` | smallint |  | Müstahsilde ad ve unvanı ekleme seçeneği |
 
 ## EFATURA_FIRMA
@@ -191,13 +191,14 @@ e-Fatura eşleştirmesinin ikinci düzey ayrıntıları
 | `MODUL_KODU` | smallint |  | Modül kodu |
 | `VERGI_KODU` | varchar | 10 | Vergi kodu |
 | `HIZMET_ADI` | varchar | 250 | Hizmet adı |
-| `BLESLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLESLKODU` | bigint |  | Bağlı kaydın numarası (`EFATURA_ESLESTIRME.BLKODU`) |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLHZMKODU` | [`HIZMET`](01-stok-kart.md#hizmet) | BLKODU ile eşleşir |
+| `BLESLKODU` | [`EFATURA_ESLESTIRME`](#efatura_eslestirme) | BLKODU ile eşleşir * |
 
 ## EFATURA_OPSALAN
 

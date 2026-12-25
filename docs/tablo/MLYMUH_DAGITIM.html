@@ -25,8 +25,12 @@
 <tr><td><code>TOPLAM</code></td><td>Toplam</td><td>double precision</td></tr>
 <tr><td><code>DAGITIM_TIPI</code></td><td>Dağıtım tipi</td><td>smallint</td></tr>
 <tr><td><code>DAGITIM_BIRIMI</code></td><td>Dağıtım birimi</td><td>varchar (25)</td></tr>
-<tr><td><code>BLDNMKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
-<tr><td><code>BLSRCKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLDNMKODU</code></td><td>Bağlı kaydın numarası (<code>MLYMUH_DONEM.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLSRCKODU</code></td><td>Dağıtılan kaynak kaydın numarası, modül <code>MODUL_KODU</code> alanında yazar</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLDNMKODU</code></td><td><a href="MLYMUH_DONEM.html"><code>MLYMUH_DONEM</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="MLYMUH_DAGITIM_DETAY.html"><code>MLYMUH_DAGITIM_DETAY</code></a></p>

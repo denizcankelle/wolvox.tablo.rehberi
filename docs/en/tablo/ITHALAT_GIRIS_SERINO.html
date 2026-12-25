@@ -33,12 +33,14 @@
 <tr><td><code>MIKTARI</code></td><td>Quantity</td><td>double precision</td></tr>
 <tr><td><code>SON_KULLANMA_TARIHI</code></td><td>Expiry date</td><td>timestamp</td></tr>
 <tr><td><code>URETIM_TARIHI</code></td><td>Production date</td><td>timestamp</td></tr>
-<tr><td><code>BLIHKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>BLIGKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLIHKODU</code></td><td>Number of the linked record (<code>ITHALAT_GIRIS_STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLIGKODU</code></td><td>Number of the linked record (<code>ITHALAT_GIRIS.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLIGKODU</code></td><td><a href="ITHALAT_GIRIS.html"><code>ITHALAT_GIRIS</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLIHKODU</code></td><td><a href="ITHALAT_GIRIS_STOK.html"><code>ITHALAT_GIRIS_STOK</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/14-ithalat.md#ithalat_giris_serino">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

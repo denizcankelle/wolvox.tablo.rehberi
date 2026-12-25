@@ -226,13 +226,14 @@ Fiyat değişikliği geçmişi
 | `ALIS_SATIS` | smallint |  | Alış mı satış mı? (1 alış, 2 satış) |
 | `KAYDEDEN` | varchar | 20 | Kaydı açan kullanıcı |
 | `KAYIT_TARIHI` | timestamp |  | Kayıt zamanı |
-| `BLGFDTKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLGFDTKODU` | bigint |  | Bağlı kaydın numarası (`STOK_FIYAT_LISTE_DT.BLKODU`) |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
+| `BLGFDTKODU` | [`STOK_FIYAT_LISTE_DT`](#stok_fiyat_liste_dt) | BLKODU ile eşleşir |
 
 ## STOK_ISKONTO
 
@@ -608,7 +609,7 @@ Bonus (puan) tanımları
 | `BASLANGIC_TARIHI` | timestamp |  | Başlangıç tarihi |
 | `BITIS_TARIHI` | timestamp |  | Bitiş tarihi |
 | `KPB_KARSILIGI` | double precision |  | Ana para birimindeki karşılığı |
-| `DURUMU_C` | integer |  | Açıklaması bilinmiyor |
+| `DURUMU_C` | integer |  | Durum (diğer alanlardan hesaplanır) |
 | `KUSURATLI_BONUS_MIKTARI` | double precision |  | Küsuratlı bonus miktarı |
 
 ## BONUS_TANIM_KADEME

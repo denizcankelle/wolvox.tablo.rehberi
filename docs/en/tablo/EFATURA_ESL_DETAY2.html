@@ -27,11 +27,12 @@
 <tr><td><code>MODUL_KODU</code></td><td>Module code</td><td>smallint</td></tr>
 <tr><td><code>VERGI_KODU</code></td><td>Tax code</td><td>varchar (10)</td></tr>
 <tr><td><code>HIZMET_ADI</code></td><td>Service name</td><td>varchar (250)</td></tr>
-<tr><td><code>BLESLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLESLKODU</code></td><td>Number of the linked record (<code>EFATURA_ESLESTIRME.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLHZMKODU</code></td><td><a href="HIZMET.html"><code>HIZMET</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLESLKODU</code></td><td><a href="EFATURA_ESLESTIRME.html"><code>EFATURA_ESLESTIRME</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/07-ebelge.md#efatura_esl_detay2">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

@@ -44,7 +44,7 @@ Order headers
 | `ILI` | varchar | 25 | Province |
 | `ILCESI` | varchar | 25 | District |
 | `OZEL_KODU` | varchar | 20 | Special code |
-| `KUL_STOK_FIYATI` | smallint |  | Item price to use |
+| `KUL_STOK_FIYATI` | smallint |  | Number of the stock price to use |
 | `SIPARIS_NO` | varchar | 30 | Order number |
 | `TARIHI` | timestamp |  | Date |
 | `VADESI` | timestamp |  | Due date |
@@ -170,7 +170,7 @@ Order headers
 | `HESAPLANAN_KDV_DVZ` | double precision |  | Calculated VAT (foreign currency) |
 | `MUH_EVRAK_TARIHI` | timestamp |  | Ledger document date |
 | `ONODEMELI_SATIS` | smallint |  | Prepaid sale option |
-| `SEVK_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `SEVK_BLKODU` | bigint |  | Number of the record the shipping data comes from |
 | `VIRMAN_BLCRKODU` | bigint |  | Number of the linked record (`CARI.BLKODU`) |
 
 **Related tables**
@@ -298,10 +298,10 @@ Order lines
 | `VARYANT_KODU` | varchar | 50 | Variant code |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Variant description |
 | `PAZ_URUN_BF` | double precision |  | Salesperson unit price of the product |
-| `BLEKOZELLIK_KODU` | bigint |  | Meaning not known |
-| `BLBURTKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLEKOZELLIK_KODU` | bigint |  | Number of the extra attribute record |
+| `BLBURTKODU` | bigint |  | Number of the linked record (`BASIT_URETIM.BLKODU`) |
 | `DEPOZITO_BLSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
-| `DEPOZITO_BLMASTERKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `DEPOZITO_BLMASTERKODU` | bigint |  | Number of the main line the deposit belongs to |
 | `BLPAKETKODU` | bigint |  | Number of the linked record (`STOK_PAKET.BLKODU`) |
 
 **Related tables**
@@ -315,6 +315,7 @@ Order lines
 | `BLITHALATKODU` | [`ITHALAT`](14-ithalat.md#ithalat) | matches BLKODU |
 | `DEPOZITO_BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU * |
 | `BLPAKETKODU` | [`STOK_PAKET`](01-stok-kart.md#stok_paket) | matches BLKODU * |
+| `BLBURTKODU` | [`BASIT_URETIM`](12-uretim.md#basit_uretim) | matches BLKODU * |
 
 ## SIPARIS_TESLIM_DETAY
 
@@ -473,7 +474,7 @@ Production details of an order line
 | `BLSHKODU` | bigint |  | Number of the linked record (`STOKHR.BLKODU`) |
 | `URETIM_MODUL` | varchar | 30 | Production module |
 | `MIKTARI` | double precision |  | Quantity |
-| `BLURTKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLURTKODU` | bigint |  | Number of the production record |
 
 **Related tables**
 
@@ -506,7 +507,7 @@ Quotation headers
 | `ILI` | varchar | 25 | Province |
 | `ILCESI` | varchar | 25 | District |
 | `OZEL_KODU` | varchar | 20 | Special code |
-| `KUL_STOK_FIYATI` | smallint |  | Item price to use |
+| `KUL_STOK_FIYATI` | smallint |  | Number of the stock price to use |
 | `TEKLIF_NO` | varchar | 30 | Quotation number |
 | `TARIHI` | timestamp |  | Date |
 | `GRUBU` | varchar | 35 | Main group |
@@ -613,7 +614,7 @@ Quotation headers
 | `E_ID` | varchar | 32 | Electronic quotation identifier |
 | `E_CEVAP_TARIHI` | timestamp |  | Date of the electronic reply |
 | `E_CEVAP_HAZIRLAYAN` | varchar | 40 | Person who prepared the electronic reply |
-| `SEVK_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `SEVK_BLKODU` | bigint |  | Number of the record the shipping data comes from |
 | `OZELALANTANIM_4` | varchar | 40 | Custom field 4 * |
 | `OZELALANTANIM_6` | varchar | 40 | Custom field 6 * |
 | `OZELALANTANIM_8` | varchar | 40 | Custom field 8 * |
@@ -730,12 +731,12 @@ Quotation lines
 | `VARYANT_KODU` | varchar | 50 | Variant code |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Variant description |
 | `PAZ_URUN_BF` | double precision |  | Salesperson unit price of the product |
-| `BLEKOZELLIK_KODU` | bigint |  | Meaning not known |
-| `ETK_TESLIM_SURESI` | integer |  | Meaning not known |
-| `ETK_VADE_GUNU` | integer |  | Meaning not known |
+| `BLEKOZELLIK_KODU` | bigint |  | Number of the extra attribute record |
+| `ETK_TESLIM_SURESI` | integer |  | Delivery time |
+| `ETK_VADE_GUNU` | integer |  | Payment term in days |
 | `ETK_BLSPKODU` | bigint |  | Number of the linked record (`SIPARIS.BLKODU`) |
 | `DEPOZITO_BLSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
-| `DEPOZITO_BLMASTERKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `DEPOZITO_BLMASTERKODU` | bigint |  | Number of the main line the deposit belongs to |
 | `BLPAKETKODU` | bigint |  | Number of the linked record (`STOK_PAKET.BLKODU`) |
 | `OZELALANTANIM_13` | integer |  | Custom field 13 * |
 | `OZELALANTANIM_14` | integer |  | Custom field 14 * |

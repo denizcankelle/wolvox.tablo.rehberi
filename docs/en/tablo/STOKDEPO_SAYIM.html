@@ -31,11 +31,12 @@
 <tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (50)</td></tr>
 <tr><td><code>SERINO</code></td><td>Serial number</td><td>varchar (40)</td></tr>
 <tr><td><code>SOURCE_APP</code></td><td>Application that created the record</td><td>varchar (20)</td></tr>
-<tr><td><code>BLSAYIMKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLSAYIMKODU</code></td><td>Number of the linked record (<code>STOK_SAYIM_SONUC.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLSAYIMKODU</code></td><td><a href="STOK_SAYIM_SONUC.html"><code>STOK_SAYIM_SONUC</code></a></td><td>matches BLKODU</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/02-stok-hareket.md#stokdepo_sayim">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

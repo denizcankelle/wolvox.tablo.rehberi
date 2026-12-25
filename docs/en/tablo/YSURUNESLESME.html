@@ -31,12 +31,13 @@
 <tr><td><code>YSGUID2</code></td><td>Second Yemeksepeti identifier</td><td>varchar (40)</td></tr>
 <tr><td><code>YSGUID3</code></td><td>Third Yemeksepeti identifier</td><td>varchar (40)</td></tr>
 <tr><td><code>URUN_ERPTIPI</code></td><td>Product type in the program</td><td>smallint</td></tr>
-<tr><td><code>DETAY_BLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>DETAY_ACKBLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>DETAY_BLKODU</code></td><td>Number of the linked record (<code>YSURUNDETAY.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>DETAY_ACKBLKODU</code></td><td>Record number of the detail note</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>DETAY_BLKODU</code></td><td><a href="YSURUNDETAY.html"><code>YSURUNDETAY</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/17-restoran.md#ysuruneslesme">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

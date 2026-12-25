@@ -265,11 +265,13 @@ Exchange office transactions
 | `ALINACAK_TUTAR` | double precision |  | Amount to receive |
 | `ALINAN_TUTAR` | double precision |  | Amount received |
 | `PARA_USTU` | double precision |  | Change given |
-| `BLKHKODU1` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLKHKODU2` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLKHKODU1` | bigint |  | Number of the linked record (`KASAHR.BLKODU`) |
+| `BLKHKODU2` | bigint |  | Number of the linked record (`KASAHR.BLKODU`) |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLCRKODU` | [`CARI`](04-cari.md#cari) | matches BLKODU |
+| `BLKHKODU1` | [`KASAHR`](10-kasa-banka.md#kasahr) | matches BLKODU * |
+| `BLKHKODU2` | [`KASAHR`](10-kasa-banka.md#kasahr) | matches BLKODU * |

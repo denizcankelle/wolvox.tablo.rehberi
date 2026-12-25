@@ -45,7 +45,7 @@ Servis fişleri
 | `ILI` | varchar | 25 | İl |
 | `ILCESI` | varchar | 25 | İlçe |
 | `OZEL_KODU` | varchar | 20 | Özel kod |
-| `KUL_STOK_FIYATI` | smallint |  | Kullanılacak stok fiyatı |
+| `KUL_STOK_FIYATI` | smallint |  | Kullanılacak stok fiyatının numarası |
 | `SERVIS_NO` | varchar | 30 | Servis fişi numarası |
 | `GRUBU` | varchar | 35 | Ana grup |
 | `KDV_DURUMU` | smallint |  | KDV durumu (dahil veya hariç) |
@@ -467,13 +467,14 @@ Servis sözleşmesindeki ürünler
 |---|---|---|---|
 | `BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
 | `BLMASKODU` | bigint |  | Bağlı olduğu üst kaydın numarası |
-| `BLCARISERVISKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLCARISERVISKODU` | bigint |  | Bağlı kaydın numarası (`CARI_SERVIS.BLKODU`) |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLMASKODU` | [`SERVIS_SOZLESME`](#servis_sozlesme) | BLKODU ile eşleşir * |
+| `BLCARISERVISKODU` | [`CARI_SERVIS`](04-cari.md#cari_servis) | BLKODU ile eşleşir * |
 
 ## SERVIS_DISSRV
 
@@ -528,7 +529,7 @@ Servis fişinin dış modül bağlantıları
 | `EVRAK_NO` | varchar | 30 | Evrak numarası |
 | `MODUL_ADI` | varchar | 20 | Modül adı |
 | `BLSRVKODU` | bigint |  | Bağlı kaydın numarası (`SERVIS.BLKODU`) |
-| `BLDMKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLDMKODU` | bigint |  | Dış modüldeki belgenin numarası, modül `MODUL` alanında yazar |
 
 **İlişkiler**
 
@@ -652,7 +653,7 @@ Teknik destek kayıtları
 | `ENTEGRASYON` | varchar | 30 | Hareketi oluşturan modülün bağlantı bilgisi |
 | `ADRESI` | varchar | 250 | Adres |
 | `BILDIRIMSEKLI` | smallint |  | Bildirim şekli |
-| `BLCRSRKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLCRSRKODU` | bigint |  | Bağlı kaydın numarası (`CARI_SERVIS.BLKODU`) |
 | `DESTEK_SURESI` | smallint |  | Destek süresi |
 
 **İlişkiler**
@@ -661,3 +662,4 @@ Teknik destek kayıtları
 |---|---|---|
 | `BLCRKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
+| `BLCRSRKODU` | [`CARI_SERVIS`](04-cari.md#cari_servis) | BLKODU ile eşleşir * |

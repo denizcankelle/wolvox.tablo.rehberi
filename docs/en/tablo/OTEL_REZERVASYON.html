@@ -57,48 +57,48 @@
 <tr><td><code>BLODAKODU</code></td><td>Number of the linked record (<code>OTEL_ODA.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>KALAN_KISI</code></td><td>Remaining person</td><td>integer</td></tr>
 <tr><td><code>VOUCHER</code></td><td>Voucher number</td><td>varchar (30)</td></tr>
-<tr><td><code>BLMUSTERIFATURAKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>BLACENTAFATURAKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLMUSTERIFATURAKODU</code></td><td>Number of the record used for the customer invoice</td><td>bigint</td></tr>
+<tr><td><code>BLACENTAFATURAKODU</code></td><td>Number of the record used for the agency invoice</td><td>bigint</td></tr>
 <tr><td><code>BLGRUPKODU</code></td><td>Number of the linked group record</td><td>bigint</td></tr>
-<tr><td><code>BLMUSTERIFATURAKODU2</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>BLMALISFATURAKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLMUSTERIFATURAKODU2</code></td><td>Number of the record used for the second customer invoice</td><td>bigint</td></tr>
+<tr><td><code>BLMALISFATURAKODU</code></td><td>Number of the record used for the invoice of the financially responsible party</td><td>bigint</td></tr>
 <tr><td><code>REZERVASYONUYAPTIRAN</code></td><td>Who made the reservation</td><td>varchar (50)</td></tr>
 <tr><td><code>REZERVASYONUYAPTIRANTEL</code></td><td>Phone of the person who made the reservation</td><td>varchar (20)</td></tr>
-<tr><td><code>BLMALISORUMLUKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLMALISORUMLUKODU</code></td><td>Record number of the financially responsible party</td><td>bigint</td></tr>
 <tr><td><code>SORUMLULUKKAPSAMI</code></td><td>Scope of the financial responsibility</td><td>smallint</td></tr>
 <tr><td><code>KOMISYON_EKSTRA</code></td><td>Commission on extras</td><td>double precision</td></tr>
 <tr><td><code>KOMISYON_KAPSAM</code></td><td>Scope of the commission</td><td>smallint</td></tr>
 <tr><td><code>RZVTIPI</code></td><td>Reservation type</td><td>smallint</td></tr>
 <tr><td><code>PESIN_BLMUSTERIKODU</code></td><td>Number of the linked record (<code>OTEL_MUSTERI.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>BAG_REZKODU</code></td><td>Number of the linked record in the same table</td><td>bigint</td></tr>
-<tr><td><code>BAG_ENT_KODU</code></td><td>Meaning not known</td><td>bigint</td></tr>
-<tr><td><code>BAG_HESAP_KODU</code></td><td>Code of the linked account</td><td>blob</td></tr>
+<tr><td><code>BAG_REZKODU</code></td><td>Number of the linked reservation</td><td>bigint</td></tr>
+<tr><td><code>BAG_ENT_KODU</code></td><td>Code of the linked integration</td><td>bigint</td></tr>
+<tr><td><code>BAG_HESAP_KODU</code></td><td>Codes of the linked accounts</td><td>blob</td></tr>
 <tr><td><code>BAG_ENT_ADI</code></td><td>Name of the linked integration</td><td>varchar (30)</td></tr>
 <tr><td><code>HARCAMA_BLKODLARI</code></td><td>Numbers of the expense records</td><td>blob</td></tr>
 <tr><td><code>REZERVE_TARIHI</code></td><td>Time it was reserved</td><td>timestamp</td></tr>
-<tr><td><code>BLPAZARKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>BLKAYNAKKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>BLULKEKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLPAZARKODU</code></td><td>Number of the market definition</td><td>bigint</td></tr>
+<tr><td><code>BLKAYNAKKODU</code></td><td>Number of the source definition</td><td>bigint</td></tr>
+<tr><td><code>BLULKEKODU</code></td><td>Number of the country definition</td><td>bigint</td></tr>
 <tr><td><code>OLDCIKISTARIHI</code></td><td>Previous check-out date</td><td>timestamp</td></tr>
 <tr><td><code>BLAKSIYONKODU</code></td><td>Number of the linked record (<code>OTEL_AKSIYON.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>BLREZTRSFKODU</code></td><td>Number of the linked record in the same table</td><td>bigint</td></tr>
+<tr><td><code>BLREZTRSFKODU</code></td><td>Number of the transferred reservation</td><td>bigint</td></tr>
 <tr><td><code>REZTRSFTURU</code></td><td>Reservation transfer type</td><td>smallint</td></tr>
 <tr><td><code>HISTORY</code></td><td>History</td><td>blob</td></tr>
-<tr><td><code>BLODASAHIBIKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>BLPROFORMAFTKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>BLKOMISYONHRKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLODASAHIBIKODU</code></td><td>Number of the linked record (<code>OTEL_MUSTERI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLPROFORMAFTKODU</code></td><td>Record number of the proforma invoice</td><td>bigint</td></tr>
+<tr><td><code>BLKOMISYONHRKODU</code></td><td>Number of the commission transaction</td><td>bigint</td></tr>
 <tr><td><code>REZ_HATIRLATMA_ZAMANI</code></td><td>Reservation reminder time</td><td>timestamp</td></tr>
-<tr><td><code>BLKNKSEKLI</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>BLREZTIPI</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLKNKSEKLI</code></td><td>Number of the stay type definition</td><td>bigint</td></tr>
+<tr><td><code>BLREZTIPI</code></td><td>Number of the reservation type definition</td><td>bigint</td></tr>
 <tr><td><code>KONTRAT_NOTU</code></td><td>Contract note</td><td>varchar (1000)</td></tr>
-<tr><td><code>AHESAPODA</code></td><td>Meaning not known</td><td>smallint</td></tr>
+<tr><td><code>AHESAPODA</code></td><td>Open account room option</td><td>smallint</td></tr>
 <tr><td><code>ODATIPLERI</code></td><td>Room types</td><td>blob</td></tr>
 <tr><td><code>OPSURE</code></td><td>Option period</td><td>smallint</td></tr>
 <tr><td><code>OPSURE_UYARI</code></td><td>Option period alert</td><td>smallint</td></tr>
 <tr><td><code>ONLRZV</code></td><td>Online reservation option</td><td>smallint</td></tr>
 <tr><td><code>RZV_SMS_DURUM</code></td><td>Reservation SMS status</td><td>smallint</td></tr>
 <tr><td><code>MAKBUZ</code></td><td>Receipt number</td><td>varchar (30)</td></tr>
-<tr><td><code>BLODASIZHESAPKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>integer</td></tr>
+<tr><td><code>BLODASIZHESAPKODU</code></td><td>Number of the account without a room</td><td>integer</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -108,6 +108,7 @@
 <tr><td><code>BLODAKODU</code></td><td><a href="OTEL_ODA.html"><code>OTEL_ODA</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>PESIN_BLMUSTERIKODU</code></td><td><a href="OTEL_MUSTERI.html"><code>OTEL_MUSTERI</code></a></td><td>matches BLKODU *</td></tr>
 <tr><td><code>BLAKSIYONKODU</code></td><td><a href="OTEL_AKSIYON.html"><code>OTEL_AKSIYON</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLODASAHIBIKODU</code></td><td><a href="OTEL_MUSTERI.html"><code>OTEL_MUSTERI</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="OTEL_REZERVASYON_ODA.html"><code>OTEL_REZERVASYON_ODA</code></a>, <a href="OTEL_REZERVASYON_MUSTERI.html"><code>OTEL_REZERVASYON_MUSTERI</code></a>, <a href="OTEL_REZERVASYON_EXTRAINDIRIM.html"><code>OTEL_REZERVASYON_EXTRAINDIRIM</code></a>, <a href="OTEL_ONLINE_RZV.html"><code>OTEL_ONLINE_RZV</code></a>, <a href="OTEL_ODAUCRETHR.html"><code>OTEL_ODAUCRETHR</code></a>, <a href="OTEL_FOLIOHR.html"><code>OTEL_FOLIOHR</code></a>, <a href="OTEL_FOLIO_FIS.html"><code>OTEL_FOLIO_FIS</code></a>, <a href="OTEL_HARCAMAHR.html"><code>OTEL_HARCAMAHR</code></a>, <a href="OTEL_PANSIYON_KONSEPT.html"><code>OTEL_PANSIYON_KONSEPT</code></a>, <a href="OTEL_GOREVHR.html"><code>OTEL_GOREVHR</code></a>, <a href="OTEL_KAPIKILIT.html"><code>OTEL_KAPIKILIT</code></a>, <a href="OTEL_MESAJ.html"><code>OTEL_MESAJ</code></a>, <a href="OTEL_SANTRAL.html"><code>OTEL_SANTRAL</code></a>, <a href="OTEL_YEMEK_HIZMET.html"><code>OTEL_YEMEK_HIZMET</code></a>, <a href="OTEL_LOG.html"><code>OTEL_LOG</code></a>, <a href="OTEL_AKBS.html"><code>OTEL_AKBS</code></a>, <a href="OTEL_ADISYONHR.html"><code>OTEL_ADISYONHR</code></a>, <a href="OTEL_KONUMLANDIRICI.html"><code>OTEL_KONUMLANDIRICI</code></a></p>

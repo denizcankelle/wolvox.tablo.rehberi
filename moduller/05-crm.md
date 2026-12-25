@@ -54,7 +54,7 @@ Satış fırsatları
 | `OLASILIK` | smallint |  | Gerçekleşme olasılığı |
 | `SONRAKIADIM` | varchar | 50 | Sonraki adım |
 | `SATISKANALI` | smallint |  | Satış kanalı |
-| `BAYIBLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BAYIBLKODU` | bigint |  | Bayinin kayıt numarası |
 | `SORUMLULAR` | varchar | 500 | Sorumlular |
 
 **İlişkiler**
@@ -185,7 +185,13 @@ Anket sorusunun cevap seçenekleri
 | `KAYDEDEN` | varchar | 20 | Kaydı açan kullanıcı |
 | `DEGISTIREN` | varchar | 20 | Son değiştiren kullanıcı |
 | `DEGISTIRME_TARIHI` | timestamp |  | Son değişiklik zamanı |
-| `BLDTKODU` | bigint |  | Bağlı detay satırının numarası |
+| `BLDTKODU` | bigint |  | Bağlı kaydın numarası (`ANKET_DT.BLKODU`) |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `BLDTKODU` | [`ANKET_DT`](#anket_dt) | BLKODU ile eşleşir * |
 
 ## ANKET_SONUC
 
@@ -208,9 +214,9 @@ Anket sonuçları
 | `BLCARIYETKILIKODU` | bigint |  | Bağlı kaydın numarası (`CARI_YETKILI.BLKODU`) |
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
 | `BLANKODU` | bigint |  | Bağlı kaydın numarası (`ANKET.BLKODU`) |
-| `BLDTKODU` | bigint |  | Bağlı detay satırının numarası |
-| `BLKISIKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLCVPKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLDTKODU` | bigint |  | Bağlı kaydın numarası (`ANKET_DT.BLKODU`) |
+| `BLKISIKODU` | bigint |  | Ankete katılan kişinin kayıt numarası |
+| `BLCVPKODU` | bigint |  | Bağlı kaydın numarası (`ANKET_DTCVP.BLKODU`) |
 | `CEVAPACIKLAMA` | varchar | 500 | Cevabın açıklaması |
 
 **İlişkiler**
@@ -219,6 +225,8 @@ Anket sonuçları
 |---|---|---|
 | `BLCARIYETKILIKODU` | [`CARI_YETKILI`](04-cari.md#cari_yetkili) | BLKODU ile eşleşir |
 | `BLANKODU` | [`ANKET`](#anket) | BLKODU ile eşleşir * |
+| `BLCVPKODU` | [`ANKET_DTCVP`](#anket_dtcvp) | BLKODU ile eşleşir * |
+| `BLDTKODU` | [`ANKET_DT`](#anket_dt) | BLKODU ile eşleşir * |
 
 ## MMERKEZI_HR
 
@@ -290,7 +298,7 @@ Ziyaret rotası planları
 | `ACIKLAMA` | varchar | 500 | Açıklama |
 | `MODUL` | varchar | 20 | Modül |
 | `GUNLER` | varchar | 20 | Günler |
-| `BLPAZKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLPAZKODU` | bigint |  | Pazarlamacının kayıt numarası |
 
 ## ROTA_HAREKET
 
@@ -415,7 +423,13 @@ Kayıtlara verilen anahtar kelimeler
 | `BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
 | `BLMASKODU` | bigint |  | Bağlı olduğu üst kaydın numarası |
 | `MODUL` | varchar | 20 | Modül |
-| `BLTANIMKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLTANIMKODU` | bigint |  | Bağlı kaydın numarası (`KEYWORDS_TANIM.BLKODU`) |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `BLTANIMKODU` | [`KEYWORDS_TANIM`](#keywords_tanim) | BLKODU ile eşleşir * |
 
 ## NOT_TANIMLARI
 

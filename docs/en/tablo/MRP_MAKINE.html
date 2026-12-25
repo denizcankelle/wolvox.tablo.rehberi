@@ -29,8 +29,12 @@
 <tr><td><code>YETKILI_PERSONELLER</code></td><td>Authorised staff</td><td>blob</td></tr>
 <tr><td><code>ELEKTRIK_TUKETIMI</code></td><td>Electricity consumption</td><td>double precision</td></tr>
 <tr><td><code>DOGALGAZ_TUKETIMI</code></td><td>Natural gas consumption</td><td>double precision</td></tr>
-<tr><td><code>IM_BLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>IM_BLKODU</code></td><td>Number of the linked record (<code>MRP_IS_MERKEZI.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>MESAI_GRUBU</code></td><td>Shift group</td><td>varchar (300)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>IM_BLKODU</code></td><td><a href="MRP_IS_MERKEZI.html"><code>MRP_IS_MERKEZI</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="MRP_EMIRLERI_MAKINE.html"><code>MRP_EMIRLERI_MAKINE</code></a>, <a href="MRP_EMIRLERI_IS_EMRI_DETAY.html"><code>MRP_EMIRLERI_IS_EMRI_DETAY</code></a>, <a href="MRP_EMIRLERI_GANTT.html"><code>MRP_EMIRLERI_GANTT</code></a>, <a href="MRP_EMIRLERI_GANTT_DETAY.html"><code>MRP_EMIRLERI_GANTT_DETAY</code></a>, <a href="MRP_EMIRLERI_GANTT_KZAMAN.html"><code>MRP_EMIRLERI_GANTT_KZAMAN</code></a>, <a href="MRP_MAKINE_PERSONEL.html"><code>MRP_MAKINE_PERSONEL</code></a>, <a href="MRP_MAKINE_STOK.html"><code>MRP_MAKINE_STOK</code></a>, <a href="MRP_MAKINE_BAKIM_TANIM.html"><code>MRP_MAKINE_BAKIM_TANIM</code></a>, <a href="MRP_MAKINE_BAKIM_HRK.html"><code>MRP_MAKINE_BAKIM_HRK</code></a></p>

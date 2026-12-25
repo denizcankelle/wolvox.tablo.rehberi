@@ -148,7 +148,7 @@ Stok kartları
 | `IADE_EDILEMEZ_URUN` | smallint |  | İade edilemez ürün mü? |
 | `GTIN_NO` | varchar | 30 | GTIN numarası |
 | `ENTRYKDVDEPARTMAN` | integer |  | Yazarkasa KDV departmanı |
-| `BASIT_URETIM_BLKODU` | double precision |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BASIT_URETIM_BLKODU` | double precision |  | Bağlı kaydın numarası (`BASIT_URETIM.BLKODU`) |
 | `MRP_MAKINE_MINBSL_MIKTARI` | double precision |  | Makinede en az başlatma miktarı |
 | `PAZARLAMACI_PRIM_TUTARI` | double precision |  | Pazarlamacı prim tutarı |
 | `OFFLINEBLSTKODU` | bigint |  | Çevrim dışı çalışmadaki kayıt numarası |
@@ -156,12 +156,18 @@ Stok kartları
 | `PDA_ENTEGRASYON` | varchar | 50 | El terminali entegrasyon bilgisi |
 | `BONUS_BRFYT` | double precision |  | Birim başına bonus tutarı |
 | `MUH_SATIS_IND` | varchar | 30 | Satış indirimi muhasebe kodu |
-| `BLEKOZELLIK_KODU` | bigint |  | Açıklaması bilinmiyor |
+| `BLEKOZELLIK_KODU` | bigint |  | Ek özellik kaydının numarası |
 | `VARS_ISLEM_MIKTARI` | double precision |  | Varsayılan işlem miktarı |
 | `KDV_ISTISNA_KODU` | varchar | 6 | KDV istisna kodu |
-| `DEPOZITO_BLSTKODU` | bigint |  | Aynı tablodaki bağlı kaydın numarası |
+| `DEPOZITO_BLSTKODU` | bigint |  | Depozito stokunun kayıt numarası |
 | `MUH_ILKMADDE_GIDER` | varchar | 30 | İlk madde gideri muhasebe kodu |
 | `TIBBI_CIHAZ_TURU` | varchar | 10 | Tıbbi cihaz türü |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `BASIT_URETIM_BLKODU` | [`BASIT_URETIM`](12-uretim.md#basit_uretim) | BLKODU ile eşleşir * |
 
 ## STOK_BARKOD
 
@@ -341,7 +347,7 @@ Stok kartının ek bilgileri
 | `BLPARENTKODU` | bigint |  | Üst kaydın numarası |
 | `VARS_BLSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
 | `STOK_FILTRE` | blob |  | Stok filtresi |
-| `BLFIRST_PARENTKODU` | bigint |  | Açıklaması bilinmiyor |
+| `BLFIRST_PARENTKODU` | bigint |  | En üstteki kaydın numarası |
 | `VARS_STOKKODU` | varchar | 30 | Varsayılan stok kodu |
 | `ZORUNLU_TANIM` | smallint |  | Zorunlu tanım seçeneği |
 | `MRP_MIKTAR_GUNCELLENSIN` | smallint |  | Üretimde miktarı güncelleme seçeneği |
