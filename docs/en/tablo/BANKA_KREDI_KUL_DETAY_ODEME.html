@@ -27,12 +27,13 @@
 <tr><td><code>ODEME_TURU</code></td><td>Payment type</td><td>smallint</td></tr>
 <tr><td><code>KASA_ADI</code></td><td>Cash account name</td><td>varchar (20)</td></tr>
 <tr><td><code>BLBNHSKODU</code></td><td>Number of the linked record (<code>BANKA_HESAP.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>BLPLANKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLPLANKODU</code></td><td>Number of the linked record (<code>BANKA_KREDI_KUL_DETAY.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLMASKODU</code></td><td><a href="BANKA_KREDI_KUL_DETAY.html"><code>BANKA_KREDI_KUL_DETAY</code></a></td><td>matches BLKODU *</td></tr>
 <tr><td><code>BLBNHSKODU</code></td><td><a href="BANKA_HESAP.html"><code>BANKA_HESAP</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLPLANKODU</code></td><td><a href="BANKA_KREDI_KUL_DETAY.html"><code>BANKA_KREDI_KUL_DETAY</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/10-kasa-banka.md#banka_kredi_kul_detay_odeme">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

@@ -2,6 +2,12 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.3.1 (2026-12-25)
+
+- 226 alanın açıklaması gözden geçirilip düzeltildi; anlamı bilinmeyen alan sayısı 70'ten 11'e indi
+- Hedefi belirsiz bağlantı alanlarına ne tuttuğu yazıldı, 48 yeni ilişki eklendi; sayım, satınalma listesi ve fiyat günlüğü bağlantıları kaynaklarla doğrulandı
+- Bütün açıklamalar alan tipleriyle karşılaştırıldı
+
 ## 1.3.0 (2026-12-25)
 
 - 15 yeni tablo: 9 otel tablosu (ayarlar, AKBS bildirimleri, santral, departman mesajları gibi), üretim maliyeti, yazarkasa günlüğü ve sistem tabloları

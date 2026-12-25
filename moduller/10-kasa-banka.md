@@ -100,7 +100,7 @@ Kasa hareketleri
 | `EDF_BELGE_TURU` | varchar | 30 | e-Defter belge türü |
 | `EDF_BELGE_TURU_DIG` | varchar | 30 | e-Defter diğer belge türü açıklaması |
 | `OFFLINE_GUID` | varchar | 40 | Çevrimdışı eşitleme kimliği |
-| `BLTRANSFERKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLTRANSFERKODU` | bigint |  | Transferdeki karşı hareketin numarası |
 
 **İlişkiler**
 
@@ -198,7 +198,7 @@ Banka hesapları
 | `API_REMOTEPATH` | varchar | 400 | Banka servisi uzak dizini |
 | `API_PORT` | integer |  | Banka servisi bağlantı noktası |
 | `API_SERVICEID` | varchar | 10 | Banka servisi numarası |
-| `FIN_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `FIN_BLKODU` | bigint |  | Finans entegrasyonundaki kaydın numarası |
 
 **İlişkiler**
 
@@ -247,7 +247,7 @@ Banka hareketleri
 | `DOVIZ_ALIS` | double precision |  | Belge anındaki alış kuru |
 | `DOVIZ_SATIS` | double precision |  | Belge anındaki satış kuru |
 | `SOURCE_APP` | varchar | 20 | Kaydı oluşturan uygulama |
-| `BLTRSKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLTRSKODU` | bigint |  | Transferdeki karşı hareketin numarası |
 
 **İlişkiler**
 
@@ -306,7 +306,7 @@ Bankadan aktarılan hesap hareketleri
 | `ERP_HESAP_TURU` | varchar | 6 | Eşleşen hesabın türü |
 | `ERP_KAYNAK_BANKA_TANIM` | varchar | 250 | Kaynak bankanın tanımı |
 | `ERP_ESLESTIRME_MODUL` | smallint |  | Eşleşen modül |
-| `ERP_ESLESTIRME_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `ERP_ESLESTIRME_BLKODU` | bigint |  | Eşleşen kaydın numarası, modül `ERP_ESLESTIRME_MODUL` alanında yazar |
 | `ERP_ESLESTIRME_TANIM` | varchar | 250 | Eşleşen kaydın tanımı |
 
 **İlişkiler**
@@ -341,9 +341,9 @@ Aktarılan banka hareketi açıklama eşleştirmeleri
 | `BANKA_HESAP_KODU` | varchar | 30 | Banka hesap kodu |
 | `BANKA_IBAN` | varchar | 30 | Banka IBAN |
 | `BLCARIKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
-| `BLBANKAKODU_VIRMAN` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLHRKKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `TRANSFERKODU` | bigint |  | Açıklaması bilinmiyor |
+| `BLBANKAKODU_VIRMAN` | bigint |  | Virman yapılan bankanın kayıt numarası |
+| `BLHRKKODU` | bigint |  | Hareketin kayıt numarası |
+| `TRANSFERKODU` | bigint |  | Transferin kayıt numarası |
 | `TRANSFER_TARIHI` | timestamp |  | Transfer tarihi |
 | `GELEN_VERGI_NO` | varchar | 20 | Gelen işlemdeki vergi numarası |
 | `GELEN_IBAN` | varchar | 40 | Gelen işlemdeki IBAN |
@@ -462,7 +462,7 @@ Kredi kartı tanımları
 | `DEGISTIRME_TARIHI` | timestamp |  | Son değişiklik zamanı |
 | `KAYIT_TARIHI` | timestamp |  | Kayıt zamanı |
 | `BLBNKODU` | bigint |  | Bağlı kaydın numarası (`BANKA_ADI.BLKODU`) |
-| `BLKKKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLKKKODU` | bigint |  | Bağlı kaydın numarası (`BANKA_KK_DETAY.BLKODU`) |
 | `SONODEME_TARIHI` | timestamp |  | Son ödeme tarihi |
 
 **İlişkiler**
@@ -470,6 +470,7 @@ Kredi kartı tanımları
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLBNKODU` | [`BANKA_ADI`](#banka_adi) | BLKODU ile eşleşir * |
+| `BLKKKODU` | [`BANKA_KK_DETAY`](#banka_kk_detay) | BLKODU ile eşleşir * |
 
 ## BANKA_CEKSENET
 
@@ -584,7 +585,7 @@ Kredi taksit ödemeleri
 | `ODEME_TURU` | smallint |  | Ödeme türü |
 | `KASA_ADI` | varchar | 20 | Kasa adı |
 | `BLBNHSKODU` | bigint |  | Bağlı kaydın numarası (`BANKA_HESAP.BLKODU`) |
-| `BLPLANKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLPLANKODU` | bigint |  | Bağlı kaydın numarası (`BANKA_KREDI_KUL_DETAY.BLKODU`) |
 
 **İlişkiler**
 
@@ -592,6 +593,7 @@ Kredi taksit ödemeleri
 |---|---|---|
 | `BLMASKODU` | [`BANKA_KREDI_KUL_DETAY`](#banka_kredi_kul_detay) | BLKODU ile eşleşir * |
 | `BLBNHSKODU` | [`BANKA_HESAP`](#banka_hesap) | BLKODU ile eşleşir |
+| `BLPLANKODU` | [`BANKA_KREDI_KUL_DETAY`](#banka_kredi_kul_detay) | BLKODU ile eşleşir * |
 
 ## BANKA_TATIL
 
@@ -638,7 +640,7 @@ Finans emirleri
 | `DURUM` | smallint |  | Durum |
 | `ISLEM_TARIHI` | timestamp |  | İşlem tarihi |
 | `ODEME_ADI` | varchar | 80 | Ödeme adı |
-| `FIN_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `FIN_BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
 | `CARIHR_BLKODU` | bigint |  | Bağlı kaydın numarası (`CARIHR.BLKODU`) |
 | `BANKAHR_BLKODU` | bigint |  | Bağlı kaydın numarası (`BANKAHR.BLKODU`) |
 

@@ -28,14 +28,18 @@
 <tr><td><code>KAYDEDEN</code></td><td>Kaydı açan kullanıcı</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIREN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (20)</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
-<tr><td><code>BLBIRIMKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
-<tr><td><code>BLKATEGORIKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
-<tr><td><code>BLHESAPKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLBIRIMKODU</code></td><td>Sorumlu birim tanımının numarası</td><td>bigint</td></tr>
+<tr><td><code>BLKATEGORIKODU</code></td><td>Kategori tanımının numarası</td><td>bigint</td></tr>
+<tr><td><code>BLHESAPKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_HESAP_DEPARTMAN.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>ADETI</code></td><td>Adet</td><td>integer</td></tr>
 <tr><td><code>HAZIRLANMA_ZAMANI</code></td><td>Hazırlanma süresi</td><td>integer</td></tr>
 <tr><td><code>TOPLANMA_ZAMANI</code></td><td>Toplanma süresi</td><td>integer</td></tr>
 <tr><td><code>REZERVASYON_ENVANTER</code></td><td>Rezervasyon envanteri seçeneği</td><td>smallint</td></tr>
 <tr><td><code>ENVANTER_ADI</code></td><td>Envanter adı</td><td>varchar (100)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLHESAPKODU</code></td><td><a href="OTEL_HESAP_DEPARTMAN.html"><code>OTEL_HESAP_DEPARTMAN</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="OTEL_ENVANTER_FIYAT.html"><code>OTEL_ENVANTER_FIYAT</code></a>, <a href="OTEL_ENVANTER_HAREKET.html"><code>OTEL_ENVANTER_HAREKET</code></a></p>

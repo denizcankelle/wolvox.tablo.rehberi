@@ -34,14 +34,15 @@
 <tr><td><code>OLCULEN_MIKTAR</code></td><td>Measured quantity</td><td>double precision</td></tr>
 <tr><td><code>BLURKODU</code></td><td>Number of the linked record (<code>MRP_EMIRLERI.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>MAX_RED_MIKTARI</code></td><td>Maximum rejected quantity</td><td>double precision</td></tr>
-<tr><td><code>BLSTKKKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>BLRESIMKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLSTKKKODU</code></td><td>Number of the linked record (<code>STOK_MRP_KK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLRESIMKODU</code></td><td>Number of the picture record</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLISEMRIKODU</code></td><td><a href="MRP_EMIRLERI_IS_EMRI.html"><code>MRP_EMIRLERI_IS_EMRI</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLISDTKODU</code></td><td><a href="MRP_EMIRLERI_IS_EMRI_DETAY.html"><code>MRP_EMIRLERI_IS_EMRI_DETAY</code></a></td><td>matches BLKODU *</td></tr>
 <tr><td><code>BLURKODU</code></td><td><a href="MRP_EMIRLERI.html"><code>MRP_EMIRLERI</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLSTKKKODU</code></td><td><a href="STOK_MRP_KK.html"><code>STOK_MRP_KK</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="MRP_EMIRLERI_KALITE_SONUCLAR.html"><code>MRP_EMIRLERI_KALITE_SONUCLAR</code></a></p>

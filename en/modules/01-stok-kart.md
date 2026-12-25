@@ -148,7 +148,7 @@ Item cards
 | `IADE_EDILEMEZ_URUN` | smallint |  | Is non-returnable? |
 | `GTIN_NO` | varchar | 30 | GTIN number |
 | `ENTRYKDVDEPARTMAN` | integer |  | Cash register VAT department |
-| `BASIT_URETIM_BLKODU` | double precision |  | Number of the linked record; the target table is not certain |
+| `BASIT_URETIM_BLKODU` | double precision |  | Number of the linked record (`BASIT_URETIM.BLKODU`) |
 | `MRP_MAKINE_MINBSL_MIKTARI` | double precision |  | Minimum quantity to start on a machine |
 | `PAZARLAMACI_PRIM_TUTARI` | double precision |  | Salesperson bonus amount |
 | `OFFLINEBLSTKODU` | bigint |  | Record number in offline work |
@@ -156,12 +156,18 @@ Item cards
 | `PDA_ENTEGRASYON` | varchar | 50 | Handheld terminal integration data |
 | `BONUS_BRFYT` | double precision |  | Bonus amount per unit |
 | `MUH_SATIS_IND` | varchar | 30 | Ledger code for sales discounts |
-| `BLEKOZELLIK_KODU` | bigint |  | Meaning not known |
+| `BLEKOZELLIK_KODU` | bigint |  | Number of the extra attribute record |
 | `VARS_ISLEM_MIKTARI` | double precision |  | Default transaction quantity |
 | `KDV_ISTISNA_KODU` | varchar | 6 | VAT exemption code |
-| `DEPOZITO_BLSTKODU` | bigint |  | Number of the linked record in the same table |
+| `DEPOZITO_BLSTKODU` | bigint |  | Record number of the deposit item |
 | `MUH_ILKMADDE_GIDER` | varchar | 30 | Ledger code for raw material expense |
 | `TIBBI_CIHAZ_TURU` | varchar | 10 | Medical device type |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BASIT_URETIM_BLKODU` | [`BASIT_URETIM`](12-uretim.md#basit_uretim) | matches BLKODU * |
 
 ## STOK_BARKOD
 
@@ -341,7 +347,7 @@ Extra details of an item card
 | `BLPARENTKODU` | bigint |  | Number of the parent record |
 | `VARS_BLSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
 | `STOK_FILTRE` | blob |  | Stock filter |
-| `BLFIRST_PARENTKODU` | bigint |  | Meaning not known |
+| `BLFIRST_PARENTKODU` | bigint |  | Number of the topmost record |
 | `VARS_STOKKODU` | varchar | 30 | Default stock code |
 | `ZORUNLU_TANIM` | smallint |  | Mandatory definition option |
 | `MRP_MIKTAR_GUNCELLENSIN` | smallint |  | Option to update the quantity in production |

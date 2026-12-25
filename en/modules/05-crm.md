@@ -54,7 +54,7 @@ Sales opportunities
 | `OLASILIK` | smallint |  | Probability |
 | `SONRAKIADIM` | varchar | 50 | Next step |
 | `SATISKANALI` | smallint |  | Sales channel |
-| `BAYIBLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BAYIBLKODU` | bigint |  | Record number of the dealer |
 | `SORUMLULAR` | varchar | 500 | People responsible |
 
 **Related tables**
@@ -185,7 +185,13 @@ Answer options of a survey question
 | `KAYDEDEN` | varchar | 20 | User who created the record |
 | `DEGISTIREN` | varchar | 20 | User who last changed the record |
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
-| `BLDTKODU` | bigint |  | Number of the linked detail line |
+| `BLDTKODU` | bigint |  | Number of the linked record (`ANKET_DT.BLKODU`) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BLDTKODU` | [`ANKET_DT`](#anket_dt) | matches BLKODU * |
 
 ## ANKET_SONUC
 
@@ -208,9 +214,9 @@ Survey results
 | `BLCARIYETKILIKODU` | bigint |  | Number of the linked record (`CARI_YETKILI.BLKODU`) |
 | `SUBE_KODU` | varchar | 30 | Branch code |
 | `BLANKODU` | bigint |  | Number of the linked record (`ANKET.BLKODU`) |
-| `BLDTKODU` | bigint |  | Number of the linked detail line |
-| `BLKISIKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLCVPKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLDTKODU` | bigint |  | Number of the linked record (`ANKET_DT.BLKODU`) |
+| `BLKISIKODU` | bigint |  | Record number of the person surveyed |
+| `BLCVPKODU` | bigint |  | Number of the linked record (`ANKET_DTCVP.BLKODU`) |
 | `CEVAPACIKLAMA` | varchar | 500 | Note on the answer |
 
 **Related tables**
@@ -219,6 +225,8 @@ Survey results
 |---|---|---|
 | `BLCARIYETKILIKODU` | [`CARI_YETKILI`](04-cari.md#cari_yetkili) | matches BLKODU |
 | `BLANKODU` | [`ANKET`](#anket) | matches BLKODU * |
+| `BLCVPKODU` | [`ANKET_DTCVP`](#anket_dtcvp) | matches BLKODU * |
+| `BLDTKODU` | [`ANKET_DT`](#anket_dt) | matches BLKODU * |
 
 ## MMERKEZI_HR
 
@@ -290,7 +298,7 @@ Visit route plans
 | `ACIKLAMA` | varchar | 500 | Description |
 | `MODUL` | varchar | 20 | Module |
 | `GUNLER` | varchar | 20 | Days |
-| `BLPAZKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLPAZKODU` | bigint |  | Record number of the salesperson |
 
 ## ROTA_HAREKET
 
@@ -415,7 +423,13 @@ Keywords given to records
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `BLMASKODU` | bigint |  | Number of the parent record |
 | `MODUL` | varchar | 20 | Module |
-| `BLTANIMKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLTANIMKODU` | bigint |  | Number of the linked record (`KEYWORDS_TANIM.BLKODU`) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BLTANIMKODU` | [`KEYWORDS_TANIM`](#keywords_tanim) | matches BLKODU * |
 
 ## NOT_TANIMLARI
 

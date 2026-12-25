@@ -28,13 +28,16 @@
 <tr><td><code>OLCUM_YONTEMI</code></td><td>Measurement method</td><td>varchar (40)</td></tr>
 <tr><td><code>OLCUM_TIPI</code></td><td>Measurement type</td><td>smallint</td></tr>
 <tr><td><code>STANDART_DEGER</code></td><td>Standard value</td><td>double precision</td></tr>
-<tr><td><code>OPRS_BLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>OPRS_BLKODU</code></td><td>Number of the linked record (<code>MRP_OPERASYON.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>OPRS_TANIMI</code></td><td>Operation name</td><td>varchar (50)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>OPRS_BLKODU</code></td><td><a href="MRP_OPERASYON.html"><code>MRP_OPERASYON</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="MRP_EMIRLERI_KALITE.html"><code>MRP_EMIRLERI_KALITE</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/12-uretim.md#stok_mrp_kk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

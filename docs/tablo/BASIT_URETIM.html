@@ -56,11 +56,11 @@
 <tr><td><code>S_TPL_TOPLAM_MALIYET</code></td><td>Sonuçta genel toplam maliyet</td><td>double precision</td></tr>
 <tr><td><code>S_FIRE_ORANI</code></td><td>Sonuçta fire oranı</td><td>double precision</td></tr>
 <tr><td><code>S_NET_URETILEN</code></td><td>Sonuçta net üretilen miktar</td><td>double precision</td></tr>
-<tr><td><code>S_BRM_URETIM_FIREMLYT</code></td><td>Açıklaması bilinmiyor</td><td>double precision</td></tr>
+<tr><td><code>S_BRM_URETIM_FIREMLYT</code></td><td>Sonuçta birim üretim fire maliyeti</td><td>double precision</td></tr>
 <tr><td><code>S_URETIM_TARIHI</code></td><td>Sonuçta üretim tarihi</td><td>timestamp</td></tr>
 <tr><td><code>S_URETIM_ACIKLAMA</code></td><td>Sonuçta üretim açıklaması</td><td>varchar (100)</td></tr>
 <tr><td><code>SUBE_ORTAK</code></td><td>Şubelerde ortak kullanma seçeneği</td><td>smallint</td></tr>
-<tr><td><code>BLRECETEKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLRECETEKODU</code></td><td>Reçete kaydının numarası</td><td>bigint</td></tr>
 <tr><td><code>ENTEGRASYON_YAPILDI</code></td><td>Entegrasyonun yapılma durumu</td><td>smallint</td></tr>
 <tr><td><code>BLSPHRKODU</code></td><td>Bağlı kaydın numarası (<code>SIPARISHR.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
@@ -70,7 +70,7 @@
 <tr><td><code>BLSPHRKODU</code></td><td><a href="SIPARISHR.html"><code>SIPARISHR</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="BASIT_URETIMHR.html"><code>BASIT_URETIMHR</code></a></p>
+<p><a href="STOK.html"><code>STOK</code></a>, <a href="SIPARISHR.html"><code>SIPARISHR</code></a>, <a href="BASIT_URETIMHR.html"><code>BASIT_URETIMHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/12-uretim.md#basit_uretim">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

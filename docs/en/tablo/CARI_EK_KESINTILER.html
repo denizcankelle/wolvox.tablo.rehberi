@@ -24,11 +24,12 @@
 <tr><td><code>BLMASKODU</code></td><td>Number of the parent record</td><td>bigint</td></tr>
 <tr><td><code>KESINTI_ORANI</code></td><td>Deduction rate</td><td>double precision</td></tr>
 <tr><td><code>KESINTI_SABIT_TUTAR</code></td><td>Fixed deduction amount</td><td>double precision</td></tr>
-<tr><td><code>BLTNMKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLTNMKODU</code></td><td>Number of the linked record (<code>FATURA_KESINTI_TANIM.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLMASKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLTNMKODU</code></td><td><a href="FATURA_KESINTI_TANIM.html"><code>FATURA_KESINTI_TANIM</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/04-cari.md#cari_ek_kesintiler">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

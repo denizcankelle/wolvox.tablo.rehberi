@@ -51,13 +51,14 @@
 <tr><td><code>ENTEGRASYON</code></td><td>Link to the module that created the movement</td><td>varchar (30)</td></tr>
 <tr><td><code>ADRESI</code></td><td>Address</td><td>varchar (250)</td></tr>
 <tr><td><code>BILDIRIMSEKLI</code></td><td>How it was reported</td><td>smallint</td></tr>
-<tr><td><code>BLCRSRKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLCRSRKODU</code></td><td>Number of the linked record (<code>CARI_SERVIS.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>DESTEK_SURESI</code></td><td>Support duration</td><td>smallint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLCRSRKODU</code></td><td><a href="CARI_SERVIS.html"><code>CARI_SERVIS</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="EVENTS.html"><code>EVENTS</code></a></p>

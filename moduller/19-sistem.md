@@ -165,11 +165,11 @@ Kullanıcının özel raporları
 | `SQL` | blob |  | SQL sorgusu |
 | `PARAMS` | blob |  | Parametreler |
 | `PARAMSTYPE` | blob |  | Parametre tipleri |
-| `ONCALCFIELDS` | blob |  | Açıklaması bilinmiyor |
-| `ONGETCELLPARAMS` | blob |  | Açıklaması bilinmiyor |
-| `GRIDDBLCLICK` | blob |  | Açıklaması bilinmiyor |
+| `ONCALCFIELDS` | blob |  | Alan hesaplanırken çalışan betik |
+| `ONGETCELLPARAMS` | blob |  | Hücre görünümünü ayarlayan betik |
+| `GRIDDBLCLICK` | blob |  | Tabloda çift tıklanınca çalışan betik |
 | `YETKILER` | blob |  | Yetkiler |
-| `PSSCRIPT` | smallint |  | Açıklaması bilinmiyor |
+| `PSSCRIPT` | smallint |  | Betik kullanma seçeneği |
 
 ## LANG_CUSTOMIZE
 
@@ -275,7 +275,7 @@ Web entegrasyonu değişiklik günlüğü
 | `TARIHI` | timestamp |  | Tarih |
 | `DURUMU` | varchar | 1 | Durum |
 | `STOKKODU` | varchar | 30 | Stok kodu |
-| `BLMODULKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLMODULKODU` | bigint |  | Değişen kaydın numarası |
 | `BAGKODU` | varchar | 64 | Bağlantı kodu * |
 | `CLIENTKODU` | varchar | 32 | İstemci kodu |
 
@@ -294,7 +294,7 @@ Web entegrasyonu değişiklik günlüğü
 | `TARIHI` | timestamp |  | Tarih |
 | `DURUMU` | varchar | 1 | Durum |
 | `OFFLINE_GUID` | varchar | 40 | Çevrimdışı eşitleme kimliği |
-| `BLMODULKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLMODULKODU` | bigint |  | Değişen kaydın numarası |
 
 ## FRANCHISESYNC
 
@@ -308,8 +308,8 @@ Bayi (franchise) eşitleme kayıtları
 |---|---|---|---|
 | `BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
 | `TABLO` | varchar | 50 | Tablo |
-| `REMOTEBLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `LOCALBLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `REMOTEBLKODU` | bigint |  | Uzak sistemdeki kaydın numarası |
+| `LOCALBLKODU` | bigint |  | Yerel kaydın numarası |
 
 ## DOKUMAN_KAYIT
 
@@ -391,7 +391,7 @@ Takvim etkinlikleri
 | `ORGANIZERDEGOSTER` | varchar | 1 | Ajandada gösterme seçeneği |
 | `BLTEKNIKDESTEKKODU` | varchar | 10 | Bağlı kaydın numarası (`TEKNIKDESTEK.BLKODU`) |
 | `ONAYLAYANLAR` | varchar | 500 | Onaylayanlar |
-| `BLCIKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLCIKODU` | bigint |  | Bağlı kaydın numarası (`CALLERID_LISTE.BLKODU`) |
 
 **İlişkiler**
 
@@ -402,6 +402,7 @@ Takvim etkinlikleri
 | `BLFIRSATKODU` | [`FIRSAT`](05-crm.md#firsat) | BLKODU ile eşleşir |
 | `BLCARIYETKILIKODU` | [`CARI_YETKILI`](04-cari.md#cari_yetkili) | BLKODU ile eşleşir |
 | `BLTEKNIKDESTEKKODU` | [`TEKNIKDESTEK`](15-servis.md#teknikdestek) | BLKODU ile eşleşir * |
+| `BLCIKODU` | [`CALLERID_LISTE`](05-crm.md#callerid_liste) | BLKODU ile eşleşir * |
 
 ## RESOURCES
 

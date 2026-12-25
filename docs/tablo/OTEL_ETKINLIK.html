@@ -30,23 +30,23 @@
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
 <tr><td><code>PARA_BIRIMI</code></td><td>Para birimi</td><td>varchar (4)</td></tr>
 <tr><td><code>HAZIR</code></td><td>Hazır mı?</td><td>smallint</td></tr>
-<tr><td><code>HESAP_KODU</code></td><td>Hesap kodu</td><td>blob</td></tr>
+<tr><td><code>HESAP_KODU</code></td><td>Hesap kodları</td><td>blob</td></tr>
 <tr><td><code>ETKINLIK_ADI</code></td><td>Etkinlik adı</td><td>varchar (100)</td></tr>
 <tr><td><code>KAYDEDEN</code></td><td>Kaydı açan kullanıcı</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIREN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (20)</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (500)</td></tr>
 <tr><td><code>BLMUSKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_MUSTERI.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>BLKONTAKMUSKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLKONTAKMUSKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_MUSTERI.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>BLPERKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_PERSONEL.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>BLPAZAR_SGMKODU</code></td><td>Açıklaması bilinmiyor</td><td>bigint</td></tr>
-<tr><td><code>BLKAYNAKKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
-<tr><td><code>BLSTATUSKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLPAZAR_SGMKODU</code></td><td>Pazar segmenti tanımının numarası</td><td>bigint</td></tr>
+<tr><td><code>BLKAYNAKKODU</code></td><td>Kaynak tanımının numarası</td><td>bigint</td></tr>
+<tr><td><code>BLSTATUSKODU</code></td><td>Durum tanımının numarası</td><td>bigint</td></tr>
 <tr><td><code>KATILIM_SAYISI</code></td><td>Katılımcı sayısı</td><td>integer</td></tr>
 <tr><td><code>OPSIYON_TARIHI</code></td><td>Opsiyon tarihi</td><td>timestamp</td></tr>
 <tr><td><code>KONTRAT_TARIHI</code></td><td>Kontrat tarihi</td><td>timestamp</td></tr>
 <tr><td><code>KESIN_TARIH</code></td><td>Kesinleşme tarihi</td><td>timestamp</td></tr>
-<tr><td><code>BLETKTIPKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLETKTIPKODU</code></td><td>Etkinlik tipi tanımının numarası</td><td>bigint</td></tr>
 <tr><td><code>KONTROL_EDILDI</code></td><td>Kontrol edilme durumu</td><td>smallint</td></tr>
 <tr><td><code>KONTRAT_NUMARASI</code></td><td>Kontrat numarası</td><td>varchar (40)</td></tr>
 <tr><td><code>TAMAMLANDI</code></td><td>Tamamlanma durumu</td><td>smallint</td></tr>
@@ -57,6 +57,7 @@
 <tr><td><code>BLACENTAKODU</code></td><td><a href="OTEL_ACENTA.html"><code>OTEL_ACENTA</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLMUSKODU</code></td><td><a href="OTEL_MUSTERI.html"><code>OTEL_MUSTERI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 <tr><td><code>BLPERKODU</code></td><td><a href="OTEL_PERSONEL.html"><code>OTEL_PERSONEL</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLKONTAKMUSKODU</code></td><td><a href="OTEL_MUSTERI.html"><code>OTEL_MUSTERI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="OTEL_SALONHR.html"><code>OTEL_SALONHR</code></a></p>

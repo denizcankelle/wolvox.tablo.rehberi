@@ -31,12 +31,13 @@
 <tr><td><code>YSGUID2</code></td><td>İkinci Yemeksepeti kimliği</td><td>varchar (40)</td></tr>
 <tr><td><code>YSGUID3</code></td><td>Üçüncü Yemeksepeti kimliği</td><td>varchar (40)</td></tr>
 <tr><td><code>URUN_ERPTIPI</code></td><td>Ürünün programdaki tipi</td><td>smallint</td></tr>
-<tr><td><code>DETAY_BLKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
-<tr><td><code>DETAY_ACKBLKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>DETAY_BLKODU</code></td><td>Bağlı kaydın numarası (<code>YSURUNDETAY.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>DETAY_ACKBLKODU</code></td><td>Detay açıklamasının kayıt numarası</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>DETAY_BLKODU</code></td><td><a href="YSURUNDETAY.html"><code>YSURUNDETAY</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/17-restoran.md#ysuruneslesme">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

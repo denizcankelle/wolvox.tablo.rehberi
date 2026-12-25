@@ -28,13 +28,14 @@
 <tr><td><code>BITIS_TARIHI</code></td><td>Bitiş tarihi</td><td>timestamp</td></tr>
 <tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (500)</td></tr>
 <tr><td><code>BLETKINLIKKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_ETKINLIK.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>BLOTURMADUZENI</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
-<tr><td><code>BLFIYATKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLOTURMADUZENI</code></td><td>Oturma düzeni tanımının numarası</td><td>bigint</td></tr>
+<tr><td><code>BLFIYATKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_SALON_FIYAT.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLSALONKODU</code></td><td><a href="OTEL_SALON.html"><code>OTEL_SALON</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLETKINLIKKODU</code></td><td><a href="OTEL_ETKINLIK.html"><code>OTEL_ETKINLIK</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLFIYATKODU</code></td><td><a href="OTEL_SALON_FIYAT.html"><code>OTEL_SALON_FIYAT</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/18-otel.md#otel_salonhr">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

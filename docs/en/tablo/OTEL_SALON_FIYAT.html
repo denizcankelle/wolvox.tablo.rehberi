@@ -28,12 +28,14 @@
 <tr><td><code>SAATLIK_CALISTIR</code></td><td>Run hourly?</td><td>smallint</td></tr>
 <tr><td><code>VARSAYILAN</code></td><td>Is the default?</td><td>smallint</td></tr>
 <tr><td><code>AKTIF</code></td><td>Is active? (1 active, 0 inactive)</td><td>smallint</td></tr>
-<tr><td><code>BLFIYATGRUPKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLFIYATGRUPKODU</code></td><td>Number of the price group definition</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLSALONKODU</code></td><td><a href="OTEL_SALON.html"><code>OTEL_SALON</code></a></td><td>matches BLKODU</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="OTEL_SALONHR.html"><code>OTEL_SALONHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/18-otel.md#otel_salon_fiyat">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

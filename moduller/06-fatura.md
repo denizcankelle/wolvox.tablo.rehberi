@@ -46,7 +46,7 @@ Fatura başlıkları
 | `ILI` | varchar | 25 | İl |
 | `ILCESI` | varchar | 25 | İlçe |
 | `OZEL_KODU` | varchar | 20 | Özel kod |
-| `KUL_STOK_FIYATI` | smallint |  | Kullanılacak stok fiyatı |
+| `KUL_STOK_FIYATI` | smallint |  | Kullanılacak stok fiyatının numarası |
 | `FATURA_NO` | varchar | 30 | Fatura numarası |
 | `TARIHI` | timestamp |  | Tarih |
 | `VADESI` | timestamp |  | Vade tarihi |
@@ -225,7 +225,7 @@ Fatura başlıkları
 | `GM_FAT_IND_DONEMI` | varchar | 6 | Faturanın indirim dönemi |
 | `GM_ARACI_VRTC` | varchar | 11 | Aracının vergi veya T.C. numarası |
 | `YEVMIYE_BELGETURU` | varchar | 10 | Yevmiye belge türü |
-| `SEVK_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `SEVK_BLKODU` | bigint |  | Sevk bilgisinin bağlı olduğu kaydın numarası |
 | `EFATURA_SABLONKODU` | varchar | 20 | e-Fatura şablon kodu |
 | `EFATURA_MAILGOND` | smallint |  | e-Faturayı e-posta ile gönderme durumu |
 | `EFATURA_MAPCODE` | varchar | 30 | e-Fatura eşleme kodu |
@@ -420,14 +420,14 @@ Fatura satırları
 | `PAZ_URUN_BF` | double precision |  | Pazarlamacının ürün birim fiyatı |
 | `BONUS_BRFYT` | double precision |  | Birim başına bonus tutarı |
 | `DEPOZITO_BLSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
-| `DEPOZITO_BLMASTERKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `KAYNAKFH_BLKODU` | varchar | 25 | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `DEPOZITO_BLMASTERKODU` | bigint |  | Depozitonun ait olduğu ana satırın numarası |
+| `KAYNAKFH_BLKODU` | varchar | 25 | Kaynak fatura satırının numarası |
 | `BLPAKETKODU` | bigint |  | Bağlı kaydın numarası (`STOK_PAKET.BLKODU`) |
-| `BLDMHRKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLDMHRKODU` | bigint |  | Dış modüldeki satırın numarası |
 | `SCR_KNVR_ORANI` | double precision |  | Açıklaması bilinmiyor * |
 | `SCR_KNVR_TUTARI` | double precision |  | Açıklaması bilinmiyor * |
 | `SCR_KNVR_DURUMU` | smallint |  | Açıklaması bilinmiyor * |
-| `TIADE_FATURA_MIKTARI` | double precision |  | Açıklaması bilinmiyor |
+| `TIADE_FATURA_MIKTARI` | double precision |  | Tevkifat iadesinde fatura miktarı |
 | `EFATURA_TEKNOLOJIK_CIHAZTURU` | varchar | 20 | Teknolojik cihaz türü |
 | `EFATURA_SARJ_UNITESERIAL` | varchar | 15 | Şarj ünitesinin seri numarası |
 | `EFATURA_SATIR_KODU_SATICI` | varchar | 11 | Satırdaki satıcı kodu |
@@ -598,7 +598,7 @@ Faturanın dış modül bağlantıları
 | `EVRAK_NO` | varchar | 30 | Evrak numarası |
 | `BLFTKODU` | bigint |  | Bağlı kaydın numarası (`FATURA.BLKODU`) |
 | `MODUL_ADI` | varchar | 20 | Modül adı |
-| `BLDMKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLDMKODU` | bigint |  | Dış modüldeki belgenin numarası, modül `MODUL` alanında yazar |
 
 **İlişkiler**
 
@@ -791,8 +791,8 @@ Belge onay tanımının adımları
 | `ONAY_SAYI_1` | integer |  | Onay sayısı 1 |
 | `ONAY_SAYI_2` | integer |  | Onay sayısı 2 |
 | `ONAY_SAYI_3` | integer |  | Onay sayısı 3 |
-| `ONAY_KULLANICI_1_1` | varchar | 500 | Açıklaması bilinmiyor |
-| `ONAY_KULLANICI_2_2` | varchar | 500 | Açıklaması bilinmiyor |
+| `ONAY_KULLANICI_1_1` | varchar | 500 | Birinci onay adımının birinci kullanıcıları |
+| `ONAY_KULLANICI_2_2` | varchar | 500 | İkinci onay adımının ikinci kullanıcıları |
 
 **İlişkiler**
 
@@ -839,5 +839,11 @@ Satınalma aktarım kayıtları
 | `MODUL_KODU` | varchar | 10 | Modül kodu |
 | `KAYDEDEN` | varchar | 20 | Kaydı açan kullanıcı |
 | `SILINDI` | smallint |  | Silindi mi? Raporda `SILINDI = 0` süzün |
-| `BLSAKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLSAKODU` | bigint |  | Bağlı kaydın numarası (`STOK_SIPARIS_LISTESI.BLKODU`) |
 | `BLHRKODU` | bigint |  | Bağlı hareket satırının numarası |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `BLSAKODU` | [`STOK_SIPARIS_LISTESI`](02-stok-hareket.md#stok_siparis_listesi) | BLKODU ile eşleşir |

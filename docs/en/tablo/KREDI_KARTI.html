@@ -38,12 +38,13 @@
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Last change time</td><td>timestamp</td></tr>
 <tr><td><code>KAYIT_TARIHI</code></td><td>Creation time</td><td>timestamp</td></tr>
 <tr><td><code>BLBNKODU</code></td><td>Number of the linked record (<code>BANKA_ADI.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>BLKKKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLKKKODU</code></td><td>Number of the linked record (<code>BANKA_KK_DETAY.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>SONODEME_TARIHI</code></td><td>Payment due date</td><td>timestamp</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLBNKODU</code></td><td><a href="BANKA_ADI.html"><code>BANKA_ADI</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLKKKODU</code></td><td><a href="BANKA_KK_DETAY.html"><code>BANKA_KK_DETAY</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/10-kasa-banka.md#kredi_karti">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

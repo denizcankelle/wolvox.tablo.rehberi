@@ -25,7 +25,7 @@
 <tr><td><code>SIRA</code></td><td>Sıra</td><td>integer</td></tr>
 <tr><td><code>FIYATI</code></td><td>Fiyat</td><td>double precision</td></tr>
 <tr><td><code>REFERANSTIPI</code></td><td>Referans tipi</td><td>smallint</td></tr>
-<tr><td><code>REFERANSBLKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>REFERANSBLKODU</code></td><td>Referans kaydın numarası, türü <code>REFERANSTIPI</code> alanında yazar</td><td>bigint</td></tr>
 <tr><td><code>REFERANSADI</code></td><td>Referansın adı</td><td>varchar (250)</td></tr>
 <tr><td><code>YSGUID</code></td><td>Yemeksepeti kimliği</td><td>varchar (40)</td></tr>
 <tr><td><code>YSREFERENCEGUID</code></td><td>Yemeksepeti referans kimliği</td><td>varchar (50)</td></tr>
@@ -35,6 +35,8 @@
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLMASKODU</code></td><td><a href="YSURUN.html"><code>YSURUN</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="YSURUNESLESME.html"><code>YSURUNESLESME</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/17-restoran.md#ysurundetay">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

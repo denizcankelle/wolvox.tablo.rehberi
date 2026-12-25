@@ -32,10 +32,10 @@
 <tr><td><code>SIRALAMA</code></td><td>Sıralama</td><td>integer</td></tr>
 <tr><td><code>SEVIYE</code></td><td>Seviye</td><td>integer</td></tr>
 <tr><td><code>BLDNMKODU</code></td><td>Bağlı kaydın numarası (<code>MM_DONEM.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>BLURTKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
-<tr><td><code>BLURTDTKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLURTKODU</code></td><td>Üretim kaydının numarası</td><td>bigint</td></tr>
+<tr><td><code>BLURTDTKODU</code></td><td>Üretim satırının numarası</td><td>bigint</td></tr>
 <tr><td><code>BLPARENTKODU</code></td><td>Üst kaydın numarası</td><td>bigint</td></tr>
-<tr><td><code>BLGIDERKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLGIDERKODU</code></td><td>Bağlı kaydın numarası (<code>MM_GIDER.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>GIDER_TUTARI_ORJ</code></td><td>Özgün gider tutarı</td><td>double precision</td></tr>
 <tr><td><code>CKGIDER_TUTARI</code></td><td>Çalışmayan kısım gider tutarı</td><td>double precision</td></tr>
 </tbody></table>
@@ -43,6 +43,7 @@
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLDNMKODU</code></td><td><a href="MM_DONEM.html"><code>MM_DONEM</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLGIDERKODU</code></td><td><a href="MM_GIDER.html"><code>MM_GIDER</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/13-maliyet.md#mm_dagitim_gider">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

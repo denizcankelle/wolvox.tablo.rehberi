@@ -25,8 +25,12 @@
 <tr><td><code>TOPLAM</code></td><td>Total</td><td>double precision</td></tr>
 <tr><td><code>DAGITIM_TIPI</code></td><td>Allocation type</td><td>smallint</td></tr>
 <tr><td><code>DAGITIM_BIRIMI</code></td><td>Allocation unit</td><td>varchar (25)</td></tr>
-<tr><td><code>BLDNMKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>BLSRCKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLDNMKODU</code></td><td>Number of the linked record (<code>MLYMUH_DONEM.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLSRCKODU</code></td><td>Number of the source record being distributed; the module is in the <code>MODUL_KODU</code> field</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLDNMKODU</code></td><td><a href="MLYMUH_DONEM.html"><code>MLYMUH_DONEM</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="MLYMUH_DAGITIM_DETAY.html"><code>MLYMUH_DAGITIM_DETAY</code></a></p>

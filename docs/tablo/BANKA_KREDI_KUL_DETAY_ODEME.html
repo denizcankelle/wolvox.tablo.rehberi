@@ -27,12 +27,13 @@
 <tr><td><code>ODEME_TURU</code></td><td>Ödeme türü</td><td>smallint</td></tr>
 <tr><td><code>KASA_ADI</code></td><td>Kasa adı</td><td>varchar (20)</td></tr>
 <tr><td><code>BLBNHSKODU</code></td><td>Bağlı kaydın numarası (<code>BANKA_HESAP.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>BLPLANKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLPLANKODU</code></td><td>Bağlı kaydın numarası (<code>BANKA_KREDI_KUL_DETAY.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLMASKODU</code></td><td><a href="BANKA_KREDI_KUL_DETAY.html"><code>BANKA_KREDI_KUL_DETAY</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 <tr><td><code>BLBNHSKODU</code></td><td><a href="BANKA_HESAP.html"><code>BANKA_HESAP</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLPLANKODU</code></td><td><a href="BANKA_KREDI_KUL_DETAY.html"><code>BANKA_KREDI_KUL_DETAY</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/10-kasa-banka.md#banka_kredi_kul_detay_odeme">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

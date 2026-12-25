@@ -165,11 +165,11 @@ Custom reports of a user
 | `SQL` | blob |  | SQL query |
 | `PARAMS` | blob |  | Parameters |
 | `PARAMSTYPE` | blob |  | Parameter types |
-| `ONCALCFIELDS` | blob |  | Meaning not known |
-| `ONGETCELLPARAMS` | blob |  | Meaning not known |
-| `GRIDDBLCLICK` | blob |  | Meaning not known |
+| `ONCALCFIELDS` | blob |  | Script run when fields are calculated |
+| `ONGETCELLPARAMS` | blob |  | Script that sets the cell appearance |
+| `GRIDDBLCLICK` | blob |  | Script run on a double click in the grid |
 | `YETKILER` | blob |  | Permissions |
-| `PSSCRIPT` | smallint |  | Meaning not known |
+| `PSSCRIPT` | smallint |  | Option to use scripts |
 
 ## LANG_CUSTOMIZE
 
@@ -275,7 +275,7 @@ Web integration change log
 | `TARIHI` | timestamp |  | Date |
 | `DURUMU` | varchar | 1 | Status |
 | `STOKKODU` | varchar | 30 | Item code |
-| `BLMODULKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLMODULKODU` | bigint |  | Number of the changed record |
 | `BAGKODU` | varchar | 64 | Link code * |
 | `CLIENTKODU` | varchar | 32 | Client code |
 
@@ -294,7 +294,7 @@ Offline synchronisation log
 | `TARIHI` | timestamp |  | Date |
 | `DURUMU` | varchar | 1 | Status |
 | `OFFLINE_GUID` | varchar | 40 | Offline synchronisation ID |
-| `BLMODULKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLMODULKODU` | bigint |  | Number of the changed record |
 
 ## FRANCHISESYNC
 
@@ -308,8 +308,8 @@ Franchise synchronisation records
 |---|---|---|---|
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `TABLO` | varchar | 50 | Table |
-| `REMOTEBLKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `LOCALBLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `REMOTEBLKODU` | bigint |  | Record number in the remote system |
+| `LOCALBLKODU` | bigint |  | Number of the local record |
 
 ## DOKUMAN_KAYIT
 
@@ -391,7 +391,7 @@ Calendar events
 | `ORGANIZERDEGOSTER` | varchar | 1 | Option to show in the organizer |
 | `BLTEKNIKDESTEKKODU` | varchar | 10 | Number of the linked record (`TEKNIKDESTEK.BLKODU`) |
 | `ONAYLAYANLAR` | varchar | 500 | Approvers |
-| `BLCIKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLCIKODU` | bigint |  | Number of the linked record (`CALLERID_LISTE.BLKODU`) |
 
 **Related tables**
 
@@ -402,6 +402,7 @@ Calendar events
 | `BLFIRSATKODU` | [`FIRSAT`](05-crm.md#firsat) | matches BLKODU |
 | `BLCARIYETKILIKODU` | [`CARI_YETKILI`](04-cari.md#cari_yetkili) | matches BLKODU |
 | `BLTEKNIKDESTEKKODU` | [`TEKNIKDESTEK`](15-servis.md#teknikdestek) | matches BLKODU * |
+| `BLCIKODU` | [`CALLERID_LISTE`](05-crm.md#callerid_liste) | matches BLKODU * |
 
 ## RESOURCES
 

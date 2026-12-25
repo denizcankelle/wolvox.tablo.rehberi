@@ -39,12 +39,14 @@
 <tr><td><code>ALINACAK_TUTAR</code></td><td>Amount to receive</td><td>double precision</td></tr>
 <tr><td><code>ALINAN_TUTAR</code></td><td>Amount received</td><td>double precision</td></tr>
 <tr><td><code>PARA_USTU</code></td><td>Change given</td><td>double precision</td></tr>
-<tr><td><code>BLKHKODU1</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>BLKHKODU2</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLKHKODU1</code></td><td>Number of the linked record (<code>KASAHR.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLKHKODU2</code></td><td>Number of the linked record (<code>KASAHR.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLKHKODU1</code></td><td><a href="KASAHR.html"><code>KASAHR</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLKHKODU2</code></td><td><a href="KASAHR.html"><code>KASAHR</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/11-cek-doviz.md#doviz_burosu">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

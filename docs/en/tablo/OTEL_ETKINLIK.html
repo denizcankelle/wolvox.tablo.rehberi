@@ -30,23 +30,23 @@
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Last change time</td><td>timestamp</td></tr>
 <tr><td><code>PARA_BIRIMI</code></td><td>Currency</td><td>varchar (4)</td></tr>
 <tr><td><code>HAZIR</code></td><td>Is it ready?</td><td>smallint</td></tr>
-<tr><td><code>HESAP_KODU</code></td><td>Account code</td><td>blob</td></tr>
+<tr><td><code>HESAP_KODU</code></td><td>Account codes</td><td>blob</td></tr>
 <tr><td><code>ETKINLIK_ADI</code></td><td>Event name</td><td>varchar (100)</td></tr>
 <tr><td><code>KAYDEDEN</code></td><td>User who created the record</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIREN</code></td><td>User who last changed the record</td><td>varchar (20)</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
 <tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (500)</td></tr>
 <tr><td><code>BLMUSKODU</code></td><td>Number of the linked record (<code>OTEL_MUSTERI.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>BLKONTAKMUSKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLKONTAKMUSKODU</code></td><td>Number of the linked record (<code>OTEL_MUSTERI.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>BLPERKODU</code></td><td>Number of the linked record (<code>OTEL_PERSONEL.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>BLPAZAR_SGMKODU</code></td><td>Meaning not known</td><td>bigint</td></tr>
-<tr><td><code>BLKAYNAKKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>BLSTATUSKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLPAZAR_SGMKODU</code></td><td>Number of the market segment definition</td><td>bigint</td></tr>
+<tr><td><code>BLKAYNAKKODU</code></td><td>Number of the source definition</td><td>bigint</td></tr>
+<tr><td><code>BLSTATUSKODU</code></td><td>Number of the status definition</td><td>bigint</td></tr>
 <tr><td><code>KATILIM_SAYISI</code></td><td>Number of participants</td><td>integer</td></tr>
 <tr><td><code>OPSIYON_TARIHI</code></td><td>Option date</td><td>timestamp</td></tr>
 <tr><td><code>KONTRAT_TARIHI</code></td><td>Contract date</td><td>timestamp</td></tr>
 <tr><td><code>KESIN_TARIH</code></td><td>Confirmation date</td><td>timestamp</td></tr>
-<tr><td><code>BLETKTIPKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLETKTIPKODU</code></td><td>Number of the event type definition</td><td>bigint</td></tr>
 <tr><td><code>KONTROL_EDILDI</code></td><td>Whether it was checked</td><td>smallint</td></tr>
 <tr><td><code>KONTRAT_NUMARASI</code></td><td>Contract number</td><td>varchar (40)</td></tr>
 <tr><td><code>TAMAMLANDI</code></td><td>Whether it is complete</td><td>smallint</td></tr>
@@ -57,6 +57,7 @@
 <tr><td><code>BLACENTAKODU</code></td><td><a href="OTEL_ACENTA.html"><code>OTEL_ACENTA</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLMUSKODU</code></td><td><a href="OTEL_MUSTERI.html"><code>OTEL_MUSTERI</code></a></td><td>matches BLKODU *</td></tr>
 <tr><td><code>BLPERKODU</code></td><td><a href="OTEL_PERSONEL.html"><code>OTEL_PERSONEL</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLKONTAKMUSKODU</code></td><td><a href="OTEL_MUSTERI.html"><code>OTEL_MUSTERI</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="OTEL_SALONHR.html"><code>OTEL_SALONHR</code></a></p>

@@ -53,7 +53,7 @@
 <tr><td><code>ORGANIZERDEGOSTER</code></td><td>Ajandada gösterme seçeneği</td><td>varchar (1)</td></tr>
 <tr><td><code>BLTEKNIKDESTEKKODU</code></td><td>Bağlı kaydın numarası (<code>TEKNIKDESTEK.BLKODU</code>)</td><td>varchar (10)</td></tr>
 <tr><td><code>ONAYLAYANLAR</code></td><td>Onaylayanlar</td><td>varchar (500)</td></tr>
-<tr><td><code>BLCIKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLCIKODU</code></td><td>Bağlı kaydın numarası (<code>CALLERID_LISTE.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -62,6 +62,7 @@
 <tr><td><code>BLFIRSATKODU</code></td><td><a href="FIRSAT.html"><code>FIRSAT</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLCARIYETKILIKODU</code></td><td><a href="CARI_YETKILI.html"><code>CARI_YETKILI</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLTEKNIKDESTEKKODU</code></td><td><a href="TEKNIKDESTEK.html"><code>TEKNIKDESTEK</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLCIKODU</code></td><td><a href="CALLERID_LISTE.html"><code>CALLERID_LISTE</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/19-sistem.md#events">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

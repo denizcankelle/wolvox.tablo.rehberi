@@ -26,12 +26,13 @@
 <tr><td><code>ARA_GRUBU</code></td><td>Ara grup</td><td>varchar (35)</td></tr>
 <tr><td><code>ALT_GRUBU</code></td><td>Alt grup</td><td>varchar (35)</td></tr>
 <tr><td><code>AKTIF</code></td><td>Aktif mi? (1 aktif, 0 pasif)</td><td>smallint</td></tr>
-<tr><td><code>BLPKKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLPKKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_PANSIYON_KONSEPT.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>BLSTOKKODU</code></td><td>Bağlı kaydın numarası (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLSTOKKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLPKKODU</code></td><td><a href="OTEL_PANSIYON_KONSEPT.html"><code>OTEL_PANSIYON_KONSEPT</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/18-otel.md#otel_pansiyon_konsept_stok">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

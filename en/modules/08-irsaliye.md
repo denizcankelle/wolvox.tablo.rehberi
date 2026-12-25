@@ -39,7 +39,7 @@ Delivery note headers
 | `ILI` | varchar | 25 | Province |
 | `ILCESI` | varchar | 25 | District |
 | `OZEL_KODU` | varchar | 20 | Special code |
-| `KUL_STOK_FIYATI` | smallint |  | Item price to use |
+| `KUL_STOK_FIYATI` | smallint |  | Number of the stock price to use |
 | `IRSALIYE_NO` | varchar | 30 | Delivery note number |
 | `TARIHI` | timestamp |  | Date |
 | `VADESI` | timestamp |  | Due date |
@@ -190,7 +190,7 @@ Delivery note headers
 | `ENTEGRATOR` | smallint |  | E-document service provider |
 | `TRS_KAYNAK_PERSONEL` | varchar | 40 | Employee handing over the transfer |
 | `TRS_HEDEF_PERSONEL` | varchar | 40 | Employee receiving the transfer |
-| `SEVK_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `SEVK_BLKODU` | bigint |  | Number of the record the shipping data comes from |
 | `IRSALIYE_NO_ERP` | varchar | 30 | Dispatch note number in the program |
 | `EIRSALIYE_MAPCODE` | varchar | 30 | e-Dispatch mapping code |
 | `EIRSALIYE_SABLONKODU` | varchar | 20 | e-Dispatch template code |
@@ -323,9 +323,9 @@ Delivery note lines
 | `VARYANT_ACIKLAMA` | varchar | 200 | Variant description |
 | `PAZ_URUN_BF` | double precision |  | Salesperson unit price of the product |
 | `DEPOZITO_BLSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
-| `DEPOZITO_BLMASTERKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `DEPOZITO_BLMASTERKODU` | bigint |  | Number of the main line the deposit belongs to |
 | `BLPAKETKODU` | bigint |  | Number of the linked record (`STOK_PAKET.BLKODU`) |
-| `BLTRSTLPKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLTRSTLPKODU` | bigint |  | Number of the transfer request line |
 | `EIRSALIYE_IDIS_ETIKETNO` | varchar | 9 | IDIS label number on the e-Dispatch |
 
 **Related tables**
@@ -439,7 +439,7 @@ External module links of a delivery note
 | `EVRAK_NO` | varchar | 30 | Document number |
 | `BLIRKODU` | bigint |  | Number of the linked record (`IRSALIYE.BLKODU`) |
 | `MODUL_ADI` | varchar | 20 | Module name |
-| `BLDMKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLDMKODU` | bigint |  | Number of the document in the external module; the module is in the `MODUL` field |
 
 **Related tables**
 
@@ -503,8 +503,8 @@ Lines of a shipment
 | `BIRIMI` | varchar | 15 | Unit |
 | `VARYANT_KODU` | varchar | 50 | Variant code |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Variant description |
-| `BLMODULKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLMODULHRKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLMODULKODU` | bigint |  | Number of the shipped document |
+| `BLMODULHRKODU` | bigint |  | Number of the shipped document line |
 | `YM_MIKTARI` | double precision |  | Semi-finished quantity |
 
 **Related tables**
@@ -537,7 +537,7 @@ Shipment count records
 | `VARYANT_KODU` | varchar | 50 | Variant code |
 | `BLDTKODU` | bigint |  | Number of the linked detail line |
 | `ALTURUN_KAYNAK` | varchar | 10 | Source of the sub-product |
-| `ALTURUN_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `ALTURUN_BLKODU` | bigint |  | Number of the sub-product record |
 | `ALTURUN_BLSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
 | `YM_MIKTARI` | double precision |  | Semi-finished quantity |
 

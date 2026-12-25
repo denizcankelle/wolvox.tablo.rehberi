@@ -44,7 +44,7 @@ Sipariş başlıkları
 | `ILI` | varchar | 25 | İl |
 | `ILCESI` | varchar | 25 | İlçe |
 | `OZEL_KODU` | varchar | 20 | Özel kod |
-| `KUL_STOK_FIYATI` | smallint |  | Kullanılacak stok fiyatı |
+| `KUL_STOK_FIYATI` | smallint |  | Kullanılacak stok fiyatının numarası |
 | `SIPARIS_NO` | varchar | 30 | Sipariş numarası |
 | `TARIHI` | timestamp |  | Tarih |
 | `VADESI` | timestamp |  | Vade tarihi |
@@ -170,7 +170,7 @@ Sipariş başlıkları
 | `HESAPLANAN_KDV_DVZ` | double precision |  | Hesaplanan KDV (döviz) |
 | `MUH_EVRAK_TARIHI` | timestamp |  | Muhasebe evrak tarihi |
 | `ONODEMELI_SATIS` | smallint |  | Ön ödemeli satış seçeneği |
-| `SEVK_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `SEVK_BLKODU` | bigint |  | Sevk bilgisinin bağlı olduğu kaydın numarası |
 | `VIRMAN_BLCRKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
 
 **İlişkiler**
@@ -298,10 +298,10 @@ Sipariş satırları
 | `VARYANT_KODU` | varchar | 50 | Varyant kodu |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Varyant açıklaması |
 | `PAZ_URUN_BF` | double precision |  | Pazarlamacının ürün birim fiyatı |
-| `BLEKOZELLIK_KODU` | bigint |  | Açıklaması bilinmiyor |
-| `BLBURTKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLEKOZELLIK_KODU` | bigint |  | Ek özellik kaydının numarası |
+| `BLBURTKODU` | bigint |  | Bağlı kaydın numarası (`BASIT_URETIM.BLKODU`) |
 | `DEPOZITO_BLSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
-| `DEPOZITO_BLMASTERKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `DEPOZITO_BLMASTERKODU` | bigint |  | Depozitonun ait olduğu ana satırın numarası |
 | `BLPAKETKODU` | bigint |  | Bağlı kaydın numarası (`STOK_PAKET.BLKODU`) |
 
 **İlişkiler**
@@ -315,6 +315,7 @@ Sipariş satırları
 | `BLITHALATKODU` | [`ITHALAT`](14-ithalat.md#ithalat) | BLKODU ile eşleşir |
 | `DEPOZITO_BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir * |
 | `BLPAKETKODU` | [`STOK_PAKET`](01-stok-kart.md#stok_paket) | BLKODU ile eşleşir * |
+| `BLBURTKODU` | [`BASIT_URETIM`](12-uretim.md#basit_uretim) | BLKODU ile eşleşir * |
 
 ## SIPARIS_TESLIM_DETAY
 
@@ -473,7 +474,7 @@ Sipariş satırının üretim ayrıntıları
 | `BLSHKODU` | bigint |  | Bağlı kaydın numarası (`STOKHR.BLKODU`) |
 | `URETIM_MODUL` | varchar | 30 | Üretim modülü |
 | `MIKTARI` | double precision |  | Miktar |
-| `BLURTKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLURTKODU` | bigint |  | Üretim kaydının numarası |
 
 **İlişkiler**
 
@@ -506,7 +507,7 @@ Teklif başlıkları
 | `ILI` | varchar | 25 | İl |
 | `ILCESI` | varchar | 25 | İlçe |
 | `OZEL_KODU` | varchar | 20 | Özel kod |
-| `KUL_STOK_FIYATI` | smallint |  | Kullanılacak stok fiyatı |
+| `KUL_STOK_FIYATI` | smallint |  | Kullanılacak stok fiyatının numarası |
 | `TEKLIF_NO` | varchar | 30 | Teklif numarası |
 | `TARIHI` | timestamp |  | Tarih |
 | `GRUBU` | varchar | 35 | Ana grup |
@@ -613,7 +614,7 @@ Teklif başlıkları
 | `E_ID` | varchar | 32 | Elektronik teklif kimliği |
 | `E_CEVAP_TARIHI` | timestamp |  | Elektronik cevabın tarihi |
 | `E_CEVAP_HAZIRLAYAN` | varchar | 40 | Elektronik cevabı hazırlayan |
-| `SEVK_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `SEVK_BLKODU` | bigint |  | Sevk bilgisinin bağlı olduğu kaydın numarası |
 | `OZELALANTANIM_4` | varchar | 40 | 4. özel alan * |
 | `OZELALANTANIM_6` | varchar | 40 | 6. özel alan * |
 | `OZELALANTANIM_8` | varchar | 40 | 8. özel alan * |
@@ -730,12 +731,12 @@ Teklif satırları
 | `VARYANT_KODU` | varchar | 50 | Varyant kodu |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Varyant açıklaması |
 | `PAZ_URUN_BF` | double precision |  | Pazarlamacının ürün birim fiyatı |
-| `BLEKOZELLIK_KODU` | bigint |  | Açıklaması bilinmiyor |
-| `ETK_TESLIM_SURESI` | integer |  | Açıklaması bilinmiyor |
-| `ETK_VADE_GUNU` | integer |  | Açıklaması bilinmiyor |
+| `BLEKOZELLIK_KODU` | bigint |  | Ek özellik kaydının numarası |
+| `ETK_TESLIM_SURESI` | integer |  | Teslim süresi |
+| `ETK_VADE_GUNU` | integer |  | Vade günü |
 | `ETK_BLSPKODU` | bigint |  | Bağlı kaydın numarası (`SIPARIS.BLKODU`) |
 | `DEPOZITO_BLSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
-| `DEPOZITO_BLMASTERKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `DEPOZITO_BLMASTERKODU` | bigint |  | Depozitonun ait olduğu ana satırın numarası |
 | `BLPAKETKODU` | bigint |  | Bağlı kaydın numarası (`STOK_PAKET.BLKODU`) |
 | `OZELALANTANIM_13` | integer |  | 13. özel alan * |
 | `OZELALANTANIM_14` | integer |  | 14. özel alan * |

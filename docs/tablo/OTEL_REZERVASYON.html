@@ -57,48 +57,48 @@
 <tr><td><code>BLODAKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_ODA.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>KALAN_KISI</code></td><td>Kalan kişi</td><td>integer</td></tr>
 <tr><td><code>VOUCHER</code></td><td>Voucher numarası</td><td>varchar (30)</td></tr>
-<tr><td><code>BLMUSTERIFATURAKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
-<tr><td><code>BLACENTAFATURAKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLMUSTERIFATURAKODU</code></td><td>Müşteri faturası için kullanılan kaydın numarası</td><td>bigint</td></tr>
+<tr><td><code>BLACENTAFATURAKODU</code></td><td>Acenta faturası için kullanılan kaydın numarası</td><td>bigint</td></tr>
 <tr><td><code>BLGRUPKODU</code></td><td>Bağlı grup kaydının numarası</td><td>bigint</td></tr>
-<tr><td><code>BLMUSTERIFATURAKODU2</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
-<tr><td><code>BLMALISFATURAKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLMUSTERIFATURAKODU2</code></td><td>İkinci müşteri faturası için kullanılan kaydın numarası</td><td>bigint</td></tr>
+<tr><td><code>BLMALISFATURAKODU</code></td><td>Mali sorumlu faturası için kullanılan kaydın numarası</td><td>bigint</td></tr>
 <tr><td><code>REZERVASYONUYAPTIRAN</code></td><td>Rezervasyonu yaptıran</td><td>varchar (50)</td></tr>
 <tr><td><code>REZERVASYONUYAPTIRANTEL</code></td><td>Rezervasyonu yaptıranın telefonu</td><td>varchar (20)</td></tr>
-<tr><td><code>BLMALISORUMLUKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLMALISORUMLUKODU</code></td><td>Mali sorumlunun kayıt numarası</td><td>bigint</td></tr>
 <tr><td><code>SORUMLULUKKAPSAMI</code></td><td>Mali sorumluluğun kapsamı</td><td>smallint</td></tr>
 <tr><td><code>KOMISYON_EKSTRA</code></td><td>Ekstralardan alınan komisyon</td><td>double precision</td></tr>
 <tr><td><code>KOMISYON_KAPSAM</code></td><td>Komisyonun kapsamı</td><td>smallint</td></tr>
 <tr><td><code>RZVTIPI</code></td><td>Rezervasyon tipi</td><td>smallint</td></tr>
 <tr><td><code>PESIN_BLMUSTERIKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_MUSTERI.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>BAG_REZKODU</code></td><td>Aynı tablodaki bağlı kaydın numarası</td><td>bigint</td></tr>
-<tr><td><code>BAG_ENT_KODU</code></td><td>Açıklaması bilinmiyor</td><td>bigint</td></tr>
-<tr><td><code>BAG_HESAP_KODU</code></td><td>Bağlı hesabın kodu</td><td>blob</td></tr>
+<tr><td><code>BAG_REZKODU</code></td><td>Bağlı rezervasyonun numarası</td><td>bigint</td></tr>
+<tr><td><code>BAG_ENT_KODU</code></td><td>Bağlı entegrasyonun kodu</td><td>bigint</td></tr>
+<tr><td><code>BAG_HESAP_KODU</code></td><td>Bağlı hesapların kodları</td><td>blob</td></tr>
 <tr><td><code>BAG_ENT_ADI</code></td><td>Bağlı entegrasyonun adı</td><td>varchar (30)</td></tr>
 <tr><td><code>HARCAMA_BLKODLARI</code></td><td>Harcama kayıtlarının numaraları</td><td>blob</td></tr>
 <tr><td><code>REZERVE_TARIHI</code></td><td>Rezerve edilme zamanı</td><td>timestamp</td></tr>
-<tr><td><code>BLPAZARKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
-<tr><td><code>BLKAYNAKKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
-<tr><td><code>BLULKEKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLPAZARKODU</code></td><td>Pazar tanımının numarası</td><td>bigint</td></tr>
+<tr><td><code>BLKAYNAKKODU</code></td><td>Kaynak tanımının numarası</td><td>bigint</td></tr>
+<tr><td><code>BLULKEKODU</code></td><td>Ülke tanımının numarası</td><td>bigint</td></tr>
 <tr><td><code>OLDCIKISTARIHI</code></td><td>Eski çıkış tarihi</td><td>timestamp</td></tr>
 <tr><td><code>BLAKSIYONKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_AKSIYON.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>BLREZTRSFKODU</code></td><td>Aynı tablodaki bağlı kaydın numarası</td><td>bigint</td></tr>
+<tr><td><code>BLREZTRSFKODU</code></td><td>Transfer edilen rezervasyonun numarası</td><td>bigint</td></tr>
 <tr><td><code>REZTRSFTURU</code></td><td>Rezervasyon transfer türü</td><td>smallint</td></tr>
 <tr><td><code>HISTORY</code></td><td>Geçmiş</td><td>blob</td></tr>
-<tr><td><code>BLODASAHIBIKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
-<tr><td><code>BLPROFORMAFTKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
-<tr><td><code>BLKOMISYONHRKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLODASAHIBIKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_MUSTERI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLPROFORMAFTKODU</code></td><td>Proforma faturanın kayıt numarası</td><td>bigint</td></tr>
+<tr><td><code>BLKOMISYONHRKODU</code></td><td>Komisyon hareketinin numarası</td><td>bigint</td></tr>
 <tr><td><code>REZ_HATIRLATMA_ZAMANI</code></td><td>Rezervasyon hatırlatma zamanı</td><td>timestamp</td></tr>
-<tr><td><code>BLKNKSEKLI</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
-<tr><td><code>BLREZTIPI</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLKNKSEKLI</code></td><td>Konaklama şekli tanımının numarası</td><td>bigint</td></tr>
+<tr><td><code>BLREZTIPI</code></td><td>Rezervasyon tipi tanımının numarası</td><td>bigint</td></tr>
 <tr><td><code>KONTRAT_NOTU</code></td><td>Kontrat notu</td><td>varchar (1000)</td></tr>
-<tr><td><code>AHESAPODA</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
+<tr><td><code>AHESAPODA</code></td><td>Açık hesap odası seçeneği</td><td>smallint</td></tr>
 <tr><td><code>ODATIPLERI</code></td><td>Oda tipleri</td><td>blob</td></tr>
 <tr><td><code>OPSURE</code></td><td>Opsiyon süresi</td><td>smallint</td></tr>
 <tr><td><code>OPSURE_UYARI</code></td><td>Opsiyon süresi uyarısı</td><td>smallint</td></tr>
 <tr><td><code>ONLRZV</code></td><td>Çevrim içi rezervasyon seçeneği</td><td>smallint</td></tr>
 <tr><td><code>RZV_SMS_DURUM</code></td><td>Rezervasyon SMS durumu</td><td>smallint</td></tr>
 <tr><td><code>MAKBUZ</code></td><td>Makbuz numarası</td><td>varchar (30)</td></tr>
-<tr><td><code>BLODASIZHESAPKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>integer</td></tr>
+<tr><td><code>BLODASIZHESAPKODU</code></td><td>Odasız hesabın numarası</td><td>integer</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -108,6 +108,7 @@
 <tr><td><code>BLODAKODU</code></td><td><a href="OTEL_ODA.html"><code>OTEL_ODA</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>PESIN_BLMUSTERIKODU</code></td><td><a href="OTEL_MUSTERI.html"><code>OTEL_MUSTERI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 <tr><td><code>BLAKSIYONKODU</code></td><td><a href="OTEL_AKSIYON.html"><code>OTEL_AKSIYON</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLODASAHIBIKODU</code></td><td><a href="OTEL_MUSTERI.html"><code>OTEL_MUSTERI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="OTEL_REZERVASYON_ODA.html"><code>OTEL_REZERVASYON_ODA</code></a>, <a href="OTEL_REZERVASYON_MUSTERI.html"><code>OTEL_REZERVASYON_MUSTERI</code></a>, <a href="OTEL_REZERVASYON_EXTRAINDIRIM.html"><code>OTEL_REZERVASYON_EXTRAINDIRIM</code></a>, <a href="OTEL_ONLINE_RZV.html"><code>OTEL_ONLINE_RZV</code></a>, <a href="OTEL_ODAUCRETHR.html"><code>OTEL_ODAUCRETHR</code></a>, <a href="OTEL_FOLIOHR.html"><code>OTEL_FOLIOHR</code></a>, <a href="OTEL_FOLIO_FIS.html"><code>OTEL_FOLIO_FIS</code></a>, <a href="OTEL_HARCAMAHR.html"><code>OTEL_HARCAMAHR</code></a>, <a href="OTEL_PANSIYON_KONSEPT.html"><code>OTEL_PANSIYON_KONSEPT</code></a>, <a href="OTEL_GOREVHR.html"><code>OTEL_GOREVHR</code></a>, <a href="OTEL_KAPIKILIT.html"><code>OTEL_KAPIKILIT</code></a>, <a href="OTEL_MESAJ.html"><code>OTEL_MESAJ</code></a>, <a href="OTEL_SANTRAL.html"><code>OTEL_SANTRAL</code></a>, <a href="OTEL_YEMEK_HIZMET.html"><code>OTEL_YEMEK_HIZMET</code></a>, <a href="OTEL_LOG.html"><code>OTEL_LOG</code></a>, <a href="OTEL_AKBS.html"><code>OTEL_AKBS</code></a>, <a href="OTEL_ADISYONHR.html"><code>OTEL_ADISYONHR</code></a>, <a href="OTEL_KONUMLANDIRICI.html"><code>OTEL_KONUMLANDIRICI</code></a></p>

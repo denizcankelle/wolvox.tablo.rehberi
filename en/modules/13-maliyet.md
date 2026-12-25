@@ -49,8 +49,14 @@ Expense allocation definitions
 | `TOPLAM` | double precision |  | Total |
 | `DAGITIM_TIPI` | smallint |  | Allocation type |
 | `DAGITIM_BIRIMI` | varchar | 25 | Allocation unit |
-| `BLDNMKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLSRCKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLDNMKODU` | bigint |  | Number of the linked record (`MLYMUH_DONEM.BLKODU`) |
+| `BLSRCKODU` | bigint |  | Number of the source record being distributed; the module is in the `MODUL_KODU` field |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BLDNMKODU` | [`MLYMUH_DONEM`](#mlymuh_donem) | matches BLKODU * |
 
 ## MLYMUH_DAGITIM_DETAY
 
@@ -66,14 +72,15 @@ Lines of an expense allocation
 | `BLMASKODU` | bigint |  | Number of the parent record |
 | `MODUL_KODU` | varchar | 15 | Module code |
 | `TUTAR` | double precision |  | Amount |
-| `BLDSTKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLDNMKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLDSTKODU` | bigint |  | Number of the record receiving the share; the module is in the `MODUL_KODU` field |
+| `BLDNMKODU` | bigint |  | Number of the linked record (`MLYMUH_DONEM.BLKODU`) |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLMASKODU` | [`MLYMUH_DAGITIM`](#mlymuh_dagitim) | matches BLKODU * |
+| `BLDNMKODU` | [`MLYMUH_DONEM`](#mlymuh_donem) | matches BLKODU * |
 
 ## MLYMUH_GENEL_GIDER
 
@@ -168,7 +175,7 @@ Lines of a cost centre expense
 | `HESAP_KODU` | varchar | 30 | Account code |
 | `HESAP_ADI` | varchar | 250 | Account name |
 | `GIDER_YANSIMA_HESKODU` | varchar | 30 | Expense reflection account code |
-| `BLGDKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLGDKODU` | bigint |  | Number of the linked record (`MM_GIDER.BLKODU`) |
 | `BLDNMKODU` | bigint |  | Number of the linked record (`MM_DONEM.BLKODU`) |
 | `CKISIM_GIDER_YANSIMA` | varchar | 30 | Idle capacity expense reflection account |
 | `MRP_MALIYET_ESLESME` | smallint |  | Production cost match |
@@ -178,6 +185,7 @@ Lines of a cost centre expense
 | Field | Table | Condition |
 |---|---|---|
 | `BLDNMKODU` | [`MM_DONEM`](#mm_donem) | matches BLKODU * |
+| `BLGDKODU` | [`MM_GIDER`](#mm_gider) | matches BLKODU * |
 
 ## MM_DAGITIM_GIDER
 
@@ -201,10 +209,10 @@ Allocated expenses
 | `SIRALAMA` | integer |  | Sort order |
 | `SEVIYE` | integer |  | Level |
 | `BLDNMKODU` | bigint |  | Number of the linked record (`MM_DONEM.BLKODU`) |
-| `BLURTKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLURTDTKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLURTKODU` | bigint |  | Number of the production record |
+| `BLURTDTKODU` | bigint |  | Number of the production line |
 | `BLPARENTKODU` | bigint |  | Number of the parent record |
-| `BLGIDERKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLGIDERKODU` | bigint |  | Number of the linked record (`MM_GIDER.BLKODU`) |
 | `GIDER_TUTARI_ORJ` | double precision |  | Original expense amount |
 | `CKGIDER_TUTARI` | double precision |  | Idle capacity expense amount |
 
@@ -214,6 +222,7 @@ Allocated expenses
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
 | `BLDNMKODU` | [`MM_DONEM`](#mm_donem) | matches BLKODU * |
+| `BLGIDERKODU` | [`MM_GIDER`](#mm_gider) | matches BLKODU * |
 
 ## MM_DAGITIM_URETIM
 
@@ -243,8 +252,8 @@ Allocation of expenses to production
 | `DEGISTIREN` | varchar | 20 | User who last changed the record |
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
 | `BLDNMKODU` | bigint |  | Number of the linked record (`MM_DONEM.BLKODU`) |
-| `BLURTKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLURTDTKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLURTKODU` | bigint |  | Number of the production record |
+| `BLURTDTKODU` | bigint |  | Number of the production line |
 | `BLPARENTKODU` | bigint |  | Number of the parent record |
 | `ILKMADDE_MIKTAR` | double precision |  | Raw material quantity |
 | `ILKMADDE_TUTARI` | double precision |  | Raw material amount |
@@ -341,9 +350,9 @@ Lines of a raw material slip
 | `MALIYET_TIPI` | smallint |  | Cost type |
 | `MALIYET_EK` | smallint |  | Additional cost |
 | `MALIYET_TUTARI` | double precision |  | Cost amount |
-| `BLIMKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLURTKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLURTDTKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLIMKODU` | bigint |  | Number of the linked record (`MM_ILKMADDE.BLKODU`) |
+| `BLURTKODU` | bigint |  | Number of the production record |
+| `BLURTDTKODU` | bigint |  | Number of the production line |
 | `BLPARENTKODU` | bigint |  | Number of the parent record |
 | `SERILOT_MALIYET_ESLESTIR` | smallint |  | Option to match cost by serial or lot |
 
@@ -352,6 +361,7 @@ Lines of a raw material slip
 | Field | Table | Condition |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
+| `BLIMKODU` | [`MM_ILKMADDE`](#mm_ilkmadde) | matches BLKODU * |
 
 ## MM_ILKMADDE_SERINO
 
@@ -373,11 +383,13 @@ Serial numbers of a raw material line
 | `MIKTARI` | double precision |  | Quantity |
 | `SON_KULLANMA_TARIHI` | timestamp |  | Expiry date |
 | `URETIM_TARIHI` | timestamp |  | Production date |
-| `BLMSKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLHRKODU` | bigint |  | Number of the linked transaction line |
+| `BLMSKODU` | bigint |  | Number of the linked record (`MM_ILKMADDE.BLKODU`) |
+| `BLHRKODU` | bigint |  | Number of the linked record (`MM_ILKMADDE_DETAY.BLKODU`) |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
+| `BLMSKODU` | [`MM_ILKMADDE`](#mm_ilkmadde) | matches BLKODU * |
+| `BLHRKODU` | [`MM_ILKMADDE_DETAY`](#mm_ilkmadde_detay) | matches BLKODU * |

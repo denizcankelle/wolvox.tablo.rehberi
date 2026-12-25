@@ -26,12 +26,14 @@
 <tr><td><code>ZAMAN</code></td><td>Time</td><td>timestamp</td></tr>
 <tr><td><code>MUTFAKNO</code></td><td>Kitchen number</td><td>smallint</td></tr>
 <tr><td><code>KIME</code></td><td>Message recipient</td><td>varchar (50)</td></tr>
-<tr><td><code>BLFISHRKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>BLORJFISHRKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLFISHRKODU</code></td><td>Number of the linked record (<code>ADISYONHAREKET.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLORJFISHRKODU</code></td><td>Number of the linked record (<code>ADISYONHAREKET.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLFISKODU</code></td><td><a href="ADISYONFIS.html"><code>ADISYONFIS</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLFISHRKODU</code></td><td><a href="ADISYONHAREKET.html"><code>ADISYONHAREKET</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLORJFISHRKODU</code></td><td><a href="ADISYONHAREKET.html"><code>ADISYONHAREKET</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/17-restoran.md#adisyon_mutfak_mesaj">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

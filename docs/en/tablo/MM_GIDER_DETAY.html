@@ -24,7 +24,7 @@
 <tr><td><code>HESAP_KODU</code></td><td>Account code</td><td>varchar (30)</td></tr>
 <tr><td><code>HESAP_ADI</code></td><td>Account name</td><td>varchar (250)</td></tr>
 <tr><td><code>GIDER_YANSIMA_HESKODU</code></td><td>Expense reflection account code</td><td>varchar (30)</td></tr>
-<tr><td><code>BLGDKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLGDKODU</code></td><td>Number of the linked record (<code>MM_GIDER.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>BLDNMKODU</code></td><td>Number of the linked record (<code>MM_DONEM.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>CKISIM_GIDER_YANSIMA</code></td><td>Idle capacity expense reflection account</td><td>varchar (30)</td></tr>
 <tr><td><code>MRP_MALIYET_ESLESME</code></td><td>Production cost match</td><td>smallint</td></tr>
@@ -32,6 +32,7 @@
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLDNMKODU</code></td><td><a href="MM_DONEM.html"><code>MM_DONEM</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLGDKODU</code></td><td><a href="MM_GIDER.html"><code>MM_GIDER</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/13-maliyet.md#mm_gider_detay">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

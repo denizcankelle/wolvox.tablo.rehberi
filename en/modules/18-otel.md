@@ -118,48 +118,48 @@ Reservations
 | `BLODAKODU` | bigint |  | Number of the linked record (`OTEL_ODA.BLKODU`) |
 | `KALAN_KISI` | integer |  | Remaining person |
 | `VOUCHER` | varchar | 30 | Voucher number |
-| `BLMUSTERIFATURAKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLACENTAFATURAKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLMUSTERIFATURAKODU` | bigint |  | Number of the record used for the customer invoice |
+| `BLACENTAFATURAKODU` | bigint |  | Number of the record used for the agency invoice |
 | `BLGRUPKODU` | bigint |  | Number of the linked group record |
-| `BLMUSTERIFATURAKODU2` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLMALISFATURAKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLMUSTERIFATURAKODU2` | bigint |  | Number of the record used for the second customer invoice |
+| `BLMALISFATURAKODU` | bigint |  | Number of the record used for the invoice of the financially responsible party |
 | `REZERVASYONUYAPTIRAN` | varchar | 50 | Who made the reservation |
 | `REZERVASYONUYAPTIRANTEL` | varchar | 20 | Phone of the person who made the reservation |
-| `BLMALISORUMLUKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLMALISORUMLUKODU` | bigint |  | Record number of the financially responsible party |
 | `SORUMLULUKKAPSAMI` | smallint |  | Scope of the financial responsibility |
 | `KOMISYON_EKSTRA` | double precision |  | Commission on extras |
 | `KOMISYON_KAPSAM` | smallint |  | Scope of the commission |
 | `RZVTIPI` | smallint |  | Reservation type |
 | `PESIN_BLMUSTERIKODU` | bigint |  | Number of the linked record (`OTEL_MUSTERI.BLKODU`) |
-| `BAG_REZKODU` | bigint |  | Number of the linked record in the same table |
-| `BAG_ENT_KODU` | bigint |  | Meaning not known |
-| `BAG_HESAP_KODU` | blob |  | Code of the linked account |
+| `BAG_REZKODU` | bigint |  | Number of the linked reservation |
+| `BAG_ENT_KODU` | bigint |  | Code of the linked integration |
+| `BAG_HESAP_KODU` | blob |  | Codes of the linked accounts |
 | `BAG_ENT_ADI` | varchar | 30 | Name of the linked integration |
 | `HARCAMA_BLKODLARI` | blob |  | Numbers of the expense records |
 | `REZERVE_TARIHI` | timestamp |  | Time it was reserved |
-| `BLPAZARKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLKAYNAKKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLULKEKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLPAZARKODU` | bigint |  | Number of the market definition |
+| `BLKAYNAKKODU` | bigint |  | Number of the source definition |
+| `BLULKEKODU` | bigint |  | Number of the country definition |
 | `OLDCIKISTARIHI` | timestamp |  | Previous check-out date |
 | `BLAKSIYONKODU` | bigint |  | Number of the linked record (`OTEL_AKSIYON.BLKODU`) |
-| `BLREZTRSFKODU` | bigint |  | Number of the linked record in the same table |
+| `BLREZTRSFKODU` | bigint |  | Number of the transferred reservation |
 | `REZTRSFTURU` | smallint |  | Reservation transfer type |
 | `HISTORY` | blob |  | History |
-| `BLODASAHIBIKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLPROFORMAFTKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLKOMISYONHRKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLODASAHIBIKODU` | bigint |  | Number of the linked record (`OTEL_MUSTERI.BLKODU`) |
+| `BLPROFORMAFTKODU` | bigint |  | Record number of the proforma invoice |
+| `BLKOMISYONHRKODU` | bigint |  | Number of the commission transaction |
 | `REZ_HATIRLATMA_ZAMANI` | timestamp |  | Reservation reminder time |
-| `BLKNKSEKLI` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLREZTIPI` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLKNKSEKLI` | bigint |  | Number of the stay type definition |
+| `BLREZTIPI` | bigint |  | Number of the reservation type definition |
 | `KONTRAT_NOTU` | varchar | 1000 | Contract note |
-| `AHESAPODA` | smallint |  | Meaning not known |
+| `AHESAPODA` | smallint |  | Open account room option |
 | `ODATIPLERI` | blob |  | Room types |
 | `OPSURE` | smallint |  | Option period |
 | `OPSURE_UYARI` | smallint |  | Option period alert |
 | `ONLRZV` | smallint |  | Online reservation option |
 | `RZV_SMS_DURUM` | smallint |  | Reservation SMS status |
 | `MAKBUZ` | varchar | 30 | Receipt number |
-| `BLODASIZHESAPKODU` | integer |  | Number of the linked record; the target table is not certain |
+| `BLODASIZHESAPKODU` | integer |  | Number of the account without a room |
 
 **Related tables**
 
@@ -171,6 +171,7 @@ Reservations
 | `BLODAKODU` | [`OTEL_ODA`](#otel_oda) | matches BLKODU |
 | `PESIN_BLMUSTERIKODU` | [`OTEL_MUSTERI`](#otel_musteri) | matches BLKODU * |
 | `BLAKSIYONKODU` | [`OTEL_AKSIYON`](#otel_aksiyon) | matches BLKODU * |
+| `BLODASAHIBIKODU` | [`OTEL_MUSTERI`](#otel_musteri) | matches BLKODU * |
 
 ## OTEL_REZERVASYON_ODA
 
@@ -231,13 +232,14 @@ Extra charges and discounts of a reservation
 |---|---|---|---|
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `BLREZERVASYONKODU` | bigint |  | Number of the linked record (`OTEL_REZERVASYON.BLKODU`) |
-| `BLTANIMKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLTANIMKODU` | bigint |  | Number of the linked record (`OTEL_EXTRA_INDIRIM.BLKODU`) |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLREZERVASYONKODU` | [`OTEL_REZERVASYON`](#otel_rezervasyon) | matches BLKODU |
+| `BLTANIMKODU` | [`OTEL_EXTRA_INDIRIM`](#otel_extra_indirim) | matches BLKODU * |
 
 ## OTEL_GRUP_REZERVASYON
 
@@ -267,14 +269,14 @@ Group reservations
 | `GRUPADI` | varchar | 50 | Group name |
 | `STDUYRUK` | varchar | 20 | Default nationality |
 | `STDPANSIYON` | smallint |  | Default board type |
-| `BLACENTAFATURAKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLACENTAFATURAKODU` | bigint |  | Number of the record used for the agency invoice |
 | `CHECKINMESAJI` | varchar | 250 | Check-in message |
 | `CHECKOUTMESAJI` | varchar | 250 | Check-out message |
-| `BLULKEKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLPAZARKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLKAYNAKKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLKNKSEKLI` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLMALISORUMLUKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLULKEKODU` | bigint |  | Number of the country definition |
+| `BLPAZARKODU` | bigint |  | Number of the market definition |
+| `BLKAYNAKKODU` | bigint |  | Number of the source definition |
+| `BLKNKSEKLI` | bigint |  | Number of the stay type definition |
+| `BLMALISORUMLUKODU` | bigint |  | Record number of the financially responsible party |
 
 **Related tables**
 
@@ -400,10 +402,10 @@ Hotel guests
 | `KREDIKARTCVC` | varchar | 10 | Credit card security code |
 | `KALE_KILIT_KARTI` | varchar | 20 | Kale lock card |
 | `EVLILIK_TARIHI` | timestamp |  | Wedding date |
-| `KARTGUNCELLE` | bigint |  | Meaning not known |
+| `KARTGUNCELLE` | bigint |  | Card update data |
 | `SORUNLU` | smallint |  | Problem customer option |
 | `SORUNLUACIKLAMA` | varchar | 150 | Description of the problem |
-| `BLMALISORUMLUKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLMALISORUMLUKODU` | bigint |  | Record number of the financially responsible party |
 | `HES_KODU` | varchar | 12 | HES health code |
 | `EFATURA_ADR_ID` | varchar | 10 | e-Invoice address number |
 | `BRASSCO_KILIT_KARTI` | varchar | 20 | Brassco lock card |
@@ -481,7 +483,7 @@ Room charge movements
 | `BLDONEMKODU` | bigint |  | Number of the linked record (`OTEL_DONEM.BLKODU`) |
 | `BLAKSIYONKODU` | bigint |  | Number of the linked record (`OTEL_AKSIYON.BLKODU`) |
 | `BURUT_TUTAR` | double precision |  | Gross amount |
-| `BLKNKSEKLI` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLKNKSEKLI` | bigint |  | Number of the stay type definition |
 | `ACIKHESAP` | smallint |  | Open account option |
 
 **Related tables**
@@ -525,7 +527,7 @@ Folio movements
 | `ENTEGRASYON_KODU` | bigint |  | Integration code |
 | `ENTEGRASYON_ADI` | varchar | 30 | Integration name |
 | `BLADISYONKODU` | bigint |  | Number of the linked record (`ADISYONFIS.BLKODU`) |
-| `HRSAHIBI` | bigint |  | Meaning not known |
+| `HRSAHIBI` | bigint |  | Owner of the transaction |
 | `HESAPTARIHI` | timestamp |  | Account date |
 | `DUZELTILENHESAP` | double precision |  | Corrected account |
 | `KDV_ORANI_FLT` | double precision |  | VAT rate |
@@ -536,7 +538,7 @@ Folio movements
 | `IC_ENTEGRASYON` | varchar | 30 | Internal integration data |
 | `SISTEM_ACIKLAMA` | varchar | 500 | System note |
 | `BLOUHRKODU` | bigint |  | Number of the linked record (`OTEL_ODAUCRETHR.BLKODU`) |
-| `CALC_HRSAHIBIKODU` | bigint |  | Meaning not known |
+| `CALC_HRSAHIBIKODU` | bigint |  | Owner of the transaction (computed field) |
 | `SILINDI_ACIKLAMA` | varchar | 500 | Deletion note |
 
 **Related tables**
@@ -564,7 +566,7 @@ Folio slips
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `BLREZERVASYONKODU` | bigint |  | Number of the linked record (`OTEL_REZERVASYON.BLKODU`) |
 | `KODU` | integer |  | Code |
-| `BLFOLIOHRFISKODU` | smallint |  | Number of the linked record; the target table is not certain |
+| `BLFOLIOHRFISKODU` | smallint |  | Slip number of the folio transaction |
 | `BLFOLIOHRKODU` | bigint |  | Number of the linked record (`OTEL_FOLIOHR.BLKODU`) |
 
 **Related tables**
@@ -674,8 +676,8 @@ Travel agencies
 | `KOMISYONKAPSAM` | smallint |  | Scope of the commission |
 | `ODAKOMISYONORAN` | double precision |  | Room commission rate |
 | `EKSTRAKOMISYONORAN` | double precision |  | Extras commission rate |
-| `BLPAZARKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLMARKETKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLPAZARKODU` | bigint |  | Number of the market definition |
+| `BLMARKETKODU` | bigint |  | Number of the market segment definition |
 | `ACENTAKODU` | varchar | 30 | Agency code |
 | `EFATURA_ADR_ID` | varchar | 10 | e-Invoice address number |
 | `RENK_BEKLEME` | integer |  | Colour of pending reservations |
@@ -776,12 +778,12 @@ Special offer definitions
 | `ODE2` | integer |  | Nights paid in rule 2 |
 | `ODE3` | integer |  | Nights paid in rule 3 |
 | `ODE4` | integer |  | Nights paid in rule 4 |
-| `KIRILMADA` | smallint |  | Meaning not known |
-| `TAM_ESLESEN` | smallint |  | Meaning not known |
+| `KIRILMADA` | smallint |  | Option to apply on a split |
+| `TAM_ESLESEN` | smallint |  | Exact match option |
 | `IND_ISL_TUR` | smallint |  | Discount transaction kind |
 | `IND_ISL_TIP` | smallint |  | Discount transaction type |
 | `IND_GUN` | integer |  | Discount days |
-| `ISL_TARIHI` | smallint |  | Meaning not known |
+| `ISL_TARIHI` | smallint |  | Transaction date option |
 | `BLDONEMKODU` | bigint |  | Number of the linked record (`OTEL_DONEM.BLKODU`) |
 
 **Related tables**
@@ -934,7 +936,7 @@ Price periods
 | `FARK_C3_DIGER` | double precision |  | Board difference: child 3, other board |
 | `REZ_BASLANGIC` | timestamp |  | Reservation start |
 | `REZ_BITIS` | timestamp |  | Reservation end |
-| `BLERRZDONEMI` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLERRZDONEMI` | bigint |  | Number of the early booking period |
 | `KONTRATNO` | varchar | 100 | Contract number |
 | `GIRIS_GUNLERI` | blob |  | Days when check-in is allowed |
 | `CIKIS_GUNLERI` | blob |  | Days when check-out is allowed |
@@ -985,13 +987,14 @@ Board type differences of a period
 | `COCUK2` | double precision |  | Child 2 |
 | `COCUK3` | double precision |  | Child 3 |
 | `BLDONEMKODU` | bigint |  | Number of the linked record (`OTEL_DONEM.BLKODU`) |
-| `BLPANKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLPANKODU` | bigint |  | Number of the linked record (`OTEL_PANSIYON_KONSEPT.BLKODU`) |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLDONEMKODU` | [`OTEL_DONEM`](#otel_donem) | matches BLKODU * |
+| `BLPANKODU` | [`OTEL_PANSIYON_KONSEPT`](#otel_pansiyon_konsept) | matches BLKODU * |
 
 ## OTEL_DONEM_EXTRA_INDIRIM
 
@@ -1156,7 +1159,7 @@ Items included in a concept
 | `ARA_GRUBU` | varchar | 35 | Middle group |
 | `ALT_GRUBU` | varchar | 35 | Sub group |
 | `AKTIF` | smallint |  | Is active? (1 active, 0 inactive) |
-| `BLPKKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLPKKODU` | bigint |  | Number of the linked record (`OTEL_PANSIYON_KONSEPT.BLKODU`) |
 | `BLSTOKKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
 
 **Related tables**
@@ -1164,6 +1167,7 @@ Items included in a concept
 | Field | Table | Condition |
 |---|---|---|
 | `BLSTOKKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU * |
+| `BLPKKODU` | [`OTEL_PANSIYON_KONSEPT`](#otel_pansiyon_konsept) | matches BLKODU * |
 
 ## OTEL_HESAP_DEPARTMAN
 
@@ -1239,14 +1243,20 @@ Room inventory (minibar and so on)
 | `KAYDEDEN` | varchar | 20 | User who created the record |
 | `DEGISTIREN` | varchar | 20 | User who last changed the record |
 | `SUBE_KODU` | varchar | 30 | Branch code |
-| `BLBIRIMKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLKATEGORIKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLHESAPKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLBIRIMKODU` | bigint |  | Number of the responsible unit definition |
+| `BLKATEGORIKODU` | bigint |  | Number of the category definition |
+| `BLHESAPKODU` | bigint |  | Number of the linked record (`OTEL_HESAP_DEPARTMAN.BLKODU`) |
 | `ADETI` | integer |  | Quantity |
 | `HAZIRLANMA_ZAMANI` | integer |  | Preparation time |
 | `TOPLANMA_ZAMANI` | integer |  | Clearing time |
 | `REZERVASYON_ENVANTER` | smallint |  | Reservation inventory option |
 | `ENVANTER_ADI` | varchar | 100 | Inventory item name |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BLHESAPKODU` | [`OTEL_HESAP_DEPARTMAN`](#otel_hesap_departman) | matches BLKODU * |
 
 ## OTEL_ENVANTER_FIYAT
 
@@ -1266,7 +1276,7 @@ Inventory prices
 | `SAATLIK_CALISTIR` | smallint |  | Run hourly? |
 | `AKTIF` | smallint |  | Is active? (1 active, 0 inactive) |
 | `ACIKLAMA` | varchar | 500 | Description |
-| `BLFIYATGRUPKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLFIYATGRUPKODU` | bigint |  | Number of the price group definition |
 
 **Related tables**
 
@@ -1298,13 +1308,14 @@ Inventory movements
 | `TOPLAM_TUTAR` | double precision |  | Total amount |
 | `ISK_ORANI` | double precision |  | Discount rate |
 | `ISK_TUTARI` | double precision |  | Discount amount |
-| `BLHESAPKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLHESAPKODU` | bigint |  | Number of the linked record (`OTEL_HESAP_DEPARTMAN.BLKODU`) |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLENVANTERKODU` | [`OTEL_ENVANTER`](#otel_envanter) | matches BLKODU |
+| `BLHESAPKODU` | [`OTEL_HESAP_DEPARTMAN`](#otel_hesap_departman) | matches BLKODU * |
 
 ## OTEL_ETKINLIK
 
@@ -1326,23 +1337,23 @@ Events
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
 | `PARA_BIRIMI` | varchar | 4 | Currency |
 | `HAZIR` | smallint |  | Is it ready? |
-| `HESAP_KODU` | blob |  | Account code |
+| `HESAP_KODU` | blob |  | Account codes |
 | `ETKINLIK_ADI` | varchar | 100 | Event name |
 | `KAYDEDEN` | varchar | 20 | User who created the record |
 | `DEGISTIREN` | varchar | 20 | User who last changed the record |
 | `SUBE_KODU` | varchar | 30 | Branch code |
 | `ACIKLAMA` | varchar | 500 | Description |
 | `BLMUSKODU` | bigint |  | Number of the linked record (`OTEL_MUSTERI.BLKODU`) |
-| `BLKONTAKMUSKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLKONTAKMUSKODU` | bigint |  | Number of the linked record (`OTEL_MUSTERI.BLKODU`) |
 | `BLPERKODU` | bigint |  | Number of the linked record (`OTEL_PERSONEL.BLKODU`) |
-| `BLPAZAR_SGMKODU` | bigint |  | Meaning not known |
-| `BLKAYNAKKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLSTATUSKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLPAZAR_SGMKODU` | bigint |  | Number of the market segment definition |
+| `BLKAYNAKKODU` | bigint |  | Number of the source definition |
+| `BLSTATUSKODU` | bigint |  | Number of the status definition |
 | `KATILIM_SAYISI` | integer |  | Number of participants |
 | `OPSIYON_TARIHI` | timestamp |  | Option date |
 | `KONTRAT_TARIHI` | timestamp |  | Contract date |
 | `KESIN_TARIH` | timestamp |  | Confirmation date |
-| `BLETKTIPKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLETKTIPKODU` | bigint |  | Number of the event type definition |
 | `KONTROL_EDILDI` | smallint |  | Whether it was checked |
 | `KONTRAT_NUMARASI` | varchar | 40 | Contract number |
 | `TAMAMLANDI` | smallint |  | Whether it is complete |
@@ -1355,6 +1366,7 @@ Events
 | `BLACENTAKODU` | [`OTEL_ACENTA`](#otel_acenta) | matches BLKODU |
 | `BLMUSKODU` | [`OTEL_MUSTERI`](#otel_musteri) | matches BLKODU * |
 | `BLPERKODU` | [`OTEL_PERSONEL`](#otel_personel) | matches BLKODU * |
+| `BLKONTAKMUSKODU` | [`OTEL_MUSTERI`](#otel_musteri) | matches BLKODU * |
 
 ## OTEL_GOREVLER
 
@@ -1402,7 +1414,7 @@ Task movements
 | `ODATIPI` | varchar | 100 | Room type |
 | `BLGOREVATAMAKODU` | bigint |  | Number of the linked record (`OTEL_GOREV_ATAMA.BLKODU`) |
 | `BLGOREVKODU` | bigint |  | Number of the linked record (`OTEL_GOREVLER.BLKODU`) |
-| `BLGOREVTANIMKODU` | integer |  | Number of the linked record; the target table is not certain |
+| `BLGOREVTANIMKODU` | integer |  | Number of the task definition |
 | `GOREVTANIM` | varchar | 10 | Task definition |
 | `BLOKELI` | smallint |  | Whether the room is blocked |
 | `ARIZALI` | smallint |  | Whether it is out of order |
@@ -1613,11 +1625,11 @@ Halls
 | `KAYDEDEN` | varchar | 20 | User who created the record |
 | `DEGISTIREN` | varchar | 20 | User who last changed the record |
 | `SUBE_KODU` | varchar | 30 | Branch code |
-| `BLHESAPKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLKULLANIMKODU` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLKAPASITEKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLHESAPKODU` | bigint |  | Number of the linked record (`OTEL_HESAP_DEPARTMAN.BLKODU`) |
+| `BLKULLANIMKODU` | bigint |  | Number of the use type definition |
+| `BLKAPASITEKODU` | bigint |  | Number of the capacity definition |
 | `BOLUNEBILIR_SALON` | blob |  | Halls it can be divided into |
-| `BLANASALONKODU` | bigint |  | Number of the linked record in the same table |
+| `BLANASALONKODU` | bigint |  | Record number of the main hall |
 | `PAYLASILABILIR` | smallint |  | Can be shared option |
 | `SALON_TOPLAM_BUYUKLUK` | integer |  | Total size of the hall |
 | `KAPI_SAYISI` | integer |  | Number of doors |
@@ -1625,6 +1637,12 @@ Halls
 | `KAPI_MIN_YUKSEKLIK` | integer |  | Minimum door height |
 | `KAPI_MAX_GENISLIK` | integer |  | Maximum door width |
 | `KAPI_MIN_GENISLIK` | integer |  | Minimum door width |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BLHESAPKODU` | [`OTEL_HESAP_DEPARTMAN`](#otel_hesap_departman) | matches BLKODU * |
 
 ## OTEL_SALONHR
 
@@ -1644,8 +1662,8 @@ Hall usage movements
 | `BITIS_TARIHI` | timestamp |  | End date |
 | `ACIKLAMA` | varchar | 500 | Description |
 | `BLETKINLIKKODU` | bigint |  | Number of the linked record (`OTEL_ETKINLIK.BLKODU`) |
-| `BLOTURMADUZENI` | bigint |  | Number of the linked record; the target table is not certain |
-| `BLFIYATKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLOTURMADUZENI` | bigint |  | Number of the seating layout definition |
+| `BLFIYATKODU` | bigint |  | Number of the linked record (`OTEL_SALON_FIYAT.BLKODU`) |
 
 **Related tables**
 
@@ -1653,6 +1671,7 @@ Hall usage movements
 |---|---|---|
 | `BLSALONKODU` | [`OTEL_SALON`](#otel_salon) | matches BLKODU |
 | `BLETKINLIKKODU` | [`OTEL_ETKINLIK`](#otel_etkinlik) | matches BLKODU * |
+| `BLFIYATKODU` | [`OTEL_SALON_FIYAT`](#otel_salon_fiyat) | matches BLKODU * |
 
 ## OTEL_SALON_BAKIM
 
@@ -1692,7 +1711,7 @@ Hall layouts
 | `MAX_KAPASITE` | integer |  | Maximum capacity |
 | `VARSAYILAN` | smallint |  | Is the default? |
 | `AKTIF` | smallint |  | Is active? (1 active, 0 inactive) |
-| `BLOTURMADUZENIKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLOTURMADUZENIKODU` | bigint |  | Number of the seating layout definition |
 | `HAZIRLANMA_ZAMANI` | integer |  | Preparation time |
 | `TOPLANMA_ZAMANI` | integer |  | Clearing time |
 
@@ -1720,7 +1739,7 @@ Hall prices
 | `SAATLIK_CALISTIR` | smallint |  | Run hourly? |
 | `VARSAYILAN` | smallint |  | Is the default? |
 | `AKTIF` | smallint |  | Is active? (1 active, 0 inactive) |
-| `BLFIYATGRUPKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLFIYATGRUPKODU` | bigint |  | Number of the price group definition |
 
 **Related tables**
 
@@ -1741,7 +1760,7 @@ Hall contact details
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `BLSALONKODU` | bigint |  | Number of the linked record (`OTEL_SALON.BLKODU`) |
 | `NUMARA` | varchar | 30 | Number |
-| `BLILETISIMTURUKODU` | smallint |  | Number of the linked record; the target table is not certain |
+| `BLILETISIMTURUKODU` | smallint |  | Number of the contact type definition |
 
 **Related tables**
 
@@ -1872,7 +1891,7 @@ Meal service records
 | `HIZMET` | varchar | 50 | Service |
 | `SUBE_KODU` | varchar | 30 | Branch code |
 | `BLRZKODU` | bigint |  | Number of the linked record (`OTEL_REZERVASYON.BLKODU`) |
-| `BLHIZKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLHIZKODU` | bigint |  | Number of the service record |
 
 **Related tables**
 
@@ -1937,8 +1956,8 @@ Hotel settings
 | `HESAPKODU_IPTALNOSHOW` | varchar | 30 | Account code for cancellation and no-show income |
 | `KONTURUCRET` | double precision |  | Price per call unit |
 | `PANSIYONSISTEMI` | smallint |  | Board system |
-| `WOLVOXESLEME_OTELMUSTERI` | varchar | 30 | Meaning not known |
-| `WOLVOXESLEME_WOLVOXCARI` | varchar | 30 | Meaning not known |
+| `WOLVOXESLEME_OTELMUSTERI` | varchar | 30 | Hotel customer field used for matching |
+| `WOLVOXESLEME_WOLVOXCARI` | varchar | 30 | Wolvox account field used for matching |
 | `HESAPKODU_OTELMUSTERI_ALIS` | varchar | 30 | Hotel customer purchase account code |
 | `HESAPKODU_OTELMUSTERI` | varchar | 30 | Hotel customer account code |
 | `MUSTERI_KAYIT_ZORUNLU_ALAN` | smallint |  | Mandatory field option on customer records |
@@ -1954,7 +1973,7 @@ Hotel settings
 | `RZV_MUSTERI_GRUBU` | varchar | 35 | Group of the reservation customer |
 | `CALISMA_SISTEMI` | smallint |  | Working system |
 | `ARTIN_AKTIF` | smallint |  | Artin system active option |
-| `ARTIN_KONTROL` | smallint |  | Meaning not known |
+| `ARTIN_KONTROL` | smallint |  | Artin system check option |
 | `ARTIN_SERVER` | varchar | 50 | Artin server |
 | `ARTIN_DATABASE` | varchar | 500 | Artin database |
 | `ARTIN_DB_USERNAME` | varchar | 50 | Artin database user name |
@@ -1970,19 +1989,19 @@ Hotel settings
 | `UYARI_EVLILIKGUNU` | smallint |  | Wedding anniversary alert option |
 | `KISI_TC_ZORUNLU_ALAN` | blob |  | Mandatory fields for Turkish citizens |
 | `KISI_ZORUNLU_ALAN` | blob |  | Mandatory fields on guest records |
-| `RZV_KISI_HESAP` | smallint |  | Meaning not known |
+| `RZV_KISI_HESAP` | smallint |  | Guest account option on reservations |
 | `ACENTA_SOZLESME_UYARI` | smallint |  | Agency agreement alert option |
 | `ACENTA_SOZLESME_UYARI_GUN` | smallint |  | Days before the agency agreement alert |
 | `KARALISTE_BELIRT` | smallint |  | Option to flag blacklisted guests |
 | `SORUNLU_BELIRT` | smallint |  | Option to flag problem customers |
-| `ODAKONAKLAMA_KODU` | double precision |  | Meaning not known |
-| `ODAKAHVALTI_KODU` | double precision |  | Meaning not known |
+| `ODAKONAKLAMA_KODU` | double precision |  | Account code for room stays |
+| `ODAKAHVALTI_KODU` | double precision |  | Account code for breakfast |
 | `VRS_RZV_KONTRAT` | bigint |  | Default contract on reservations |
 | `VRS_BANKA` | blob |  | Default bank data |
-| `REZMUSTERIKAYIT` | smallint |  | Meaning not known |
+| `REZMUSTERIKAYIT` | smallint |  | Customer record option on reservations |
 | `MUKERER_ENGELLE` | smallint |  | Option to prevent duplicates |
 | `REZ_FIYAT_DUZENLE` | smallint |  | Option to edit the reservation price |
-| `ROOMPOSTONAY` | smallint |  | Meaning not known |
+| `ROOMPOSTONAY` | smallint |  | Approval option for charges posted to a room |
 | `OTOMATIK_KIRLIYE_AL` | smallint |  | Option to mark rooms dirty automatically |
 | `CHECKIN_SADECE_TEMIZ_ODA` | smallint |  | Option to allow check-in only to clean rooms |
 | `OTO_VOUCHER_NO` | smallint |  | Option to number vouchers automatically |
@@ -1992,7 +2011,7 @@ Hotel settings
 | `KONAKLAMA_VERGI_HESAPKODU` | varchar | 30 | Accommodation tax account code |
 | `ETKINLIK_SALON_UYARI` | smallint |  | Event hall alert option |
 | `EFATURAOTOGONDERIM` | smallint |  | Option to send the e-Invoice automatically |
-| `VOUCHER_ENGELLE` | smallint |  | Meaning not known |
+| `VOUCHER_ENGELLE` | smallint |  | Option to block vouchers |
 | `KONAKLAMA_UCRET_DAHIL` | smallint |  | Option that accommodation tax is included in the rate |
 | `KONAKLAMA_VERGI_HESAPKODU_ALIS` | varchar | 30 | Accommodation tax purchase account code |
 | `FOLIOHR_OTO_YAZDIR` | smallint |  | Option to print folio transactions automatically |
@@ -2000,13 +2019,13 @@ Hotel settings
 | `FATURA_NOT_ODEMETURLERI` | smallint |  | Option to write payment types in the invoice note |
 | `OTO_MAKBUZ_NO` | smallint |  | Option to number receipts automatically |
 | `ODA_KARTI_AC` | smallint |  | Option to open a room card |
-| `ODAOGLENYEMEK_KODU` | double precision |  | Meaning not known |
-| `ODAAKSAMYEMEK_KODU` | double precision |  | Meaning not known |
-| `BANKETGELIRI_KODU` | double precision |  | Meaning not known |
+| `ODAOGLENYEMEK_KODU` | double precision |  | Account code for lunch |
+| `ODAAKSAMYEMEK_KODU` | double precision |  | Account code for dinner |
+| `BANKETGELIRI_KODU` | double precision |  | Account code for banquet income |
 | `FISABC_KULLAN` | smallint |  | Meaning not known |
-| `NOSHOW_AKTIF_FOLIO` | smallint |  | Meaning not known |
+| `NOSHOW_AKTIF_FOLIO` | smallint |  | Option to keep the folio active for no-shows |
 | `HITAP_TANIM_KULLAN` | smallint |  | Option to use forms of address |
-| `MISAFIR_KULLAN` | smallint |  | Meaning not known |
+| `MISAFIR_KULLAN` | smallint |  | Option to use guest records |
 | `ODEMESIZ_FATURA_KULLAN` | smallint |  | Option to allow invoices without payment |
 | `VRS_MUSTERI` | bigint |  | Default customer |
 | `VRS_MUSTERI_ADI` | varchar | 250 | Name of the default customer |
@@ -2059,7 +2078,7 @@ General hotel definitions such as board types, colours and tasks
 | `KOD` | varchar | 10 | Code |
 | `TIP` | varchar | 30 | Type |
 | `SUBE_KODU` | varchar | 30 | Branch code |
-| `HRUNNER_ODAKODU` | varchar | 30 | Meaning not known |
+| `HRUNNER_ODAKODU` | varchar | 30 | Room code in the HRunner system |
 | `RENK_KODU` | integer |  | Colour code |
 | `SABAH_FREE` | smallint |  | Free breakfast option |
 | `OGLEN_FREE` | smallint |  | Free lunch option |
@@ -2163,7 +2182,7 @@ Department messaging settings
 |---|---|---|---|
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `BLPERKODU` | bigint |  | Number of the linked record (`OTEL_PERSONEL.BLKODU`) |
-| `DEPARTMAN` | blob |  | Department |
+| `DEPARTMAN` | blob |  | Departments |
 
 **Related tables**
 
@@ -2210,7 +2229,7 @@ Hotel switchboard settings
 |---|---|---|---|
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `SANTRAL_AKTIF` | smallint |  | Whether the switchboard is active |
-| `SANTRAL_KONTROL` | smallint |  | Meaning not known |
+| `SANTRAL_KONTROL` | smallint |  | Switchboard check option |
 | `SANTRAL_TUR` | integer |  | Switchboard type |
 | `SUBE_KODU` | varchar | 30 | Branch code |
 | `SANTRAL_SERVER` | varchar | 50 | Switchboard server |

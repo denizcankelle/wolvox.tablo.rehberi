@@ -37,8 +37,8 @@
 <tr><td><code>HESAPKODU_IPTALNOSHOW</code></td><td>Account code for cancellation and no-show income</td><td>varchar (30)</td></tr>
 <tr><td><code>KONTURUCRET</code></td><td>Price per call unit</td><td>double precision</td></tr>
 <tr><td><code>PANSIYONSISTEMI</code></td><td>Board system</td><td>smallint</td></tr>
-<tr><td><code>WOLVOXESLEME_OTELMUSTERI</code></td><td>Meaning not known</td><td>varchar (30)</td></tr>
-<tr><td><code>WOLVOXESLEME_WOLVOXCARI</code></td><td>Meaning not known</td><td>varchar (30)</td></tr>
+<tr><td><code>WOLVOXESLEME_OTELMUSTERI</code></td><td>Hotel customer field used for matching</td><td>varchar (30)</td></tr>
+<tr><td><code>WOLVOXESLEME_WOLVOXCARI</code></td><td>Wolvox account field used for matching</td><td>varchar (30)</td></tr>
 <tr><td><code>HESAPKODU_OTELMUSTERI_ALIS</code></td><td>Hotel customer purchase account code</td><td>varchar (30)</td></tr>
 <tr><td><code>HESAPKODU_OTELMUSTERI</code></td><td>Hotel customer account code</td><td>varchar (30)</td></tr>
 <tr><td><code>MUSTERI_KAYIT_ZORUNLU_ALAN</code></td><td>Mandatory field option on customer records</td><td>smallint</td></tr>
@@ -54,7 +54,7 @@
 <tr><td><code>RZV_MUSTERI_GRUBU</code></td><td>Group of the reservation customer</td><td>varchar (35)</td></tr>
 <tr><td><code>CALISMA_SISTEMI</code></td><td>Working system</td><td>smallint</td></tr>
 <tr><td><code>ARTIN_AKTIF</code></td><td>Artin system active option</td><td>smallint</td></tr>
-<tr><td><code>ARTIN_KONTROL</code></td><td>Meaning not known</td><td>smallint</td></tr>
+<tr><td><code>ARTIN_KONTROL</code></td><td>Artin system check option</td><td>smallint</td></tr>
 <tr><td><code>ARTIN_SERVER</code></td><td>Artin server</td><td>varchar (50)</td></tr>
 <tr><td><code>ARTIN_DATABASE</code></td><td>Artin database</td><td>varchar (500)</td></tr>
 <tr><td><code>ARTIN_DB_USERNAME</code></td><td>Artin database user name</td><td>varchar (50)</td></tr>
@@ -70,19 +70,19 @@
 <tr><td><code>UYARI_EVLILIKGUNU</code></td><td>Wedding anniversary alert option</td><td>smallint</td></tr>
 <tr><td><code>KISI_TC_ZORUNLU_ALAN</code></td><td>Mandatory fields for Turkish citizens</td><td>blob</td></tr>
 <tr><td><code>KISI_ZORUNLU_ALAN</code></td><td>Mandatory fields on guest records</td><td>blob</td></tr>
-<tr><td><code>RZV_KISI_HESAP</code></td><td>Meaning not known</td><td>smallint</td></tr>
+<tr><td><code>RZV_KISI_HESAP</code></td><td>Guest account option on reservations</td><td>smallint</td></tr>
 <tr><td><code>ACENTA_SOZLESME_UYARI</code></td><td>Agency agreement alert option</td><td>smallint</td></tr>
 <tr><td><code>ACENTA_SOZLESME_UYARI_GUN</code></td><td>Days before the agency agreement alert</td><td>smallint</td></tr>
 <tr><td><code>KARALISTE_BELIRT</code></td><td>Option to flag blacklisted guests</td><td>smallint</td></tr>
 <tr><td><code>SORUNLU_BELIRT</code></td><td>Option to flag problem customers</td><td>smallint</td></tr>
-<tr><td><code>ODAKONAKLAMA_KODU</code></td><td>Meaning not known</td><td>double precision</td></tr>
-<tr><td><code>ODAKAHVALTI_KODU</code></td><td>Meaning not known</td><td>double precision</td></tr>
+<tr><td><code>ODAKONAKLAMA_KODU</code></td><td>Account code for room stays</td><td>double precision</td></tr>
+<tr><td><code>ODAKAHVALTI_KODU</code></td><td>Account code for breakfast</td><td>double precision</td></tr>
 <tr><td><code>VRS_RZV_KONTRAT</code></td><td>Default contract on reservations</td><td>bigint</td></tr>
 <tr><td><code>VRS_BANKA</code></td><td>Default bank data</td><td>blob</td></tr>
-<tr><td><code>REZMUSTERIKAYIT</code></td><td>Meaning not known</td><td>smallint</td></tr>
+<tr><td><code>REZMUSTERIKAYIT</code></td><td>Customer record option on reservations</td><td>smallint</td></tr>
 <tr><td><code>MUKERER_ENGELLE</code></td><td>Option to prevent duplicates</td><td>smallint</td></tr>
 <tr><td><code>REZ_FIYAT_DUZENLE</code></td><td>Option to edit the reservation price</td><td>smallint</td></tr>
-<tr><td><code>ROOMPOSTONAY</code></td><td>Meaning not known</td><td>smallint</td></tr>
+<tr><td><code>ROOMPOSTONAY</code></td><td>Approval option for charges posted to a room</td><td>smallint</td></tr>
 <tr><td><code>OTOMATIK_KIRLIYE_AL</code></td><td>Option to mark rooms dirty automatically</td><td>smallint</td></tr>
 <tr><td><code>CHECKIN_SADECE_TEMIZ_ODA</code></td><td>Option to allow check-in only to clean rooms</td><td>smallint</td></tr>
 <tr><td><code>OTO_VOUCHER_NO</code></td><td>Option to number vouchers automatically</td><td>smallint</td></tr>
@@ -92,7 +92,7 @@
 <tr><td><code>KONAKLAMA_VERGI_HESAPKODU</code></td><td>Accommodation tax account code</td><td>varchar (30)</td></tr>
 <tr><td><code>ETKINLIK_SALON_UYARI</code></td><td>Event hall alert option</td><td>smallint</td></tr>
 <tr><td><code>EFATURAOTOGONDERIM</code></td><td>Option to send the e-Invoice automatically</td><td>smallint</td></tr>
-<tr><td><code>VOUCHER_ENGELLE</code></td><td>Meaning not known</td><td>smallint</td></tr>
+<tr><td><code>VOUCHER_ENGELLE</code></td><td>Option to block vouchers</td><td>smallint</td></tr>
 <tr><td><code>KONAKLAMA_UCRET_DAHIL</code></td><td>Option that accommodation tax is included in the rate</td><td>smallint</td></tr>
 <tr><td><code>KONAKLAMA_VERGI_HESAPKODU_ALIS</code></td><td>Accommodation tax purchase account code</td><td>varchar (30)</td></tr>
 <tr><td><code>FOLIOHR_OTO_YAZDIR</code></td><td>Option to print folio transactions automatically</td><td>smallint</td></tr>
@@ -100,13 +100,13 @@
 <tr><td><code>FATURA_NOT_ODEMETURLERI</code></td><td>Option to write payment types in the invoice note</td><td>smallint</td></tr>
 <tr><td><code>OTO_MAKBUZ_NO</code></td><td>Option to number receipts automatically</td><td>smallint</td></tr>
 <tr><td><code>ODA_KARTI_AC</code></td><td>Option to open a room card</td><td>smallint</td></tr>
-<tr><td><code>ODAOGLENYEMEK_KODU</code></td><td>Meaning not known</td><td>double precision</td></tr>
-<tr><td><code>ODAAKSAMYEMEK_KODU</code></td><td>Meaning not known</td><td>double precision</td></tr>
-<tr><td><code>BANKETGELIRI_KODU</code></td><td>Meaning not known</td><td>double precision</td></tr>
+<tr><td><code>ODAOGLENYEMEK_KODU</code></td><td>Account code for lunch</td><td>double precision</td></tr>
+<tr><td><code>ODAAKSAMYEMEK_KODU</code></td><td>Account code for dinner</td><td>double precision</td></tr>
+<tr><td><code>BANKETGELIRI_KODU</code></td><td>Account code for banquet income</td><td>double precision</td></tr>
 <tr><td><code>FISABC_KULLAN</code></td><td>Meaning not known</td><td>smallint</td></tr>
-<tr><td><code>NOSHOW_AKTIF_FOLIO</code></td><td>Meaning not known</td><td>smallint</td></tr>
+<tr><td><code>NOSHOW_AKTIF_FOLIO</code></td><td>Option to keep the folio active for no-shows</td><td>smallint</td></tr>
 <tr><td><code>HITAP_TANIM_KULLAN</code></td><td>Option to use forms of address</td><td>smallint</td></tr>
-<tr><td><code>MISAFIR_KULLAN</code></td><td>Meaning not known</td><td>smallint</td></tr>
+<tr><td><code>MISAFIR_KULLAN</code></td><td>Option to use guest records</td><td>smallint</td></tr>
 <tr><td><code>ODEMESIZ_FATURA_KULLAN</code></td><td>Option to allow invoices without payment</td><td>smallint</td></tr>
 <tr><td><code>VRS_MUSTERI</code></td><td>Default customer</td><td>bigint</td></tr>
 <tr><td><code>VRS_MUSTERI_ADI</code></td><td>Name of the default customer</td><td>varchar (250)</td></tr>

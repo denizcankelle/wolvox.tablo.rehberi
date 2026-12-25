@@ -24,11 +24,12 @@
 <tr><td><code>BLMASKODU</code></td><td>Bağlı olduğu üst kaydın numarası</td><td>bigint</td></tr>
 <tr><td><code>KESINTI_ORANI</code></td><td>Kesinti oranı</td><td>double precision</td></tr>
 <tr><td><code>KESINTI_SABIT_TUTAR</code></td><td>Sabit kesinti tutarı</td><td>double precision</td></tr>
-<tr><td><code>BLTNMKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLTNMKODU</code></td><td>Bağlı kaydın numarası (<code>FATURA_KESINTI_TANIM.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLMASKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLTNMKODU</code></td><td><a href="FATURA_KESINTI_TANIM.html"><code>FATURA_KESINTI_TANIM</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/04-cari.md#cari_ek_kesintiler">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

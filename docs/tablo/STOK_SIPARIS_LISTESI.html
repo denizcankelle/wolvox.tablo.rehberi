@@ -37,7 +37,7 @@
 <tr><td><code>OZEL_KODU</code></td><td>Özel kod</td><td>varchar (20)</td></tr>
 <tr><td><code>BIRIMI</code></td><td>Birim</td><td>varchar (15)</td></tr>
 <tr><td><code>VARYANT_KODU</code></td><td>Varyant kodu</td><td>varchar (50)</td></tr>
-<tr><td><code>BLTEDKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLTEDKODU</code></td><td>Tedarikçinin kayıt numarası</td><td>bigint</td></tr>
 <tr><td><code>TLP_DEPO_ADI</code></td><td>Talep eden deponun adı</td><td>varchar (30)</td></tr>
 <tr><td><code>HDF_SUBE_KODU</code></td><td>Hedef şube kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>HDF_DEPO_ADI</code></td><td>Hedef deponun adı</td><td>varchar (30)</td></tr>
@@ -46,6 +46,8 @@
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="SATINALMA_ENTEGRASYON.html"><code>SATINALMA_ENTEGRASYON</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/02-stok-hareket.md#stok_siparis_listesi">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

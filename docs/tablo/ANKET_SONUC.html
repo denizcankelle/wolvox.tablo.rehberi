@@ -31,15 +31,17 @@
 <tr><td><code>BLCARIYETKILIKODU</code></td><td>Bağlı kaydın numarası (<code>CARI_YETKILI.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>BLANKODU</code></td><td>Bağlı kaydın numarası (<code>ANKET.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>BLDTKODU</code></td><td>Bağlı detay satırının numarası</td><td>bigint</td></tr>
-<tr><td><code>BLKISIKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
-<tr><td><code>BLCVPKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLDTKODU</code></td><td>Bağlı kaydın numarası (<code>ANKET_DT.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLKISIKODU</code></td><td>Ankete katılan kişinin kayıt numarası</td><td>bigint</td></tr>
+<tr><td><code>BLCVPKODU</code></td><td>Bağlı kaydın numarası (<code>ANKET_DTCVP.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>CEVAPACIKLAMA</code></td><td>Cevabın açıklaması</td><td>varchar (500)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLCARIYETKILIKODU</code></td><td><a href="CARI_YETKILI.html"><code>CARI_YETKILI</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLANKODU</code></td><td><a href="ANKET.html"><code>ANKET</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLCVPKODU</code></td><td><a href="ANKET_DTCVP.html"><code>ANKET_DTCVP</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLDTKODU</code></td><td><a href="ANKET_DT.html"><code>ANKET_DT</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/05-crm.md#anket_sonuc">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

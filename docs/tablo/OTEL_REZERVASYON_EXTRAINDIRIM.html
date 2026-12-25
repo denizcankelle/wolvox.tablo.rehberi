@@ -22,11 +22,12 @@
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
 <tr><td><code>BLREZERVASYONKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_REZERVASYON.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>BLTANIMKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLTANIMKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_EXTRA_INDIRIM.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLREZERVASYONKODU</code></td><td><a href="OTEL_REZERVASYON.html"><code>OTEL_REZERVASYON</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLTANIMKODU</code></td><td><a href="OTEL_EXTRA_INDIRIM.html"><code>OTEL_EXTRA_INDIRIM</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/18-otel.md#otel_rezervasyon_extraindirim">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

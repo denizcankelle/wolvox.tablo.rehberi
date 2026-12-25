@@ -28,13 +28,16 @@
 <tr><td><code>OLCUM_YONTEMI</code></td><td>Ölçüm yöntemi</td><td>varchar (40)</td></tr>
 <tr><td><code>OLCUM_TIPI</code></td><td>Ölçüm tipi</td><td>smallint</td></tr>
 <tr><td><code>STANDART_DEGER</code></td><td>Standart değer</td><td>double precision</td></tr>
-<tr><td><code>OPRS_BLKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>OPRS_BLKODU</code></td><td>Bağlı kaydın numarası (<code>MRP_OPERASYON.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>OPRS_TANIMI</code></td><td>Operasyonun tanımı</td><td>varchar (50)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>OPRS_BLKODU</code></td><td><a href="MRP_OPERASYON.html"><code>MRP_OPERASYON</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="MRP_EMIRLERI_KALITE.html"><code>MRP_EMIRLERI_KALITE</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/12-uretim.md#stok_mrp_kk">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

@@ -27,11 +27,12 @@
 <tr><td><code>MODUL_KODU</code></td><td>Modül kodu</td><td>smallint</td></tr>
 <tr><td><code>VERGI_KODU</code></td><td>Vergi kodu</td><td>varchar (10)</td></tr>
 <tr><td><code>HIZMET_ADI</code></td><td>Hizmet adı</td><td>varchar (250)</td></tr>
-<tr><td><code>BLESLKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLESLKODU</code></td><td>Bağlı kaydın numarası (<code>EFATURA_ESLESTIRME.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLHZMKODU</code></td><td><a href="HIZMET.html"><code>HIZMET</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLESLKODU</code></td><td><a href="EFATURA_ESLESTIRME.html"><code>EFATURA_ESLESTIRME</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/07-ebelge.md#efatura_esl_detay2">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

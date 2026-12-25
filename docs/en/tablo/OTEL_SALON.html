@@ -35,11 +35,11 @@
 <tr><td><code>KAYDEDEN</code></td><td>User who created the record</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIREN</code></td><td>User who last changed the record</td><td>varchar (20)</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
-<tr><td><code>BLHESAPKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>BLKULLANIMKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>BLKAPASITEKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLHESAPKODU</code></td><td>Number of the linked record (<code>OTEL_HESAP_DEPARTMAN.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLKULLANIMKODU</code></td><td>Number of the use type definition</td><td>bigint</td></tr>
+<tr><td><code>BLKAPASITEKODU</code></td><td>Number of the capacity definition</td><td>bigint</td></tr>
 <tr><td><code>BOLUNEBILIR_SALON</code></td><td>Halls it can be divided into</td><td>blob</td></tr>
-<tr><td><code>BLANASALONKODU</code></td><td>Number of the linked record in the same table</td><td>bigint</td></tr>
+<tr><td><code>BLANASALONKODU</code></td><td>Record number of the main hall</td><td>bigint</td></tr>
 <tr><td><code>PAYLASILABILIR</code></td><td>Can be shared option</td><td>smallint</td></tr>
 <tr><td><code>SALON_TOPLAM_BUYUKLUK</code></td><td>Total size of the hall</td><td>integer</td></tr>
 <tr><td><code>KAPI_SAYISI</code></td><td>Number of doors</td><td>integer</td></tr>
@@ -47,6 +47,10 @@
 <tr><td><code>KAPI_MIN_YUKSEKLIK</code></td><td>Minimum door height</td><td>integer</td></tr>
 <tr><td><code>KAPI_MAX_GENISLIK</code></td><td>Maximum door width</td><td>integer</td></tr>
 <tr><td><code>KAPI_MIN_GENISLIK</code></td><td>Minimum door width</td><td>integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLHESAPKODU</code></td><td><a href="OTEL_HESAP_DEPARTMAN.html"><code>OTEL_HESAP_DEPARTMAN</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="OTEL_SALONHR.html"><code>OTEL_SALONHR</code></a>, <a href="OTEL_SALON_BAKIM.html"><code>OTEL_SALON_BAKIM</code></a>, <a href="OTEL_SALON_DUZEN.html"><code>OTEL_SALON_DUZEN</code></a>, <a href="OTEL_SALON_FIYAT.html"><code>OTEL_SALON_FIYAT</code></a>, <a href="OTEL_SALON_ILETISIM.html"><code>OTEL_SALON_ILETISIM</code></a></p>

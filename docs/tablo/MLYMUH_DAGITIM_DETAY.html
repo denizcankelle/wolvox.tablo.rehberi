@@ -24,12 +24,13 @@
 <tr><td><code>BLMASKODU</code></td><td>Bağlı olduğu üst kaydın numarası</td><td>bigint</td></tr>
 <tr><td><code>MODUL_KODU</code></td><td>Modül kodu</td><td>varchar (15)</td></tr>
 <tr><td><code>TUTAR</code></td><td>Tutar</td><td>double precision</td></tr>
-<tr><td><code>BLDSTKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
-<tr><td><code>BLDNMKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLDSTKODU</code></td><td>Dağıtım yapılan kaydın numarası, modül <code>MODUL_KODU</code> alanında yazar</td><td>bigint</td></tr>
+<tr><td><code>BLDNMKODU</code></td><td>Bağlı kaydın numarası (<code>MLYMUH_DONEM.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLMASKODU</code></td><td><a href="MLYMUH_DAGITIM.html"><code>MLYMUH_DAGITIM</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLDNMKODU</code></td><td><a href="MLYMUH_DONEM.html"><code>MLYMUH_DONEM</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/13-maliyet.md#mlymuh_dagitim_detay">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

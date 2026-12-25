@@ -34,11 +34,12 @@
 <tr><td><code>TOPLAM_TUTAR</code></td><td>Toplam tutar</td><td>double precision</td></tr>
 <tr><td><code>ISK_ORANI</code></td><td>İskonto oranı</td><td>double precision</td></tr>
 <tr><td><code>ISK_TUTARI</code></td><td>İskonto tutarı</td><td>double precision</td></tr>
-<tr><td><code>BLHESAPKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLHESAPKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_HESAP_DEPARTMAN.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLENVANTERKODU</code></td><td><a href="OTEL_ENVANTER.html"><code>OTEL_ENVANTER</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLHESAPKODU</code></td><td><a href="OTEL_HESAP_DEPARTMAN.html"><code>OTEL_HESAP_DEPARTMAN</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="OTEL_FOLIOHR.html"><code>OTEL_FOLIOHR</code></a></p>

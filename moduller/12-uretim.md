@@ -92,11 +92,11 @@ Basit üretim fişleri
 | `S_TPL_TOPLAM_MALIYET` | double precision |  | Sonuçta genel toplam maliyet |
 | `S_FIRE_ORANI` | double precision |  | Sonuçta fire oranı |
 | `S_NET_URETILEN` | double precision |  | Sonuçta net üretilen miktar |
-| `S_BRM_URETIM_FIREMLYT` | double precision |  | Açıklaması bilinmiyor |
+| `S_BRM_URETIM_FIREMLYT` | double precision |  | Sonuçta birim üretim fire maliyeti |
 | `S_URETIM_TARIHI` | timestamp |  | Sonuçta üretim tarihi |
 | `S_URETIM_ACIKLAMA` | varchar | 100 | Sonuçta üretim açıklaması |
 | `SUBE_ORTAK` | smallint |  | Şubelerde ortak kullanma seçeneği |
-| `BLRECETEKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLRECETEKODU` | bigint |  | Reçete kaydının numarası |
 | `ENTEGRASYON_YAPILDI` | smallint |  | Entegrasyonun yapılma durumu |
 | `BLSPHRKODU` | bigint |  | Bağlı kaydın numarası (`SIPARISHR.BLKODU`) |
 
@@ -181,7 +181,7 @@ Basit üretimde parçalama fişleri
 | `DEGISTIREN` | varchar | 20 | Son değiştiren kullanıcı |
 | `DEGISTIRME_TARIHI` | timestamp |  | Son değişiklik zamanı |
 | `DIGER_MALIYETLER` | double precision |  | Diğer maliyetler |
-| `BLRECETEKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLRECETEKODU` | bigint |  | Reçete kaydının numarası |
 
 ## BASIT_URETIM_PRC_KAYNAK
 
@@ -274,8 +274,8 @@ Parçalama sonucu çıkan stoklar
 | `BITIS_TARIHI` | timestamp |  | Bitiş tarihi |
 | `BASLAMA_TARIHI` | timestamp |  | Başlangıç tarihi |
 | `TESLIM_TARIHI` | timestamp |  | Teslim tarihi |
-| `RESMI_TATIL` | varchar | 30 | Resmî tatil mi? |
-| `ISEMRI_ZAMAN` | smallint |  | İş emri zamanı |
+| `RESMI_TATIL` | varchar | 30 | Resmî tatil tanımı |
+| `ISEMRI_ZAMAN` | smallint |  | İş emrinde zaman seçimi |
 | `ISEMRI_TOLERANS` | smallint |  | İş emri toleransı |
 | `URETIM_ADI` | varchar | 50 | Üretim adı |
 | `OZEL_KODU` | varchar | 20 | Özel kod |
@@ -371,8 +371,8 @@ Parçalama sonucu çıkan stoklar
 | `MIKTARI_STOK_KULLAN` | double precision |  | Stoktan kullanılacak miktar |
 | `MALIYET_GERIDONUSUM_PLN` | double precision |  | Planlanan geri dönüşüm maliyeti |
 | `SERILOT_MALIYET_ESLESTIR` | smallint |  | Maliyeti seri veya lot ile eşleştirme seçeneği |
-| `BLSTOKEKOZL_KODU` | bigint |  | Açıklaması bilinmiyor |
-| `RCTEDT_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLSTOKEKOZL_KODU` | bigint |  | Ek özellik kaydının numarası |
+| `RCTEDT_BLKODU` | bigint |  | Reçete kaydının numarası |
 | `AGAC_FONT_RENK` | integer |  | Ürün ağacında yazı rengi |
 | `AGAC_ZEMIN_RENK` | integer |  | Ürün ağacında zemin rengi |
 
@@ -451,18 +451,19 @@ Parçalama sonucu çıkan stoklar
 | `ACIKLAMA_2` | varchar | 100 | Açıklama 2 |
 | `SIRA_NO` | integer |  | Sıra numarası |
 | `KALITE_KONTROL` | smallint |  | Kalite kontrol |
-| `BLOPERASYONKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLOPERASYONKODU` | bigint |  | Bağlı kaydın numarası (`MRP_OPERASYON.BLKODU`) |
 | `BLURKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI.BLKODU`) |
 | `BLHRKODU` | bigint |  | Bağlı hareket satırının numarası |
 | `FIRE_ALTURUN` | double precision |  | Alt üründeki fire |
 | `MIKTARI_URETILEBILIR` | double precision |  | Üretilebilir miktar |
-| `HAMMADDE_BLKODU` | blob |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `HAMMADDE_BLKODU` | blob |  | Kullanılan ham maddelerin kayıt numaraları |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLURKODU` | [`MRP_EMIRLERI`](#mrp_emirleri) | BLKODU ile eşleşir * |
+| `BLOPERASYONKODU` | [`MRP_OPERASYON`](#mrp_operasyon) | BLKODU ile eşleşir * |
 
 ## MRP_EMIRLERI_MAKINE
 
@@ -574,7 +575,7 @@ Parçalama sonucu çıkan stoklar
 | `BLURHRKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI_DETAY.BLKODU`) |
 | `BLOPRKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI_OPERASYON.BLKODU`) |
 | `OTO_UYARI` | smallint |  | Otomatik uyarı seçeneği |
-| `BLMKZKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLMKZKODU` | bigint |  | Kayıp zaman kaydının numarası |
 
 **İlişkiler**
 
@@ -963,8 +964,8 @@ Fasondaki stoklar
 | `OLCULEN_MIKTAR` | double precision |  | Ölçülen miktar |
 | `BLURKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI.BLKODU`) |
 | `MAX_RED_MIKTARI` | double precision |  | En fazla ret miktarı |
-| `BLSTKKKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLRESIMKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLSTKKKODU` | bigint |  | Bağlı kaydın numarası (`STOK_MRP_KK.BLKODU`) |
+| `BLRESIMKODU` | bigint |  | Resim kaydının numarası |
 
 **İlişkiler**
 
@@ -973,6 +974,7 @@ Fasondaki stoklar
 | `BLISEMRIKODU` | [`MRP_EMIRLERI_IS_EMRI`](#mrp_emirleri_is_emri) | BLKODU ile eşleşir |
 | `BLISDTKODU` | [`MRP_EMIRLERI_IS_EMRI_DETAY`](#mrp_emirleri_is_emri_detay) | BLKODU ile eşleşir * |
 | `BLURKODU` | [`MRP_EMIRLERI`](#mrp_emirleri) | BLKODU ile eşleşir * |
+| `BLSTKKKODU` | [`STOK_MRP_KK`](#stok_mrp_kk) | BLKODU ile eşleşir * |
 
 ## MRP_EMIRLERI_KALITE_SONUCLAR
 
@@ -1020,7 +1022,7 @@ Kalite kontrol sonuçları
 | `KAYDEDEN` | varchar | 20 | Kaydı açan kullanıcı |
 | `ONAY_TARIHI` | timestamp |  | Onay tarihi |
 | `ONAYLAYAN` | varchar | 20 | Onaylayan |
-| `BLMASPARENTKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLMASPARENTKODU` | bigint |  | Ana üst satırın numarası |
 
 **İlişkiler**
 
@@ -1096,8 +1098,14 @@ Makineler
 | `YETKILI_PERSONELLER` | blob |  | Yetkili personel |
 | `ELEKTRIK_TUKETIMI` | double precision |  | Elektrik tüketimi |
 | `DOGALGAZ_TUKETIMI` | double precision |  | Doğal gaz tüketimi |
-| `IM_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `IM_BLKODU` | bigint |  | Bağlı kaydın numarası (`MRP_IS_MERKEZI.BLKODU`) |
 | `MESAI_GRUBU` | varchar | 300 | Mesai grubu |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `IM_BLKODU` | [`MRP_IS_MERKEZI`](#mrp_is_merkezi) | BLKODU ile eşleşir * |
 
 ## MRP_MAKINE_PERSONEL
 
@@ -1144,7 +1152,7 @@ Makinede üretilen stoklar
 | `OPERASYON_TANIMI` | varchar | 50 | Operasyon tanımı |
 | `BIRIMI` | varchar | 15 | Birim |
 | `STOKKODU` | varchar | 30 | Stok kodu |
-| `BLOPERASYONKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLOPERASYONKODU` | bigint |  | Bağlı kaydın numarası (`MRP_OPERASYON.BLKODU`) |
 
 **İlişkiler**
 
@@ -1152,6 +1160,7 @@ Makinede üretilen stoklar
 |---|---|---|
 | `BLMASKODU` | [`MRP_MAKINE`](#mrp_makine) | BLKODU ile eşleşir * |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
+| `BLOPERASYONKODU` | [`MRP_OPERASYON`](#mrp_operasyon) | BLKODU ile eşleşir * |
 
 ## MRP_MAKINE_BAKIM_TANIM
 
@@ -1168,7 +1177,7 @@ Makine bakım tanımları
 | `TANIMI` | varchar | 30 | Tanım |
 | `PERSONEL` | varchar | 30 | Personel |
 | `ACIKLAMA` | varchar | 150 | Açıklama |
-| `RESMI_TATIL` | varchar | 30 | Resmî tatil mi? |
+| `RESMI_TATIL` | varchar | 30 | Resmî tatil tanımı |
 | `BAKIM_ARALIGI_GUN` | smallint |  | Bakım aralığı, gün |
 | `BAKIM_ARALIGI_AY` | smallint |  | Bakım aralığı, ay |
 
@@ -1298,7 +1307,7 @@ Stokun üretim kalite kontrol tanımları
 | `OLCUM_YONTEMI` | varchar | 40 | Ölçüm yöntemi |
 | `OLCUM_TIPI` | smallint |  | Ölçüm tipi |
 | `STANDART_DEGER` | double precision |  | Standart değer |
-| `OPRS_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `OPRS_BLKODU` | bigint |  | Bağlı kaydın numarası (`MRP_OPERASYON.BLKODU`) |
 | `OPRS_TANIMI` | varchar | 50 | Operasyonun tanımı |
 
 **İlişkiler**
@@ -1306,6 +1315,7 @@ Stokun üretim kalite kontrol tanımları
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
+| `OPRS_BLKODU` | [`MRP_OPERASYON`](#mrp_operasyon) | BLKODU ile eşleşir * |
 
 ## URETIM_SERILOT
 
@@ -1347,7 +1357,7 @@ Stokun üretim kalite kontrol tanımları
 | `BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
 | `BLURKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI.BLKODU`) |
 | `BLURHRKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI_DETAY.BLKODU`) |
-| `USER_ID` | bigint |  | Açıklaması bilinmiyor |
+| `USER_ID` | bigint |  | Kullanıcının numarası |
 | `YARIMAMUL_MALIYETI` | double precision |  | Yarı mamul maliyeti |
 | `ELEKTRIK_MALIYETI` | double precision |  | Elektrik maliyeti |
 | `PERSONEL_MALIYETI` | double precision |  | Personel maliyeti |

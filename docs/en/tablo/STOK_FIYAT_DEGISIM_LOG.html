@@ -28,11 +28,12 @@
 <tr><td><code>ALIS_SATIS</code></td><td>Purchase or sales? (1 purchase, 2 sales)</td><td>smallint</td></tr>
 <tr><td><code>KAYDEDEN</code></td><td>User who created the record</td><td>varchar (20)</td></tr>
 <tr><td><code>KAYIT_TARIHI</code></td><td>Creation time</td><td>timestamp</td></tr>
-<tr><td><code>BLGFDTKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLGFDTKODU</code></td><td>Number of the linked record (<code>STOK_FIYAT_LISTE_DT.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLGFDTKODU</code></td><td><a href="STOK_FIYAT_LISTE_DT.html"><code>STOK_FIYAT_LISTE_DT</code></a></td><td>matches BLKODU</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/03-fiyat.md#stok_fiyat_degisim_log">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

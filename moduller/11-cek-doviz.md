@@ -265,11 +265,13 @@ Döviz bürosu işlemleri
 | `ALINACAK_TUTAR` | double precision |  | Alınacak tutar |
 | `ALINAN_TUTAR` | double precision |  | Alınan tutar |
 | `PARA_USTU` | double precision |  | Para üstü |
-| `BLKHKODU1` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
-| `BLKHKODU2` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLKHKODU1` | bigint |  | Bağlı kaydın numarası (`KASAHR.BLKODU`) |
+| `BLKHKODU2` | bigint |  | Bağlı kaydın numarası (`KASAHR.BLKODU`) |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLCRKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir |
+| `BLKHKODU1` | [`KASAHR`](10-kasa-banka.md#kasahr) | BLKODU ile eşleşir * |
+| `BLKHKODU2` | [`KASAHR`](10-kasa-banka.md#kasahr) | BLKODU ile eşleşir * |

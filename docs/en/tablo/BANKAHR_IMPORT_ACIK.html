@@ -36,9 +36,9 @@
 <tr><td><code>BANKA_HESAP_KODU</code></td><td>Bank account code</td><td>varchar (30)</td></tr>
 <tr><td><code>BANKA_IBAN</code></td><td>Bank IBAN</td><td>varchar (30)</td></tr>
 <tr><td><code>BLCARIKODU</code></td><td>Number of the linked record (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>BLBANKAKODU_VIRMAN</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>BLHRKKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>TRANSFERKODU</code></td><td>Meaning not known</td><td>bigint</td></tr>
+<tr><td><code>BLBANKAKODU_VIRMAN</code></td><td>Record number of the bank on the other side of the transfer</td><td>bigint</td></tr>
+<tr><td><code>BLHRKKODU</code></td><td>Record number of the transaction</td><td>bigint</td></tr>
+<tr><td><code>TRANSFERKODU</code></td><td>Record number of the transfer</td><td>bigint</td></tr>
 <tr><td><code>TRANSFER_TARIHI</code></td><td>Transfer date</td><td>timestamp</td></tr>
 <tr><td><code>GELEN_VERGI_NO</code></td><td>Tax number on the incoming transaction</td><td>varchar (20)</td></tr>
 <tr><td><code>GELEN_IBAN</code></td><td>IBAN on the incoming transaction</td><td>varchar (40)</td></tr>

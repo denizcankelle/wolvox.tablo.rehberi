@@ -74,8 +74,8 @@
 <tr><td><code>KAYIT_TARIHI</code></td><td>Kayıt zamanı</td><td>timestamp</td></tr>
 <tr><td><code>VARYANT_KODU</code></td><td>Varyant kodu</td><td>varchar (50)</td></tr>
 <tr><td><code>VARYANT_ACIKLAMA</code></td><td>Varyant açıklaması</td><td>varchar (200)</td></tr>
-<tr><td><code>BLDEPOTRS_KODU</code></td><td>Açıklaması bilinmiyor</td><td>bigint</td></tr>
-<tr><td><code>BLSAYIMKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLDEPOTRS_KODU</code></td><td>Depo transferi kaydının numarası</td><td>bigint</td></tr>
+<tr><td><code>BLSAYIMKODU</code></td><td>Bağlı kaydın numarası (<code>STOK_SAYIM_SONUC.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>KPB_GMIK_M</code></td><td>Ana para birimi hesabında giren miktar</td><td>double precision</td></tr>
 <tr><td><code>KPB_GFYT_M</code></td><td>Ana para biriminde giriş fiyatı</td><td>double precision</td></tr>
 <tr><td><code>KPB_CMIK_M</code></td><td>Ana para birimi hesabında çıkan miktar</td><td>double precision</td></tr>
@@ -89,6 +89,7 @@
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLFHKODU</code></td><td><a href="FATURAHR.html"><code>FATURAHR</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLSAYIMKODU</code></td><td><a href="STOK_SAYIM_SONUC.html"><code>STOK_SAYIM_SONUC</code></a></td><td>BLKODU ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="SERI_NO.html"><code>SERI_NO</code></a>, <a href="SIPARISHR_URETIM_DETAY.html"><code>SIPARISHR_URETIM_DETAY</code></a></p>

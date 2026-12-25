@@ -30,16 +30,17 @@
 <tr><td><code>ACIKLAMA_2</code></td><td>Açıklama 2</td><td>varchar (100)</td></tr>
 <tr><td><code>SIRA_NO</code></td><td>Sıra numarası</td><td>integer</td></tr>
 <tr><td><code>KALITE_KONTROL</code></td><td>Kalite kontrol</td><td>smallint</td></tr>
-<tr><td><code>BLOPERASYONKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLOPERASYONKODU</code></td><td>Bağlı kaydın numarası (<code>MRP_OPERASYON.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>BLURKODU</code></td><td>Bağlı kaydın numarası (<code>MRP_EMIRLERI.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>BLHRKODU</code></td><td>Bağlı hareket satırının numarası</td><td>bigint</td></tr>
 <tr><td><code>FIRE_ALTURUN</code></td><td>Alt üründeki fire</td><td>double precision</td></tr>
 <tr><td><code>MIKTARI_URETILEBILIR</code></td><td>Üretilebilir miktar</td><td>double precision</td></tr>
-<tr><td><code>HAMMADDE_BLKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>blob</td></tr>
+<tr><td><code>HAMMADDE_BLKODU</code></td><td>Kullanılan ham maddelerin kayıt numaraları</td><td>blob</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLURKODU</code></td><td><a href="MRP_EMIRLERI.html"><code>MRP_EMIRLERI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLOPERASYONKODU</code></td><td><a href="MRP_OPERASYON.html"><code>MRP_OPERASYON</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="MRP_EMIRLERI_IS_EMRI_DETAY.html"><code>MRP_EMIRLERI_IS_EMRI_DETAY</code></a>, <a href="MRP_EMIRLERI_GANTT.html"><code>MRP_EMIRLERI_GANTT</code></a>, <a href="MRP_EMIRLERI_HURDA.html"><code>MRP_EMIRLERI_HURDA</code></a></p>

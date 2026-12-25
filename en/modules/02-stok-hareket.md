@@ -85,8 +85,8 @@ Stock movements (in and out)
 | `KAYIT_TARIHI` | timestamp |  | Creation time |
 | `VARYANT_KODU` | varchar | 50 | Variant code |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Variant description |
-| `BLDEPOTRS_KODU` | bigint |  | Meaning not known |
-| `BLSAYIMKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLDEPOTRS_KODU` | bigint |  | Number of the warehouse transfer record |
+| `BLSAYIMKODU` | bigint |  | Number of the linked record (`STOK_SAYIM_SONUC.BLKODU`) |
 | `KPB_GMIK_M` | double precision |  | Quantity in, in the main currency calculation |
 | `KPB_GFYT_M` | double precision |  | Inbound price in the main currency |
 | `KPB_CMIK_M` | double precision |  | Quantity out, in the main currency calculation |
@@ -102,6 +102,7 @@ Stock movements (in and out)
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
 | `BLFHKODU` | [`FATURAHR`](06-fatura.md#faturahr) | matches BLKODU |
+| `BLSAYIMKODU` | [`STOK_SAYIM_SONUC`](#stok_sayim_sonuc) | matches BLKODU |
 
 ## STOKHR_MALIYET
 
@@ -154,9 +155,9 @@ Detailed stock movements
 | `BIRIM_FIYATI` | double precision |  | Unit price |
 | `MIKTARI` | double precision |  | Quantity |
 | `BLHRKODU` | bigint |  | Number of the linked transaction line |
-| `BLDETAY_KODU` | smallint |  | Meaning not known |
-| `BLDETAY_PARENTKODU` | bigint |  | Meaning not known |
-| `OZEL_DEGER_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLDETAY_KODU` | smallint |  | Number of the extra detail record |
+| `BLDETAY_PARENTKODU` | bigint |  | Number of the parent extra detail record |
+| `OZEL_DEGER_BLKODU` | bigint |  | Number of the special value record |
 | `ZORUNLU_TANIM` | smallint |  | Mandatory definition option |
 | `PARENT_TANIMI` | varchar | 50 | Definition of the parent record |
 
@@ -385,13 +386,14 @@ Warehouse count records
 | `ACIKLAMA` | varchar | 50 | Description |
 | `SERINO` | varchar | 40 | Serial number |
 | `SOURCE_APP` | varchar | 20 | Application that created the record |
-| `BLSAYIMKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLSAYIMKODU` | bigint |  | Number of the linked record (`STOK_SAYIM_SONUC.BLKODU`) |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
+| `BLSAYIMKODU` | [`STOK_SAYIM_SONUC`](#stok_sayim_sonuc) | matches BLKODU |
 
 ## SERI_NO
 
@@ -576,7 +578,7 @@ List of items to be ordered
 | `OZEL_KODU` | varchar | 20 | Special code |
 | `BIRIMI` | varchar | 15 | Unit |
 | `VARYANT_KODU` | varchar | 50 | Variant code |
-| `BLTEDKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLTEDKODU` | bigint |  | Record number of the supplier |
 | `TLP_DEPO_ADI` | varchar | 30 | Name of the requesting warehouse |
 | `HDF_SUBE_KODU` | varchar | 30 | Target branch code |
 | `HDF_DEPO_ADI` | varchar | 30 | Target warehouse name |

@@ -34,14 +34,15 @@
 <tr><td><code>OLCULEN_MIKTAR</code></td><td>Ölçülen miktar</td><td>double precision</td></tr>
 <tr><td><code>BLURKODU</code></td><td>Bağlı kaydın numarası (<code>MRP_EMIRLERI.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>MAX_RED_MIKTARI</code></td><td>En fazla ret miktarı</td><td>double precision</td></tr>
-<tr><td><code>BLSTKKKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
-<tr><td><code>BLRESIMKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLSTKKKODU</code></td><td>Bağlı kaydın numarası (<code>STOK_MRP_KK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLRESIMKODU</code></td><td>Resim kaydının numarası</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLISEMRIKODU</code></td><td><a href="MRP_EMIRLERI_IS_EMRI.html"><code>MRP_EMIRLERI_IS_EMRI</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLISDTKODU</code></td><td><a href="MRP_EMIRLERI_IS_EMRI_DETAY.html"><code>MRP_EMIRLERI_IS_EMRI_DETAY</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 <tr><td><code>BLURKODU</code></td><td><a href="MRP_EMIRLERI.html"><code>MRP_EMIRLERI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLSTKKKODU</code></td><td><a href="STOK_MRP_KK.html"><code>STOK_MRP_KK</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="MRP_EMIRLERI_KALITE_SONUCLAR.html"><code>MRP_EMIRLERI_KALITE_SONUCLAR</code></a></p>

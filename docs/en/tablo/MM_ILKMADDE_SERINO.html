@@ -30,12 +30,14 @@
 <tr><td><code>MIKTARI</code></td><td>Quantity</td><td>double precision</td></tr>
 <tr><td><code>SON_KULLANMA_TARIHI</code></td><td>Expiry date</td><td>timestamp</td></tr>
 <tr><td><code>URETIM_TARIHI</code></td><td>Production date</td><td>timestamp</td></tr>
-<tr><td><code>BLMSKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
-<tr><td><code>BLHRKODU</code></td><td>Number of the linked transaction line</td><td>bigint</td></tr>
+<tr><td><code>BLMSKODU</code></td><td>Number of the linked record (<code>MM_ILKMADDE.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLHRKODU</code></td><td>Number of the linked record (<code>MM_ILKMADDE_DETAY.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLMSKODU</code></td><td><a href="MM_ILKMADDE.html"><code>MM_ILKMADDE</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLHRKODU</code></td><td><a href="MM_ILKMADDE_DETAY.html"><code>MM_ILKMADDE_DETAY</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/13-maliyet.md#mm_ilkmadde_serino">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

@@ -82,17 +82,17 @@ E-document settings (e-invoice, e-archive, e-delivery note)
 | `IRSALIYEHRSORT` | varchar | 40 | Sort field of the dispatch note lines |
 | `IRSALIYEHRSORT_DESC` | smallint |  | Descending sort option for dispatch note lines |
 | `IRSALIYEDEN_BILGI_AL` | smallint |  | Option to take data from the dispatch note |
-| `DISMODUL_IRS_DESPATCH` | smallint |  | Meaning not known |
+| `DISMODUL_IRS_DESPATCH` | smallint |  | Option to write the external module dispatch note on the e-document |
 | `IRSALIYE_FIYAT_SIFIR` | smallint |  | Option to send the dispatch note price as zero |
 | `ADIS_DOSYA_OLARAK_EKLE` | smallint |  | Option to attach the check as a file |
 | `ADIS_OPS_YAZI_ILE` | smallint |  | Option to add the amount in words on the check |
 | `ADIS_HRK_ACIKLAMA` | smallint |  | Description on the check line option |
 | `ADISYON_NO_GUNCELLE` | smallint |  | Option to update the check number |
-| `EMUH_GVSTOPAJ_BOS` | smallint |  | Meaning not known |
+| `EMUH_GVSTOPAJ_BOS` | smallint |  | Option to leave income tax withholding blank on e-Producer receipts |
 | `ADIS_ODEME_ACIKLAMA` | smallint |  | Payment description on the check option |
 | `EARS_TEKNOLOJIK_SERI` | smallint |  | Technological device serial option for e-Archive |
 | `EFAT_TIBBICIHAZ_SERI` | smallint |  | Medical device serial option for e-Invoice |
-| `IRS_MAIL_BOS` | smallint |  | Meaning not known |
+| `IRS_MAIL_BOS` | smallint |  | Option to leave the email blank on dispatch notes |
 | `EKLE_MUSTAHSIL_ADVEUNVAN` | smallint |  | Option to add name and title on producer receipts |
 
 ## EFATURA_FIRMA
@@ -191,13 +191,14 @@ Second-level details of an e-invoice matching
 | `MODUL_KODU` | smallint |  | Module code |
 | `VERGI_KODU` | varchar | 10 | Tax code |
 | `HIZMET_ADI` | varchar | 250 | Service name |
-| `BLESLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLESLKODU` | bigint |  | Number of the linked record (`EFATURA_ESLESTIRME.BLKODU`) |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLHZMKODU` | [`HIZMET`](01-stok-kart.md#hizmet) | matches BLKODU |
+| `BLESLKODU` | [`EFATURA_ESLESTIRME`](#efatura_eslestirme) | matches BLKODU * |
 
 ## EFATURA_OPSALAN
 

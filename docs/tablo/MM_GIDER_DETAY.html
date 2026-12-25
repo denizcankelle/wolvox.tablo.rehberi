@@ -24,7 +24,7 @@
 <tr><td><code>HESAP_KODU</code></td><td>Hesap kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>HESAP_ADI</code></td><td>Hesap adı</td><td>varchar (250)</td></tr>
 <tr><td><code>GIDER_YANSIMA_HESKODU</code></td><td>Gider yansıtma hesap kodu</td><td>varchar (30)</td></tr>
-<tr><td><code>BLGDKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLGDKODU</code></td><td>Bağlı kaydın numarası (<code>MM_GIDER.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>BLDNMKODU</code></td><td>Bağlı kaydın numarası (<code>MM_DONEM.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>CKISIM_GIDER_YANSIMA</code></td><td>Çalışmayan kısım gider yansıtma hesabı</td><td>varchar (30)</td></tr>
 <tr><td><code>MRP_MALIYET_ESLESME</code></td><td>Üretim maliyeti eşleştirmesi</td><td>smallint</td></tr>
@@ -32,6 +32,7 @@
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLDNMKODU</code></td><td><a href="MM_DONEM.html"><code>MM_DONEM</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLGDKODU</code></td><td><a href="MM_GIDER.html"><code>MM_GIDER</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/13-maliyet.md#mm_gider_detay">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
