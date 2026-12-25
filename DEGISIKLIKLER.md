@@ -2,6 +2,11 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.4.0 (2026-12-25)
+
+- 9 yeni hazır rapor: asgari stok, faturalanmamış irsaliye, satış elemanı, banka, taksit, adisyon, otel; toplam 21
+- İlişki şemaları artık sitede de var: her bağlantının alanı ve tablonun açıklamasıyla
+
 ## 1.3.1 (2026-12-25)
 
 - 226 alanın açıklaması gözden geçirilip düzeltildi; anlamı bilinmeyen alan sayısı 70'ten 11'e indi

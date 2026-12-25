@@ -1,0 +1,8 @@
+-- Yürüyen bakiyeli cari ekstre; cari kodunu değiştirin. Firebird 3 veya SQL Server 2012 ve üstü gerekir
+SELECT h.TARIHI, h.EVRAK_NO, h.ACIKLAMA,
+       COALESCE(h.KPB_BTUT, 0) AS BORC, COALESCE(h.KPB_ATUT, 0) AS ALACAK,
+       SUM(COALESCE(h.KPB_BTUT, 0) - COALESCE(h.KPB_ATUT, 0)) OVER (ORDER BY h.TARIHI, h.BLKODU) AS BAKIYE
+FROM CARIHR h
+JOIN CARI c ON c.BLKODU = h.BLCRKODU
+WHERE c.CARIKODU = 'C001' AND COALESCE(h.SILINDI, 0) = 0
+ORDER BY h.TARIHI, h.BLKODU;

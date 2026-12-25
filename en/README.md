@@ -36,8 +36,8 @@ English reference for the Akınsoft Wolvox ERP 8 and 9 database (Firebird or SQL
 
 - [List of all tables](https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablolar.html): a separate page for each table
 - [Quick start: most used tables, basic concepts and codes](guide/tables.md)
-- [Ready-made reports](reports/README.md): account ageing, balances, statement, stock, sales, open orders, price list, cash, cheques and notes, VAT
-- [Table relations](guide/relations.md)
+- [Ready-made reports](reports/README.md): account ageing, balances, statement, stock, sales, open orders, price list, cash, cheques and notes, VAT, minimum stock, dispatch notes not invoiced, salespeople, banks, instalments, restaurant, hotel
+- [Table relations](guide/relations.md) ([view on the site](https://denizcankelle.github.io/erp.tablo.rehberi/en/sema/akinsoft-wolvox.html))
 - [Common mistakes](guide/common-mistakes.md)
 - [Checking against your own system](../dogrulama/README.md) (in Turkish)
 - [Changelog](CHANGELOG.md)

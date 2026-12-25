@@ -1,0 +1,8 @@
+-- Account statement with a running balance; change the account code. Needs Firebird 3 or SQL Server 2012 and later
+SELECT h.TARIHI, h.EVRAK_NO, h.ACIKLAMA,
+       COALESCE(h.KPB_BTUT, 0) AS DEBIT, COALESCE(h.KPB_ATUT, 0) AS CREDIT,
+       SUM(COALESCE(h.KPB_BTUT, 0) - COALESCE(h.KPB_ATUT, 0)) OVER (ORDER BY h.TARIHI, h.BLKODU) AS BALANCE
+FROM CARIHR h
+JOIN CARI c ON c.BLKODU = h.BLCRKODU
+WHERE c.CARIKODU = 'C001' AND COALESCE(h.SILINDI, 0) = 0
+ORDER BY h.TARIHI, h.BLKODU;
