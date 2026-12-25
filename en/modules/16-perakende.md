@@ -4,29 +4,27 @@
 
 | Table | Description |
 |---|---|
-| [`HSATIS_KASA_SAYIM`](#hsatis_kasa_sayim) | Quick sales cash counts * |
+| [`HSATIS_KASA_SAYIM`](#hsatis_kasa_sayim) | Quick sales cash counts |
 | [`GUN_SONU`](#gun_sonu) | End-of-day closings |
-| [`GUNSONUHR`](#gunsonuhr) | Lines of an end-of-day closing * |
-| [`VARDIYAHR`](#vardiyahr) | Shift movements * |
+| [`GUNSONUHR`](#gunsonuhr) | Lines of an end-of-day closing |
+| [`VARDIYAHR`](#vardiyahr) | Shift movements |
 | [`OKC_ANDROID_SATIS`](#okc_android_satis) | Sales from Android cash registers * |
-| [`KREDILIKART`](#kredilikart) | Credit (prepaid) cards * |
-| [`KREDILIKARTHR`](#kredilikarthr) | Credit card (prepaid) movements * |
-| [`KREDILIKARTKONTOR`](#kredilikartkontor) | Prepaid card top-ups * |
-| [`KREDILIKART_ADETLIHR`](#kredilikart_adetlihr) | Quantity-based prepaid card movements * |
-| [`ONODEME_TANIM`](#onodeme_tanim) | Prepayment definitions * |
-| [`ONODEME_SATIS`](#onodeme_satis) | Prepaid sales * |
-| [`ONODEME_DETAY`](#onodeme_detay) | Lines of a prepayment * |
-| [`TUPSU`](#tupsu) | Gas cylinder and water orders * |
-| [`TUPSU_DT`](#tupsu_dt) | Lines of a gas cylinder and water order * |
-| [`TUPSU_DEGISIM`](#tupsu_degisim) | Gas cylinder exchange records * |
-| [`TUPSU_STOK_ESLESTIRME`](#tupsu_stok_eslestirme) | Matching of full and empty cylinder items * |
-| [`SATIR_IPTAL`](#satir_iptal) | Cancelled sales lines * |
+| [`KREDILIKART`](#kredilikart) | Credit (prepaid) cards |
+| [`KREDILIKARTHR`](#kredilikarthr) | Credit card (prepaid) movements |
+| [`KREDILIKARTKONTOR`](#kredilikartkontor) | Prepaid card top-ups |
+| [`KREDILIKART_ADETLIHR`](#kredilikart_adetlihr) | Quantity-based prepaid card movements |
+| [`ONODEME_TANIM`](#onodeme_tanim) | Prepayment definitions |
+| [`ONODEME_SATIS`](#onodeme_satis) | Prepaid sales |
+| [`ONODEME_DETAY`](#onodeme_detay) | Lines of a prepayment |
+| [`TUPSU`](#tupsu) | Gas cylinder and water orders |
+| [`TUPSU_DT`](#tupsu_dt) | Lines of a gas cylinder and water order |
+| [`TUPSU_DEGISIM`](#tupsu_degisim) | Gas cylinder exchange records |
+| [`TUPSU_STOK_ESLESTIRME`](#tupsu_stok_eslestirme) | Matching of full and empty cylinder items |
+| [`SATIR_IPTAL`](#satir_iptal) | Cancelled sales lines |
 
 ## HSATIS_KASA_SAYIM
 
-Quick sales cash counts *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Quick sales cash counts
 
 **Primary key:** `BLKODU`
 
@@ -76,9 +74,7 @@ End-of-day closings
 
 ## GUNSONUHR
 
-Lines of an end-of-day closing *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lines of an end-of-day closing
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -99,9 +95,7 @@ Lines of an end-of-day closing *
 
 ## VARDIYAHR
 
-Shift movements *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Shift movements
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -154,9 +148,7 @@ Sales from Android cash registers *
 
 ## KREDILIKART
 
-Credit (prepaid) cards *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Credit (prepaid) cards
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -201,9 +193,7 @@ Credit (prepaid) cards *
 
 ## KREDILIKARTHR
 
-Credit card (prepaid) movements *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Credit card (prepaid) movements
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -234,9 +224,7 @@ Credit card (prepaid) movements *
 
 ## KREDILIKARTKONTOR
 
-Prepaid card top-ups *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Prepaid card top-ups
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -261,9 +249,7 @@ Prepaid card top-ups *
 
 ## KREDILIKART_ADETLIHR
 
-Quantity-based prepaid card movements *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Quantity-based prepaid card movements
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -280,9 +266,7 @@ Quantity-based prepaid card movements *
 
 ## ONODEME_TANIM
 
-Prepayment definitions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Prepayment definitions
 
 **Primary key:** `BLKODU`
 
@@ -307,9 +291,7 @@ Prepayment definitions *
 
 ## ONODEME_SATIS
 
-Prepaid sales *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Prepaid sales
 
 **Primary key:** `BLKODU`
 
@@ -342,9 +324,7 @@ Prepaid sales *
 
 ## ONODEME_DETAY
 
-Lines of a prepayment *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lines of a prepayment
 
 **Primary key:** `BLKODU`
 
@@ -361,9 +341,7 @@ Lines of a prepayment *
 
 ## TUPSU
 
-Gas cylinder and water orders *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Gas cylinder and water orders
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -397,9 +375,7 @@ Gas cylinder and water orders *
 
 ## TUPSU_DT
 
-Lines of a gas cylinder and water order *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lines of a gas cylinder and water order
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -430,9 +406,7 @@ Lines of a gas cylinder and water order *
 
 ## TUPSU_DEGISIM
 
-Gas cylinder exchange records *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Gas cylinder exchange records
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -458,9 +432,7 @@ Gas cylinder exchange records *
 
 ## TUPSU_STOK_ESLESTIRME
 
-Matching of full and empty cylinder items *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Matching of full and empty cylinder items
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -476,9 +448,7 @@ Matching of full and empty cylinder items *
 
 ## SATIR_IPTAL
 
-Cancelled sales lines *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Cancelled sales lines
 
 > The field list is not complete; only fields with a clear meaning are listed.
 

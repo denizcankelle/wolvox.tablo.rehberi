@@ -4,30 +4,28 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`FIRSAT`](#firsat) | Satış fırsatları * | 13 |
-| [`CRM_CARI_LISTE`](#crm_cari_liste) | CRM cari listeleri * | 3 |
-| [`CRM_CARI_LISTE_DETAY`](#crm_cari_liste_detay) | CRM cari listesinin satırları * | 5 |
-| [`CRM_DURUM_TANIM`](#crm_durum_tanim) | CRM durum tanımları * | 6 |
-| [`ANKET`](#anket) | Anketler * | 13 |
-| [`ANKET_DT`](#anket_dt) | Anket soruları * | 8 |
-| [`ANKET_DTCVP`](#anket_dtcvp) | Anket sorusunun cevap seçenekleri * | 6 |
-| [`ANKET_SONUC`](#anket_sonuc) | Anket sonuçları * | 10 |
-| [`MMERKEZI_HR`](#mmerkezi_hr) | Müşteri merkezi görüşme kayıtları * | 5 |
-| [`CALLERID_LISTE`](#callerid_liste) | Arayan numara kayıtları * | 9 |
-| [`ROTA_PLANLAMA`](#rota_planlama) | Ziyaret rotası planları * | 15 |
-| [`ROTA_HAREKET`](#rota_hareket) | Ziyaret rotası hareketleri * | 8 |
+| [`FIRSAT`](#firsat) | Satış fırsatları | 13 |
+| [`CRM_CARI_LISTE`](#crm_cari_liste) | CRM cari listeleri | 3 |
+| [`CRM_CARI_LISTE_DETAY`](#crm_cari_liste_detay) | CRM cari listesinin satırları | 5 |
+| [`CRM_DURUM_TANIM`](#crm_durum_tanim) | CRM durum tanımları | 6 |
+| [`ANKET`](#anket) | Anketler | 13 |
+| [`ANKET_DT`](#anket_dt) | Anket soruları | 8 |
+| [`ANKET_DTCVP`](#anket_dtcvp) | Anket sorusunun cevap seçenekleri | 6 |
+| [`ANKET_SONUC`](#anket_sonuc) | Anket sonuçları | 10 |
+| [`MMERKEZI_HR`](#mmerkezi_hr) | Müşteri merkezi görüşme kayıtları | 5 |
+| [`CALLERID_LISTE`](#callerid_liste) | Arayan numara kayıtları | 9 |
+| [`ROTA_PLANLAMA`](#rota_planlama) | Ziyaret rotası planları | 15 |
+| [`ROTA_HAREKET`](#rota_hareket) | Ziyaret rotası hareketleri | 8 |
 | [`UYARI_HATIRLATMA`](#uyari_hatirlatma) | Uyarı ve hatırlatmalar | 3 |
-| [`MAIL_SMS_SABLON`](#mail_sms_sablon) | E-posta ve SMS şablonları * | 8 |
-| [`MAIL_SMS_LOG`](#mail_sms_log) | Gönderilen e-posta ve SMS günlüğü * | 9 |
-| [`KEYWORDS_TANIM`](#keywords_tanim) | Anahtar kelime tanımları * | 3 |
-| [`KEYWORDS_KAYIT`](#keywords_kayit) | Kayıtlara verilen anahtar kelimeler * | 3 |
-| [`NOT_TANIMLARI`](#not_tanimlari) | Hazır not tanımları * | 3 |
+| [`MAIL_SMS_SABLON`](#mail_sms_sablon) | E-posta ve SMS şablonları | 8 |
+| [`MAIL_SMS_LOG`](#mail_sms_log) | Gönderilen e-posta ve SMS günlüğü | 9 |
+| [`KEYWORDS_TANIM`](#keywords_tanim) | Anahtar kelime tanımları | 3 |
+| [`KEYWORDS_KAYIT`](#keywords_kayit) | Kayıtlara verilen anahtar kelimeler | 3 |
+| [`NOT_TANIMLARI`](#not_tanimlari) | Hazır not tanımları | 3 |
 
 ## FIRSAT
 
-Satış fırsatları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Satış fırsatları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -61,9 +59,7 @@ Satış fırsatları *
 
 ## CRM_CARI_LISTE
 
-CRM cari listeleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+CRM cari listeleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -79,9 +75,7 @@ CRM cari listeleri *
 
 ## CRM_CARI_LISTE_DETAY
 
-CRM cari listesinin satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+CRM cari listesinin satırları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -104,9 +98,7 @@ CRM cari listesinin satırları *
 
 ## CRM_DURUM_TANIM
 
-CRM durum tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+CRM durum tanımları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -123,9 +115,7 @@ CRM durum tanımları *
 
 ## ANKET
 
-Anketler *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Anketler
 
 **Birincil anahtar:** `BLKODU`
 
@@ -149,9 +139,7 @@ Anketler *
 
 ## ANKET_DT
 
-Anket soruları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Anket soruları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -176,9 +164,7 @@ Anket soruları *
 
 ## ANKET_DTCVP
 
-Anket sorusunun cevap seçenekleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Anket sorusunun cevap seçenekleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -197,9 +183,7 @@ Anket sorusunun cevap seçenekleri *
 
 ## ANKET_SONUC
 
-Anket sonuçları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Anket sonuçları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -228,9 +212,7 @@ Anket sonuçları *
 
 ## MMERKEZI_HR
 
-Müşteri merkezi görüşme kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Müşteri merkezi görüşme kayıtları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -248,9 +230,7 @@ Müşteri merkezi görüşme kayıtları *
 
 ## CALLERID_LISTE
 
-Arayan numara kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Arayan numara kayıtları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -272,9 +252,7 @@ Arayan numara kayıtları *
 
 ## ROTA_PLANLAMA
 
-Ziyaret rotası planları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Ziyaret rotası planları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -302,9 +280,7 @@ Ziyaret rotası planları *
 
 ## ROTA_HAREKET
 
-Ziyaret rotası hareketleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Ziyaret rotası hareketleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -347,9 +323,7 @@ Uyarı ve hatırlatmalar
 
 ## MAIL_SMS_SABLON
 
-E-posta ve SMS şablonları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+E-posta ve SMS şablonları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -370,9 +344,7 @@ E-posta ve SMS şablonları *
 
 ## MAIL_SMS_LOG
 
-Gönderilen e-posta ve SMS günlüğü *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Gönderilen e-posta ve SMS günlüğü
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -394,9 +366,7 @@ Gönderilen e-posta ve SMS günlüğü *
 
 ## KEYWORDS_TANIM
 
-Anahtar kelime tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Anahtar kelime tanımları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -410,9 +380,7 @@ Anahtar kelime tanımları *
 
 ## KEYWORDS_KAYIT
 
-Kayıtlara verilen anahtar kelimeler *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Kayıtlara verilen anahtar kelimeler
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -428,9 +396,7 @@ Kayıtlara verilen anahtar kelimeler *
 
 ## NOT_TANIMLARI
 
-Hazır not tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Hazır not tanımları
 
 **Birincil anahtar:** `BLKODU`
 

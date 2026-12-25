@@ -7,12 +7,12 @@
 | [`IRSALIYE`](#irsaliye) | İrsaliye başlıkları | 163 |
 | [`IRSALIYEHR`](#irsaliyehr) | İrsaliye satırları | 99 |
 | [`IRSALIYE_KDV`](#irsaliye_kdv) | İrsaliyenin KDV oranına göre toplamları | 10 |
-| [`IRSALIYE_KUR`](#irsaliye_kur) | İrsaliyede kullanılan kurlar * | 6 |
-| [`IRSALIYE_SERINO`](#irsaliye_serino) | İrsaliye satırının seri numaraları * | 15 |
+| [`IRSALIYE_KUR`](#irsaliye_kur) | İrsaliyede kullanılan kurlar | 6 |
+| [`IRSALIYE_SERINO`](#irsaliye_serino) | İrsaliye satırının seri numaraları | 15 |
 | [`IRSALIYE_DISMODUL`](#irsaliye_dismodul) | İrsaliyenin dış modül bağlantıları | 6 |
-| [`SEVKIYAT`](#sevkiyat) | Sevkiyat kayıtları * | 18 |
-| [`SEVKIYAT_DETAY`](#sevkiyat_detay) | Sevkiyatın satırları * | 15 |
-| [`SEVKIYAT_SAYIM`](#sevkiyat_sayim) | Sevkiyat sayım kayıtları * | 9 |
+| [`SEVKIYAT`](#sevkiyat) | Sevkiyat kayıtları | 18 |
+| [`SEVKIYAT_DETAY`](#sevkiyat_detay) | Sevkiyatın satırları | 15 |
+| [`SEVKIYAT_SAYIM`](#sevkiyat_sayim) | Sevkiyat sayım kayıtları | 9 |
 | [`CEKI_LISTESI`](#ceki_listesi) | Çeki listesi (koli ve ağırlık) | 17 |
 
 ## IRSALIYE
@@ -347,9 +347,7 @@
 
 ## IRSALIYE_KUR
 
-İrsaliyede kullanılan kurlar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İrsaliyede kullanılan kurlar
 
 **Birincil anahtar:** `BLKODU`
 
@@ -372,9 +370,7 @@
 
 ## IRSALIYE_SERINO
 
-İrsaliye satırının seri numaraları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İrsaliye satırının seri numaraları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -434,9 +430,7 @@
 
 ## SEVKIYAT
 
-Sevkiyat kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Sevkiyat kayıtları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -467,9 +461,7 @@ Sevkiyat kayıtları *
 
 ## SEVKIYAT_DETAY
 
-Sevkiyatın satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Sevkiyatın satırları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -506,9 +498,7 @@ Sevkiyatın satırları *
 
 ## SEVKIYAT_SAYIM
 
-Sevkiyat sayım kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Sevkiyat sayım kayıtları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 

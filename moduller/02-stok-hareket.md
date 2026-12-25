@@ -5,21 +5,21 @@
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`STOKHR`](#stokhr) | Stok hareketleri (giriş ve çıkış) | 54 |
-| [`STOKHR_MALIYET`](#stokhr_maliyet) | Stok hareketlerinin maliyetleri * | 8 |
-| [`STOK_DETAY_HAREKET`](#stok_detay_hareket) | Stok ayrıntı hareketleri * | 14 |
+| [`STOKHR_MALIYET`](#stokhr_maliyet) | Stok hareketlerinin maliyetleri | 8 |
+| [`STOK_DETAY_HAREKET`](#stok_detay_hareket) | Stok ayrıntı hareketleri | 14 |
 | [`DEPO`](#depo) | Depo tanımları | 14 |
 | [`STOK_DEPO`](#stok_depo) | Stokun depodaki yeri ve en az, en çok miktarları | 12 |
-| [`DEPO_LOKASYON_TANIM`](#depo_lokasyon_tanim) | Depo içi lokasyon (raf, göz) tanımları * | 7 |
-| [`DEPO_LOKASYONHR`](#depo_lokasyonhr) | Depo lokasyon hareketleri * | 12 |
+| [`DEPO_LOKASYON_TANIM`](#depo_lokasyon_tanim) | Depo içi lokasyon (raf, göz) tanımları | 7 |
+| [`DEPO_LOKASYONHR`](#depo_lokasyonhr) | Depo lokasyon hareketleri | 12 |
 | [`STOK_BLOKE`](#stok_bloke) | Bloke edilen (ayrılan) stok miktarları | 16 |
 | [`STOK_SAYIM_SONUC`](#stok_sayim_sonuc) | Stok sayım fişleri | 15 |
 | [`STOK_SAYIM_SONUC_DT`](#stok_sayim_sonuc_dt) | Stok sayım fişinin satırları | 9 |
-| [`STOKDEPO_SAYIM`](#stokdepo_sayim) | Depo sayım kayıtları * | 11 |
-| [`SERI_NO`](#seri_no) | Seri numaraları * | 28 |
-| [`SERILOT_NUMARA_TANIM`](#serilot_numara_tanim) | Seri ve lot numarası üretme tanımları * | 3 |
-| [`SARFMLZM_FISI`](#sarfmlzm_fisi) | Sarf malzeme fişleri * | 16 |
-| [`SARFMLZM_FISI_DETAY`](#sarfmlzm_fisi_detay) | Sarf malzeme fişinin satırları * | 28 |
-| [`STOK_SIPARIS_LISTESI`](#stok_siparis_listesi) | Sipariş edilecek stokların listesi * | 17 |
+| [`STOKDEPO_SAYIM`](#stokdepo_sayim) | Depo sayım kayıtları | 11 |
+| [`SERI_NO`](#seri_no) | Seri numaraları | 28 |
+| [`SERILOT_NUMARA_TANIM`](#serilot_numara_tanim) | Seri ve lot numarası üretme tanımları | 3 |
+| [`SARFMLZM_FISI`](#sarfmlzm_fisi) | Sarf malzeme fişleri | 16 |
+| [`SARFMLZM_FISI_DETAY`](#sarfmlzm_fisi_detay) | Sarf malzeme fişinin satırları | 28 |
+| [`STOK_SIPARIS_LISTESI`](#stok_siparis_listesi) | Sipariş edilecek stokların listesi | 17 |
 
 ## STOKHR
 
@@ -97,9 +97,7 @@ Stok hareketleri (giriş ve çıkış)
 
 ## STOKHR_MALIYET
 
-Stok hareketlerinin maliyetleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Stok hareketlerinin maliyetleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -126,9 +124,7 @@ Stok hareketlerinin maliyetleri *
 
 ## STOK_DETAY_HAREKET
 
-Stok ayrıntı hareketleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Stok ayrıntı hareketleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -216,9 +212,7 @@ Stokun depodaki yeri ve en az, en çok miktarları
 
 ## DEPO_LOKASYON_TANIM
 
-Depo içi lokasyon (raf, göz) tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Depo içi lokasyon (raf, göz) tanımları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -244,9 +238,7 @@ Depo içi lokasyon (raf, göz) tanımları *
 
 ## DEPO_LOKASYONHR
 
-Depo lokasyon hareketleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Depo lokasyon hareketleri
 
 **Birincil anahtar:** `BLKODU`
 
@@ -363,9 +355,7 @@ Stok sayım fişinin satırları
 
 ## STOKDEPO_SAYIM
 
-Depo sayım kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Depo sayım kayıtları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -395,9 +385,7 @@ Depo sayım kayıtları *
 
 ## SERI_NO
 
-Seri numaraları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Seri numaraları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -446,9 +434,7 @@ Seri numaraları *
 
 ## SERILOT_NUMARA_TANIM
 
-Seri ve lot numarası üretme tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Seri ve lot numarası üretme tanımları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -462,9 +448,7 @@ Seri ve lot numarası üretme tanımları *
 
 ## SARFMLZM_FISI
 
-Sarf malzeme fişleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Sarf malzeme fişleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -493,9 +477,7 @@ Sarf malzeme fişleri *
 
 ## SARFMLZM_FISI_DETAY
 
-Sarf malzeme fişinin satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Sarf malzeme fişinin satırları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -542,9 +524,7 @@ Sarf malzeme fişinin satırları *
 
 ## STOK_SIPARIS_LISTESI
 
-Sipariş edilecek stokların listesi *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Sipariş edilecek stokların listesi
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 

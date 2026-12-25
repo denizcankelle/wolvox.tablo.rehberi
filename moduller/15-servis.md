@@ -5,21 +5,21 @@
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`SERVIS`](#servis) | Servis fişleri | 109 |
-| [`SERVISHR`](#servishr) | Servis fişinin satırları * | 82 |
-| [`SERVIS_ISLEM`](#servis_islem) | Servis işlem tanımları * | 4 |
-| [`SERVIS_FIS_ISLEMLERI`](#servis_fis_islemleri) | Servis fişinde yapılan işlemler * | 11 |
-| [`SERVIS_FIS_PERSONEL`](#servis_fis_personel) | Servis fişinde çalışan personel * | 5 |
+| [`SERVISHR`](#servishr) | Servis fişinin satırları | 82 |
+| [`SERVIS_ISLEM`](#servis_islem) | Servis işlem tanımları | 4 |
+| [`SERVIS_FIS_ISLEMLERI`](#servis_fis_islemleri) | Servis fişinde yapılan işlemler | 11 |
+| [`SERVIS_FIS_PERSONEL`](#servis_fis_personel) | Servis fişinde çalışan personel | 5 |
 | [`SERVIS_FISDURUMU`](#servis_fisdurumu) | Servis fişi durum tanımları | 8 |
-| [`SERVIS_ARAC`](#servis_arac) | Servis araçları * | 19 |
-| [`SERVIS_URUN`](#servis_urun) | Servisteki ürünler * | 3 |
-| [`SERVIS_SOZLESME`](#servis_sozlesme) | Servis sözleşmeleri * | 19 |
-| [`SERVIS_SOZLESME_URUN`](#servis_sozlesme_urun) | Servis sözleşmesindeki ürünler * | 2 |
-| [`SERVIS_DISSRV`](#servis_dissrv) | Dış servise gönderimler * | 19 |
-| [`SERVIS_DISMODUL`](#servis_dismodul) | Servis fişinin dış modül bağlantıları * | 5 |
-| [`SERVIS_KDV`](#servis_kdv) | Servis fişinin KDV oranına göre toplamları * | 5 |
-| [`SERVIS_KUR`](#servis_kur) | Servis fişinde kullanılan kurlar * | 5 |
-| [`SERVIS_SERINO`](#servis_serino) | Servis satırının seri numaraları * | 11 |
-| [`TEKNIKDESTEK`](#teknikdestek) | Teknik destek kayıtları * | 30 |
+| [`SERVIS_ARAC`](#servis_arac) | Servis araçları | 19 |
+| [`SERVIS_URUN`](#servis_urun) | Servisteki ürünler | 3 |
+| [`SERVIS_SOZLESME`](#servis_sozlesme) | Servis sözleşmeleri | 19 |
+| [`SERVIS_SOZLESME_URUN`](#servis_sozlesme_urun) | Servis sözleşmesindeki ürünler | 2 |
+| [`SERVIS_DISSRV`](#servis_dissrv) | Dış servise gönderimler | 19 |
+| [`SERVIS_DISMODUL`](#servis_dismodul) | Servis fişinin dış modül bağlantıları | 5 |
+| [`SERVIS_KDV`](#servis_kdv) | Servis fişinin KDV oranına göre toplamları | 5 |
+| [`SERVIS_KUR`](#servis_kur) | Servis fişinde kullanılan kurlar | 5 |
+| [`SERVIS_SERINO`](#servis_serino) | Servis satırının seri numaraları | 11 |
+| [`TEKNIKDESTEK`](#teknikdestek) | Teknik destek kayıtları | 30 |
 
 ## SERVIS
 
@@ -34,114 +34,114 @@ Servis fişleri
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
-| `SERVIS_DURUMU` | smallint |  | Servis durumu * |
+| `SERVIS_DURUMU` | smallint |  | Servis durumu |
 | `BLCRKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
 | `CARIKODU` | varchar | 30 | Cari kodu |
 | `TICARI_UNVANI` | varchar | 250 | Ticari unvan |
 | `ADI_SOYADI` | varchar | 101 | Ad ve soyad |
 | `VERGI_NO` | varchar | 20 | Vergi numarası |
-| `VERGI_DAIRESI` | varchar | 250 | Vergi dairesi * |
+| `VERGI_DAIRESI` | varchar | 250 | Vergi dairesi |
 | `TEL1` | varchar | 20 | Telefon 1 |
-| `FAKS` | varchar | 20 | Faks * |
+| `FAKS` | varchar | 20 | Faks |
 | `ADRESI` | varchar | 250 | Adres |
-| `ILI` | varchar | 25 | İl * |
-| `ILCESI` | varchar | 25 | İlçe * |
+| `ILI` | varchar | 25 | İl |
+| `ILCESI` | varchar | 25 | İlçe |
 | `OZEL_KODU` | varchar | 20 | Özel kod |
-| `KUL_STOK_FIYATI` | smallint |  | Kullanılacak stok fiyatı * |
-| `SERVIS_NO` | varchar | 30 | Servis fişi numarası * |
+| `KUL_STOK_FIYATI` | smallint |  | Kullanılacak stok fiyatı |
+| `SERVIS_NO` | varchar | 30 | Servis fişi numarası |
 | `GRUBU` | varchar | 35 | Ana grup |
-| `KDV_DURUMU` | smallint |  | KDV durumu (dahil veya hariç) * |
+| `KDV_DURUMU` | smallint |  | KDV durumu (dahil veya hariç) |
 | `KDV_ORANI` | double precision |  | KDV oranı |
 | `DOVIZ_KULLAN` | smallint |  | Döviz kullanılıyor mu? |
 | `DOVIZ_BIRIMI` | varchar | 4 | Döviz birimi |
 | `KPBDVZ` | smallint |  | Belge yerel parayla mı dövizle mi işlendi |
-| `TOPLAM_ISCILIK_KPB` | double precision |  | İşçilik toplamı (yerel para) * |
+| `TOPLAM_ISCILIK_KPB` | double precision |  | İşçilik toplamı (yerel para) |
 | `TOPLAM_ARA_KPB` | double precision |  | Ara toplam (yerel para) |
-| `YUVARLAMA_KPB` | double precision |  | Yuvarlama (yerel para) * |
+| `YUVARLAMA_KPB` | double precision |  | Yuvarlama (yerel para) |
 | `TOPLAM_KDV_KPB` | double precision |  | Toplam KDV (yerel para) |
 | `TOPLAM_GENEL_KPB` | double precision |  | Genel toplam (yerel para) |
-| `TOPLAM_ISCILIK_DVZ` | double precision |  | İşçilik toplamı (döviz) * |
-| `TOPLAM_ARA_DVZ` | double precision |  | Ara toplam (döviz) * |
-| `YUVARLAMA_DVZ` | double precision |  | Yuvarlama (döviz) * |
-| `TOPLAM_KDV_DVZ` | double precision |  | Toplam KDV (döviz) * |
-| `TOPLAM_GENEL_DVZ` | double precision |  | Genel toplam (döviz) * |
+| `TOPLAM_ISCILIK_DVZ` | double precision |  | İşçilik toplamı (döviz) |
+| `TOPLAM_ARA_DVZ` | double precision |  | Ara toplam (döviz) |
+| `YUVARLAMA_DVZ` | double precision |  | Yuvarlama (döviz) |
+| `TOPLAM_KDV_DVZ` | double precision |  | Toplam KDV (döviz) |
+| `TOPLAM_GENEL_DVZ` | double precision |  | Genel toplam (döviz) |
 | `DEGISTIRME_TARIHI` | timestamp |  | Son değişiklik zamanı |
 | `KAYDEDEN` | varchar | 20 | Kaydı açan kullanıcı |
 | `DEGISTIREN` | varchar | 20 | Son değiştiren kullanıcı |
 | `SILINDI` | smallint |  | Silindi mi? Raporda `SILINDI = 0` süzün |
-| `GELIS_TARIHI` | timestamp |  | Geliş tarihi * |
-| `GELIS_PERSONEL` | varchar | 40 | Teslim alan personel * |
-| `GELIS_MUSTERI` | varchar | 40 | Getiren müşteri * |
+| `GELIS_TARIHI` | timestamp |  | Geliş tarihi |
+| `GELIS_PERSONEL` | varchar | 40 | Teslim alan personel |
+| `GELIS_MUSTERI` | varchar | 40 | Getiren müşteri |
 | `TESLIM_TARIHI` | timestamp |  | Teslim tarihi |
-| `TESLIM_PERSONEL` | varchar | 40 | Teslim eden personel * |
-| `TESLIM_MUSTERI` | varchar | 40 | Teslim alan müşteri * |
-| `GECERLILIK_TARIHI` | timestamp |  | Geçerlilik tarihi * |
-| `MUHASEBELENDI` | smallint |  | Muhasebeleşti mi? * |
-| `MUHASEBE_FISNO` | varchar | 30 | Muhasebe fiş numarası * |
-| `MUSTERI_ARIZA` | blob |  | Müşterinin bildirdiği arıza * |
-| `PAZ_DURUMU` | smallint |  | Satış primi durumu * |
-| `PAZ_PERSONEL` | varchar | 40 | Satış elemanı * |
-| `PAZ_PERS_BLKODU` | bigint |  | Satış elemanının kayıt numarası * |
-| `PAZ_ISC_ORANI` | double precision |  | İşçilik prim oranı * |
-| `PAZ_URUN_ORANI` | double precision |  | Ürüne göre prim oranı * |
-| `URUN_ADI` | varchar | 250 | Ürün adı * |
+| `TESLIM_PERSONEL` | varchar | 40 | Teslim eden personel |
+| `TESLIM_MUSTERI` | varchar | 40 | Teslim alan müşteri |
+| `GECERLILIK_TARIHI` | timestamp |  | Geçerlilik tarihi |
+| `MUHASEBELENDI` | smallint |  | Muhasebeleşti mi? |
+| `MUHASEBE_FISNO` | varchar | 30 | Muhasebe fiş numarası |
+| `MUSTERI_ARIZA` | blob |  | Müşterinin bildirdiği arıza |
+| `PAZ_DURUMU` | smallint |  | Satış primi durumu |
+| `PAZ_PERSONEL` | varchar | 40 | Satış elemanı |
+| `PAZ_PERS_BLKODU` | bigint |  | Satış elemanının kayıt numarası |
+| `PAZ_ISC_ORANI` | double precision |  | İşçilik prim oranı |
+| `PAZ_URUN_ORANI` | double precision |  | Ürüne göre prim oranı |
+| `URUN_ADI` | varchar | 250 | Ürün adı |
 | `MARKASI` | varchar | 50 | Marka |
 | `MODELI` | varchar | 50 | Model |
-| `SERI_NO` | varchar | 100 | Seri numarası * |
+| `SERI_NO` | varchar | 100 | Seri numarası |
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
-| `ISK_KUL_CARI` | smallint |  | Cari iskontosu uygulansın mı? * |
-| `ISK_ORAN_CARI` | double precision |  | Cari iskontosu oranı * |
-| `ISK_TUTAR_CARI` | double precision |  | Cari iskontosu tutarı * |
-| `ISK_KUL_1` | smallint |  | İskonto uygulansın mı? 1 * |
-| `ISK_ORAN_1` | double precision |  | İskonto oranı 1 * |
-| `ISK_TUTAR_1` | double precision |  | İskonto tutarı 1 * |
-| `ISK_KUL_2` | smallint |  | İskonto uygulansın mı? 2 * |
-| `ISK_ORAN_2` | double precision |  | İskonto oranı 2 * |
-| `ISK_TUTAR_2` | double precision |  | İskonto tutarı 2 * |
-| `ISK_KUL_3` | smallint |  | İskonto uygulansın mı? 3 * |
-| `ISK_ORAN_3` | double precision |  | İskonto oranı 3 * |
-| `ISK_TUTAR_3` | double precision |  | İskonto tutarı 3 * |
-| `ISK_KUL_STOK` | smallint |  | Stok iskontosu uygulansın mı? * |
-| `ISK_TUTAR_STOK` | double precision |  | Stok iskontosu tutarı * |
-| `ISK_KUL_OZEL` | smallint |  | Özel iskonto uygulansın mı? * |
-| `ISK_TUTAR_OZEL` | double precision |  | Özel iskonto tutarı * |
-| `ISK_KUL_ALT` | smallint |  | Alt iskonto uygulansın mı? * |
-| `ISK_ORAN_ALT` | double precision |  | Alt iskonto oranı * |
-| `ISK_TUTAR_ALT1` | double precision |  | Alt iskonto tutarı 1 * |
-| `ISK_TUTAR_ALT2` | double precision |  | Alt iskonto tutarı 2 * |
+| `ISK_KUL_CARI` | smallint |  | Cari iskontosu uygulansın mı? |
+| `ISK_ORAN_CARI` | double precision |  | Cari iskontosu oranı |
+| `ISK_TUTAR_CARI` | double precision |  | Cari iskontosu tutarı |
+| `ISK_KUL_1` | smallint |  | İskonto uygulansın mı? 1 |
+| `ISK_ORAN_1` | double precision |  | İskonto oranı 1 |
+| `ISK_TUTAR_1` | double precision |  | İskonto tutarı 1 |
+| `ISK_KUL_2` | smallint |  | İskonto uygulansın mı? 2 |
+| `ISK_ORAN_2` | double precision |  | İskonto oranı 2 |
+| `ISK_TUTAR_2` | double precision |  | İskonto tutarı 2 |
+| `ISK_KUL_3` | smallint |  | İskonto uygulansın mı? 3 |
+| `ISK_ORAN_3` | double precision |  | İskonto oranı 3 |
+| `ISK_TUTAR_3` | double precision |  | İskonto tutarı 3 |
+| `ISK_KUL_STOK` | smallint |  | Stok iskontosu uygulansın mı? |
+| `ISK_TUTAR_STOK` | double precision |  | Stok iskontosu tutarı |
+| `ISK_KUL_OZEL` | smallint |  | Özel iskonto uygulansın mı? |
+| `ISK_TUTAR_OZEL` | double precision |  | Özel iskonto tutarı |
+| `ISK_KUL_ALT` | smallint |  | Alt iskonto uygulansın mı? |
+| `ISK_ORAN_ALT` | double precision |  | Alt iskonto oranı |
+| `ISK_TUTAR_ALT1` | double precision |  | Alt iskonto tutarı 1 |
+| `ISK_TUTAR_ALT2` | double precision |  | Alt iskonto tutarı 2 |
 | `TOPLAM_ISK_KPB` | double precision |  | Toplam iskonto (yerel para) |
-| `TOPLAM_ARA2_KPB` | double precision |  | Ara toplam 2 (yerel para) * |
-| `TOPLAM_ISK_STOK` | double precision |  | Stok iskontoları toplamı * |
-| `TOPLAM_ISK_FAT` | double precision |  | Faturanın alt iskonto toplamı * |
-| `TOPLAM_ISK_YUZDESI` | double precision |  | Toplam iskonto yüzdesi * |
-| `TOPLAM_ISK_DVZ` | double precision |  | Toplam iskonto (döviz) * |
-| `TOPLAM_ARA2_DVZ` | double precision |  | Ara toplam 2 (döviz) * |
+| `TOPLAM_ARA2_KPB` | double precision |  | Ara toplam 2 (yerel para) |
+| `TOPLAM_ISK_STOK` | double precision |  | Stok iskontoları toplamı |
+| `TOPLAM_ISK_FAT` | double precision |  | Faturanın alt iskonto toplamı |
+| `TOPLAM_ISK_YUZDESI` | double precision |  | Toplam iskonto yüzdesi |
+| `TOPLAM_ISK_DVZ` | double precision |  | Toplam iskonto (döviz) |
+| `TOPLAM_ARA2_DVZ` | double precision |  | Ara toplam 2 (döviz) |
 | `CARIHRK_ISLE` | smallint |  | Cari hareketi oluşsun mu? (1 evet, 0 hayır) |
 | `STOKHRK_ISLE` | smallint |  | Stok hareketi oluşsun mu? (1 evet, 0 hayır) |
-| `DVZ_HSISLE_CARI` | smallint |  | Cari hesaba işlenecek tutar (döviz) * |
-| `DVZ_HSISLE_STOK` | smallint |  | Stok hesabına işlenecek tutar (döviz) * |
-| `ISK_TUTAR_CARI_DVZ` | double precision |  | Cari iskontosu tutarı (döviz) * |
-| `ISK_TUTAR_1_DVZ` | double precision |  | İskonto tutarı 1 (döviz) * |
-| `ISK_TUTAR_2_DVZ` | double precision |  | İskonto tutarı 2 (döviz) * |
-| `ISK_TUTAR_3_DVZ` | double precision |  | İskonto tutarı 3 (döviz) * |
-| `ISK_TUTAR_STOK_DVZ` | double precision |  | Stok iskontosu tutarı (döviz) * |
-| `ISK_TUTAR_OZEL_DVZ` | double precision |  | Özel iskonto tutarı (döviz) * |
-| `ISK_TUTAR_ALT1_DVZ` | double precision |  | Alt iskonto tutarı 1 (döviz) * |
-| `ISK_TUTAR_ALT2_DVZ` | double precision |  | Alt iskonto tutarı 2 (döviz) * |
-| `TOPLAM_ISK_STOK_DVZ` | double precision |  | Stok iskontoları toplamı (döviz) * |
-| `TOPLAM_ISK_FAT_DVZ` | double precision |  | Faturanın alt iskonto toplamı (döviz) * |
-| `ACIKLAMA` | varchar | 100 | Açıklama * |
-| `BAG_KODU` | varchar | 20 | Bağlantı kodu * |
-| `BLSERVISARACKODU` | bigint |  | Bağlı kaydın numarası (`SERVIS_ARAC.BLKODU`) * |
-| `YUVARLAMA_KULLAN` | smallint |  | Yuvarlama kullanılıyor mu? * |
+| `DVZ_HSISLE_CARI` | smallint |  | Cari hesaba işlenecek tutar (döviz) |
+| `DVZ_HSISLE_STOK` | smallint |  | Stok hesabına işlenecek tutar (döviz) |
+| `ISK_TUTAR_CARI_DVZ` | double precision |  | Cari iskontosu tutarı (döviz) |
+| `ISK_TUTAR_1_DVZ` | double precision |  | İskonto tutarı 1 (döviz) |
+| `ISK_TUTAR_2_DVZ` | double precision |  | İskonto tutarı 2 (döviz) |
+| `ISK_TUTAR_3_DVZ` | double precision |  | İskonto tutarı 3 (döviz) |
+| `ISK_TUTAR_STOK_DVZ` | double precision |  | Stok iskontosu tutarı (döviz) |
+| `ISK_TUTAR_OZEL_DVZ` | double precision |  | Özel iskonto tutarı (döviz) |
+| `ISK_TUTAR_ALT1_DVZ` | double precision |  | Alt iskonto tutarı 1 (döviz) |
+| `ISK_TUTAR_ALT2_DVZ` | double precision |  | Alt iskonto tutarı 2 (döviz) |
+| `TOPLAM_ISK_STOK_DVZ` | double precision |  | Stok iskontoları toplamı (döviz) |
+| `TOPLAM_ISK_FAT_DVZ` | double precision |  | Faturanın alt iskonto toplamı (döviz) |
+| `ACIKLAMA` | varchar | 100 | Açıklama |
+| `BAG_KODU` | varchar | 20 | Bağlantı kodu |
+| `BLSERVISARACKODU` | bigint |  | Bağlı kaydın numarası (`SERVIS_ARAC.BLKODU`) |
+| `YUVARLAMA_KULLAN` | smallint |  | Yuvarlama kullanılıyor mu? |
 | `CEP_TEL` | varchar | 20 | Cep telefonu |
 | `KAYIT_TARIHI` | timestamp |  | Kayıt zamanı |
-| `GARANTI_DURUMU` | smallint |  | Garanti durumu * |
-| `BLFIRSATKODU` | bigint |  | Bağlı kaydın numarası (`FIRSAT.BLKODU`) * |
-| `BLKAMPANYAKODU` | bigint |  | Bağlı kaydın numarası (`KAMPANYA.BLKODU`) * |
-| `ADRES_TANIMI` | varchar | 30 | Adres tanımı * |
-| `MUSTERI_ARIZA_NOTU` | blob |  | Müşterinin bildirdiği arıza notu * |
-| `ACIKLAMA_2` | blob |  | Açıklama 2 * |
+| `GARANTI_DURUMU` | smallint |  | Garanti durumu |
+| `BLFIRSATKODU` | bigint |  | Bağlı kaydın numarası (`FIRSAT.BLKODU`) |
+| `BLKAMPANYAKODU` | bigint |  | Bağlı kaydın numarası (`KAMPANYA.BLKODU`) |
+| `ADRES_TANIMI` | varchar | 30 | Adres tanımı |
+| `MUSTERI_ARIZA_NOTU` | blob |  | Müşterinin bildirdiği arıza notu |
+| `ACIKLAMA_2` | blob |  | Açıklama 2 |
 
 **İlişkiler**
 
@@ -154,9 +154,7 @@ Servis fişleri
 
 ## SERVISHR
 
-Servis fişinin satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Servis fişinin satırları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -259,9 +257,7 @@ Servis fişinin satırları *
 
 ## SERVIS_ISLEM
 
-Servis işlem tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Servis işlem tanımları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -278,9 +274,7 @@ Servis işlem tanımları *
 
 ## SERVIS_FIS_ISLEMLERI
 
-Servis fişinde yapılan işlemler *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Servis fişinde yapılan işlemler
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -310,9 +304,7 @@ Servis fişinde yapılan işlemler *
 
 ## SERVIS_FIS_PERSONEL
 
-Servis fişinde çalışan personel *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Servis fişinde çalışan personel
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -358,9 +350,7 @@ Servis fişi durum tanımları
 
 ## SERVIS_ARAC
 
-Servis araçları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Servis araçları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -392,9 +382,7 @@ Servis araçları *
 
 ## SERVIS_URUN
 
-Servisteki ürünler *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Servisteki ürünler
 
 **Birincil anahtar:** `BLKODU`
 
@@ -408,9 +396,7 @@ Servisteki ürünler *
 
 ## SERVIS_SOZLESME
 
-Servis sözleşmeleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Servis sözleşmeleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -448,9 +434,7 @@ Servis sözleşmeleri *
 
 ## SERVIS_SOZLESME_URUN
 
-Servis sözleşmesindeki ürünler *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Servis sözleşmesindeki ürünler
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -471,9 +455,7 @@ Servis sözleşmesindeki ürünler *
 
 ## SERVIS_DISSRV
 
-Dış servise gönderimler *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Dış servise gönderimler
 
 **Birincil anahtar:** `BLKODU`
 
@@ -510,9 +492,7 @@ Dış servise gönderimler *
 
 ## SERVIS_DISMODUL
 
-Servis fişinin dış modül bağlantıları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Servis fişinin dış modül bağlantıları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -530,9 +510,7 @@ Servis fişinin dış modül bağlantıları *
 
 ## SERVIS_KDV
 
-Servis fişinin KDV oranına göre toplamları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Servis fişinin KDV oranına göre toplamları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -554,9 +532,7 @@ Servis fişinin KDV oranına göre toplamları *
 
 ## SERVIS_KUR
 
-Servis fişinde kullanılan kurlar *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Servis fişinde kullanılan kurlar
 
 **Birincil anahtar:** `BLKODU`
 
@@ -578,9 +554,7 @@ Servis fişinde kullanılan kurlar *
 
 ## SERVIS_SERINO
 
-Servis satırının seri numaraları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Servis satırının seri numaraları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -611,9 +585,7 @@ Servis satırının seri numaraları *
 
 ## TEKNIKDESTEK
 
-Teknik destek kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Teknik destek kayıtları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 

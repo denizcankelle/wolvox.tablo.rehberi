@@ -6,7 +6,7 @@
 |---|---|
 | [`EFATURA_AYAR`](#efatura_ayar) | E-document settings (e-invoice, e-archive, e-delivery note) |
 | [`EFATURA_FIRMA`](#efatura_firma) | List of registered e-invoice users |
-| [`EIRSALIYE_FIRMA`](#eirsaliye_firma) | List of registered e-delivery note users * |
+| [`EIRSALIYE_FIRMA`](#eirsaliye_firma) | List of registered e-delivery note users |
 | [`EFATURA_ESLESTIRME`](#efatura_eslestirme) | Matching definitions for incoming e-invoices |
 | [`EFATURA_ESL_DETAY1`](#efatura_esl_detay1) | First-level details of an e-invoice matching |
 | [`EFATURA_ESL_DETAY2`](#efatura_esl_detay2) | Second-level details of an e-invoice matching |
@@ -50,9 +50,7 @@ List of registered e-invoice users
 
 ## EIRSALIYE_FIRMA
 
-List of registered e-delivery note users *
-
-> This table was seen in only one source; check its name and fields in your installation.
+List of registered e-delivery note users
 
 **Primary key:** `BLKODU`
 

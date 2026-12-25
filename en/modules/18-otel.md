@@ -4,69 +4,67 @@
 
 | Table | Description |
 |---|---|
-| [`OTEL_REZERVASYON`](#otel_rezervasyon) | Reservations * |
-| [`OTEL_REZERVASYON_ODA`](#otel_rezervasyon_oda) | Rooms of a reservation * |
-| [`OTEL_REZERVASYON_MUSTERI`](#otel_rezervasyon_musteri) | Guests of a reservation * |
-| [`OTEL_REZERVASYON_EXTRAINDIRIM`](#otel_rezervasyon_extraindirim) | Extra charges and discounts of a reservation * |
-| [`OTEL_GRUP_REZERVASYON`](#otel_grup_rezervasyon) | Group reservations * |
-| [`OTEL_ONLINE_RZV`](#otel_online_rzv) | Online reservations * |
-| [`OTEL_MUSTERI`](#otel_musteri) | Hotel guests * |
-| [`OTEL_ODA`](#otel_oda) | Rooms * |
-| [`OTEL_ODAUCRETHR`](#otel_odaucrethr) | Room charge movements * |
-| [`OTEL_FOLIOHR`](#otel_foliohr) | Folio movements * |
-| [`OTEL_FOLIO_FIS`](#otel_folio_fis) | Folio slips * |
-| [`OTEL_HARCAMA`](#otel_harcama) | Guest spending slips * |
-| [`OTEL_HARCAMAHR`](#otel_harcamahr) | Lines of a guest spending slip * |
-| [`OTEL_ACENTA`](#otel_acenta) | Travel agencies * |
-| [`OTEL_ACENTA_KONTENJAN`](#otel_acenta_kontenjan) | Agency allotments * |
-| [`OTEL_ACENTA_STOPSALE`](#otel_acenta_stopsale) | Agency stop sales * |
-| [`OTEL_AKSIYON`](#otel_aksiyon) | Special offer definitions * |
-| [`OTEL_BLOKAJ`](#otel_blokaj) | Room blocks * |
-| [`OTEL_BLOKAJHR`](#otel_blokajhr) | Lines of a room block * |
-| [`OTEL_BLOKAJ_ODA`](#otel_blokaj_oda) | Rooms in a block * |
-| [`OTEL_DONEM`](#otel_donem) | Price periods * |
-| [`OTEL_DONEM_UCRET`](#otel_donem_ucret) | Room rates of a period * |
-| [`OTEL_DONEM_PAN_FARK`](#otel_donem_pan_fark) | Board type differences of a period * |
-| [`OTEL_DONEM_EXTRA_INDIRIM`](#otel_donem_extra_indirim) | Extra charges and discounts of a period * |
-| [`OTEL_EXTRA_INDIRIM`](#otel_extra_indirim) | Extra charge and discount definitions * |
-| [`OTEL_TARIFE`](#otel_tarife) | Room tariffs * |
-| [`OTEL_TARIFE_MUSTERI`](#otel_tarife_musteri) | Customers of a tariff * |
-| [`OTEL_PANSIYON_KONSEPT`](#otel_pansiyon_konsept) | Board and concept definitions * |
-| [`OTEL_PANSIYON_KONSEPT_STOK`](#otel_pansiyon_konsept_stok) | Items included in a concept * |
-| [`OTEL_HESAP_DEPARTMAN`](#otel_hesap_departman) | Account departments * |
-| [`OTEL_DOVIZ_HAREKET`](#otel_doviz_hareket) | Hotel currency exchange transactions * |
-| [`OTEL_ENVANTER`](#otel_envanter) | Room inventory (minibar and so on) * |
-| [`OTEL_ENVANTER_FIYAT`](#otel_envanter_fiyat) | Inventory prices * |
-| [`OTEL_ENVANTER_HAREKET`](#otel_envanter_hareket) | Inventory movements * |
-| [`OTEL_ETKINLIK`](#otel_etkinlik) | Events * |
-| [`OTEL_GOREVLER`](#otel_gorevler) | Task definitions * |
-| [`OTEL_GOREVHR`](#otel_gorevhr) | Task movements * |
-| [`OTEL_GOREV_ATAMA`](#otel_gorev_atama) | Task assignments * |
-| [`OTEL_GOREV_SABLON`](#otel_gorev_sablon) | Task templates * |
-| [`OTEL_KAPIKILIT`](#otel_kapikilit) | Door lock records * |
-| [`OTEL_KAYIP_ESYA`](#otel_kayip_esya) | Lost property records * |
-| [`OTEL_KIMBIL`](#otel_kimbil) | Identity notification slips * |
-| [`OTEL_KIMBILHR`](#otel_kimbilhr) | Lines of an identity notification * |
-| [`OTEL_MESAJ`](#otel_mesaj) | Guest messages * |
-| [`OTEL_PERSONEL`](#otel_personel) | Hotel staff * |
-| [`OTEL_SALON`](#otel_salon) | Halls * |
-| [`OTEL_SALONHR`](#otel_salonhr) | Hall usage movements * |
-| [`OTEL_SALON_BAKIM`](#otel_salon_bakim) | Hall maintenance records * |
-| [`OTEL_SALON_DUZEN`](#otel_salon_duzen) | Hall layouts * |
-| [`OTEL_SALON_FIYAT`](#otel_salon_fiyat) | Hall prices * |
-| [`OTEL_SALON_ILETISIM`](#otel_salon_iletisim) | Hall contact details * |
-| [`OTEL_SANTRAL`](#otel_santral) | Switchboard call records * |
-| [`OTEL_SERVIS`](#otel_servis) | Hotel shuttle (transfer) records * |
-| [`OTEL_SIKAYET`](#otel_sikayet) | Complaints * |
-| [`OTEL_UYANDIRMA`](#otel_uyandirma) | Wake-up calls * |
-| [`OTEL_YEMEK_HIZMET`](#otel_yemek_hizmet) | Meal service records * |
-| [`OTEL_LOG`](#otel_log) | Hotel transaction log * |
+| [`OTEL_REZERVASYON`](#otel_rezervasyon) | Reservations |
+| [`OTEL_REZERVASYON_ODA`](#otel_rezervasyon_oda) | Rooms of a reservation |
+| [`OTEL_REZERVASYON_MUSTERI`](#otel_rezervasyon_musteri) | Guests of a reservation |
+| [`OTEL_REZERVASYON_EXTRAINDIRIM`](#otel_rezervasyon_extraindirim) | Extra charges and discounts of a reservation |
+| [`OTEL_GRUP_REZERVASYON`](#otel_grup_rezervasyon) | Group reservations |
+| [`OTEL_ONLINE_RZV`](#otel_online_rzv) | Online reservations |
+| [`OTEL_MUSTERI`](#otel_musteri) | Hotel guests |
+| [`OTEL_ODA`](#otel_oda) | Rooms |
+| [`OTEL_ODAUCRETHR`](#otel_odaucrethr) | Room charge movements |
+| [`OTEL_FOLIOHR`](#otel_foliohr) | Folio movements |
+| [`OTEL_FOLIO_FIS`](#otel_folio_fis) | Folio slips |
+| [`OTEL_HARCAMA`](#otel_harcama) | Guest spending slips |
+| [`OTEL_HARCAMAHR`](#otel_harcamahr) | Lines of a guest spending slip |
+| [`OTEL_ACENTA`](#otel_acenta) | Travel agencies |
+| [`OTEL_ACENTA_KONTENJAN`](#otel_acenta_kontenjan) | Agency allotments |
+| [`OTEL_ACENTA_STOPSALE`](#otel_acenta_stopsale) | Agency stop sales |
+| [`OTEL_AKSIYON`](#otel_aksiyon) | Special offer definitions |
+| [`OTEL_BLOKAJ`](#otel_blokaj) | Room blocks |
+| [`OTEL_BLOKAJHR`](#otel_blokajhr) | Lines of a room block |
+| [`OTEL_BLOKAJ_ODA`](#otel_blokaj_oda) | Rooms in a block |
+| [`OTEL_DONEM`](#otel_donem) | Price periods |
+| [`OTEL_DONEM_UCRET`](#otel_donem_ucret) | Room rates of a period |
+| [`OTEL_DONEM_PAN_FARK`](#otel_donem_pan_fark) | Board type differences of a period |
+| [`OTEL_DONEM_EXTRA_INDIRIM`](#otel_donem_extra_indirim) | Extra charges and discounts of a period |
+| [`OTEL_EXTRA_INDIRIM`](#otel_extra_indirim) | Extra charge and discount definitions |
+| [`OTEL_TARIFE`](#otel_tarife) | Room tariffs |
+| [`OTEL_TARIFE_MUSTERI`](#otel_tarife_musteri) | Customers of a tariff |
+| [`OTEL_PANSIYON_KONSEPT`](#otel_pansiyon_konsept) | Board and concept definitions |
+| [`OTEL_PANSIYON_KONSEPT_STOK`](#otel_pansiyon_konsept_stok) | Items included in a concept |
+| [`OTEL_HESAP_DEPARTMAN`](#otel_hesap_departman) | Account departments |
+| [`OTEL_DOVIZ_HAREKET`](#otel_doviz_hareket) | Hotel currency exchange transactions |
+| [`OTEL_ENVANTER`](#otel_envanter) | Room inventory (minibar and so on) |
+| [`OTEL_ENVANTER_FIYAT`](#otel_envanter_fiyat) | Inventory prices |
+| [`OTEL_ENVANTER_HAREKET`](#otel_envanter_hareket) | Inventory movements |
+| [`OTEL_ETKINLIK`](#otel_etkinlik) | Events |
+| [`OTEL_GOREVLER`](#otel_gorevler) | Task definitions |
+| [`OTEL_GOREVHR`](#otel_gorevhr) | Task movements |
+| [`OTEL_GOREV_ATAMA`](#otel_gorev_atama) | Task assignments |
+| [`OTEL_GOREV_SABLON`](#otel_gorev_sablon) | Task templates |
+| [`OTEL_KAPIKILIT`](#otel_kapikilit) | Door lock records |
+| [`OTEL_KAYIP_ESYA`](#otel_kayip_esya) | Lost property records |
+| [`OTEL_KIMBIL`](#otel_kimbil) | Identity notification slips |
+| [`OTEL_KIMBILHR`](#otel_kimbilhr) | Lines of an identity notification |
+| [`OTEL_MESAJ`](#otel_mesaj) | Guest messages |
+| [`OTEL_PERSONEL`](#otel_personel) | Hotel staff |
+| [`OTEL_SALON`](#otel_salon) | Halls |
+| [`OTEL_SALONHR`](#otel_salonhr) | Hall usage movements |
+| [`OTEL_SALON_BAKIM`](#otel_salon_bakim) | Hall maintenance records |
+| [`OTEL_SALON_DUZEN`](#otel_salon_duzen) | Hall layouts |
+| [`OTEL_SALON_FIYAT`](#otel_salon_fiyat) | Hall prices |
+| [`OTEL_SALON_ILETISIM`](#otel_salon_iletisim) | Hall contact details |
+| [`OTEL_SANTRAL`](#otel_santral) | Switchboard call records |
+| [`OTEL_SERVIS`](#otel_servis) | Hotel shuttle (transfer) records |
+| [`OTEL_SIKAYET`](#otel_sikayet) | Complaints |
+| [`OTEL_UYANDIRMA`](#otel_uyandirma) | Wake-up calls |
+| [`OTEL_YEMEK_HIZMET`](#otel_yemek_hizmet) | Meal service records |
+| [`OTEL_LOG`](#otel_log) | Hotel transaction log |
 
 ## OTEL_REZERVASYON
 
-Reservations *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Reservations
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -124,9 +122,7 @@ Reservations *
 
 ## OTEL_REZERVASYON_ODA
 
-Rooms of a reservation *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Rooms of a reservation
 
 **Primary key:** `BLKODU`
 
@@ -147,9 +143,7 @@ Rooms of a reservation *
 
 ## OTEL_REZERVASYON_MUSTERI
 
-Guests of a reservation *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Guests of a reservation
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -174,9 +168,7 @@ Guests of a reservation *
 
 ## OTEL_REZERVASYON_EXTRAINDIRIM
 
-Extra charges and discounts of a reservation *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Extra charges and discounts of a reservation
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -197,9 +189,7 @@ Extra charges and discounts of a reservation *
 
 ## OTEL_GRUP_REZERVASYON
 
-Group reservations *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Group reservations
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -234,9 +224,7 @@ Group reservations *
 
 ## OTEL_ONLINE_RZV
 
-Online reservations *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Online reservations
 
 **Primary key:** `BLKODU`
 
@@ -259,9 +247,7 @@ Online reservations *
 
 ## OTEL_MUSTERI
 
-Hotel guests *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Hotel guests
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -335,9 +321,7 @@ Hotel guests *
 
 ## OTEL_ODA
 
-Rooms *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Rooms
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -364,9 +348,7 @@ Rooms *
 
 ## OTEL_ODAUCRETHR
 
-Room charge movements *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Room charge movements
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -410,9 +392,7 @@ Room charge movements *
 
 ## OTEL_FOLIOHR
 
-Folio movements *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Folio movements
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -454,9 +434,7 @@ Folio movements *
 
 ## OTEL_FOLIO_FIS
 
-Folio slips *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Folio slips
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -478,9 +456,7 @@ Folio slips *
 
 ## OTEL_HARCAMA
 
-Guest spending slips *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Guest spending slips
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -498,9 +474,7 @@ Guest spending slips *
 
 ## OTEL_HARCAMAHR
 
-Lines of a guest spending slip *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lines of a guest spending slip
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -522,9 +496,7 @@ Lines of a guest spending slip *
 
 ## OTEL_ACENTA
 
-Travel agencies *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Travel agencies
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -582,9 +554,7 @@ Travel agencies *
 
 ## OTEL_ACENTA_KONTENJAN
 
-Agency allotments *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Agency allotments
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -612,9 +582,7 @@ Agency allotments *
 
 ## OTEL_ACENTA_STOPSALE
 
-Agency stop sales *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Agency stop sales
 
 **Primary key:** `BLKODU`
 
@@ -638,9 +606,7 @@ Agency stop sales *
 
 ## OTEL_AKSIYON
 
-Special offer definitions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Special offer definitions
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -671,9 +637,7 @@ Special offer definitions *
 
 ## OTEL_BLOKAJ
 
-Room blocks *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Room blocks
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -697,9 +661,7 @@ Room blocks *
 
 ## OTEL_BLOKAJHR
 
-Lines of a room block *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lines of a room block
 
 **Primary key:** `BLKODU`
 
@@ -731,9 +693,7 @@ Lines of a room block *
 
 ## OTEL_BLOKAJ_ODA
 
-Rooms in a block *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Rooms in a block
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -756,9 +716,7 @@ Rooms in a block *
 
 ## OTEL_DONEM
 
-Price periods *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Price periods
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -794,9 +752,7 @@ Price periods *
 
 ## OTEL_DONEM_UCRET
 
-Room rates of a period *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Room rates of a period
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -812,9 +768,7 @@ Room rates of a period *
 
 ## OTEL_DONEM_PAN_FARK
 
-Board type differences of a period *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Board type differences of a period
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -832,9 +786,7 @@ Board type differences of a period *
 
 ## OTEL_DONEM_EXTRA_INDIRIM
 
-Extra charges and discounts of a period *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Extra charges and discounts of a period
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -849,9 +801,7 @@ Extra charges and discounts of a period *
 
 ## OTEL_EXTRA_INDIRIM
 
-Extra charge and discount definitions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Extra charge and discount definitions
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -869,9 +819,7 @@ Extra charge and discount definitions *
 
 ## OTEL_TARIFE
 
-Room tariffs *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Room tariffs
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -905,9 +853,7 @@ Room tariffs *
 
 ## OTEL_TARIFE_MUSTERI
 
-Customers of a tariff *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Customers of a tariff
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -928,9 +874,7 @@ Customers of a tariff *
 
 ## OTEL_PANSIYON_KONSEPT
 
-Board and concept definitions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Board and concept definitions
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -973,9 +917,7 @@ Board and concept definitions *
 
 ## OTEL_PANSIYON_KONSEPT_STOK
 
-Items included in a concept *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Items included in a concept
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -994,9 +936,7 @@ Items included in a concept *
 
 ## OTEL_HESAP_DEPARTMAN
 
-Account departments *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Account departments
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1028,9 +968,7 @@ Account departments *
 
 ## OTEL_DOVIZ_HAREKET
 
-Hotel currency exchange transactions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Hotel currency exchange transactions
 
 **Primary key:** `BLKODU`
 
@@ -1053,9 +991,7 @@ Hotel currency exchange transactions *
 
 ## OTEL_ENVANTER
 
-Room inventory (minibar and so on) *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Room inventory (minibar and so on)
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1076,9 +1012,7 @@ Room inventory (minibar and so on) *
 
 ## OTEL_ENVANTER_FIYAT
 
-Inventory prices *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Inventory prices
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1105,9 +1039,7 @@ Inventory prices *
 
 ## OTEL_ENVANTER_HAREKET
 
-Inventory movements *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Inventory movements
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1140,9 +1072,7 @@ Inventory movements *
 
 ## OTEL_ETKINLIK
 
-Events *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Events
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1177,9 +1107,7 @@ Events *
 
 ## OTEL_GOREVLER
 
-Task definitions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Task definitions
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1196,9 +1124,7 @@ Task definitions *
 
 ## OTEL_GOREVHR
 
-Task movements *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Task movements
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1227,9 +1153,7 @@ Task movements *
 
 ## OTEL_GOREV_ATAMA
 
-Task assignments *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Task assignments
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1246,9 +1170,7 @@ Task assignments *
 
 ## OTEL_GOREV_SABLON
 
-Task templates *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Task templates
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1263,9 +1185,7 @@ Task templates *
 
 ## OTEL_KAPIKILIT
 
-Door lock records *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Door lock records
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1281,9 +1201,7 @@ Door lock records *
 
 ## OTEL_KAYIP_ESYA
 
-Lost property records *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lost property records
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1302,9 +1220,7 @@ Lost property records *
 
 ## OTEL_KIMBIL
 
-Identity notification slips *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Identity notification slips
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1320,9 +1236,7 @@ Identity notification slips *
 
 ## OTEL_KIMBILHR
 
-Lines of an identity notification *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lines of an identity notification
 
 **Primary key:** `BLKODU`
 
@@ -1336,9 +1250,7 @@ Lines of an identity notification *
 
 ## OTEL_MESAJ
 
-Guest messages *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Guest messages
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1359,9 +1271,7 @@ Guest messages *
 
 ## OTEL_PERSONEL
 
-Hotel staff *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Hotel staff
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1392,9 +1302,7 @@ Hotel staff *
 
 ## OTEL_SALON
 
-Halls *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Halls
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1422,9 +1330,7 @@ Halls *
 
 ## OTEL_SALONHR
 
-Hall usage movements *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Hall usage movements
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1450,9 +1356,7 @@ Hall usage movements *
 
 ## OTEL_SALON_BAKIM
 
-Hall maintenance records *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Hall maintenance records
 
 **Primary key:** `BLKODU`
 
@@ -1474,9 +1378,7 @@ Hall maintenance records *
 
 ## OTEL_SALON_DUZEN
 
-Hall layouts *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Hall layouts
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1501,9 +1403,7 @@ Hall layouts *
 
 ## OTEL_SALON_FIYAT
 
-Hall prices *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Hall prices
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1530,9 +1430,7 @@ Hall prices *
 
 ## OTEL_SALON_ILETISIM
 
-Hall contact details *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Hall contact details
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1554,9 +1452,7 @@ Hall contact details *
 
 ## OTEL_SANTRAL
 
-Switchboard call records *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Switchboard call records
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1584,9 +1480,7 @@ Switchboard call records *
 
 ## OTEL_SERVIS
 
-Hotel shuttle (transfer) records *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Hotel shuttle (transfer) records
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1609,9 +1503,7 @@ Hotel shuttle (transfer) records *
 
 ## OTEL_SIKAYET
 
-Complaints *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Complaints
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1637,9 +1529,7 @@ Complaints *
 
 ## OTEL_UYANDIRMA
 
-Wake-up calls *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Wake-up calls
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1659,9 +1549,7 @@ Wake-up calls *
 
 ## OTEL_YEMEK_HIZMET
 
-Meal service records *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Meal service records
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1679,9 +1567,7 @@ Meal service records *
 
 ## OTEL_LOG
 
-Hotel transaction log *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Hotel transaction log
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1699,4 +1585,4 @@ Hotel transaction log *
 | `TABLO` | varchar | 50 | Table |
 | `SUBE_KODU` | varchar | 30 | Branch code |
 | `ODA_ADI` | varchar | 25 | Room name |
-| `ESKI_ODA_ADI` | varchar | 25 | Old room name |
+| `ESKI_ODA_ADI` | varchar | 25 | Old room name * |

@@ -22,114 +22,114 @@
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>BLKODU</code></td><td>Record number (primary key)</td><td>bigint</td></tr>
-<tr><td><code>SERVIS_DURUMU</code></td><td>Service status *</td><td>smallint</td></tr>
+<tr><td><code>SERVIS_DURUMU</code></td><td>Service status</td><td>smallint</td></tr>
 <tr><td><code>BLCRKODU</code></td><td>Number of the linked record (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>CARIKODU</code></td><td>Account code</td><td>varchar (30)</td></tr>
 <tr><td><code>TICARI_UNVANI</code></td><td>Company name</td><td>varchar (250)</td></tr>
 <tr><td><code>ADI_SOYADI</code></td><td>Full name</td><td>varchar (101)</td></tr>
 <tr><td><code>VERGI_NO</code></td><td>Tax number</td><td>varchar (20)</td></tr>
-<tr><td><code>VERGI_DAIRESI</code></td><td>Tax office *</td><td>varchar (250)</td></tr>
+<tr><td><code>VERGI_DAIRESI</code></td><td>Tax office</td><td>varchar (250)</td></tr>
 <tr><td><code>TEL1</code></td><td>Phone 1</td><td>varchar (20)</td></tr>
-<tr><td><code>FAKS</code></td><td>Fax *</td><td>varchar (20)</td></tr>
+<tr><td><code>FAKS</code></td><td>Fax</td><td>varchar (20)</td></tr>
 <tr><td><code>ADRESI</code></td><td>Address</td><td>varchar (250)</td></tr>
-<tr><td><code>ILI</code></td><td>Province *</td><td>varchar (25)</td></tr>
-<tr><td><code>ILCESI</code></td><td>District *</td><td>varchar (25)</td></tr>
+<tr><td><code>ILI</code></td><td>Province</td><td>varchar (25)</td></tr>
+<tr><td><code>ILCESI</code></td><td>District</td><td>varchar (25)</td></tr>
 <tr><td><code>OZEL_KODU</code></td><td>Special code</td><td>varchar (20)</td></tr>
-<tr><td><code>KUL_STOK_FIYATI</code></td><td>Item price to use *</td><td>smallint</td></tr>
-<tr><td><code>SERVIS_NO</code></td><td>Service slip number *</td><td>varchar (30)</td></tr>
+<tr><td><code>KUL_STOK_FIYATI</code></td><td>Item price to use</td><td>smallint</td></tr>
+<tr><td><code>SERVIS_NO</code></td><td>Service slip number</td><td>varchar (30)</td></tr>
 <tr><td><code>GRUBU</code></td><td>Main group</td><td>varchar (35)</td></tr>
-<tr><td><code>KDV_DURUMU</code></td><td>VAT status (included or excluded) *</td><td>smallint</td></tr>
+<tr><td><code>KDV_DURUMU</code></td><td>VAT status (included or excluded)</td><td>smallint</td></tr>
 <tr><td><code>KDV_ORANI</code></td><td>VAT rate</td><td>double precision</td></tr>
 <tr><td><code>DOVIZ_KULLAN</code></td><td>Uses foreign currency?</td><td>smallint</td></tr>
 <tr><td><code>DOVIZ_BIRIMI</code></td><td>Currency</td><td>varchar (4)</td></tr>
 <tr><td><code>KPBDVZ</code></td><td>Whether the document is in local or foreign currency</td><td>smallint</td></tr>
-<tr><td><code>TOPLAM_ISCILIK_KPB</code></td><td>Labour total (local currency) *</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISCILIK_KPB</code></td><td>Labour total (local currency)</td><td>double precision</td></tr>
 <tr><td><code>TOPLAM_ARA_KPB</code></td><td>Subtotal (local currency)</td><td>double precision</td></tr>
-<tr><td><code>YUVARLAMA_KPB</code></td><td>Rounding (local currency) *</td><td>double precision</td></tr>
+<tr><td><code>YUVARLAMA_KPB</code></td><td>Rounding (local currency)</td><td>double precision</td></tr>
 <tr><td><code>TOPLAM_KDV_KPB</code></td><td>Total VAT (local currency)</td><td>double precision</td></tr>
 <tr><td><code>TOPLAM_GENEL_KPB</code></td><td>Grand total (local currency)</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_ISCILIK_DVZ</code></td><td>Labour total (foreign currency) *</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_ARA_DVZ</code></td><td>Subtotal (foreign currency) *</td><td>double precision</td></tr>
-<tr><td><code>YUVARLAMA_DVZ</code></td><td>Rounding (foreign currency) *</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_KDV_DVZ</code></td><td>Total VAT (foreign currency) *</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_GENEL_DVZ</code></td><td>Grand total (foreign currency) *</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISCILIK_DVZ</code></td><td>Labour total (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ARA_DVZ</code></td><td>Subtotal (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>YUVARLAMA_DVZ</code></td><td>Rounding (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_KDV_DVZ</code></td><td>Total VAT (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_GENEL_DVZ</code></td><td>Grand total (foreign currency)</td><td>double precision</td></tr>
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Last change time</td><td>timestamp</td></tr>
 <tr><td><code>KAYDEDEN</code></td><td>User who created the record</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIREN</code></td><td>User who last changed the record</td><td>varchar (20)</td></tr>
 <tr><td><code>SILINDI</code></td><td>Is deleted? Filter with <code>SILINDI = 0</code> in reports</td><td>smallint</td></tr>
-<tr><td><code>GELIS_TARIHI</code></td><td>Arrival date *</td><td>timestamp</td></tr>
-<tr><td><code>GELIS_PERSONEL</code></td><td>Staff who received it *</td><td>varchar (40)</td></tr>
-<tr><td><code>GELIS_MUSTERI</code></td><td>Customer who brought it *</td><td>varchar (40)</td></tr>
+<tr><td><code>GELIS_TARIHI</code></td><td>Arrival date</td><td>timestamp</td></tr>
+<tr><td><code>GELIS_PERSONEL</code></td><td>Staff who received it</td><td>varchar (40)</td></tr>
+<tr><td><code>GELIS_MUSTERI</code></td><td>Customer who brought it</td><td>varchar (40)</td></tr>
 <tr><td><code>TESLIM_TARIHI</code></td><td>Delivery date</td><td>timestamp</td></tr>
-<tr><td><code>TESLIM_PERSONEL</code></td><td>Staff who delivered it *</td><td>varchar (40)</td></tr>
-<tr><td><code>TESLIM_MUSTERI</code></td><td>Customer who collected it *</td><td>varchar (40)</td></tr>
-<tr><td><code>GECERLILIK_TARIHI</code></td><td>Valid until *</td><td>timestamp</td></tr>
-<tr><td><code>MUHASEBELENDI</code></td><td>Has it been posted? *</td><td>smallint</td></tr>
-<tr><td><code>MUHASEBE_FISNO</code></td><td>Ledger slip number *</td><td>varchar (30)</td></tr>
-<tr><td><code>MUSTERI_ARIZA</code></td><td>Fault reported by the customer *</td><td>blob</td></tr>
-<tr><td><code>PAZ_DURUMU</code></td><td>Sales commission status *</td><td>smallint</td></tr>
-<tr><td><code>PAZ_PERSONEL</code></td><td>Salesperson *</td><td>varchar (40)</td></tr>
-<tr><td><code>PAZ_PERS_BLKODU</code></td><td>Record number of the salesperson *</td><td>bigint</td></tr>
-<tr><td><code>PAZ_ISC_ORANI</code></td><td>Labour commission rate *</td><td>double precision</td></tr>
-<tr><td><code>PAZ_URUN_ORANI</code></td><td>Commission rate by product *</td><td>double precision</td></tr>
-<tr><td><code>URUN_ADI</code></td><td>Product name *</td><td>varchar (250)</td></tr>
+<tr><td><code>TESLIM_PERSONEL</code></td><td>Staff who delivered it</td><td>varchar (40)</td></tr>
+<tr><td><code>TESLIM_MUSTERI</code></td><td>Customer who collected it</td><td>varchar (40)</td></tr>
+<tr><td><code>GECERLILIK_TARIHI</code></td><td>Valid until</td><td>timestamp</td></tr>
+<tr><td><code>MUHASEBELENDI</code></td><td>Has it been posted?</td><td>smallint</td></tr>
+<tr><td><code>MUHASEBE_FISNO</code></td><td>Ledger slip number</td><td>varchar (30)</td></tr>
+<tr><td><code>MUSTERI_ARIZA</code></td><td>Fault reported by the customer</td><td>blob</td></tr>
+<tr><td><code>PAZ_DURUMU</code></td><td>Sales commission status</td><td>smallint</td></tr>
+<tr><td><code>PAZ_PERSONEL</code></td><td>Salesperson</td><td>varchar (40)</td></tr>
+<tr><td><code>PAZ_PERS_BLKODU</code></td><td>Record number of the salesperson</td><td>bigint</td></tr>
+<tr><td><code>PAZ_ISC_ORANI</code></td><td>Labour commission rate</td><td>double precision</td></tr>
+<tr><td><code>PAZ_URUN_ORANI</code></td><td>Commission rate by product</td><td>double precision</td></tr>
+<tr><td><code>URUN_ADI</code></td><td>Product name</td><td>varchar (250)</td></tr>
 <tr><td><code>MARKASI</code></td><td>Brand</td><td>varchar (50)</td></tr>
 <tr><td><code>MODELI</code></td><td>Model</td><td>varchar (50)</td></tr>
-<tr><td><code>SERI_NO</code></td><td>Serial number *</td><td>varchar (100)</td></tr>
+<tr><td><code>SERI_NO</code></td><td>Serial number</td><td>varchar (100)</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
-<tr><td><code>ISK_KUL_CARI</code></td><td>Apply account discount? *</td><td>smallint</td></tr>
-<tr><td><code>ISK_ORAN_CARI</code></td><td>Account discount rate *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_CARI</code></td><td>Account discount amount *</td><td>double precision</td></tr>
-<tr><td><code>ISK_KUL_1</code></td><td>Apply discount? 1 *</td><td>smallint</td></tr>
-<tr><td><code>ISK_ORAN_1</code></td><td>Discount rate 1 *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_1</code></td><td>Discount amount 1 *</td><td>double precision</td></tr>
-<tr><td><code>ISK_KUL_2</code></td><td>Apply discount? 2 *</td><td>smallint</td></tr>
-<tr><td><code>ISK_ORAN_2</code></td><td>Discount rate 2 *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_2</code></td><td>Discount amount 2 *</td><td>double precision</td></tr>
-<tr><td><code>ISK_KUL_3</code></td><td>Apply discount? 3 *</td><td>smallint</td></tr>
-<tr><td><code>ISK_ORAN_3</code></td><td>Discount rate 3 *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_3</code></td><td>Discount amount 3 *</td><td>double precision</td></tr>
-<tr><td><code>ISK_KUL_STOK</code></td><td>Apply item discount? *</td><td>smallint</td></tr>
-<tr><td><code>ISK_TUTAR_STOK</code></td><td>Item discount amount *</td><td>double precision</td></tr>
-<tr><td><code>ISK_KUL_OZEL</code></td><td>Apply special discount? *</td><td>smallint</td></tr>
-<tr><td><code>ISK_TUTAR_OZEL</code></td><td>Special discount amount *</td><td>double precision</td></tr>
-<tr><td><code>ISK_KUL_ALT</code></td><td>Apply bottom discount? *</td><td>smallint</td></tr>
-<tr><td><code>ISK_ORAN_ALT</code></td><td>Bottom discount rate *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_ALT1</code></td><td>Bottom discount amount 1 *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_ALT2</code></td><td>Bottom discount amount 2 *</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_CARI</code></td><td>Apply account discount?</td><td>smallint</td></tr>
+<tr><td><code>ISK_ORAN_CARI</code></td><td>Account discount rate</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_CARI</code></td><td>Account discount amount</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_1</code></td><td>Apply discount? 1</td><td>smallint</td></tr>
+<tr><td><code>ISK_ORAN_1</code></td><td>Discount rate 1</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_1</code></td><td>Discount amount 1</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_2</code></td><td>Apply discount? 2</td><td>smallint</td></tr>
+<tr><td><code>ISK_ORAN_2</code></td><td>Discount rate 2</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_2</code></td><td>Discount amount 2</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_3</code></td><td>Apply discount? 3</td><td>smallint</td></tr>
+<tr><td><code>ISK_ORAN_3</code></td><td>Discount rate 3</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_3</code></td><td>Discount amount 3</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_STOK</code></td><td>Apply item discount?</td><td>smallint</td></tr>
+<tr><td><code>ISK_TUTAR_STOK</code></td><td>Item discount amount</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_OZEL</code></td><td>Apply special discount?</td><td>smallint</td></tr>
+<tr><td><code>ISK_TUTAR_OZEL</code></td><td>Special discount amount</td><td>double precision</td></tr>
+<tr><td><code>ISK_KUL_ALT</code></td><td>Apply bottom discount?</td><td>smallint</td></tr>
+<tr><td><code>ISK_ORAN_ALT</code></td><td>Bottom discount rate</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_ALT1</code></td><td>Bottom discount amount 1</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_ALT2</code></td><td>Bottom discount amount 2</td><td>double precision</td></tr>
 <tr><td><code>TOPLAM_ISK_KPB</code></td><td>Total discount (local currency)</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_ARA2_KPB</code></td><td>Subtotal 2 (local currency) *</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_ISK_STOK</code></td><td>Total item discounts *</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_ISK_FAT</code></td><td>Total bottom discount of the invoice *</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_ISK_YUZDESI</code></td><td>Total discount percentage *</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_ISK_DVZ</code></td><td>Total discount (foreign currency) *</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_ARA2_DVZ</code></td><td>Subtotal 2 (foreign currency) *</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ARA2_KPB</code></td><td>Subtotal 2 (local currency)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_STOK</code></td><td>Total item discounts</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_FAT</code></td><td>Total bottom discount of the invoice</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_YUZDESI</code></td><td>Total discount percentage</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_DVZ</code></td><td>Total discount (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ARA2_DVZ</code></td><td>Subtotal 2 (foreign currency)</td><td>double precision</td></tr>
 <tr><td><code>CARIHRK_ISLE</code></td><td>Create an account movement? (1 yes, 0 no)</td><td>smallint</td></tr>
 <tr><td><code>STOKHRK_ISLE</code></td><td>Create a stock movement? (1 yes, 0 no)</td><td>smallint</td></tr>
-<tr><td><code>DVZ_HSISLE_CARI</code></td><td>Amount to post to the customer or vendor account (foreign currency) *</td><td>smallint</td></tr>
-<tr><td><code>DVZ_HSISLE_STOK</code></td><td>Amount to post to the item account (foreign currency) *</td><td>smallint</td></tr>
-<tr><td><code>ISK_TUTAR_CARI_DVZ</code></td><td>Account discount amount (foreign currency) *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_1_DVZ</code></td><td>Discount amount 1 (foreign currency) *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_2_DVZ</code></td><td>Discount amount 2 (foreign currency) *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_3_DVZ</code></td><td>Discount amount 3 (foreign currency) *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_STOK_DVZ</code></td><td>Item discount amount (foreign currency) *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_OZEL_DVZ</code></td><td>Special discount amount (foreign currency) *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_ALT1_DVZ</code></td><td>Bottom discount amount 1 (foreign currency) *</td><td>double precision</td></tr>
-<tr><td><code>ISK_TUTAR_ALT2_DVZ</code></td><td>Bottom discount amount 2 (foreign currency) *</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_ISK_STOK_DVZ</code></td><td>Total item discounts (foreign currency) *</td><td>double precision</td></tr>
-<tr><td><code>TOPLAM_ISK_FAT_DVZ</code></td><td>Total bottom discount of the invoice (foreign currency) *</td><td>double precision</td></tr>
-<tr><td><code>ACIKLAMA</code></td><td>Description *</td><td>varchar (100)</td></tr>
-<tr><td><code>BAG_KODU</code></td><td>Link code *</td><td>varchar (20)</td></tr>
-<tr><td><code>BLSERVISARACKODU</code></td><td>Number of the linked record (<code>SERVIS_ARAC.BLKODU</code>) *</td><td>bigint</td></tr>
-<tr><td><code>YUVARLAMA_KULLAN</code></td><td>Uses rounding? *</td><td>smallint</td></tr>
+<tr><td><code>DVZ_HSISLE_CARI</code></td><td>Amount to post to the customer or vendor account (foreign currency)</td><td>smallint</td></tr>
+<tr><td><code>DVZ_HSISLE_STOK</code></td><td>Amount to post to the item account (foreign currency)</td><td>smallint</td></tr>
+<tr><td><code>ISK_TUTAR_CARI_DVZ</code></td><td>Account discount amount (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_1_DVZ</code></td><td>Discount amount 1 (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_2_DVZ</code></td><td>Discount amount 2 (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_3_DVZ</code></td><td>Discount amount 3 (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_STOK_DVZ</code></td><td>Item discount amount (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_OZEL_DVZ</code></td><td>Special discount amount (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_ALT1_DVZ</code></td><td>Bottom discount amount 1 (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>ISK_TUTAR_ALT2_DVZ</code></td><td>Bottom discount amount 2 (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_STOK_DVZ</code></td><td>Total item discounts (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_ISK_FAT_DVZ</code></td><td>Total bottom discount of the invoice (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (100)</td></tr>
+<tr><td><code>BAG_KODU</code></td><td>Link code</td><td>varchar (20)</td></tr>
+<tr><td><code>BLSERVISARACKODU</code></td><td>Number of the linked record (<code>SERVIS_ARAC.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>YUVARLAMA_KULLAN</code></td><td>Uses rounding?</td><td>smallint</td></tr>
 <tr><td><code>CEP_TEL</code></td><td>Mobile phone</td><td>varchar (20)</td></tr>
 <tr><td><code>KAYIT_TARIHI</code></td><td>Creation time</td><td>timestamp</td></tr>
-<tr><td><code>GARANTI_DURUMU</code></td><td>Warranty status *</td><td>smallint</td></tr>
-<tr><td><code>BLFIRSATKODU</code></td><td>Number of the linked record (<code>FIRSAT.BLKODU</code>) *</td><td>bigint</td></tr>
-<tr><td><code>BLKAMPANYAKODU</code></td><td>Number of the linked record (<code>KAMPANYA.BLKODU</code>) *</td><td>bigint</td></tr>
-<tr><td><code>ADRES_TANIMI</code></td><td>Address definition *</td><td>varchar (30)</td></tr>
-<tr><td><code>MUSTERI_ARIZA_NOTU</code></td><td>Fault reported by the customer note *</td><td>blob</td></tr>
-<tr><td><code>ACIKLAMA_2</code></td><td>Description 2 *</td><td>blob</td></tr>
+<tr><td><code>GARANTI_DURUMU</code></td><td>Warranty status</td><td>smallint</td></tr>
+<tr><td><code>BLFIRSATKODU</code></td><td>Number of the linked record (<code>FIRSAT.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLKAMPANYAKODU</code></td><td>Number of the linked record (<code>KAMPANYA.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>ADRES_TANIMI</code></td><td>Address definition</td><td>varchar (30)</td></tr>
+<tr><td><code>MUSTERI_ARIZA_NOTU</code></td><td>Fault reported by the customer note</td><td>blob</td></tr>
+<tr><td><code>ACIKLAMA_2</code></td><td>Description 2</td><td>blob</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

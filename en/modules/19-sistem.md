@@ -5,22 +5,22 @@
 | Table | Description |
 |---|---|
 | [`AYAR`](#ayar) | Program settings |
-| [`SUBE_AYAR`](#sube_ayar) | Branches and their settings * |
+| [`SUBE_AYAR`](#sube_ayar) | Branches and their settings |
 | [`ZORUNLU_ALANLAR`](#zorunlu_alanlar) | Mandatory field definitions |
 | [`OZELALANGRUP`](#ozelalangrup) | Custom field groups |
 | [`OZELALANTANIM`](#ozelalantanim) | Custom field definitions |
-| [`KULLANICI_OZELRAPOR`](#kullanici_ozelrapor) | Custom reports of a user * |
+| [`KULLANICI_OZELRAPOR`](#kullanici_ozelrapor) | Custom reports of a user |
 | [`LANG_CUSTOMIZE`](#lang_customize) | Custom translations of screen texts |
 | [`DEGISIM_LOG`](#degisim_log) | Record change log |
-| [`BELGELOG`](#belgelog) | Document transaction log * |
-| [`BELGEKILIT`](#belgekilit) | Locks of open documents * |
-| [`USERLOGIN_LOG`](#userlogin_log) | User login log * |
+| [`BELGELOG`](#belgelog) | Document transaction log |
+| [`BELGEKILIT`](#belgekilit) | Locks of open documents |
+| [`USERLOGIN_LOG`](#userlogin_log) | User login log |
 | [`WEBENT_LOG_TABLE`](#webent_log_table) | Web integration change log |
-| [`OFFLINE_UPDATE_LOG`](#offline_update_log) | Offline synchronisation log * |
-| [`FRANCHISESYNC`](#franchisesync) | Franchise synchronisation records * |
-| [`DOKUMAN_KAYIT`](#dokuman_kayit) | Documents attached to records * |
-| [`EVENTS`](#events) | Calendar events * |
-| [`RESOURCES`](#resources) | Calendar resources (people, vehicles and so on) * |
+| [`OFFLINE_UPDATE_LOG`](#offline_update_log) | Offline synchronisation log |
+| [`FRANCHISESYNC`](#franchisesync) | Franchise synchronisation records |
+| [`DOKUMAN_KAYIT`](#dokuman_kayit) | Documents attached to records |
+| [`EVENTS`](#events) | Calendar events |
+| [`RESOURCES`](#resources) | Calendar resources (people, vehicles and so on) |
 
 ## AYAR
 
@@ -67,9 +67,7 @@ Program settings
 
 ## SUBE_AYAR
 
-Branches and their settings *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Branches and their settings
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -137,9 +135,7 @@ Custom field definitions
 
 ## KULLANICI_OZELRAPOR
 
-Custom reports of a user *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Custom reports of a user
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -190,9 +186,7 @@ Record change log
 
 ## BELGELOG
 
-Document transaction log *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Document transaction log
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -212,9 +206,7 @@ Document transaction log *
 
 ## BELGEKILIT
 
-Locks of open documents *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Locks of open documents
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -230,9 +222,7 @@ Locks of open documents *
 
 ## USERLOGIN_LOG
 
-User login log *
-
-> This table was seen in only one source; check its name and fields in your installation.
+User login log
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -266,9 +256,7 @@ Web integration change log
 
 ## OFFLINE_UPDATE_LOG
 
-Offline synchronisation log *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Offline synchronisation log
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -286,9 +274,7 @@ Offline synchronisation log *
 
 ## FRANCHISESYNC
 
-Franchise synchronisation records *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Franchise synchronisation records
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -303,9 +289,7 @@ Franchise synchronisation records *
 
 ## DOKUMAN_KAYIT
 
-Documents attached to records *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Documents attached to records
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -343,9 +327,7 @@ Documents attached to records *
 
 ## EVENTS
 
-Calendar events *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Calendar events
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -382,9 +364,7 @@ Calendar events *
 
 ## RESOURCES
 
-Calendar resources (people, vehicles and so on) *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Calendar resources (people, vehicles and so on)
 
 > The field list is not complete; only fields with a clear meaning are listed.
 

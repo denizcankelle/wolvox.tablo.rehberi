@@ -4,52 +4,50 @@
 
 | Table | Description |
 |---|---|
-| [`BASIT_URETIM`](#basit_uretim) | Simple production slips * |
-| [`BASIT_URETIMHR`](#basit_uretimhr) | Lines of a simple production slip * |
-| [`BASIT_URETIM_PRC`](#basit_uretim_prc) | Splitting slips in simple production * |
-| [`BASIT_URETIM_PRC_KAYNAK`](#basit_uretim_prc_kaynak) | Source items that are split * |
-| [`BASIT_URETIM_PRC_HEDEF`](#basit_uretim_prc_hedef) | Items produced by splitting * |
-| [`MRP_EMIRLERI`](#mrp_emirleri) | Production orders * |
-| [`MRP_EMIRLERI_DETAY`](#mrp_emirleri_detay) | Lines of a production order * |
-| [`MRP_EMIRLERI_DETAY_ESLESTIRME`](#mrp_emirleri_detay_eslestirme) | Line matching of a production order * |
-| [`MRP_EMIRLERI_SIPARIS_DETAY`](#mrp_emirleri_siparis_detay) | Sales order links of a production order * |
-| [`MRP_EMIRLERI_OPERASYON`](#mrp_emirleri_operasyon) | Operations of a production order * |
-| [`MRP_EMIRLERI_MAKINE`](#mrp_emirleri_makine) | Machines used in a production order * |
-| [`MRP_EMIRLERI_IS_EMRI`](#mrp_emirleri_is_emri) | Work orders * |
-| [`MRP_EMIRLERI_IS_EMRI_DETAY`](#mrp_emirleri_is_emri_detay) | Lines of a work order * |
-| [`MRP_EMIRLERI_EKMALIYET`](#mrp_emirleri_ekmaliyet) | Additional costs of a production order * |
-| [`MRP_EMIRLERI_FASON`](#mrp_emirleri_fason) | Subcontracting records * |
-| [`MRP_EMIRLERI_FASON_GIDEN`](#mrp_emirleri_fason_giden) | Items sent to a subcontractor * |
-| [`MRP_EMIRLERI_FASON_GELEN`](#mrp_emirleri_fason_gelen) | Items received from a subcontractor * |
-| [`MRP_EMIRLERI_FASON_STOK`](#mrp_emirleri_fason_stok) | Items held by a subcontractor * |
-| [`MRP_EMIRLERI_GANTT`](#mrp_emirleri_gantt) | Production plan (Gantt) * |
-| [`MRP_EMIRLERI_GANTT_DETAY`](#mrp_emirleri_gantt_detay) | Lines of a production plan * |
-| [`MRP_EMIRLERI_GANTT_KZAMAN`](#mrp_emirleri_gantt_kzaman) | Lost time in a production plan * |
-| [`MRP_EMIRLERI_HURDA`](#mrp_emirleri_hurda) | Expected scrap of a production order * |
-| [`MRP_EMIRLERI_HURDA_SONUC`](#mrp_emirleri_hurda_sonuc) | Actual scrap of a production order * |
-| [`MRP_EMIRLERI_KALITE`](#mrp_emirleri_kalite) | Quality checks of a production order * |
-| [`MRP_EMIRLERI_KALITE_SONUCLAR`](#mrp_emirleri_kalite_sonuclar) | Quality check results * |
-| [`MRP_EMIRLERI_VERSIYON`](#mrp_emirleri_versiyon) | Production order versions * |
-| [`MRP_HAMMADDE_GIRIS`](#mrp_hammadde_giris) | Raw material input to production * |
-| [`MRP_IS_MERKEZI`](#mrp_is_merkezi) | Work centres * |
-| [`MRP_MAKINE`](#mrp_makine) | Machines * |
-| [`MRP_MAKINE_PERSONEL`](#mrp_makine_personel) | Staff working on a machine * |
-| [`MRP_MAKINE_STOK`](#mrp_makine_stok) | Items produced on a machine * |
-| [`MRP_MAKINE_BAKIM_TANIM`](#mrp_makine_bakim_tanim) | Machine maintenance definitions * |
-| [`MRP_MAKINE_BAKIM_HRK`](#mrp_makine_bakim_hrk) | Machine maintenance records * |
-| [`MRP_OPERASYON`](#mrp_operasyon) | Operations * |
-| [`MRP_DURUS_TANIMLARI`](#mrp_durus_tanimlari) | Downtime reason definitions * |
-| [`MRP_KAYIP_ZAMAN`](#mrp_kayip_zaman) | Lost time records * |
-| [`MRP_MESAI_TAKVIMI`](#mrp_mesai_takvimi) | Working calendar * |
-| [`MRP_MOLA`](#mrp_mola) | Breaks * |
-| [`STOK_MRP_KK`](#stok_mrp_kk) | Production quality check definitions of an item * |
-| [`URETIM_SERILOT`](#uretim_serilot) | Serial and lot numbers of production * |
+| [`BASIT_URETIM`](#basit_uretim) | Simple production slips |
+| [`BASIT_URETIMHR`](#basit_uretimhr) | Lines of a simple production slip |
+| [`BASIT_URETIM_PRC`](#basit_uretim_prc) | Splitting slips in simple production |
+| [`BASIT_URETIM_PRC_KAYNAK`](#basit_uretim_prc_kaynak) | Source items that are split |
+| [`BASIT_URETIM_PRC_HEDEF`](#basit_uretim_prc_hedef) | Items produced by splitting |
+| [`MRP_EMIRLERI`](#mrp_emirleri) | Production orders |
+| [`MRP_EMIRLERI_DETAY`](#mrp_emirleri_detay) | Lines of a production order |
+| [`MRP_EMIRLERI_DETAY_ESLESTIRME`](#mrp_emirleri_detay_eslestirme) | Line matching of a production order |
+| [`MRP_EMIRLERI_SIPARIS_DETAY`](#mrp_emirleri_siparis_detay) | Sales order links of a production order |
+| [`MRP_EMIRLERI_OPERASYON`](#mrp_emirleri_operasyon) | Operations of a production order |
+| [`MRP_EMIRLERI_MAKINE`](#mrp_emirleri_makine) | Machines used in a production order |
+| [`MRP_EMIRLERI_IS_EMRI`](#mrp_emirleri_is_emri) | Work orders |
+| [`MRP_EMIRLERI_IS_EMRI_DETAY`](#mrp_emirleri_is_emri_detay) | Lines of a work order |
+| [`MRP_EMIRLERI_EKMALIYET`](#mrp_emirleri_ekmaliyet) | Additional costs of a production order |
+| [`MRP_EMIRLERI_FASON`](#mrp_emirleri_fason) | Subcontracting records |
+| [`MRP_EMIRLERI_FASON_GIDEN`](#mrp_emirleri_fason_giden) | Items sent to a subcontractor |
+| [`MRP_EMIRLERI_FASON_GELEN`](#mrp_emirleri_fason_gelen) | Items received from a subcontractor |
+| [`MRP_EMIRLERI_FASON_STOK`](#mrp_emirleri_fason_stok) | Items held by a subcontractor |
+| [`MRP_EMIRLERI_GANTT`](#mrp_emirleri_gantt) | Production plan (Gantt) |
+| [`MRP_EMIRLERI_GANTT_DETAY`](#mrp_emirleri_gantt_detay) | Lines of a production plan |
+| [`MRP_EMIRLERI_GANTT_KZAMAN`](#mrp_emirleri_gantt_kzaman) | Lost time in a production plan |
+| [`MRP_EMIRLERI_HURDA`](#mrp_emirleri_hurda) | Expected scrap of a production order |
+| [`MRP_EMIRLERI_HURDA_SONUC`](#mrp_emirleri_hurda_sonuc) | Actual scrap of a production order |
+| [`MRP_EMIRLERI_KALITE`](#mrp_emirleri_kalite) | Quality checks of a production order |
+| [`MRP_EMIRLERI_KALITE_SONUCLAR`](#mrp_emirleri_kalite_sonuclar) | Quality check results |
+| [`MRP_EMIRLERI_VERSIYON`](#mrp_emirleri_versiyon) | Production order versions |
+| [`MRP_HAMMADDE_GIRIS`](#mrp_hammadde_giris) | Raw material input to production |
+| [`MRP_IS_MERKEZI`](#mrp_is_merkezi) | Work centres |
+| [`MRP_MAKINE`](#mrp_makine) | Machines |
+| [`MRP_MAKINE_PERSONEL`](#mrp_makine_personel) | Staff working on a machine |
+| [`MRP_MAKINE_STOK`](#mrp_makine_stok) | Items produced on a machine |
+| [`MRP_MAKINE_BAKIM_TANIM`](#mrp_makine_bakim_tanim) | Machine maintenance definitions |
+| [`MRP_MAKINE_BAKIM_HRK`](#mrp_makine_bakim_hrk) | Machine maintenance records |
+| [`MRP_OPERASYON`](#mrp_operasyon) | Operations |
+| [`MRP_DURUS_TANIMLARI`](#mrp_durus_tanimlari) | Downtime reason definitions |
+| [`MRP_KAYIP_ZAMAN`](#mrp_kayip_zaman) | Lost time records |
+| [`MRP_MESAI_TAKVIMI`](#mrp_mesai_takvimi) | Working calendar |
+| [`MRP_MOLA`](#mrp_mola) | Breaks |
+| [`STOK_MRP_KK`](#stok_mrp_kk) | Production quality check definitions of an item |
+| [`URETIM_SERILOT`](#uretim_serilot) | Serial and lot numbers of production |
 
 ## BASIT_URETIM
 
-Simple production slips *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Simple production slips
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -89,9 +87,7 @@ Simple production slips *
 
 ## BASIT_URETIMHR
 
-Lines of a simple production slip *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lines of a simple production slip
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -135,9 +131,7 @@ Lines of a simple production slip *
 
 ## BASIT_URETIM_PRC
 
-Splitting slips in simple production *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Splitting slips in simple production
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -168,9 +162,7 @@ Splitting slips in simple production *
 
 ## BASIT_URETIM_PRC_KAYNAK
 
-Source items that are split *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Source items that are split
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -207,9 +199,7 @@ Source items that are split *
 
 ## BASIT_URETIM_PRC_HEDEF
 
-Items produced by splitting *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Items produced by splitting
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -245,9 +235,7 @@ Items produced by splitting *
 
 ## MRP_EMIRLERI
 
-Production orders *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Production orders
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -289,9 +277,7 @@ Production orders *
 
 ## MRP_EMIRLERI_DETAY
 
-Lines of a production order *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lines of a production order
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -342,9 +328,7 @@ Lines of a production order *
 
 ## MRP_EMIRLERI_DETAY_ESLESTIRME
 
-Line matching of a production order *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Line matching of a production order
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -365,9 +349,7 @@ Line matching of a production order *
 
 ## MRP_EMIRLERI_SIPARIS_DETAY
 
-Sales order links of a production order *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Sales order links of a production order
 
 **Primary key:** `BLKODU`
 
@@ -389,9 +371,7 @@ Sales order links of a production order *
 
 ## MRP_EMIRLERI_OPERASYON
 
-Operations of a production order *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Operations of a production order
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -414,9 +394,7 @@ Operations of a production order *
 
 ## MRP_EMIRLERI_MAKINE
 
-Machines used in a production order *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Machines used in a production order
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -451,9 +429,7 @@ Machines used in a production order *
 
 ## MRP_EMIRLERI_IS_EMRI
 
-Work orders *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Work orders
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -475,9 +451,7 @@ Work orders *
 
 ## MRP_EMIRLERI_IS_EMRI_DETAY
 
-Lines of a work order *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lines of a work order
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -528,9 +502,7 @@ Lines of a work order *
 
 ## MRP_EMIRLERI_EKMALIYET
 
-Additional costs of a production order *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Additional costs of a production order
 
 **Primary key:** `BLKODU`
 
@@ -551,9 +523,7 @@ Additional costs of a production order *
 
 ## MRP_EMIRLERI_FASON
 
-Subcontracting records *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Subcontracting records
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -587,9 +557,7 @@ Subcontracting records *
 
 ## MRP_EMIRLERI_FASON_GIDEN
 
-Items sent to a subcontractor *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Items sent to a subcontractor
 
 **Primary key:** `BLKODU`
 
@@ -617,9 +585,7 @@ Items sent to a subcontractor *
 
 ## MRP_EMIRLERI_FASON_GELEN
 
-Items received from a subcontractor *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Items received from a subcontractor
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -648,9 +614,7 @@ Items received from a subcontractor *
 
 ## MRP_EMIRLERI_FASON_STOK
 
-Items held by a subcontractor *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Items held by a subcontractor
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -682,9 +646,7 @@ Items held by a subcontractor *
 
 ## MRP_EMIRLERI_GANTT
 
-Production plan (Gantt) *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Production plan (Gantt)
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -724,9 +686,7 @@ Production plan (Gantt) *
 
 ## MRP_EMIRLERI_GANTT_DETAY
 
-Lines of a production plan *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lines of a production plan
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -763,9 +723,7 @@ Lines of a production plan *
 
 ## MRP_EMIRLERI_GANTT_KZAMAN
 
-Lost time in a production plan *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lost time in a production plan
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -789,9 +747,7 @@ Lost time in a production plan *
 
 ## MRP_EMIRLERI_HURDA
 
-Expected scrap of a production order *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Expected scrap of a production order
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -818,9 +774,7 @@ Expected scrap of a production order *
 
 ## MRP_EMIRLERI_HURDA_SONUC
 
-Actual scrap of a production order *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Actual scrap of a production order
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -851,9 +805,7 @@ Actual scrap of a production order *
 
 ## MRP_EMIRLERI_KALITE
 
-Quality checks of a production order *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Quality checks of a production order
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -881,9 +833,7 @@ Quality checks of a production order *
 
 ## MRP_EMIRLERI_KALITE_SONUCLAR
 
-Quality check results *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Quality check results
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -908,9 +858,7 @@ Quality check results *
 
 ## MRP_EMIRLERI_VERSIYON
 
-Production order versions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Production order versions
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -938,9 +886,7 @@ Production order versions *
 
 ## MRP_HAMMADDE_GIRIS
 
-Raw material input to production *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Raw material input to production
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -968,9 +914,7 @@ Raw material input to production *
 
 ## MRP_IS_MERKEZI
 
-Work centres *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Work centres
 
 **Primary key:** `BLKODU`
 
@@ -985,9 +929,7 @@ Work centres *
 
 ## MRP_MAKINE
 
-Machines *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Machines
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1007,9 +949,7 @@ Machines *
 
 ## MRP_MAKINE_PERSONEL
 
-Staff working on a machine *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Staff working on a machine
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1033,9 +973,7 @@ Staff working on a machine *
 
 ## MRP_MAKINE_STOK
 
-Items produced on a machine *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Items produced on a machine
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1064,9 +1002,7 @@ Items produced on a machine *
 
 ## MRP_MAKINE_BAKIM_TANIM
 
-Machine maintenance definitions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Machine maintenance definitions
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1091,9 +1027,7 @@ Machine maintenance definitions *
 
 ## MRP_MAKINE_BAKIM_HRK
 
-Machine maintenance records *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Machine maintenance records
 
 **Primary key:** `BLKODU`
 
@@ -1119,9 +1053,7 @@ Machine maintenance records *
 
 ## MRP_OPERASYON
 
-Operations *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Operations
 
 **Primary key:** `BLKODU`
 
@@ -1137,9 +1069,7 @@ Operations *
 
 ## MRP_DURUS_TANIMLARI
 
-Downtime reason definitions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Downtime reason definitions
 
 **Primary key:** `BLKODU`
 
@@ -1152,9 +1082,7 @@ Downtime reason definitions *
 
 ## MRP_KAYIP_ZAMAN
 
-Lost time records *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lost time records
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1172,9 +1100,7 @@ Lost time records *
 
 ## MRP_MESAI_TAKVIMI
 
-Working calendar *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Working calendar
 
 **Primary key:** `BLKODU`
 
@@ -1189,9 +1115,7 @@ Working calendar *
 
 ## MRP_MOLA
 
-Breaks *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Breaks
 
 **Primary key:** `BLKODU`
 
@@ -1206,9 +1130,7 @@ Breaks *
 
 ## STOK_MRP_KK
 
-Production quality check definitions of an item *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Production quality check definitions of an item
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -1232,9 +1154,7 @@ Production quality check definitions of an item *
 
 ## URETIM_SERILOT
 
-Serial and lot numbers of production *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Serial and lot numbers of production
 
 > The field list is not complete; only fields with a clear meaning are listed.
 

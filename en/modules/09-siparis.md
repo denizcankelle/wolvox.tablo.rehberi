@@ -10,15 +10,15 @@
 | [`SIPARIS_DURUM_TANIM`](#siparis_durum_tanim) | Order status definitions |
 | [`SIPARIS_KDV`](#siparis_kdv) | Order totals by VAT rate |
 | [`SIPARIS_KUR`](#siparis_kur) | Exchange rates used on an order |
-| [`SIPARIS_SERINO`](#siparis_serino) | Serial numbers of an order line * |
-| [`SIPARISHR_URETIM_DETAY`](#siparishr_uretim_detay) | Production details of an order line * |
+| [`SIPARIS_SERINO`](#siparis_serino) | Serial numbers of an order line |
+| [`SIPARISHR_URETIM_DETAY`](#siparishr_uretim_detay) | Production details of an order line |
 | [`TEKLIF`](#teklif) | Quotation headers |
 | [`TEKLIFHR`](#teklifhr) | Quotation lines |
-| [`TEKLIF_BILGI`](#teklif_bilgi) | Extra details of a quotation * |
+| [`TEKLIF_BILGI`](#teklif_bilgi) | Extra details of a quotation |
 | [`TEKLIF_DURUM_TANIM`](#teklif_durum_tanim) | Quotation status definitions |
 | [`TEKLIF_KDV`](#teklif_kdv) | Quotation totals by VAT rate |
-| [`TEKLIF_KUR`](#teklif_kur) | Exchange rates used on a quotation * |
-| [`TEKLIF_ODEME`](#teklif_odeme) | Payment plan of a quotation * |
+| [`TEKLIF_KUR`](#teklif_kur) | Exchange rates used on a quotation |
+| [`TEKLIF_ODEME`](#teklif_odeme) | Payment plan of a quotation |
 
 ## SIPARIS
 
@@ -411,9 +411,7 @@ Exchange rates used on an order
 
 ## SIPARIS_SERINO
 
-Serial numbers of an order line *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Serial numbers of an order line
 
 **Primary key:** `BLKODU`
 
@@ -446,9 +444,7 @@ Serial numbers of an order line *
 
 ## SIPARISHR_URETIM_DETAY
 
-Production details of an order line *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Production details of an order line
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -724,9 +720,7 @@ Quotation lines
 
 ## TEKLIF_BILGI
 
-Extra details of a quotation *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Extra details of a quotation
 
 **Primary key:** `BLKODU`
 
@@ -794,9 +788,7 @@ Quotation totals by VAT rate
 
 ## TEKLIF_KUR
 
-Exchange rates used on a quotation *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Exchange rates used on a quotation
 
 **Primary key:** `BLKODU`
 
@@ -818,9 +810,7 @@ Exchange rates used on a quotation *
 
 ## TEKLIF_ODEME
 
-Payment plan of a quotation *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Payment plan of a quotation
 
 **Primary key:** `BLKODU`
 

@@ -4,41 +4,39 @@
 
 | Table | Description |
 |---|---|
-| [`ADISYONFIS`](#adisyonfis) | Restaurant bills * |
-| [`ADISYONHAREKET`](#adisyonhareket) | Item lines of a restaurant bill * |
-| [`ADISYONODEME`](#adisyonodeme) | Restaurant bill payments * |
-| [`ADISYONODEMEHR`](#adisyonodemehr) | Lines of a restaurant bill payment * |
-| [`ADISYONCARIHR`](#adisyoncarihr) | Account movements of a restaurant bill * |
-| [`ADISYONSTOKDETAY`](#adisyonstokdetay) | Details of restaurant items * |
-| [`ADISYONBUTON`](#adisyonbuton) | Item buttons on the sales screen * |
-| [`ADISYONHAREKETPRINT`](#adisyonhareketprint) | Print queue of restaurant bill lines * |
-| [`ADISYONMUTFAKPRINT`](#adisyonmutfakprint) | Kitchen printer definitions * |
-| [`ADISYON_MUTFAK`](#adisyon_mutfak) | Kitchen screen records * |
-| [`ADISYON_MUTFAK_MESAJ`](#adisyon_mutfak_mesaj) | Messages sent to the kitchen * |
-| [`ADISYON_FISTIPI`](#adisyon_fistipi) | Restaurant bill types * |
-| [`ADISYON_BOLUM_ESLESME`](#adisyon_bolum_eslesme) | Section matching * |
-| [`ADISYON_DISKO_FIYAT`](#adisyon_disko_fiyat) | Special prices by time or day * |
-| [`ADISYON_REZERVASYON`](#adisyon_rezervasyon) | Table reservations * |
-| [`ADISYON_REZERVASYON_MASA`](#adisyon_rezervasyon_masa) | Tables of a reservation * |
-| [`MASA`](#masa) | Tables in the restaurant * |
-| [`MASA_SURE_TARIFE`](#masa_sure_tarife) | Time-based table tariffs * |
-| [`HHOURS_TANIM`](#hhours_tanim) | Happy hour definitions * |
-| [`HHOURS_INDIRIM`](#hhours_indirim) | Happy hour discounts * |
-| [`HHOURS_FISKOSUL`](#hhours_fiskosul) | Bill conditions of a happy hour * |
-| [`HHOURS_KAMPKOSUL`](#hhours_kampkosul) | Campaign conditions of a happy hour * |
-| [`HHOURS_HAREKET`](#hhours_hareket) | Happy hour movements * |
-| [`EADISYONHR`](#eadisyonhr) | E-bill movements * |
-| [`KURYEHAKEDIS`](#kuryehakedis) | Courier earnings * |
-| [`KURYEPARATESLIM`](#kuryeparateslim) | Cash handed over by couriers * |
-| [`YSURUN`](#ysurun) | Food delivery site items * |
-| [`YSURUNDETAY`](#ysurundetay) | Food delivery site item details * |
-| [`YSURUNESLESME`](#ysuruneslesme) | Food delivery site item matching * |
+| [`ADISYONFIS`](#adisyonfis) | Restaurant bills |
+| [`ADISYONHAREKET`](#adisyonhareket) | Item lines of a restaurant bill |
+| [`ADISYONODEME`](#adisyonodeme) | Restaurant bill payments |
+| [`ADISYONODEMEHR`](#adisyonodemehr) | Lines of a restaurant bill payment |
+| [`ADISYONCARIHR`](#adisyoncarihr) | Account movements of a restaurant bill |
+| [`ADISYONSTOKDETAY`](#adisyonstokdetay) | Details of restaurant items |
+| [`ADISYONBUTON`](#adisyonbuton) | Item buttons on the sales screen |
+| [`ADISYONHAREKETPRINT`](#adisyonhareketprint) | Print queue of restaurant bill lines |
+| [`ADISYONMUTFAKPRINT`](#adisyonmutfakprint) | Kitchen printer definitions |
+| [`ADISYON_MUTFAK`](#adisyon_mutfak) | Kitchen screen records |
+| [`ADISYON_MUTFAK_MESAJ`](#adisyon_mutfak_mesaj) | Messages sent to the kitchen |
+| [`ADISYON_FISTIPI`](#adisyon_fistipi) | Restaurant bill types |
+| [`ADISYON_BOLUM_ESLESME`](#adisyon_bolum_eslesme) | Section matching |
+| [`ADISYON_DISKO_FIYAT`](#adisyon_disko_fiyat) | Special prices by time or day |
+| [`ADISYON_REZERVASYON`](#adisyon_rezervasyon) | Table reservations |
+| [`ADISYON_REZERVASYON_MASA`](#adisyon_rezervasyon_masa) | Tables of a reservation |
+| [`MASA`](#masa) | Tables in the restaurant |
+| [`MASA_SURE_TARIFE`](#masa_sure_tarife) | Time-based table tariffs |
+| [`HHOURS_TANIM`](#hhours_tanim) | Happy hour definitions |
+| [`HHOURS_INDIRIM`](#hhours_indirim) | Happy hour discounts |
+| [`HHOURS_FISKOSUL`](#hhours_fiskosul) | Bill conditions of a happy hour |
+| [`HHOURS_KAMPKOSUL`](#hhours_kampkosul) | Campaign conditions of a happy hour |
+| [`HHOURS_HAREKET`](#hhours_hareket) | Happy hour movements |
+| [`EADISYONHR`](#eadisyonhr) | E-bill movements |
+| [`KURYEHAKEDIS`](#kuryehakedis) | Courier earnings |
+| [`KURYEPARATESLIM`](#kuryeparateslim) | Cash handed over by couriers |
+| [`YSURUN`](#ysurun) | Food delivery site items |
+| [`YSURUNDETAY`](#ysurundetay) | Food delivery site item details |
+| [`YSURUNESLESME`](#ysuruneslesme) | Food delivery site item matching |
 
 ## ADISYONFIS
 
-Restaurant bills *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Restaurant bills
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -99,9 +97,7 @@ Restaurant bills *
 
 ## ADISYONHAREKET
 
-Item lines of a restaurant bill *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Item lines of a restaurant bill
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -152,9 +148,7 @@ Item lines of a restaurant bill *
 
 ## ADISYONODEME
 
-Restaurant bill payments *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Restaurant bill payments
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -187,9 +181,7 @@ Restaurant bill payments *
 
 ## ADISYONODEMEHR
 
-Lines of a restaurant bill payment *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lines of a restaurant bill payment
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -211,9 +203,7 @@ Lines of a restaurant bill payment *
 
 ## ADISYONCARIHR
 
-Account movements of a restaurant bill *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Account movements of a restaurant bill
 
 **Primary key:** `BLKODU`
 
@@ -252,9 +242,7 @@ Account movements of a restaurant bill *
 
 ## ADISYONSTOKDETAY
 
-Details of restaurant items *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Details of restaurant items
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -285,9 +273,7 @@ Details of restaurant items *
 
 ## ADISYONBUTON
 
-Item buttons on the sales screen *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Item buttons on the sales screen
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -320,9 +306,7 @@ Item buttons on the sales screen *
 
 ## ADISYONHAREKETPRINT
 
-Print queue of restaurant bill lines *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Print queue of restaurant bill lines
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -350,9 +334,7 @@ Print queue of restaurant bill lines *
 
 ## ADISYONMUTFAKPRINT
 
-Kitchen printer definitions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Kitchen printer definitions
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -376,9 +358,7 @@ Kitchen printer definitions *
 
 ## ADISYON_MUTFAK
 
-Kitchen screen records *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Kitchen screen records
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -403,9 +383,7 @@ Kitchen screen records *
 
 ## ADISYON_MUTFAK_MESAJ
 
-Messages sent to the kitchen *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Messages sent to the kitchen
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -428,9 +406,7 @@ Messages sent to the kitchen *
 
 ## ADISYON_FISTIPI
 
-Restaurant bill types *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Restaurant bill types
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -461,9 +437,7 @@ Restaurant bill types *
 
 ## ADISYON_BOLUM_ESLESME
 
-Section matching *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Section matching
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -479,9 +453,7 @@ Section matching *
 
 ## ADISYON_DISKO_FIYAT
 
-Special prices by time or day *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Special prices by time or day
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -518,7 +490,7 @@ Special prices by time or day *
 | `GRUP_8` | varchar | 20 | Group 8 |
 | `GRUP_9` | varchar | 20 | Group 9 |
 | `GRUP_10` | varchar | 20 | Group 10 |
-| `BLSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
+| `BLSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) * |
 
 **Related tables**
 
@@ -528,9 +500,7 @@ Special prices by time or day *
 
 ## ADISYON_REZERVASYON
 
-Table reservations *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Table reservations
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -563,9 +533,7 @@ Table reservations *
 
 ## ADISYON_REZERVASYON_MASA
 
-Tables of a reservation *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Tables of a reservation
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -587,9 +555,7 @@ Tables of a reservation *
 
 ## MASA
 
-Tables in the restaurant *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Tables in the restaurant
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -617,9 +583,7 @@ Tables in the restaurant *
 
 ## MASA_SURE_TARIFE
 
-Time-based table tariffs *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Time-based table tariffs
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -653,9 +617,7 @@ Time-based table tariffs *
 
 ## HHOURS_TANIM
 
-Happy hour definitions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Happy hour definitions
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -705,9 +667,7 @@ Happy hour definitions *
 
 ## HHOURS_INDIRIM
 
-Happy hour discounts *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Happy hour discounts
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -726,9 +686,7 @@ Happy hour discounts *
 
 ## HHOURS_FISKOSUL
 
-Bill conditions of a happy hour *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Bill conditions of a happy hour
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -747,9 +705,7 @@ Bill conditions of a happy hour *
 
 ## HHOURS_KAMPKOSUL
 
-Campaign conditions of a happy hour *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Campaign conditions of a happy hour
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -767,9 +723,7 @@ Campaign conditions of a happy hour *
 
 ## HHOURS_HAREKET
 
-Happy hour movements *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Happy hour movements
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -795,9 +749,7 @@ Happy hour movements *
 
 ## EADISYONHR
 
-E-bill movements *
-
-> This table was seen in only one source; check its name and fields in your installation.
+E-bill movements
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -828,9 +780,7 @@ E-bill movements *
 
 ## KURYEHAKEDIS
 
-Courier earnings *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Courier earnings
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -847,9 +797,7 @@ Courier earnings *
 
 ## KURYEPARATESLIM
 
-Cash handed over by couriers *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Cash handed over by couriers
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -866,9 +814,7 @@ Cash handed over by couriers *
 
 ## YSURUN
 
-Food delivery site items *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Food delivery site items
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -888,9 +834,7 @@ Food delivery site items *
 
 ## YSURUNDETAY
 
-Food delivery site item details *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Food delivery site item details
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -913,9 +857,7 @@ Food delivery site item details *
 
 ## YSURUNESLESME
 
-Food delivery site item matching *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Food delivery site item matching
 
 > The field list is not complete; only fields with a clear meaning are listed.
 

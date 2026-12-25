@@ -6,7 +6,7 @@
 |---|---|---|
 | [`EFATURA_AYAR`](#efatura_ayar) | e-Belge (e-Fatura, e-Arşiv, e-İrsaliye) ayarları | 7 |
 | [`EFATURA_FIRMA`](#efatura_firma) | e-Fatura kayıtlı kullanıcı listesi | 5 |
-| [`EIRSALIYE_FIRMA`](#eirsaliye_firma) | e-İrsaliye kayıtlı kullanıcı listesi * | 5 |
+| [`EIRSALIYE_FIRMA`](#eirsaliye_firma) | e-İrsaliye kayıtlı kullanıcı listesi | 5 |
 | [`EFATURA_ESLESTIRME`](#efatura_eslestirme) | Gelen e-Fatura eşleştirme tanımları | 10 |
 | [`EFATURA_ESL_DETAY1`](#efatura_esl_detay1) | e-Fatura eşleştirmesinin birinci düzey ayrıntıları | 2 |
 | [`EFATURA_ESL_DETAY2`](#efatura_esl_detay2) | e-Fatura eşleştirmesinin ikinci düzey ayrıntıları | 7 |
@@ -50,9 +50,7 @@ e-Fatura kayıtlı kullanıcı listesi
 
 ## EIRSALIYE_FIRMA
 
-e-İrsaliye kayıtlı kullanıcı listesi *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+e-İrsaliye kayıtlı kullanıcı listesi
 
 **Birincil anahtar:** `BLKODU`
 

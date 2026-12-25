@@ -8,24 +8,24 @@
 | [`STOK_FIYAT_TANIM`](#stok_fiyat_tanim) | Price definitions (price 1, price 2 and so on) |
 | [`STOK_FIYAT_LISTE`](#stok_fiyat_liste) | Dated price lists |
 | [`STOK_FIYAT_LISTE_DT`](#stok_fiyat_liste_dt) | Item lines of a price list |
-| [`STOK_FIYAT_LISTE_VARSAYILAN`](#stok_fiyat_liste_varsayilan) | Default price list choices * |
+| [`STOK_FIYAT_LISTE_VARSAYILAN`](#stok_fiyat_liste_varsayilan) | Default price list choices |
 | [`STOK_FIYAT_DEGISIM_LOG`](#stok_fiyat_degisim_log) | Price change history |
-| [`STOK_ISKONTO`](#stok_iskonto) | Discount definitions * |
-| [`STOK_ISKONTO_DETAY`](#stok_iskonto_detay) | Lines of a discount definition * |
-| [`STOK_ISK_KIST`](#stok_isk_kist) | Discount restrictions * |
-| [`STOK_ISK_KIST_DETAY`](#stok_isk_kist_detay) | Lines of a discount restriction * |
-| [`KAMPANYA`](#kampanya) | Campaigns * |
-| [`KAMPANYA_MUSTERI`](#kampanya_musteri) | Customers covered by a campaign * |
-| [`PROMOSYON_TANIM`](#promosyon_tanim) | Promotions * |
-| [`PROMOSYON_TANIM_URUN`](#promosyon_tanim_urun) | Items given in a promotion * |
-| [`PROMOSYON_TANIM_SATIS_SART`](#promosyon_tanim_satis_sart) | Sales conditions of a promotion * |
-| [`PROMOSYON_SATIS`](#promosyon_satis) | Sales where a promotion was applied * |
-| [`PROMOSYON_SATIS_DT`](#promosyon_satis_dt) | Lines of a sale with a promotion * |
-| [`BONUS_TANIM`](#bonus_tanim) | Bonus (points) definitions * |
-| [`BONUS_TANIM_KADEME`](#bonus_tanim_kademe) | Tiers of a bonus definition * |
-| [`BONUSHR`](#bonushr) | Bonus earning and spending movements * |
-| [`HEDIYE_KART`](#hediye_kart) | Gift cards * |
-| [`VADEORANLARI`](#vadeoranlari) | Term difference rates * |
+| [`STOK_ISKONTO`](#stok_iskonto) | Discount definitions |
+| [`STOK_ISKONTO_DETAY`](#stok_iskonto_detay) | Lines of a discount definition |
+| [`STOK_ISK_KIST`](#stok_isk_kist) | Discount restrictions |
+| [`STOK_ISK_KIST_DETAY`](#stok_isk_kist_detay) | Lines of a discount restriction |
+| [`KAMPANYA`](#kampanya) | Campaigns |
+| [`KAMPANYA_MUSTERI`](#kampanya_musteri) | Customers covered by a campaign |
+| [`PROMOSYON_TANIM`](#promosyon_tanim) | Promotions |
+| [`PROMOSYON_TANIM_URUN`](#promosyon_tanim_urun) | Items given in a promotion |
+| [`PROMOSYON_TANIM_SATIS_SART`](#promosyon_tanim_satis_sart) | Sales conditions of a promotion |
+| [`PROMOSYON_SATIS`](#promosyon_satis) | Sales where a promotion was applied |
+| [`PROMOSYON_SATIS_DT`](#promosyon_satis_dt) | Lines of a sale with a promotion |
+| [`BONUS_TANIM`](#bonus_tanim) | Bonus (points) definitions |
+| [`BONUS_TANIM_KADEME`](#bonus_tanim_kademe) | Tiers of a bonus definition |
+| [`BONUSHR`](#bonushr) | Bonus earning and spending movements |
+| [`HEDIYE_KART`](#hediye_kart) | Gift cards |
+| [`VADEORANLARI`](#vadeoranlari) | Term difference rates |
 
 ## STOK_FIYAT
 
@@ -80,8 +80,6 @@ Price definitions (price 1, price 2 and so on)
 ## STOK_FIYAT_LISTE
 
 Dated price lists
-
-> The table name also appears in a second source; most of its fields were seen in only one source.
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -143,8 +141,6 @@ Dated price lists
 
 Item lines of a price list
 
-> The table name also appears in a second source; most of its fields were seen in only one source.
-
 > The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
@@ -180,9 +176,7 @@ Item lines of a price list
 
 ## STOK_FIYAT_LISTE_VARSAYILAN
 
-Default price list choices *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Default price list choices
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -226,9 +220,7 @@ Price change history
 
 ## STOK_ISKONTO
 
-Discount definitions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Discount definitions
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -257,9 +249,7 @@ Discount definitions *
 
 ## STOK_ISKONTO_DETAY
 
-Lines of a discount definition *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lines of a discount definition
 
 **Primary key:** `BLKODU`
 
@@ -292,9 +282,7 @@ Lines of a discount definition *
 
 ## STOK_ISK_KIST
 
-Discount restrictions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Discount restrictions
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -322,9 +310,7 @@ Discount restrictions *
 
 ## STOK_ISK_KIST_DETAY
 
-Lines of a discount restriction *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lines of a discount restriction
 
 **Primary key:** `BLKODU`
 
@@ -352,9 +338,7 @@ Lines of a discount restriction *
 
 ## KAMPANYA
 
-Campaigns *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Campaigns
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -378,9 +362,7 @@ Campaigns *
 
 ## KAMPANYA_MUSTERI
 
-Customers covered by a campaign *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Customers covered by a campaign
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -403,9 +385,7 @@ Customers covered by a campaign *
 
 ## PROMOSYON_TANIM
 
-Promotions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Promotions
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -460,9 +440,7 @@ Promotions *
 
 ## PROMOSYON_TANIM_URUN
 
-Items given in a promotion *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Items given in a promotion
 
 **Primary key:** `BLKODU`
 
@@ -493,9 +471,7 @@ Items given in a promotion *
 
 ## PROMOSYON_TANIM_SATIS_SART
 
-Sales conditions of a promotion *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Sales conditions of a promotion
 
 **Primary key:** `BLKODU`
 
@@ -523,9 +499,7 @@ Sales conditions of a promotion *
 
 ## PROMOSYON_SATIS
 
-Sales where a promotion was applied *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Sales where a promotion was applied
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -543,9 +517,7 @@ Sales where a promotion was applied *
 
 ## PROMOSYON_SATIS_DT
 
-Lines of a sale with a promotion *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Lines of a sale with a promotion
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -569,9 +541,7 @@ Lines of a sale with a promotion *
 
 ## BONUS_TANIM
 
-Bonus (points) definitions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Bonus (points) definitions
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -595,9 +565,7 @@ Bonus (points) definitions *
 
 ## BONUS_TANIM_KADEME
 
-Tiers of a bonus definition *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Tiers of a bonus definition
 
 **Primary key:** `BLKODU`
 
@@ -619,9 +587,7 @@ Tiers of a bonus definition *
 
 ## BONUSHR
 
-Bonus earning and spending movements *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Bonus earning and spending movements
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -658,9 +624,7 @@ Bonus earning and spending movements *
 
 ## HEDIYE_KART
 
-Gift cards *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Gift cards
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -692,9 +656,7 @@ Gift cards *
 
 ## VADEORANLARI
 
-Term difference rates *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Term difference rates
 
 > The field list is not complete; only fields with a clear meaning are listed.
 

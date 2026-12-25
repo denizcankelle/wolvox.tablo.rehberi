@@ -2,6 +2,11 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.2.0 (2026-12-25)
+
+- Names were compared with the column list of a Wolvox 9 installation: the `*` mark was removed from 289 tables and 103 fields
+- `*` was added to 2 fields missing from that list: `ADISYON_DISKO_FIYAT.BLSTKODU` and `OTEL_LOG.ESKI_ODA_ADI`
+
 ## 1.1.0 (2026-12-25)
 
 - `STOK_FIYAT_LISTE` and `STOK_FIYAT_LISTE_DT` were found in a second source, so their `*` mark was removed

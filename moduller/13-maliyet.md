@@ -4,26 +4,24 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`MLYMUH_DONEM`](#mlymuh_donem) | Maliyet muhasebesi dönemleri * | 4 |
-| [`MLYMUH_DAGITIM`](#mlymuh_dagitim) | Gider dağıtım tanımları * | 5 |
-| [`MLYMUH_DAGITIM_DETAY`](#mlymuh_dagitim_detay) | Gider dağıtımının satırları * | 4 |
-| [`MLYMUH_GENEL_GIDER`](#mlymuh_genel_gider) | Genel üretim giderleri * | 9 |
-| [`MLYMUH_GENEL_GIDER_HESKODU`](#mlymuh_genel_gider_heskodu) | Genel giderin muhasebe hesapları * | 5 |
-| [`MM_DONEM`](#mm_donem) | Maliyet merkezi dönemleri * | 5 |
-| [`MM_GIDER`](#mm_gider) | Maliyet merkezi giderleri * | 5 |
-| [`MM_GIDER_DETAY`](#mm_gider_detay) | Maliyet merkezi giderinin satırları * | 4 |
-| [`MM_DAGITIM_GIDER`](#mm_dagitim_gider) | Dağıtılan giderler * | 11 |
-| [`MM_DAGITIM_URETIM`](#mm_dagitim_uretim) | Giderin üretimlere dağılımı * | 17 |
-| [`MM_DAGITIM_YEVMIYE`](#mm_dagitim_yevmiye) | Gider dağıtımının yevmiye kayıtları * | 7 |
-| [`MM_ILKMADDE`](#mm_ilkmadde) | İlk madde fişleri * | 11 |
-| [`MM_ILKMADDE_DETAY`](#mm_ilkmadde_detay) | İlk madde fişinin satırları * | 21 |
-| [`MM_ILKMADDE_SERINO`](#mm_ilkmadde_serino) | İlk madde satırının seri numaraları * | 10 |
+| [`MLYMUH_DONEM`](#mlymuh_donem) | Maliyet muhasebesi dönemleri | 4 |
+| [`MLYMUH_DAGITIM`](#mlymuh_dagitim) | Gider dağıtım tanımları | 5 |
+| [`MLYMUH_DAGITIM_DETAY`](#mlymuh_dagitim_detay) | Gider dağıtımının satırları | 4 |
+| [`MLYMUH_GENEL_GIDER`](#mlymuh_genel_gider) | Genel üretim giderleri | 9 |
+| [`MLYMUH_GENEL_GIDER_HESKODU`](#mlymuh_genel_gider_heskodu) | Genel giderin muhasebe hesapları | 5 |
+| [`MM_DONEM`](#mm_donem) | Maliyet merkezi dönemleri | 5 |
+| [`MM_GIDER`](#mm_gider) | Maliyet merkezi giderleri | 5 |
+| [`MM_GIDER_DETAY`](#mm_gider_detay) | Maliyet merkezi giderinin satırları | 4 |
+| [`MM_DAGITIM_GIDER`](#mm_dagitim_gider) | Dağıtılan giderler | 11 |
+| [`MM_DAGITIM_URETIM`](#mm_dagitim_uretim) | Giderin üretimlere dağılımı | 17 |
+| [`MM_DAGITIM_YEVMIYE`](#mm_dagitim_yevmiye) | Gider dağıtımının yevmiye kayıtları | 7 |
+| [`MM_ILKMADDE`](#mm_ilkmadde) | İlk madde fişleri | 11 |
+| [`MM_ILKMADDE_DETAY`](#mm_ilkmadde_detay) | İlk madde fişinin satırları | 21 |
+| [`MM_ILKMADDE_SERINO`](#mm_ilkmadde_serino) | İlk madde satırının seri numaraları | 10 |
 
 ## MLYMUH_DONEM
 
-Maliyet muhasebesi dönemleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Maliyet muhasebesi dönemleri
 
 **Birincil anahtar:** `BLKODU`
 
@@ -38,9 +36,7 @@ Maliyet muhasebesi dönemleri *
 
 ## MLYMUH_DAGITIM
 
-Gider dağıtım tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Gider dağıtım tanımları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -58,9 +54,7 @@ Gider dağıtım tanımları *
 
 ## MLYMUH_DAGITIM_DETAY
 
-Gider dağıtımının satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Gider dağıtımının satırları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -83,9 +77,7 @@ Gider dağıtımının satırları *
 
 ## MLYMUH_GENEL_GIDER
 
-Genel üretim giderleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Genel üretim giderleri
 
 **Birincil anahtar:** `BLKODU`
 
@@ -105,9 +97,7 @@ Genel üretim giderleri *
 
 ## MLYMUH_GENEL_GIDER_HESKODU
 
-Genel giderin muhasebe hesapları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Genel giderin muhasebe hesapları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -129,9 +119,7 @@ Genel giderin muhasebe hesapları *
 
 ## MM_DONEM
 
-Maliyet merkezi dönemleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Maliyet merkezi dönemleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -149,9 +137,7 @@ Maliyet merkezi dönemleri *
 
 ## MM_GIDER
 
-Maliyet merkezi giderleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Maliyet merkezi giderleri
 
 **Birincil anahtar:** `BLKODU`
 
@@ -167,9 +153,7 @@ Maliyet merkezi giderleri *
 
 ## MM_GIDER_DETAY
 
-Maliyet merkezi giderinin satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Maliyet merkezi giderinin satırları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -186,9 +170,7 @@ Maliyet merkezi giderinin satırları *
 
 ## MM_DAGITIM_GIDER
 
-Dağıtılan giderler *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Dağıtılan giderler
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -218,9 +200,7 @@ Dağıtılan giderler *
 
 ## MM_DAGITIM_URETIM
 
-Giderin üretimlere dağılımı *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Giderin üretimlere dağılımı
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -256,9 +236,7 @@ Giderin üretimlere dağılımı *
 
 ## MM_DAGITIM_YEVMIYE
 
-Gider dağıtımının yevmiye kayıtları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Gider dağıtımının yevmiye kayıtları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -278,9 +256,7 @@ Gider dağıtımının yevmiye kayıtları *
 
 ## MM_ILKMADDE
 
-İlk madde fişleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İlk madde fişleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -304,9 +280,7 @@ Gider dağıtımının yevmiye kayıtları *
 
 ## MM_ILKMADDE_DETAY
 
-İlk madde fişinin satırları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İlk madde fişinin satırları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -346,9 +320,7 @@ Gider dağıtımının yevmiye kayıtları *
 
 ## MM_ILKMADDE_SERINO
 
-İlk madde satırının seri numaraları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+İlk madde satırının seri numaraları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 

@@ -9,22 +9,22 @@
 | [`BANKA_ADI`](#banka_adi) | Banks |
 | [`BANKA_HESAP`](#banka_hesap) | Bank accounts |
 | [`BANKAHR`](#bankahr) | Bank movements |
-| [`BANKAHR_GMDETAY`](#bankahr_gmdetay) | General ledger details of a bank movement * |
-| [`BANKAHR_IMPORT`](#bankahr_import) | Account movements imported from the bank * |
-| [`BANKAHR_IMPORT_ACIK`](#bankahr_import_acik) | Description matching for imported bank movements * |
+| [`BANKAHR_GMDETAY`](#bankahr_gmdetay) | General ledger details of a bank movement |
+| [`BANKAHR_IMPORT`](#bankahr_import) | Account movements imported from the bank |
+| [`BANKAHR_IMPORT_ACIK`](#bankahr_import_acik) | Description matching for imported bank movements |
 | [`BANKA_POS_DETAY`](#banka_pos_detay) | POS definitions and commissions |
 | [`BANKA_POS_DETAY_VADE`](#banka_pos_detay_vade) | POS instalment and term rates |
-| [`BANKA_KK_DETAY`](#banka_kk_detay) | Credit card details of a bank * |
-| [`KREDI_KARTI`](#kredi_karti) | Credit cards * |
+| [`BANKA_KK_DETAY`](#banka_kk_detay) | Credit card details of a bank |
+| [`KREDI_KARTI`](#kredi_karti) | Credit cards |
 | [`BANKA_CEKSENET`](#banka_ceksenet) | Cheques and notes given to a bank |
-| [`BANKA_KREDI_KUL`](#banka_kredi_kul) | Bank loans taken * |
-| [`BANKA_KREDI_KUL_DETAY`](#banka_kredi_kul_detay) | Loan repayment plan * |
-| [`BANKA_KREDI_KUL_DETAY_ODEME`](#banka_kredi_kul_detay_odeme) | Loan instalment payments * |
-| [`BANKA_TATIL`](#banka_tatil) | Bank holiday definitions * |
-| [`BANKA_TATIL_DETAY`](#banka_tatil_detay) | Bank holiday dates * |
-| [`FIN_EMIRLER`](#fin_emirler) | Financial orders * |
+| [`BANKA_KREDI_KUL`](#banka_kredi_kul) | Bank loans taken |
+| [`BANKA_KREDI_KUL_DETAY`](#banka_kredi_kul_detay) | Loan repayment plan |
+| [`BANKA_KREDI_KUL_DETAY_ODEME`](#banka_kredi_kul_detay_odeme) | Loan instalment payments |
+| [`BANKA_TATIL`](#banka_tatil) | Bank holiday definitions |
+| [`BANKA_TATIL_DETAY`](#banka_tatil_detay) | Bank holiday dates |
+| [`FIN_EMIRLER`](#fin_emirler) | Financial orders |
 | [`FINANSAL_ANALIZ`](#finansal_analiz) | Financial analysis records |
-| [`PARA_SAYMA`](#para_sayma) | Cash counting breakdown * |
+| [`PARA_SAYMA`](#para_sayma) | Cash counting breakdown |
 | [`HRK_ACIKLAMA`](#hrk_aciklama) | Movement description definitions |
 
 ## KASA
@@ -169,7 +169,7 @@ Bank accounts
 | `KAPANIS_TARIHI` | timestamp |  | Closing date |
 | `SWIFT` | varchar | 25 | SWIFT code |
 | `MUH_KODU_CEK_TEMINAT` | varchar | 30 | Ledger account code for cheques as guarantee |
-| `NOT_1` | varchar | 150 | Note 1 * |
+| `NOT_1` | varchar | 150 | Note 1 |
 
 ## BANKAHR
 
@@ -224,9 +224,7 @@ Bank movements
 
 ## BANKAHR_GMDETAY
 
-General ledger details of a bank movement *
-
-> This table was seen in only one source; check its name and fields in your installation.
+General ledger details of a bank movement
 
 **Primary key:** `BLKODU`
 
@@ -247,9 +245,7 @@ General ledger details of a bank movement *
 
 ## BANKAHR_IMPORT
 
-Account movements imported from the bank *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Account movements imported from the bank
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -271,9 +267,7 @@ Account movements imported from the bank *
 
 ## BANKAHR_IMPORT_ACIK
 
-Description matching for imported bank movements *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Description matching for imported bank movements
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -353,9 +347,7 @@ POS instalment and term rates
 
 ## BANKA_KK_DETAY
 
-Credit card details of a bank *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Credit card details of a bank
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -377,9 +369,7 @@ Credit card details of a bank *
 
 ## KREDI_KARTI
 
-Credit cards *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Credit cards
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -425,9 +415,7 @@ Cheques and notes given to a bank
 
 ## BANKA_KREDI_KUL
 
-Bank loans taken *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Bank loans taken
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -461,9 +449,7 @@ Bank loans taken *
 
 ## BANKA_KREDI_KUL_DETAY
 
-Loan repayment plan *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Loan repayment plan
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -497,9 +483,7 @@ Loan repayment plan *
 
 ## BANKA_KREDI_KUL_DETAY_ODEME
 
-Loan instalment payments *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Loan instalment payments
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -526,9 +510,7 @@ Loan instalment payments *
 
 ## BANKA_TATIL
 
-Bank holiday definitions *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Bank holiday definitions
 
 **Primary key:** `BLKODU`
 
@@ -541,9 +523,7 @@ Bank holiday definitions *
 
 ## BANKA_TATIL_DETAY
 
-Bank holiday dates *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Bank holiday dates
 
 **Primary key:** `BLKODU`
 
@@ -564,9 +544,7 @@ Bank holiday dates *
 
 ## FIN_EMIRLER
 
-Financial orders *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Financial orders
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -612,9 +590,7 @@ Financial analysis records
 
 ## PARA_SAYMA
 
-Cash counting breakdown *
-
-> This table was seen in only one source; check its name and fields in your installation.
+Cash counting breakdown
 
 > The field list is not complete; only fields with a clear meaning are listed.
 

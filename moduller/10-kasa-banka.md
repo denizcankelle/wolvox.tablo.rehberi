@@ -9,22 +9,22 @@
 | [`BANKA_ADI`](#banka_adi) | Banka tanımları | 19 |
 | [`BANKA_HESAP`](#banka_hesap) | Banka hesapları | 14 |
 | [`BANKAHR`](#bankahr) | Banka hareketleri | 31 |
-| [`BANKAHR_GMDETAY`](#bankahr_gmdetay) | Banka hareketinin muhasebe ayrıntıları * | 4 |
-| [`BANKAHR_IMPORT`](#bankahr_import) | Bankadan aktarılan hesap hareketleri * | 9 |
-| [`BANKAHR_IMPORT_ACIK`](#bankahr_import_acik) | Aktarılan banka hareketi açıklama eşleştirmeleri * | 15 |
+| [`BANKAHR_GMDETAY`](#bankahr_gmdetay) | Banka hareketinin muhasebe ayrıntıları | 4 |
+| [`BANKAHR_IMPORT`](#bankahr_import) | Bankadan aktarılan hesap hareketleri | 9 |
+| [`BANKAHR_IMPORT_ACIK`](#bankahr_import_acik) | Aktarılan banka hareketi açıklama eşleştirmeleri | 15 |
 | [`BANKA_POS_DETAY`](#banka_pos_detay) | POS tanımları ve komisyonları | 9 |
 | [`BANKA_POS_DETAY_VADE`](#banka_pos_detay_vade) | POS taksit ve vade oranları | 4 |
-| [`BANKA_KK_DETAY`](#banka_kk_detay) | Bankanın kredi kartı ayrıntıları * | 9 |
-| [`KREDI_KARTI`](#kredi_karti) | Kredi kartı tanımları * | 17 |
+| [`BANKA_KK_DETAY`](#banka_kk_detay) | Bankanın kredi kartı ayrıntıları | 9 |
+| [`KREDI_KARTI`](#kredi_karti) | Kredi kartı tanımları | 17 |
 | [`BANKA_CEKSENET`](#banka_ceksenet) | Bankaya verilen çek ve senetler | 5 |
-| [`BANKA_KREDI_KUL`](#banka_kredi_kul) | Kullanılan banka kredileri * | 21 |
-| [`BANKA_KREDI_KUL_DETAY`](#banka_kredi_kul_detay) | Kredi geri ödeme planı * | 15 |
-| [`BANKA_KREDI_KUL_DETAY_ODEME`](#banka_kredi_kul_detay_odeme) | Kredi taksit ödemeleri * | 7 |
-| [`BANKA_TATIL`](#banka_tatil) | Banka tatil tanımları * | 2 |
-| [`BANKA_TATIL_DETAY`](#banka_tatil_detay) | Banka tatil günleri * | 4 |
-| [`FIN_EMIRLER`](#fin_emirler) | Finans emirleri * | 3 |
+| [`BANKA_KREDI_KUL`](#banka_kredi_kul) | Kullanılan banka kredileri | 21 |
+| [`BANKA_KREDI_KUL_DETAY`](#banka_kredi_kul_detay) | Kredi geri ödeme planı | 15 |
+| [`BANKA_KREDI_KUL_DETAY_ODEME`](#banka_kredi_kul_detay_odeme) | Kredi taksit ödemeleri | 7 |
+| [`BANKA_TATIL`](#banka_tatil) | Banka tatil tanımları | 2 |
+| [`BANKA_TATIL_DETAY`](#banka_tatil_detay) | Banka tatil günleri | 4 |
+| [`FIN_EMIRLER`](#fin_emirler) | Finans emirleri | 3 |
 | [`FINANSAL_ANALIZ`](#finansal_analiz) | Finansal analiz kayıtları | 13 |
-| [`PARA_SAYMA`](#para_sayma) | Para sayma dökümü * | 3 |
+| [`PARA_SAYMA`](#para_sayma) | Para sayma dökümü | 3 |
 | [`HRK_ACIKLAMA`](#hrk_aciklama) | Hareket açıklama tanımları | 5 |
 
 ## KASA
@@ -169,7 +169,7 @@ Banka hesapları
 | `KAPANIS_TARIHI` | timestamp |  | Kapanış tarihi |
 | `SWIFT` | varchar | 25 | SWIFT kodu |
 | `MUH_KODU_CEK_TEMINAT` | varchar | 30 | Teminat çekleri muhasebe hesap kodu |
-| `NOT_1` | varchar | 150 | Not 1 * |
+| `NOT_1` | varchar | 150 | Not 1 |
 
 ## BANKAHR
 
@@ -224,9 +224,7 @@ Banka hareketleri
 
 ## BANKAHR_GMDETAY
 
-Banka hareketinin muhasebe ayrıntıları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Banka hareketinin muhasebe ayrıntıları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -247,9 +245,7 @@ Banka hareketinin muhasebe ayrıntıları *
 
 ## BANKAHR_IMPORT
 
-Bankadan aktarılan hesap hareketleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Bankadan aktarılan hesap hareketleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -271,9 +267,7 @@ Bankadan aktarılan hesap hareketleri *
 
 ## BANKAHR_IMPORT_ACIK
 
-Aktarılan banka hareketi açıklama eşleştirmeleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Aktarılan banka hareketi açıklama eşleştirmeleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -353,9 +347,7 @@ POS taksit ve vade oranları
 
 ## BANKA_KK_DETAY
 
-Bankanın kredi kartı ayrıntıları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Bankanın kredi kartı ayrıntıları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -377,9 +369,7 @@ Bankanın kredi kartı ayrıntıları *
 
 ## KREDI_KARTI
 
-Kredi kartı tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Kredi kartı tanımları
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -425,9 +415,7 @@ Bankaya verilen çek ve senetler
 
 ## BANKA_KREDI_KUL
 
-Kullanılan banka kredileri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Kullanılan banka kredileri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -461,9 +449,7 @@ Kullanılan banka kredileri *
 
 ## BANKA_KREDI_KUL_DETAY
 
-Kredi geri ödeme planı *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Kredi geri ödeme planı
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -497,9 +483,7 @@ Kredi geri ödeme planı *
 
 ## BANKA_KREDI_KUL_DETAY_ODEME
 
-Kredi taksit ödemeleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Kredi taksit ödemeleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -526,9 +510,7 @@ Kredi taksit ödemeleri *
 
 ## BANKA_TATIL
 
-Banka tatil tanımları *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Banka tatil tanımları
 
 **Birincil anahtar:** `BLKODU`
 
@@ -541,9 +523,7 @@ Banka tatil tanımları *
 
 ## BANKA_TATIL_DETAY
 
-Banka tatil günleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Banka tatil günleri
 
 **Birincil anahtar:** `BLKODU`
 
@@ -564,9 +544,7 @@ Banka tatil günleri *
 
 ## FIN_EMIRLER
 
-Finans emirleri *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Finans emirleri
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -612,9 +590,7 @@ Finansal analiz kayıtları
 
 ## PARA_SAYMA
 
-Para sayma dökümü *
-
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+Para sayma dökümü
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 

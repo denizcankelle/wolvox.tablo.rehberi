@@ -48,14 +48,14 @@ AI tools such as Claude can read table and field names straight from this guide:
 
 ## Reading notes
 
-- **Marks:** `*` means the table or field was seen in only one source; check it in your installation. Unmarked tables appear in at least two separate sources.
+- **Marks:** `*` means the table or field was seen in only one source; check it in your installation. Unmarked tables appear in at least two separate sources. In relationships, `*` means the link was worked out from the table name.
 - **Types** are Firebird types. SQL Server installations use their equivalents (such as `datetime` for `timestamp`).
 - **Not included:** temporary tables (starting with `PTMP_`), hotel settings tables and fields whose meaning is not clear from the name.
 - The sample queries only read data.
 
 ## How it was prepared
 
-Table, field and type names were read from the public field list of a demo database and compared with two MIT-licensed repositories that describe a separate Wolvox installation. 84 tables appear in at least two sources. The descriptions were written for this guide. The reports were run on DuckDB with made-up data, not on a real Wolvox database, and the results were compared with values worked out by hand.
+Table, field and type names were read from the public field list of a demo database and compared with two MIT-licensed repositories that describe a separate Wolvox installation. The names were also compared with the column list of a Wolvox 9 installation. 373 tables appear in at least two sources. The descriptions were written for this guide. The reports were run on DuckDB with made-up data, not on a real Wolvox database, and the results were compared with values worked out by hand.
 
 ## Sources
 
@@ -63,7 +63,7 @@ Table, field and type names were read from the public field list of a demo datab
 - [Ozcelik-Anil/akinsofterp](https://github.com/Ozcelik-Anil/akinsofterp), MIT: main tables, naming rules and codes
 - [Birikim Teknoloji: sales report by price list](http://www.birikimteknoloji.com/index.php/kurumsal/ak%C4%B1nsoft-wolvox-efaturadestek-ear%C5%9Fiv-destek-eirsaliye-destek/110-wolvox-erp-program%C4%B1-fiyat-listesine-g%C3%B6re-sat%C4%B1%C5%9F-raporu.html) (in Turkish): names of the price list tables
 
-Only table, field and type names were taken from a public review of a demo database that has no licence stated. No text was copied from Akınsoft documents.
+Only table, field and type names were taken from a public review of a demo database that has no licence stated. A public Wolvox 9 invoice integration project with no licence stated was used only to check that the names exist; no data or code was taken. No text was copied from Akınsoft documents.
 
 ## Contributing
 
