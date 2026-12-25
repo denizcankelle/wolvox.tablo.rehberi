@@ -6,8 +6,8 @@
 |---|---|
 | [`STOK_FIYAT`](#stok_fiyat) | Item prices (purchase and sales) |
 | [`STOK_FIYAT_TANIM`](#stok_fiyat_tanim) | Price definitions (price 1, price 2 and so on) |
-| [`STOK_FIYAT_LISTE`](#stok_fiyat_liste) | Dated price lists * |
-| [`STOK_FIYAT_LISTE_DT`](#stok_fiyat_liste_dt) | Item lines of a price list * |
+| [`STOK_FIYAT_LISTE`](#stok_fiyat_liste) | Dated price lists |
+| [`STOK_FIYAT_LISTE_DT`](#stok_fiyat_liste_dt) | Item lines of a price list |
 | [`STOK_FIYAT_LISTE_VARSAYILAN`](#stok_fiyat_liste_varsayilan) | Default price list choices * |
 | [`STOK_FIYAT_DEGISIM_LOG`](#stok_fiyat_degisim_log) | Price change history |
 | [`STOK_ISKONTO`](#stok_iskonto) | Discount definitions * |
@@ -79,9 +79,9 @@ Price definitions (price 1, price 2 and so on)
 
 ## STOK_FIYAT_LISTE
 
-Dated price lists *
+Dated price lists
 
-> This table was seen in only one source; check its name and fields in your installation.
+> The table name also appears in a second source; most of its fields were seen in only one source.
 
 > The field list is not complete; only fields with a clear meaning are listed.
 
@@ -141,9 +141,9 @@ Dated price lists *
 
 ## STOK_FIYAT_LISTE_DT
 
-Item lines of a price list *
+Item lines of a price list
 
-> This table was seen in only one source; check its name and fields in your installation.
+> The table name also appears in a second source; most of its fields were seen in only one source.
 
 > The field list is not complete; only fields with a clear meaning are listed.
 

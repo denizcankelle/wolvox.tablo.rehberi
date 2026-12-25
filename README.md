@@ -44,6 +44,8 @@ Akınsoft Wolvox ERP 8 ve 9 veritabanı (Firebird veya SQL Server) için modüll
 
 Bütün programlarda birden arama ve tablo karşılıkları: [ERP Tablo Rehberi](https://denizcankelle.github.io/erp.tablo.rehberi/)
 
+Claude gibi yapay zekâ araçları tablo ve alan adlarını doğrudan bu rehberden okuyabilir: [yapay zekâ bağlantısı (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md)
+
 ## Okuma notları
 
 - **İşaretler:** `*` tek kaynakta görülen tablo veya alandır; kendi kurulumunuzda kontrol edin. İşaretsiz tablolar en az iki ayrı kaynakta geçer.
@@ -53,12 +55,13 @@ Bütün programlarda birden arama ve tablo karşılıkları: [ERP Tablo Rehberi]
 
 ## Nasıl hazırlandı?
 
-Tablo, alan ve tip adları bir demo veritabanının herkese açık alan listesinden okundu, ayrı bir Wolvox kurulumunu anlatan MIT lisanslı iki depoyla karşılaştırıldı. 82 tablo en az iki kaynakta geçiyor. Açıklamalar bu rehber için yazıldı. Hazır raporlar gerçek bir Wolvox veritabanında değil, uydurma veriyle DuckDB üzerinde çalıştırıldı ve sonuçlar elle hesaplanan değerlerle karşılaştırıldı.
+Tablo, alan ve tip adları bir demo veritabanının herkese açık alan listesinden okundu, ayrı bir Wolvox kurulumunu anlatan MIT lisanslı iki depoyla karşılaştırıldı. 84 tablo en az iki kaynakta geçiyor. Açıklamalar bu rehber için yazıldı. Hazır raporlar gerçek bir Wolvox veritabanında değil, uydurma veriyle DuckDB üzerinde çalıştırıldı ve sonuçlar elle hesaplanan değerlerle karşılaştırıldı.
 
 ## Kaynaklar
 
 - [acaksan/wol-woo-Entegrasyon](https://github.com/acaksan/wol-woo-Entegrasyon), MIT: tablo ve alan adları
 - [Ozcelik-Anil/akinsofterp](https://github.com/Ozcelik-Anil/akinsofterp), MIT: ana tablolar, ad kuralları ve kodlar
+- [Birikim Teknoloji: fiyat listesine göre satış raporu](http://www.birikimteknoloji.com/index.php/kurumsal/ak%C4%B1nsoft-wolvox-efaturadestek-ear%C5%9Fiv-destek-eirsaliye-destek/110-wolvox-erp-program%C4%B1-fiyat-listesine-g%C3%B6re-sat%C4%B1%C5%9F-raporu.html): fiyat listesi tablolarının adları
 
 Lisansı belirtilmemiş, herkese açık bir demo veritabanı incelemesinden yalnızca tablo, alan ve tip adları alındı. Akınsoft'un belgelerinden metin kopyalanmadı.
 

@@ -6,8 +6,8 @@
 |---|---|---|
 | [`STOK_FIYAT`](#stok_fiyat) | Stok fiyatları (alış ve satış) | 16 |
 | [`STOK_FIYAT_TANIM`](#stok_fiyat_tanim) | Fiyat tanımları (fiyat 1, fiyat 2 gibi) | 4 |
-| [`STOK_FIYAT_LISTE`](#stok_fiyat_liste) | Tarihli fiyat listeleri * | 47 |
-| [`STOK_FIYAT_LISTE_DT`](#stok_fiyat_liste_dt) | Fiyat listesinin stok satırları * | 17 |
+| [`STOK_FIYAT_LISTE`](#stok_fiyat_liste) | Tarihli fiyat listeleri | 47 |
+| [`STOK_FIYAT_LISTE_DT`](#stok_fiyat_liste_dt) | Fiyat listesinin stok satırları | 17 |
 | [`STOK_FIYAT_LISTE_VARSAYILAN`](#stok_fiyat_liste_varsayilan) | Varsayılan fiyat listesi seçimleri * | 4 |
 | [`STOK_FIYAT_DEGISIM_LOG`](#stok_fiyat_degisim_log) | Fiyat değişikliği geçmişi | 8 |
 | [`STOK_ISKONTO`](#stok_iskonto) | İskonto tanımları * | 16 |
@@ -79,9 +79,9 @@ Fiyat tanımları (fiyat 1, fiyat 2 gibi)
 
 ## STOK_FIYAT_LISTE
 
-Tarihli fiyat listeleri *
+Tarihli fiyat listeleri
 
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+> Tablonun adı ikinci bir kaynakta da geçiyor; alanlarının çoğu tek kaynakta görüldü.
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
@@ -141,9 +141,9 @@ Tarihli fiyat listeleri *
 
 ## STOK_FIYAT_LISTE_DT
 
-Fiyat listesinin stok satırları *
+Fiyat listesinin stok satırları
 
-> Bu tablo tek kaynakta görüldü; adı ve alanları kendi kurulumunuzda kontrol edin.
+> Tablonun adı ikinci bir kaynakta da geçiyor; alanlarının çoğu tek kaynakta görüldü.
 
 > Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
