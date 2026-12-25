@@ -4,18 +4,18 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`SIPARIS`](#siparis) | Sipariş başlıkları | 138 |
-| [`SIPARISHR`](#siparishr) | Sipariş satırları | 103 |
-| [`SIPARIS_TESLIM_DETAY`](#siparis_teslim_detay) | Siparişin fatura ve irsaliyeyle teslim bağlantıları | 10 |
-| [`SIPARIS_DURUM_TANIM`](#siparis_durum_tanim) | Sipariş durum tanımları | 10 |
+| [`SIPARIS`](#siparis) | Sipariş başlıkları | 142 |
+| [`SIPARISHR`](#siparishr) | Sipariş satırları | 109 |
+| [`SIPARIS_TESLIM_DETAY`](#siparis_teslim_detay) | Siparişin fatura ve irsaliyeyle teslim bağlantıları | 11 |
+| [`SIPARIS_DURUM_TANIM`](#siparis_durum_tanim) | Sipariş durum tanımları | 20 |
 | [`SIPARIS_KDV`](#siparis_kdv) | Siparişin KDV oranına göre toplamları | 9 |
 | [`SIPARIS_KUR`](#siparis_kur) | Siparişte kullanılan kurlar | 5 |
 | [`SIPARIS_SERINO`](#siparis_serino) | Sipariş satırının seri numaraları | 14 |
-| [`SIPARISHR_URETIM_DETAY`](#siparishr_uretim_detay) | Sipariş satırının üretim ayrıntıları | 5 |
-| [`TEKLIF`](#teklif) | Teklif başlıkları | 116 |
-| [`TEKLIFHR`](#teklifhr) | Teklif satırları | 94 |
+| [`SIPARISHR_URETIM_DETAY`](#siparishr_uretim_detay) | Sipariş satırının üretim ayrıntıları | 6 |
+| [`TEKLIF`](#teklif) | Teklif başlıkları | 125 |
+| [`TEKLIFHR`](#teklifhr) | Teklif satırları | 105 |
 | [`TEKLIF_BILGI`](#teklif_bilgi) | Teklifin ek bilgileri | 3 |
-| [`TEKLIF_DURUM_TANIM`](#teklif_durum_tanim) | Teklif durum tanımları | 9 |
+| [`TEKLIF_DURUM_TANIM`](#teklif_durum_tanim) | Teklif durum tanımları | 17 |
 | [`TEKLIF_KDV`](#teklif_kdv) | Teklifin KDV oranına göre toplamları | 9 |
 | [`TEKLIF_KUR`](#teklif_kur) | Teklifte kullanılan kurlar | 5 |
 | [`TEKLIF_ODEME`](#teklif_odeme) | Teklifin ödeme planı | 7 |
@@ -23,8 +23,6 @@
 ## SIPARIS
 
 Sipariş başlıkları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -170,6 +168,10 @@ Sipariş başlıkları
 | `TEVKIFAT_LIMIT_KULLAN` | smallint |  | Tevkifat alt sınırı uygulansın mı? |
 | `HESAPLANAN_KDV_KPB` | double precision |  | Hesaplanan KDV (yerel para) |
 | `HESAPLANAN_KDV_DVZ` | double precision |  | Hesaplanan KDV (döviz) |
+| `MUH_EVRAK_TARIHI` | timestamp |  | Muhasebe evrak tarihi |
+| `ONODEMELI_SATIS` | smallint |  | Ön ödemeli satış seçeneği |
+| `SEVK_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `VIRMAN_BLCRKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
 
 **İlişkiler**
 
@@ -180,12 +182,11 @@ Sipariş başlıkları
 | `BLSERVISARACKODU` | [`SERVIS_ARAC`](15-servis.md#servis_arac) | BLKODU ile eşleşir |
 | `BLKAMPANYAKODU` | [`KAMPANYA`](03-fiyat.md#kampanya) | BLKODU ile eşleşir |
 | `BLITHALATKODU` | [`ITHALAT`](14-ithalat.md#ithalat) | BLKODU ile eşleşir |
+| `VIRMAN_BLCRKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir * |
 
 ## SIPARISHR
 
 Sipariş satırları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -296,6 +297,12 @@ Sipariş satırları
 | `TEVKIFAT_KODU` | varchar | 4 | Tevkifat kodu |
 | `VARYANT_KODU` | varchar | 50 | Varyant kodu |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Varyant açıklaması |
+| `PAZ_URUN_BF` | double precision |  | Pazarlamacının ürün birim fiyatı |
+| `BLEKOZELLIK_KODU` | bigint |  | Açıklaması bilinmiyor |
+| `BLBURTKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `DEPOZITO_BLSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
+| `DEPOZITO_BLMASTERKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLPAKETKODU` | bigint |  | Bağlı kaydın numarası (`STOK_PAKET.BLKODU`) |
 
 **İlişkiler**
 
@@ -306,12 +313,12 @@ Sipariş satırları
 | `BLHZMKODU` | [`HIZMET`](01-stok-kart.md#hizmet) | BLKODU ile eşleşir |
 | `BLMRPEMIRKODU` | [`MRP_EMIRLERI`](12-uretim.md#mrp_emirleri) | BLKODU ile eşleşir |
 | `BLITHALATKODU` | [`ITHALAT`](14-ithalat.md#ithalat) | BLKODU ile eşleşir |
+| `DEPOZITO_BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir * |
+| `BLPAKETKODU` | [`STOK_PAKET`](01-stok-kart.md#stok_paket) | BLKODU ile eşleşir * |
 
 ## SIPARIS_TESLIM_DETAY
 
 Siparişin fatura ve irsaliyeyle teslim bağlantıları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -329,6 +336,7 @@ Siparişin fatura ve irsaliyeyle teslim bağlantıları
 | `BLSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
 | `EK_MODUL` | varchar | 10 | Ek modül |
 | `OFFLINE_GUID` | varchar | 40 | Çevrimdışı eşitleme kimliği |
+| `BLHRKODU` | bigint |  | Bağlı hareket satırının numarası |
 
 **İlişkiler**
 
@@ -341,8 +349,6 @@ Siparişin fatura ve irsaliyeyle teslim bağlantıları
 ## SIPARIS_DURUM_TANIM
 
 Sipariş durum tanımları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -360,6 +366,16 @@ Sipariş durum tanımları
 | `BLOKE` | smallint |  | Bloke mi? |
 | `TERMIN` | smallint |  | Termin |
 | `ONAY_TARIHI_KONTROL` | smallint |  | Onay tarihi kontrolü |
+| `YETKI_KULLANIM_ALINAN` | blob |  | Alınan belgede kullanma yetkisi |
+| `YETKI_KULLANIM_VERILEN` | blob |  | Verilen belgede kullanma yetkisi |
+| `NOTIFY_ALINAN` | smallint |  | Alınan belgede bildirim seçeneği |
+| `NOTIFY_VERILEN` | smallint |  | Verilen belgede bildirim seçeneği |
+| `YETKI_NOTIFY_ALINAN` | blob |  | Alınan belgede bildirim gidecekler |
+| `YETKI_NOTIFY_VERILEN` | blob |  | Verilen belgede bildirim gidecekler |
+| `TESLIM_RAPORU_ALINAN` | smallint |  | Alınan siparişte teslim raporu seçeneği |
+| `TESLIM_RAPORU_VERILEN` | smallint |  | Verilen siparişte teslim raporu seçeneği |
+| `MUHASEBE_ALINAN` | smallint |  | Alınan belgede muhasebe seçeneği |
+| `MUHASEBE_VERILEN` | smallint |  | Verilen belgede muhasebe seçeneği |
 
 ## SIPARIS_KDV
 
@@ -446,8 +462,6 @@ Sipariş satırının seri numaraları
 
 Sipariş satırının üretim ayrıntıları
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -459,6 +473,7 @@ Sipariş satırının üretim ayrıntıları
 | `BLSHKODU` | bigint |  | Bağlı kaydın numarası (`STOKHR.BLKODU`) |
 | `URETIM_MODUL` | varchar | 30 | Üretim modülü |
 | `MIKTARI` | double precision |  | Miktar |
+| `BLURTKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
 
 **İlişkiler**
 
@@ -470,8 +485,6 @@ Sipariş satırının üretim ayrıntıları
 ## TEKLIF
 
 Teklif başlıkları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -595,6 +608,15 @@ Teklif başlıkları
 | `TEVKIFAT_LIMIT_KULLAN` | smallint |  | Tevkifat alt sınırı uygulansın mı? |
 | `HESAPLANAN_KDV_KPB` | double precision |  | Hesaplanan KDV (yerel para) |
 | `HESAPLANAN_KDV_DVZ` | double precision |  | Hesaplanan KDV (döviz) |
+| `MUH_EVRAK_TARIHI` | timestamp |  | Muhasebe evrak tarihi |
+| `TEKLIF_BILGISI` | blob |  | Teklif bilgisi |
+| `E_ID` | varchar | 32 | Elektronik teklif kimliği |
+| `E_CEVAP_TARIHI` | timestamp |  | Elektronik cevabın tarihi |
+| `E_CEVAP_HAZIRLAYAN` | varchar | 40 | Elektronik cevabı hazırlayan |
+| `SEVK_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `OZELALANTANIM_4` | varchar | 40 | 4. özel alan * |
+| `OZELALANTANIM_6` | varchar | 40 | 6. özel alan * |
+| `OZELALANTANIM_8` | varchar | 40 | 8. özel alan * |
 
 **İlişkiler**
 
@@ -606,8 +628,6 @@ Teklif başlıkları
 ## TEKLIFHR
 
 Teklif satırları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -709,6 +729,17 @@ Teklif satırları
 | `TEVKIFAT_KODU` | varchar | 4 | Tevkifat kodu |
 | `VARYANT_KODU` | varchar | 50 | Varyant kodu |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Varyant açıklaması |
+| `PAZ_URUN_BF` | double precision |  | Pazarlamacının ürün birim fiyatı |
+| `BLEKOZELLIK_KODU` | bigint |  | Açıklaması bilinmiyor |
+| `ETK_TESLIM_SURESI` | integer |  | Açıklaması bilinmiyor |
+| `ETK_VADE_GUNU` | integer |  | Açıklaması bilinmiyor |
+| `ETK_BLSPKODU` | bigint |  | Bağlı kaydın numarası (`SIPARIS.BLKODU`) |
+| `DEPOZITO_BLSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
+| `DEPOZITO_BLMASTERKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLPAKETKODU` | bigint |  | Bağlı kaydın numarası (`STOK_PAKET.BLKODU`) |
+| `OZELALANTANIM_13` | integer |  | 13. özel alan * |
+| `OZELALANTANIM_14` | integer |  | 14. özel alan * |
+| `OZELALANTANIM_15` | integer |  | 15. özel alan * |
 
 **İlişkiler**
 
@@ -717,6 +748,9 @@ Teklif satırları
 | `BLTKKODU` | [`TEKLIF`](#teklif) | BLKODU ile eşleşir |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
 | `BLHZMKODU` | [`HIZMET`](01-stok-kart.md#hizmet) | BLKODU ile eşleşir |
+| `ETK_BLSPKODU` | [`SIPARIS`](#siparis) | BLKODU ile eşleşir * |
+| `DEPOZITO_BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir * |
+| `BLPAKETKODU` | [`STOK_PAKET`](01-stok-kart.md#stok_paket) | BLKODU ile eşleşir * |
 
 ## TEKLIF_BILGI
 
@@ -742,8 +776,6 @@ Teklifin ek bilgileri
 
 Teklif durum tanımları
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -759,6 +791,14 @@ Teklif durum tanımları
 | `SIRALAMA` | smallint |  | Sıralama |
 | `BLOKE` | smallint |  | Bloke mi? |
 | `ONAY_TARIHI_KONTROL` | smallint |  | Onay tarihi kontrolü |
+| `YETKI_KULLANIM_ALINAN` | blob |  | Alınan belgede kullanma yetkisi |
+| `YETKI_KULLANIM_VERILEN` | blob |  | Verilen belgede kullanma yetkisi |
+| `NOTIFY_ALINAN` | smallint |  | Alınan belgede bildirim seçeneği |
+| `NOTIFY_VERILEN` | smallint |  | Verilen belgede bildirim seçeneği |
+| `YETKI_NOTIFY_ALINAN` | blob |  | Alınan belgede bildirim gidecekler |
+| `YETKI_NOTIFY_VERILEN` | blob |  | Verilen belgede bildirim gidecekler |
+| `MUHASEBE_ALINAN` | smallint |  | Alınan belgede muhasebe seçeneği |
+| `MUHASEBE_VERILEN` | smallint |  | Verilen belgede muhasebe seçeneği |
 
 ## TEKLIF_KDV
 

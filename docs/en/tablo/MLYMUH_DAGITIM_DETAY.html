@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MLYMUH_DAGITIM_DETAY table: Lines of an expense allocation | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table MLYMUH_DAGITIM_DETAY: Lines of an expense allocation. Descriptions and types of its 4 fields: BLKODU, BLMASKODU, MODUL_KODU, TUTAR.">
+<meta name="description" content="Akınsoft Wolvox table MLYMUH_DAGITIM_DETAY: Lines of an expense allocation. Descriptions and types of its 6 fields: BLKODU, BLMASKODU, MODUL_KODU, TUTAR.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MLYMUH_DAGITIM_DETAY.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MLYMUH_DAGITIM_DETAY.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MLYMUH_DAGITIM_DETAY.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m12">Cost Accounting</a></nav>
 <h1><code>MLYMUH_DAGITIM_DETAY</code> table</h1>
 <p>Lines of an expense allocation. Part of the Cost Accounting module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -25,6 +24,8 @@
 <tr><td><code>BLMASKODU</code></td><td>Number of the parent record</td><td>bigint</td></tr>
 <tr><td><code>MODUL_KODU</code></td><td>Module code</td><td>varchar (15)</td></tr>
 <tr><td><code>TUTAR</code></td><td>Amount</td><td>double precision</td></tr>
+<tr><td><code>BLDSTKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLDNMKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>USERLOGIN_LOG table: User login log | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table USERLOGIN_LOG: User login log. Descriptions and types of its 3 fields: BLKODU, TARIHI, ACIKLAMA.">
+<meta name="description" content="Akınsoft Wolvox table USERLOGIN_LOG: User login log. Descriptions and types of its 7 fields: BLKODU, TARIHI, ACIKLAMA, USER_NAME, USER_AGENT, USER_SESSION.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/USERLOGIN_LOG.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/USERLOGIN_LOG.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/USERLOGIN_LOG.html">
@@ -17,13 +17,16 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m18">System and Settings</a></nav>
 <h1><code>USERLOGIN_LOG</code> table</h1>
 <p>User login log. Part of the System and Settings module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>BLKODU</code></td><td>Record number (primary key)</td><td>bigint</td></tr>
 <tr><td><code>TARIHI</code></td><td>Date</td><td>timestamp</td></tr>
 <tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (150)</td></tr>
+<tr><td><code>USER_NAME</code></td><td>User name</td><td>varchar (50)</td></tr>
+<tr><td><code>USER_AGENT</code></td><td>Browser information</td><td>varchar (150)</td></tr>
+<tr><td><code>USER_SESSION</code></td><td>Session identifier</td><td>varchar (150)</td></tr>
+<tr><td><code>USER_IP</code></td><td>IP address of the user</td><td>varchar (50)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/19-sistem.md#userlogin_log">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

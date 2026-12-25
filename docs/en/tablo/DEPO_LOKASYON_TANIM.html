@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DEPO_LOKASYON_TANIM table: Locations (shelf, bin) inside a warehouse | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table DEPO_LOKASYON_TANIM: Locations (shelf, bin) inside a warehouse. Descriptions and types of its 7 fields: BLKODU, BLMASKODU, KODU, TANIMI.">
+<meta name="description" content="Akınsoft Wolvox table DEPO_LOKASYON_TANIM: Locations (shelf, bin) inside a warehouse. Descriptions and types of its 9 fields: BLKODU, BLMASKODU, KODU, TANIMI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/DEPO_LOKASYON_TANIM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/DEPO_LOKASYON_TANIM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/DEPO_LOKASYON_TANIM.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m1">Stock Movements and Warehouses</a></nav>
 <h1><code>DEPO_LOKASYON_TANIM</code> table</h1>
 <p>Locations (shelf, bin) inside a warehouse. Part of the Stock Movements and Warehouses module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -28,6 +27,8 @@
 <tr><td><code>SIRALAMA</code></td><td>Sort order</td><td>smallint</td></tr>
 <tr><td><code>UST_KODU</code></td><td>Code of the parent record</td><td>varchar (30)</td></tr>
 <tr><td><code>DEPO_ADI</code></td><td>Warehouse name</td><td>varchar (30)</td></tr>
+<tr><td><code>KONUM_X</code></td><td>Horizontal position</td><td>integer</td></tr>
+<tr><td><code>KONUM_Y</code></td><td>Vertical position</td><td>integer</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

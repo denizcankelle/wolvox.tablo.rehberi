@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TEKLIFHR table: Quotation lines | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table TEKLIFHR: Quotation lines. Descriptions and types of its 94 fields: BLKODU, BLTKKODU, BLSTKODU, STOKKODU, STOK_ADI, BIRIMI.">
+<meta name="description" content="Akınsoft Wolvox table TEKLIFHR: Quotation lines. Descriptions and types of its 105 fields: BLKODU, BLTKKODU, BLSTKODU, STOKKODU, STOK_ADI, BIRIMI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/TEKLIFHR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/TEKLIFHR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/TEKLIFHR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m8">Orders and Quotations</a></nav>
 <h1><code>TEKLIFHR</code> table</h1>
 <p>Quotation lines. Part of the Orders and Quotations module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -115,12 +114,26 @@
 <tr><td><code>TEVKIFAT_KODU</code></td><td>VAT withholding code</td><td>varchar (4)</td></tr>
 <tr><td><code>VARYANT_KODU</code></td><td>Variant code</td><td>varchar (50)</td></tr>
 <tr><td><code>VARYANT_ACIKLAMA</code></td><td>Variant description</td><td>varchar (200)</td></tr>
+<tr><td><code>PAZ_URUN_BF</code></td><td>Salesperson unit price of the product</td><td>double precision</td></tr>
+<tr><td><code>BLEKOZELLIK_KODU</code></td><td>Meaning not known</td><td>bigint</td></tr>
+<tr><td><code>ETK_TESLIM_SURESI</code></td><td>Meaning not known</td><td>integer</td></tr>
+<tr><td><code>ETK_VADE_GUNU</code></td><td>Meaning not known</td><td>integer</td></tr>
+<tr><td><code>ETK_BLSPKODU</code></td><td>Number of the linked record (<code>SIPARIS.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>DEPOZITO_BLSTKODU</code></td><td>Number of the linked record (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>DEPOZITO_BLMASTERKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLPAKETKODU</code></td><td>Number of the linked record (<code>STOK_PAKET.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>OZELALANTANIM_13</code></td><td>Custom field 13 *</td><td>integer</td></tr>
+<tr><td><code>OZELALANTANIM_14</code></td><td>Custom field 14 *</td><td>integer</td></tr>
+<tr><td><code>OZELALANTANIM_15</code></td><td>Custom field 15 *</td><td>integer</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLTKKODU</code></td><td><a href="TEKLIF.html"><code>TEKLIF</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLHZMKODU</code></td><td><a href="HIZMET.html"><code>HIZMET</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>ETK_BLSPKODU</code></td><td><a href="SIPARIS.html"><code>SIPARIS</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>DEPOZITO_BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLPAKETKODU</code></td><td><a href="STOK_PAKET.html"><code>STOK_PAKET</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/09-siparis.md#teklifhr">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

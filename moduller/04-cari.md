@@ -4,27 +4,25 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`CARI`](#cari) | Cari kartlar (müşteri ve tedarikçi) | 131 |
-| [`CARIHR`](#carihr) | Cari hareketler (borç ve alacak) | 54 |
+| [`CARI`](#cari) | Cari kartlar (müşteri ve tedarikçi) | 176 |
+| [`CARIHR`](#carihr) | Cari hareketler (borç ve alacak) | 61 |
 | [`CARI_ADRES`](#cari_adres) | Cari adresleri | 20 |
-| [`CARI_YETKILI`](#cari_yetkili) | Carinin yetkili kişileri | 14 |
+| [`CARI_YETKILI`](#cari_yetkili) | Carinin yetkili kişileri | 18 |
 | [`CARI_NOTLAR`](#cari_notlar) | Cari notları | 11 |
-| [`CARI_DOVIZ`](#cari_doviz) | Carinin çalıştığı dövizler | 10 |
-| [`CARI_YASL_DONEM`](#cari_yasl_donem) | Cari yaşlandırma dönemleri | 19 |
-| [`CARI_MANUEL_YASLANDIRMA`](#cari_manuel_yaslandirma) | Elle yapılan borç alacak eşleştirmeleri | 4 |
-| [`CARIHR_VALOR`](#carihr_valor) | Cari hareketlerin valör bilgileri | 4 |
-| [`CARI_PAZ_HEDEF`](#cari_paz_hedef) | Pazarlama (satış) hedefleri | 3 |
-| [`CARI_EK_KESINTILER`](#cari_ek_kesintiler) | Cariye özel ek kesintiler | 4 |
+| [`CARI_DOVIZ`](#cari_doviz) | Carinin çalıştığı dövizler | 15 |
+| [`CARI_YASL_DONEM`](#cari_yasl_donem) | Cari yaşlandırma dönemleri | 27 |
+| [`CARI_MANUEL_YASLANDIRMA`](#cari_manuel_yaslandirma) | Elle yapılan borç alacak eşleştirmeleri | 7 |
+| [`CARIHR_VALOR`](#carihr_valor) | Cari hareketlerin valör bilgileri | 10 |
+| [`CARI_PAZ_HEDEF`](#cari_paz_hedef) | Pazarlama (satış) hedefleri | 58 |
+| [`CARI_EK_KESINTILER`](#cari_ek_kesintiler) | Cariye özel ek kesintiler | 5 |
 | [`CARI_SERVIS`](#cari_servis) | Carinin servis bilgileri | 8 |
 | [`CARI_ZINCIR_PAZARLAMA`](#cari_zincir_pazarlama) | Zincir pazarlama kayıtları | 4 |
-| [`TAKSITHR`](#taksithr) | Taksit hareketleri | 10 |
+| [`TAKSITHR`](#taksithr) | Taksit hareketleri | 14 |
 | [`TASIYICI`](#tasiyici) | Taşıyıcı firmalar | 6 |
 
 ## CARI
 
 Cari kartlar (müşteri ve tedarikçi)
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -134,7 +132,7 @@ Cari kartlar (müşteri ve tedarikçi)
 | `ILI_FATURA` | varchar | 25 | Fatura ili |
 | `ILCESI_FATURA` | varchar | 25 | Fatura ilçesi |
 | `ULKESI_FATURA` | varchar | 25 | Fatura ülkesi |
-| `ADI_SOYADI` | varchar |  | Ad ve soyad |
+| `ADI_SOYADI` | varchar | 101 | Ad ve soyad |
 | `EFATURA_KULLAN` | smallint |  | e-Fatura kullanılıyor mu? |
 | `ROTA_GRUBU` | varchar | 20 | Rota grubu |
 | `ROTA_SIRASI` | integer |  | Rota sırası |
@@ -163,6 +161,51 @@ Cari kartlar (müşteri ve tedarikçi)
 | `POSTA_KODU_FATURA` | varchar | 10 | Fatura adresinin posta kodu |
 | `POSTA_KODU_1` | varchar | 10 | Posta kodu 1 |
 | `POSTA_KODU_2` | varchar | 10 | Posta kodu 2 |
+| `ICQ` | varchar | 20 | ICQ numarası |
+| `K_KARTI1` | varchar | 40 | Birinci kredi kartı bilgisi |
+| `K_KARTI2` | varchar | 40 | İkinci kredi kartı bilgisi |
+| `HUVIYET_NO` | varchar | 20 | Kimlik belgesi numarası |
+| `HUVIYET_TURU` | varchar | 20 | Kimlik belgesi türü |
+| `DINI` | varchar | 15 | Dini |
+| `CILTNO` | varchar | 10 | Nüfus cilt numarası |
+| `AILE_SIRA_NO` | varchar | 10 | Nüfus aile sıra numarası |
+| `NUFUS_DAIRESI` | varchar | 20 | Kimliği veren nüfus dairesi |
+| `VERILIS_NEDENI` | varchar | 20 | Kimliğin veriliş nedeni |
+| `MAHKOY` | varchar | 20 | Mahalle veya köy |
+| `GARSON` | smallint |  | Garson olma seçeneği |
+| `PDASIFRE` | varchar | 10 | El terminali şifresi |
+| `WEB_USER_NAME` | varchar | 50 | Web kullanıcı adı |
+| `WEB_USER_PASSW` | varchar | 32 | Web kullanıcı şifresi |
+| `PDA_ENTEGRASYON` | varchar | 50 | El terminali entegrasyon bilgisi |
+| `PAZ_BLCRKODU` | bigint |  | Aynı tablodaki bağlı kaydın numarası |
+| `SERVIS_PERSONELI` | smallint |  | Servis personeli olma seçeneği |
+| `POTANSIYELMUSTERIDURUMU` | smallint |  | Potansiyel müşteri durumu |
+| `POTANSIYELMUSTERIKAYNAGI` | smallint |  | Potansiyel müşterinin kaynağı |
+| `YILLIKKAZANC` | double precision |  | Yıllık kazanç |
+| `CALISANSAYISI` | smallint |  | Çalışan sayısı |
+| `RATING` | smallint |  | Değerlendirme derecesi |
+| `USTPAZ_BLKODU` | bigint |  | Aynı tablodaki bağlı kaydın numarası |
+| `USTPAZ_BAGTARIHI` | timestamp |  | Üst pazarlamacıya bağlanma tarihi |
+| `KAN_GRUBU` | varchar | 10 | Kan grubu |
+| `ZP_UYE_PRIMI_VERILDI` | smallint |  | Üye priminin verilme durumu |
+| `OFFLINEBLCRKODU` | bigint |  | Çevrim dışı çalışmadaki kayıt numarası |
+| `KAREKOD_TRSALAN` | varchar | 32 | Karekod transfer alanı |
+| `ALICI_GRUBU` | smallint |  | Alıcı grubu |
+| `KONUM1_LAT` | varchar | 20 | Konumun enlemi |
+| `KONUM1_LNG` | varchar | 20 | Konumun boylamı |
+| `EFATURA_ADR_ID` | varchar | 10 | e-Fatura adres numarası |
+| `ROTA_ARALIK` | integer |  | Rota aralığı |
+| `PAZARLAMACI_USER` | varchar | 20 | Pazarlamacının kullanıcı adı |
+| `KEFIL_TCNO` | varchar | 11 | Kefilin T.C. kimlik numarası |
+| `RAPOR_RENGI` | integer |  | Rapordaki rengi |
+| `EFATURA_GERCEK_KISI` | smallint |  | e-Fatura için gerçek kişi seçeneği |
+| `AFT_EK_KESINTI_KULLAN` | smallint |  | Alış faturasında ek kesinti kullanma seçeneği |
+| `PAZ_HEDEF_TIPI` | smallint |  | Pazarlamacı hedef tipi |
+| `SEVK_ADRESI_FATURADAN_AL` | smallint |  | Sevk adresini faturadan alma seçeneği |
+| `FINCLOUDY_ID` | integer |  | FinCloudy kayıt numarası |
+| `ZODEME_YONTEMI` | smallint |  | Açıklaması bilinmiyor |
+| `ZODEME_TURU` | smallint |  | Açıklaması bilinmiyor |
+| `ZODEME_KISMI_ORANI` | double precision |  | Açıklaması bilinmiyor |
 
 **İlişkiler**
 
@@ -173,8 +216,6 @@ Cari kartlar (müşteri ve tedarikçi)
 ## CARIHR
 
 Cari hareketler (borç ve alacak)
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -236,6 +277,13 @@ Cari hareketler (borç ve alacak)
 | `EDF_BELGE_TURU_DIG` | varchar | 30 | e-Defter diğer belge türü açıklaması |
 | `OFFLINE_GUID` | varchar | 40 | Çevrimdışı eşitleme kimliği |
 | `BLITHALATKODU` | bigint |  | Bağlı kaydın numarası (`ITHALAT.BLKODU`) |
+| `BLTRANSFERKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `TEMINAT_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `KK_VADE_ERTELEME` | smallint |  | Kredi kartı vade erteleme |
+| `ENT_GRUBU` | varchar | 35 | Entegrasyon grubu |
+| `ENT_ARA_GRUBU` | varchar | 35 | Entegrasyon ara grubu |
+| `ENT_ALT_GRUBU` | varchar | 35 | Entegrasyon alt grubu |
+| `FIN_TRANSEFER_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
 
 **İlişkiler**
 
@@ -286,8 +334,6 @@ Cari adresleri
 
 Carinin yetkili kişileri
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -308,6 +354,10 @@ Carinin yetkili kişileri
 | `OFFLINE_DURUM` | smallint |  | Çevrimdışı eşitleme durumu |
 | `AKTIF` | smallint |  | Aktif mi? (1 aktif, 0 pasif) |
 | `CINSIYET` | smallint |  | Cinsiyet |
+| `CEP_TELEFONU` | varchar | 20 | Cep telefonu |
+| `SMS_GONDER` | smallint |  | SMS gönderme seçeneği |
+| `WEB_USER_NAME` | varchar | 50 | Web kullanıcı adı |
+| `WEB_USER_PASSW` | varchar | 32 | Web kullanıcı şifresi |
 
 **İlişkiler**
 
@@ -347,8 +397,6 @@ Cari notları
 
 Carinin çalıştığı dövizler
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -365,6 +413,11 @@ Carinin çalıştığı dövizler
 | `LIMIT_SIPARIS` | double precision |  | Sipariş limiti |
 | `OFFLINE_GUID` | varchar | 40 | Çevrimdışı eşitleme kimliği |
 | `OFFLINE_DURUM` | smallint |  | Çevrimdışı eşitleme durumu |
+| `LIMIT_ACIK_HESAP` | double precision |  | Açık hesap limiti |
+| `LIMIT_CEK_KENDI` | double precision |  | Kendi çeki için limit |
+| `LIMIT_SENET_KENDI` | double precision |  | Kendi senedi için limit |
+| `LIMIT_YASLANDIRMA` | double precision |  | Yaşlandırma limiti |
+| `EK_GUN_YASLANDIRMA` | integer |  | Yaşlandırmada ek gün |
 
 **İlişkiler**
 
@@ -375,8 +428,6 @@ Carinin çalıştığı dövizler
 ## CARI_YASL_DONEM
 
 Cari yaşlandırma dönemleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Alanlar**
 
@@ -401,12 +452,18 @@ Cari yaşlandırma dönemleri
 | `BTS_TARIHI9` | timestamp |  | Bitiş tarihi 9 |
 | `BSL_TARIHI10` | timestamp |  | Başlangıç tarihi 10 |
 | `BTS_TARIHI10` | timestamp |  | Bitiş tarihi 10 |
+| `USERID` | bigint |  | Açıklaması bilinmiyor |
+| `BSL_TARIHI11` | timestamp |  | 11. dönemin başlangıcı |
+| `BTS_TARIHI11` | timestamp |  | 11. dönemin bitişi |
+| `BSL_TARIHI12` | timestamp |  | 12. dönemin başlangıcı |
+| `BTS_TARIHI12` | timestamp |  | 12. dönemin bitişi |
+| `BSL_TARIHI13` | timestamp |  | 13. dönemin başlangıcı |
+| `BTS_TARIHI13` | timestamp |  | 13. dönemin bitişi |
+| `BSL_TARIHI14` | timestamp |  | 14. dönemin başlangıcı |
 
 ## CARI_MANUEL_YASLANDIRMA
 
 Elle yapılan borç alacak eşleştirmeleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -418,18 +475,21 @@ Elle yapılan borç alacak eşleştirmeleri
 | `BLCRKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
 | `TUTAR` | double precision |  | Tutar |
 | `KAYDEDEN` | varchar | 20 | Kaydı açan kullanıcı |
+| `BLBRCKODU` | bigint |  | Bağlı kaydın numarası (`CARIHR.BLKODU`) |
+| `BLALCKODU` | bigint |  | Bağlı kaydın numarası (`CARIHR.BLKODU`) |
+| `KAPATMA_TARIHI` | timestamp |  | Kapatma tarihi |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLCRKODU` | [`CARI`](#cari) | BLKODU ile eşleşir |
+| `BLBRCKODU` | [`CARIHR`](#carihr) | BLKODU ile eşleşir * |
+| `BLALCKODU` | [`CARIHR`](#carihr) | BLKODU ile eşleşir * |
 
 ## CARIHR_VALOR
 
 Cari hareketlerin valör bilgileri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -441,6 +501,12 @@ Cari hareketlerin valör bilgileri
 | `BLCRKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
 | `KPBDVZ` | smallint |  | Belge yerel parayla mı dövizle mi işlendi |
 | `DOVIZ_BIRIMI` | varchar | 4 | Döviz birimi |
+| `BRC_TUTARI` | double precision |  | Borç tutarı |
+| `ALC_TUTARI` | double precision |  | Alacak tutarı |
+| `BRC_ISLEM_TARIHI` | timestamp |  | Borcun işlem tarihi |
+| `BRC_VADE_TARIHI` | timestamp |  | Borcun vade tarihi |
+| `ALC_ISLEM_TARIHI` | timestamp |  | Alacağın işlem tarihi |
+| `ALC_VADE_TARIHI` | timestamp |  | Alacağın vade tarihi |
 
 **İlişkiler**
 
@@ -452,8 +518,6 @@ Cari hareketlerin valör bilgileri
 
 Pazarlama (satış) hedefleri
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -463,6 +527,61 @@ Pazarlama (satış) hedefleri
 | `BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
 | `BLCRKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
 | `HESAP` | varchar | 6 | Hesap |
+| `VALUE_1` | double precision |  | 1. hedef değeri |
+| `VALUE_2` | double precision |  | 2. hedef değeri |
+| `VALUE_3` | double precision |  | 3. hedef değeri |
+| `VALUE_4` | double precision |  | 4. hedef değeri |
+| `VALUE_5` | double precision |  | 5. hedef değeri |
+| `VALUE_6` | double precision |  | 6. hedef değeri |
+| `VALUE_7` | double precision |  | 7. hedef değeri |
+| `VALUE_8` | double precision |  | 8. hedef değeri |
+| `VALUE_9` | double precision |  | 9. hedef değeri |
+| `VALUE_10` | double precision |  | 10. hedef değeri |
+| `VALUE_11` | double precision |  | 11. hedef değeri |
+| `VALUE_12` | double precision |  | 12. hedef değeri |
+| `VALUE_13` | double precision |  | 13. hedef değeri |
+| `VALUE_14` | double precision |  | 14. hedef değeri |
+| `VALUE_15` | double precision |  | 15. hedef değeri |
+| `VALUE_16` | double precision |  | 16. hedef değeri |
+| `VALUE_17` | double precision |  | 17. hedef değeri |
+| `VALUE_18` | double precision |  | 18. hedef değeri |
+| `VALUE_19` | double precision |  | 19. hedef değeri |
+| `VALUE_20` | double precision |  | 20. hedef değeri |
+| `VALUE_21` | double precision |  | 21. hedef değeri |
+| `VALUE_22` | double precision |  | 22. hedef değeri |
+| `VALUE_23` | double precision |  | 23. hedef değeri |
+| `VALUE_24` | double precision |  | 24. hedef değeri |
+| `VALUE_25` | double precision |  | 25. hedef değeri |
+| `VALUE_26` | double precision |  | 26. hedef değeri |
+| `VALUE_27` | double precision |  | 27. hedef değeri |
+| `VALUE_28` | double precision |  | 28. hedef değeri |
+| `VALUE_29` | double precision |  | 29. hedef değeri |
+| `VALUE_30` | double precision |  | 30. hedef değeri |
+| `VALUE_31` | double precision |  | 31. hedef değeri |
+| `VALUE_32` | double precision |  | 32. hedef değeri |
+| `VALUE_33` | double precision |  | 33. hedef değeri |
+| `VALUE_34` | double precision |  | 34. hedef değeri |
+| `VALUE_35` | double precision |  | 35. hedef değeri |
+| `VALUE_36` | double precision |  | 36. hedef değeri |
+| `VALUE_37` | double precision |  | 37. hedef değeri |
+| `VALUE_38` | double precision |  | 38. hedef değeri |
+| `VALUE_39` | double precision |  | 39. hedef değeri |
+| `VALUE_40` | double precision |  | 40. hedef değeri |
+| `VALUE_41` | double precision |  | 41. hedef değeri |
+| `VALUE_42` | double precision |  | 42. hedef değeri |
+| `VALUE_43` | double precision |  | 43. hedef değeri |
+| `VALUE_44` | double precision |  | 44. hedef değeri |
+| `VALUE_45` | double precision |  | 45. hedef değeri |
+| `VALUE_46` | double precision |  | 46. hedef değeri |
+| `VALUE_47` | double precision |  | 47. hedef değeri |
+| `VALUE_48` | double precision |  | 48. hedef değeri |
+| `VALUE_49` | double precision |  | 49. hedef değeri |
+| `VALUE_50` | double precision |  | 50. hedef değeri |
+| `VALUE_51` | double precision |  | 51. hedef değeri |
+| `VALUE_52` | double precision |  | 52. hedef değeri |
+| `VALUE_53` | double precision |  | 53. hedef değeri |
+| `VALUE_54` | double precision |  | 54. hedef değeri |
+| `VALUE_55` | double precision |  | 55. hedef değeri |
 
 **İlişkiler**
 
@@ -474,8 +593,6 @@ Pazarlama (satış) hedefleri
 
 Cariye özel ek kesintiler
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -486,6 +603,7 @@ Cariye özel ek kesintiler
 | `BLMASKODU` | bigint |  | Bağlı olduğu üst kaydın numarası |
 | `KESINTI_ORANI` | double precision |  | Kesinti oranı |
 | `KESINTI_SABIT_TUTAR` | double precision |  | Sabit kesinti tutarı |
+| `BLTNMKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
 
 **İlişkiler**
 
@@ -538,8 +656,6 @@ Zincir pazarlama kayıtları
 
 Taksit hareketleri
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -556,12 +672,17 @@ Taksit hareketleri
 | `BLCRKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
 | `ISLEMTURU` | smallint |  | İşlem türü |
 | `IPTAL` | smallint |  | İptal edildi mi? |
+| `FAIZISLET` | smallint |  | Faiz işletme seçeneği |
+| `ODEDI` | smallint |  | Ödenme durumu |
+| `BLCRHRKODU` | bigint |  | Bağlı kaydın numarası (`CARIHR.BLKODU`) |
+| `ODEMETARIHI` | timestamp |  | Ödeme tarihi |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLCRKODU` | [`CARI`](#cari) | BLKODU ile eşleşir |
+| `BLCRHRKODU` | [`CARIHR`](#carihr) | BLKODU ile eşleşir * |
 
 ## TASIYICI
 

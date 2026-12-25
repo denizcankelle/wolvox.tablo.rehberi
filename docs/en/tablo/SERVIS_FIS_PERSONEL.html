@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SERVIS_FIS_PERSONEL table: Staff on a service slip | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table SERVIS_FIS_PERSONEL: Staff on a service slip. Descriptions and types of its 5 fields: BLKODU, BLMASKODU, BLCRKODU, ADI_SOYADI, MODUL.">
+<meta name="description" content="Akınsoft Wolvox table SERVIS_FIS_PERSONEL: Staff on a service slip. Descriptions and types of its 6 fields: BLKODU, BLMASKODU, BLCRKODU, ADI_SOYADI, MODUL.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SERVIS_FIS_PERSONEL.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SERVIS_FIS_PERSONEL.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SERVIS_FIS_PERSONEL.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m14">Technical Service</a></nav>
 <h1><code>SERVIS_FIS_PERSONEL</code> table</h1>
 <p>Staff on a service slip. Part of the Technical Service module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -26,11 +25,13 @@
 <tr><td><code>BLCRKODU</code></td><td>Number of the linked record (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>ADI_SOYADI</code></td><td>Full name</td><td>varchar (101)</td></tr>
 <tr><td><code>MODUL</code></td><td>Module</td><td>varchar (20)</td></tr>
+<tr><td><code>BLSRKODU</code></td><td>Number of the linked record (<code>SERVIS.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLMASKODU</code></td><td><a href="SERVIS.html"><code>SERVIS</code></a></td><td>matches BLKODU *</td></tr>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLSRKODU</code></td><td><a href="SERVIS.html"><code>SERVIS</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/15-servis.md#servis_fis_personel">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_GOREV_ATAMA table: Task assignments | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table OTEL_GOREV_ATAMA: Task assignments. Descriptions and types of its 4 fields: BLKODU, TARIHI, KAYDEDEN, KAYITTARIHI.">
+<meta name="description" content="Akınsoft Wolvox table OTEL_GOREV_ATAMA: Task assignments. Descriptions and types of its 5 fields: BLKODU, TARIHI, KAYDEDEN, KAYITTARIHI, OTOGOREV.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_GOREV_ATAMA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_GOREV_ATAMA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_GOREV_ATAMA.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m17">Hotel</a></nav>
 <h1><code>OTEL_GOREV_ATAMA</code> table</h1>
 <p>Task assignments. Part of the Hotel module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -25,7 +24,10 @@
 <tr><td><code>TARIHI</code></td><td>Date</td><td>timestamp</td></tr>
 <tr><td><code>KAYDEDEN</code></td><td>User who created the record</td><td>varchar (20)</td></tr>
 <tr><td><code>KAYITTARIHI</code></td><td>Creation time</td><td>timestamp</td></tr>
+<tr><td><code>OTOGOREV</code></td><td>Automatic task option</td><td>smallint</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="OTEL_GOREVLER.html"><code>OTEL_GOREVLER</code></a>, <a href="OTEL_GOREVHR.html"><code>OTEL_GOREVHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/18-otel.md#otel_gorev_atama">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

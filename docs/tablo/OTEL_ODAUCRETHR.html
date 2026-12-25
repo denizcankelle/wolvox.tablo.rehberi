@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_ODAUCRETHR tablosu: Oda ücreti hareketleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox OTEL_ODAUCRETHR tablosu: Oda ücreti hareketleri. 24 alanın Türkçe açıklaması ve tipi: BLKODU, BLREZERVASYONKODU, TARIH, NET_TUTAR.">
+<meta name="description" content="Akınsoft Wolvox OTEL_ODAUCRETHR tablosu: Oda ücreti hareketleri. 29 alanın Türkçe açıklaması ve tipi: BLKODU, BLREZERVASYONKODU, TARIH, NET_TUTAR.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_ODAUCRETHR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_ODAUCRETHR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_ODAUCRETHR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m17">Otel</a></nav>
 <h1><code>OTEL_ODAUCRETHR</code> tablosu</h1>
 <p>Oda ücreti hareketleri. Akınsoft Wolvox veritabanında, Otel modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -45,12 +44,21 @@
 <tr><td><code>ISKONTO</code></td><td>İskonto</td><td>double precision</td></tr>
 <tr><td><code>ISKONTO_TUTAR</code></td><td>İskonto tutarı</td><td>double precision</td></tr>
 <tr><td><code>DOVIZ_TUTAR</code></td><td>Döviz tutarı</td><td>double precision</td></tr>
+<tr><td><code>BLDONEMKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_DONEM.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLAKSIYONKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_AKSIYON.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BURUT_TUTAR</code></td><td>Brüt tutar</td><td>double precision</td></tr>
+<tr><td><code>BLKNKSEKLI</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>ACIKHESAP</code></td><td>Açık hesap seçeneği</td><td>smallint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLREZERVASYONKODU</code></td><td><a href="OTEL_REZERVASYON.html"><code>OTEL_REZERVASYON</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLODAKODU</code></td><td><a href="OTEL_ODA.html"><code>OTEL_ODA</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLDONEMKODU</code></td><td><a href="OTEL_DONEM.html"><code>OTEL_DONEM</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLAKSIYONKODU</code></td><td><a href="OTEL_AKSIYON.html"><code>OTEL_AKSIYON</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="OTEL_FOLIOHR.html"><code>OTEL_FOLIOHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/18-otel.md#otel_odaucrethr">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

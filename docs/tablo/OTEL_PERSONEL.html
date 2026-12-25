@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_PERSONEL tablosu: Otel personeli | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox OTEL_PERSONEL tablosu: Otel personeli. 18 alanın Türkçe açıklaması ve tipi: BLKODU, OZEL_KODU, ADI, SOYADI, DOGUM_YERI, DOGUM_TARIHI.">
+<meta name="description" content="Akınsoft Wolvox OTEL_PERSONEL tablosu: Otel personeli. 26 alanın Türkçe açıklaması ve tipi: BLKODU, OZEL_KODU, ADI, SOYADI, DOGUM_YERI, DOGUM_TARIHI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_PERSONEL.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_PERSONEL.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_PERSONEL.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m17">Otel</a></nav>
 <h1><code>OTEL_PERSONEL</code> tablosu</h1>
 <p>Otel personeli. Akınsoft Wolvox veritabanında, Otel modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -39,7 +38,17 @@
 <tr><td><code>BLOK</code></td><td>Blok</td><td>varchar (25)</td></tr>
 <tr><td><code>MAKSIMUM_KREDI</code></td><td>En yüksek kredi</td><td>double precision</td></tr>
 <tr><td><code>AKTIF</code></td><td>Aktif mi? (1 aktif, 0 pasif)</td><td>smallint</td></tr>
+<tr><td><code>DAHILI</code></td><td>Dahili numara</td><td>varchar (10)</td></tr>
+<tr><td><code>CALISMA_PAZAR</code></td><td>Pazar günü çalışma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>CALISMA_PAZARTESI</code></td><td>Pazartesi günü çalışma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>CALISMA_SALI</code></td><td>Salı günü çalışma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>CALISMA_CARSAMBA</code></td><td>Çarşamba günü çalışma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>CALISMA_PERSEMBE</code></td><td>Perşembe günü çalışma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>CALISMA_CUMA</code></td><td>Cuma günü çalışma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>CALISMA_CUMARTESI</code></td><td>Cumartesi günü çalışma seçeneği</td><td>smallint</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="OTEL_ETKINLIK.html"><code>OTEL_ETKINLIK</code></a>, <a href="OTEL_GOREVLER.html"><code>OTEL_GOREVLER</code></a>, <a href="OTEL_SERVIS.html"><code>OTEL_SERVIS</code></a>, <a href="OTEL_DEPHABER_TANIM.html"><code>OTEL_DEPHABER_TANIM</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/18-otel.md#otel_personel">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

@@ -39,8 +39,6 @@
 
 Item cards
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -149,6 +147,21 @@ Item cards
 | `VARYANT_GRUPKODU` | varchar | 50 | Variant group code |
 | `IADE_EDILEMEZ_URUN` | smallint |  | Is non-returnable? |
 | `GTIN_NO` | varchar | 30 | GTIN number |
+| `ENTRYKDVDEPARTMAN` | integer |  | Cash register VAT department |
+| `BASIT_URETIM_BLKODU` | double precision |  | Number of the linked record; the target table is not certain |
+| `MRP_MAKINE_MINBSL_MIKTARI` | double precision |  | Minimum quantity to start on a machine |
+| `PAZARLAMACI_PRIM_TUTARI` | double precision |  | Salesperson bonus amount |
+| `OFFLINEBLSTKODU` | bigint |  | Record number in offline work |
+| `SERILOT_MALIYET_ESLESTIR` | smallint |  | Option to match cost by serial or lot |
+| `PDA_ENTEGRASYON` | varchar | 50 | Handheld terminal integration data |
+| `BONUS_BRFYT` | double precision |  | Bonus amount per unit |
+| `MUH_SATIS_IND` | varchar | 30 | Ledger code for sales discounts |
+| `BLEKOZELLIK_KODU` | bigint |  | Meaning not known |
+| `VARS_ISLEM_MIKTARI` | double precision |  | Default transaction quantity |
+| `KDV_ISTISNA_KODU` | varchar | 6 | VAT exemption code |
+| `DEPOZITO_BLSTKODU` | bigint |  | Number of the linked record in the same table |
+| `MUH_ILKMADDE_GIDER` | varchar | 30 | Ledger code for raw material expense |
+| `TIBBI_CIHAZ_TURU` | varchar | 10 | Medical device type |
 
 ## STOK_BARKOD
 
@@ -218,8 +231,6 @@ Suppliers of an item
 
 Alternative items
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -229,6 +240,7 @@ Alternative items
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `BLSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
 | `ONCELIK` | smallint |  | Priority |
+| `GRUP_ID` | bigint |  | Group number |
 
 **Related tables**
 
@@ -239,8 +251,6 @@ Alternative items
 ## STOK_ALT_URUNLER
 
 Sub-products of an item
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -254,13 +264,15 @@ Sub-products of an item
 | `BARKODU` | varchar | 100 | Barcode |
 | `STOK_ADI` | varchar | 250 | Item name |
 | `ACIKLAMA` | varchar | 200 | Description |
-| `STOKKODU` | varchar |  | Item code |
+| `STOKKODU` | varchar | 30 | Item code |
+| `BLSTKODU2` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](#stok) | matches BLKODU |
+| `BLSTKODU2` | [`STOK`](#stok) | matches BLKODU * |
 
 ## STOK_UYUMLU_MARKALAR
 
@@ -311,8 +323,6 @@ Item categories
 
 Extra details of an item card
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -328,6 +338,19 @@ Extra details of an item card
 | `FARK_TUTARI` | double precision |  | Difference amount |
 | `HESAP` | varchar | 4 | Account |
 | `STOK_FIYAT_NO` | varchar | 4 | Item price number |
+| `BLPARENTKODU` | bigint |  | Number of the parent record |
+| `VARS_BLSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
+| `STOK_FILTRE` | blob |  | Stock filter |
+| `BLFIRST_PARENTKODU` | bigint |  | Meaning not known |
+| `VARS_STOKKODU` | varchar | 30 | Default stock code |
+| `ZORUNLU_TANIM` | smallint |  | Mandatory definition option |
+| `MRP_MIKTAR_GUNCELLENSIN` | smallint |  | Option to update the quantity in production |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VARS_BLSTKODU` | [`STOK`](#stok) | matches BLKODU * |
 
 ## STOK_OZELLIK_TANIM
 
@@ -347,8 +370,6 @@ Item feature definitions
 
 Values of an item feature definition
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -360,6 +381,7 @@ Values of an item feature definition
 | `OZELLIK` | varchar | 50 | Feature |
 | `SIRA_NO` | smallint |  | Line number |
 | `ACIKLAMA` | varchar | 100 | Description |
+| `OZELLIK_DEGERLERI` | blob |  | Values of the attribute |
 
 **Related tables**
 
@@ -371,8 +393,6 @@ Values of an item feature definition
 
 QR code reading definitions
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -383,6 +403,8 @@ QR code reading definitions
 | `KODU` | varchar | 2 | Code |
 | `ALAN_ADI` | varchar | 40 | Field name |
 | `GRUPKODU` | integer |  | Group code |
+| `KOD_FORMATI` | varchar | 40 | Code format |
+| `KARAKTER_SAYISI` | integer |  | Number of characters |
 
 ## STOK_ETICVARYANT
 
@@ -407,8 +429,6 @@ E-commerce variants of an item
 ## STOK_PAKET
 
 Package (set) item definitions
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -438,6 +458,7 @@ Package (set) item definitions
 | `GRUBU` | varchar | 35 | Main group |
 | `ARA_GRUBU` | varchar | 35 | Middle group |
 | `ALT_GRUBU` | varchar | 35 | Sub group |
+| `ASORTI` | smallint |  | Assortment option |
 
 **Related tables**
 
@@ -448,8 +469,6 @@ Package (set) item definitions
 ## STOK_PAKET_DT
 
 Items inside a package
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -467,6 +486,7 @@ Items inside a package
 | `DOVIZ_FIYATI` | double precision |  | Price in foreign currency |
 | `DOVIZ_BIRIMI` | varchar | 4 | Currency |
 | `SIRA_NO` | smallint |  | Line number |
+| `FIYAT_SECIMI` | smallint |  | Price selection |
 
 **Related tables**
 
@@ -502,8 +522,6 @@ Service lines of a package
 
 General ledger account links of an item
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -516,6 +534,14 @@ General ledger account links of an item
 | `DEPO_ADI` | varchar | 30 | Warehouse name |
 | `ALIS_KODU` | varchar | 30 | Purchase code |
 | `MALIYET_HESABI` | varchar | 30 | Cost account |
+| `YI_SATIS_KODU` | varchar | 30 | Domestic sales account code |
+| `YD_SATIS_KODU` | varchar | 30 | Export sales account code |
+| `YI_IADE_KODU` | varchar | 30 | Domestic returns account code |
+| `YD_IADE_KODU` | varchar | 30 | Export returns account code |
+| `SATIS_IND_KODU` | varchar | 30 | Sales discount account code |
+| `MM_ILKMADDE_GIDER` | varchar | 30 | Cost accounting raw material expense account |
+| `MM_GIDER_YANSIMA` | varchar | 30 | Cost accounting expense reflection account |
+| `MM_MAMUL_YANSIMA` | varchar | 30 | Cost accounting finished goods reflection account |
 
 **Related tables**
 
@@ -526,8 +552,6 @@ General ledger account links of an item
 ## VARYANT
 
 Variant definitions (colour, size and so on)
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -543,6 +567,7 @@ Variant definitions (colour, size and so on)
 | `WEB_AKTIF` | smallint |  | Is active on the web site? |
 | `OFFLINE_DURUM` | smallint |  | Offline synchronisation status |
 | `OFFLINE_GUID` | varchar | 40 | Offline synchronisation ID |
+| `BAGLANTI` | blob |  | Link data |
 
 ## VARYANT_GRP
 
@@ -696,8 +721,6 @@ Sizes
 
 Barcode types
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -709,12 +732,12 @@ Barcode types
 | `HASSASIYET` | smallint |  | Number of decimal places |
 | `SERILOT_BSL` | smallint |  | Serial or lot prefix |
 | `SERILOT_UZUNLUK` | smallint |  | Length of the serial or lot number |
+| `STKODU_UZNLUGU` | integer |  | Length of the stock code |
+| `GRAMAJ_UZNLUGU` | integer |  | Length of the weight part |
 
 ## HIZMET
 
 Service cards
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -742,6 +765,17 @@ Service cards
 | `MUH_KODU2` | varchar | 30 | Ledger account code 2 |
 | `MUH_KODU2_ORANI` | double precision |  | Ledger account code 2 rate |
 | `KDV_DEPARTMANI` | smallint |  | Cash register VAT department |
+| `BONUS_BRFYT` | double precision |  | Bonus amount per unit |
+| `ADI_YD` | varchar | 250 | Name in a foreign language |
+| `ITHALAT_TUMUNE_DAGIT` | smallint |  | Option to spread over all products in an import |
+| `ITHALAT_BLFORMULKODU` | bigint |  | Number of the linked record (`ENBOY_FORMUL_TANIM.BLKODU`) |
+| `MUH_KODU2_KDVUYGULA` | smallint |  | Option to apply VAT to the second ledger code |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITHALAT_BLFORMULKODU` | [`ENBOY_FORMUL_TANIM`](#enboy_formul_tanim) | matches BLKODU * |
 
 ## ENBOY_FORMUL_TANIM
 
@@ -763,8 +797,6 @@ Width and length formulas
 
 Details of a width and length formula
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -775,3 +807,4 @@ Details of a width and length formula
 | `BLMASKODU` | bigint |  | Number of the parent record |
 | `TANIMI` | varchar | 30 | Definition |
 | `SABIT_DEGER` | double precision |  | Fixed value |
+| `DEGISKEN_ADI` | varchar | 30 | Variable name |

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_MUSTERI table: Hotel guests | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table OTEL_MUSTERI: Hotel guests. Descriptions and types of its 55 fields: BLKODU, ADI, SOYADI, TICARI_UNVANI, VERGI_DAIRESI, VERGI_NO.">
+<meta name="description" content="Akınsoft Wolvox table OTEL_MUSTERI: Hotel guests. Descriptions and types of its 91 fields: BLKODU, ADI, SOYADI, TICARI_UNVANI, VERGI_DAIRESI, VERGI_NO.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_MUSTERI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_MUSTERI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_MUSTERI.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m17">Hotel</a></nav>
 <h1><code>OTEL_MUSTERI</code> table</h1>
 <p>Hotel guests. Part of the Hotel module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -59,7 +58,7 @@
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
 <tr><td><code>MUSTERI_TURU</code></td><td>Customer type</td><td>varchar (25)</td></tr>
 <tr><td><code>GRUBU</code></td><td>Main group</td><td>varchar (35)</td></tr>
-<tr><td><code>ADI_SOYADI</code></td><td>Full name</td><td>varchar</td></tr>
+<tr><td><code>ADI_SOYADI</code></td><td>Full name</td><td>varchar (101)</td></tr>
 <tr><td><code>DOVIZ_KULLAN</code></td><td>Uses foreign currency?</td><td>smallint</td></tr>
 <tr><td><code>DOVIZ_BIRIMI</code></td><td>Currency</td><td>varchar (6)</td></tr>
 <tr><td><code>EFATURA_KULLAN</code></td><td>Uses e-invoice?</td><td>smallint</td></tr>
@@ -76,11 +75,49 @@
 <tr><td><code>EFATURA_HESAP</code></td><td>E-invoice account</td><td>smallint</td></tr>
 <tr><td><code>EFATURA_POSTA_KUTUSU</code></td><td>E-invoice mailbox alias</td><td>varchar (100)</td></tr>
 <tr><td><code>AKTIF</code></td><td>Is active? (1 active, 0 inactive)</td><td>smallint</td></tr>
+<tr><td><code>HITAP</code></td><td>Form of address</td><td>varchar (50)</td></tr>
+<tr><td><code>EVTEL</code></td><td>Home phone</td><td>varchar (20)</td></tr>
+<tr><td><code>FAX</code></td><td>Fax</td><td>varchar (15)</td></tr>
+<tr><td><code>ISADRESI</code></td><td>Work address</td><td>varchar (250)</td></tr>
+<tr><td><code>TCKIMLIKNO</code></td><td>National ID number</td><td>varchar (11)</td></tr>
+<tr><td><code>BABAADI</code></td><td>Father&#x27;s name</td><td>varchar (20)</td></tr>
+<tr><td><code>ANAADI</code></td><td>Mother&#x27;s name</td><td>varchar (20)</td></tr>
+<tr><td><code>DOGUMYERI</code></td><td>Place of birth</td><td>varchar (20)</td></tr>
+<tr><td><code>DOGUMTARIHI</code></td><td>Date of birth</td><td>timestamp</td></tr>
+<tr><td><code>HUVIYETNO</code></td><td>Identity document number</td><td>varchar (20)</td></tr>
+<tr><td><code>HUVIYETTURU</code></td><td>Identity document type</td><td>varchar (15)</td></tr>
+<tr><td><code>MEDENIHALI</code></td><td>Marital status</td><td>smallint</td></tr>
+<tr><td><code>DINI</code></td><td>Religion</td><td>varchar (10)</td></tr>
+<tr><td><code>CILTNO</code></td><td>Civil registry volume number</td><td>varchar (10)</td></tr>
+<tr><td><code>AILESIRANO</code></td><td>Civil registry family number</td><td>varchar (10)</td></tr>
+<tr><td><code>SIRANO</code></td><td>Civil registry line number</td><td>varchar (10)</td></tr>
+<tr><td><code>NUFUSDAIRESI</code></td><td>Registry office that issued the ID</td><td>varchar (20)</td></tr>
+<tr><td><code>VERILISNEDENI</code></td><td>Reason the ID was issued</td><td>varchar (10)</td></tr>
+<tr><td><code>MAHKOY</code></td><td>Neighbourhood or village</td><td>varchar (20)</td></tr>
+<tr><td><code>ARACPLAKA</code></td><td>Vehicle plate</td><td>varchar (10)</td></tr>
+<tr><td><code>SMSGONDER</code></td><td>Option to send SMS</td><td>smallint</td></tr>
+<tr><td><code>VERILISTARIHI</code></td><td>Date the ID was issued</td><td>timestamp</td></tr>
+<tr><td><code>MUSTERI_EDIT</code></td><td>Option to edit the customer record</td><td>smallint</td></tr>
+<tr><td><code>KREDIKARTNO</code></td><td>Credit card number</td><td>varchar (30)</td></tr>
+<tr><td><code>KREDIKARTAY</code></td><td>Credit card expiry month</td><td>varchar (2)</td></tr>
+<tr><td><code>KREDIKARTYIL</code></td><td>Credit card expiry year</td><td>varchar (2)</td></tr>
+<tr><td><code>KREDIKARTCVC</code></td><td>Credit card security code</td><td>varchar (10)</td></tr>
+<tr><td><code>KALE_KILIT_KARTI</code></td><td>Kale lock card</td><td>varchar (20)</td></tr>
+<tr><td><code>EVLILIK_TARIHI</code></td><td>Wedding date</td><td>timestamp</td></tr>
+<tr><td><code>KARTGUNCELLE</code></td><td>Meaning not known</td><td>bigint</td></tr>
+<tr><td><code>SORUNLU</code></td><td>Problem customer option</td><td>smallint</td></tr>
+<tr><td><code>SORUNLUACIKLAMA</code></td><td>Description of the problem</td><td>varchar (150)</td></tr>
+<tr><td><code>BLMALISORUMLUKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>HES_KODU</code></td><td>HES health code</td><td>varchar (12)</td></tr>
+<tr><td><code>EFATURA_ADR_ID</code></td><td>e-Invoice address number</td><td>varchar (10)</td></tr>
+<tr><td><code>BRASSCO_KILIT_KARTI</code></td><td>Brassco lock card</td><td>varchar (20)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="OTEL_REZERVASYON.html"><code>OTEL_REZERVASYON</code></a>, <a href="OTEL_REZERVASYON_MUSTERI.html"><code>OTEL_REZERVASYON_MUSTERI</code></a>, <a href="OTEL_BLOKAJ.html"><code>OTEL_BLOKAJ</code></a>, <a href="OTEL_TARIFE_MUSTERI.html"><code>OTEL_TARIFE_MUSTERI</code></a>, <a href="OTEL_ETKINLIK.html"><code>OTEL_ETKINLIK</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/18-otel.md#otel_musteri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

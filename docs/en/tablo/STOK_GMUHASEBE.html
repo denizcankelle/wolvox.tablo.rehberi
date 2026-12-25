@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_GMUHASEBE table: General ledger account links of an item | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table STOK_GMUHASEBE: General ledger account links of an item. Descriptions and types of its 6 fields: BLKODU, BLSTKODU, SUBE_KODU, DEPO_ADI.">
+<meta name="description" content="Akınsoft Wolvox table STOK_GMUHASEBE: General ledger account links of an item. Descriptions and types of its 14 fields: BLKODU, BLSTKODU, SUBE_KODU, DEPO_ADI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_GMUHASEBE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_GMUHASEBE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_GMUHASEBE.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m0">Item Cards</a></nav>
 <h1><code>STOK_GMUHASEBE</code> table</h1>
 <p>General ledger account links of an item. Part of the Item Cards module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -27,6 +26,14 @@
 <tr><td><code>DEPO_ADI</code></td><td>Warehouse name</td><td>varchar (30)</td></tr>
 <tr><td><code>ALIS_KODU</code></td><td>Purchase code</td><td>varchar (30)</td></tr>
 <tr><td><code>MALIYET_HESABI</code></td><td>Cost account</td><td>varchar (30)</td></tr>
+<tr><td><code>YI_SATIS_KODU</code></td><td>Domestic sales account code</td><td>varchar (30)</td></tr>
+<tr><td><code>YD_SATIS_KODU</code></td><td>Export sales account code</td><td>varchar (30)</td></tr>
+<tr><td><code>YI_IADE_KODU</code></td><td>Domestic returns account code</td><td>varchar (30)</td></tr>
+<tr><td><code>YD_IADE_KODU</code></td><td>Export returns account code</td><td>varchar (30)</td></tr>
+<tr><td><code>SATIS_IND_KODU</code></td><td>Sales discount account code</td><td>varchar (30)</td></tr>
+<tr><td><code>MM_ILKMADDE_GIDER</code></td><td>Cost accounting raw material expense account</td><td>varchar (30)</td></tr>
+<tr><td><code>MM_GIDER_YANSIMA</code></td><td>Cost accounting expense reflection account</td><td>varchar (30)</td></tr>
+<tr><td><code>MM_MAMUL_YANSIMA</code></td><td>Cost accounting finished goods reflection account</td><td>varchar (30)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

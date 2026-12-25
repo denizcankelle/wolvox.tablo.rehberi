@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ADISYONHAREKET tablosu: Adisyonun ürün satırları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox ADISYONHAREKET tablosu: Adisyonun ürün satırları. 31 alanın Türkçe açıklaması ve tipi: BLKODU, BLFISKODU, BLSTKODU, STOKKODU, URUNADI, FIYATI.">
+<meta name="description" content="Akınsoft Wolvox ADISYONHAREKET tablosu: Adisyonun ürün satırları. 61 alanın Türkçe açıklaması ve tipi: BLKODU, BLFISKODU, BLSTKODU, STOKKODU, URUNADI, FIYATI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYONHAREKET.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYONHAREKET.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ADISYONHAREKET.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m16">Restoran (Adisyon)</a></nav>
 <h1><code>ADISYONHAREKET</code> tablosu</h1>
 <p>Adisyonun ürün satırları. Akınsoft Wolvox veritabanında, Restoran (Adisyon) modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -52,12 +51,44 @@
 <tr><td><code>GRUP_ADI_ALT</code></td><td>Alt grup adı</td><td>varchar (35)</td></tr>
 <tr><td><code>SURE_MIKTARI</code></td><td>Süre miktarı</td><td>integer</td></tr>
 <tr><td><code>SURE_ACILIS_TOPLAM</code></td><td>Süre açılış toplamı</td><td>double precision</td></tr>
+<tr><td><code>ACIKLAMAHRKODU</code></td><td>Açıklaması bilinmiyor</td><td>bigint</td></tr>
+<tr><td><code>TEMELFIYAT</code></td><td>Temel fiyat</td><td>double precision</td></tr>
+<tr><td><code>ACIKLAMABLKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>YAZDIRILAN_MIKTAR</code></td><td>Yazdırılan miktar</td><td>double precision</td></tr>
+<tr><td><code>SUREBASLAMATARIHI</code></td><td>Sürenin başlama zamanı</td><td>timestamp</td></tr>
+<tr><td><code>SUREBITISTARIHI</code></td><td>Sürenin bitiş zamanı</td><td>timestamp</td></tr>
+<tr><td><code>BLONODEMEKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLMUTFAKPRINTKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>IKRAMDURUM</code></td><td>İkram durumu</td><td>smallint</td></tr>
+<tr><td><code>IKRAMFIYAT</code></td><td>İkram fiyatı</td><td>double precision</td></tr>
+<tr><td><code>IPTALEDEN</code></td><td>İptal eden</td><td>varchar (101)</td></tr>
+<tr><td><code>IPTALZAMAN</code></td><td>İptal zamanı</td><td>timestamp</td></tr>
+<tr><td><code>TESLIMZAMAN</code></td><td>Teslim zamanı</td><td>timestamp</td></tr>
+<tr><td><code>SERVISSURESI</code></td><td>Servis süresi</td><td>integer</td></tr>
+<tr><td><code>TESLIMGECENSURE</code></td><td>Teslime kadar geçen süre</td><td>integer</td></tr>
+<tr><td><code>ACIKLAMAHRKODU2</code></td><td>Açıklaması bilinmiyor</td><td>bigint</td></tr>
+<tr><td><code>BLGARSONKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLPRINTHRKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>URUNADI_YD</code></td><td>Ürünün yabancı dildeki adı</td><td>varchar (250)</td></tr>
+<tr><td><code>MARSZAMAN</code></td><td>Marş zamanı</td><td>timestamp</td></tr>
+<tr><td><code>PRINTSESSIONID</code></td><td>Açıklaması bilinmiyor</td><td>bigint</td></tr>
+<tr><td><code>HRTIPI</code></td><td>Hareket tipi</td><td>smallint</td></tr>
+<tr><td><code>MIKTARGIRISIPASIF</code></td><td>Miktar girişini kapatma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>KDV_ISTISNA_KODU</code></td><td>KDV istisna kodu</td><td>varchar (6)</td></tr>
+<tr><td><code>EKSTRAMI</code></td><td>Ekstra seçeneği</td><td>smallint</td></tr>
+<tr><td><code>INDIRIMACIKLAMA</code></td><td>İndirim açıklaması</td><td>varchar (400)</td></tr>
+<tr><td><code>MASAAKTARIM</code></td><td>Masa aktarımı durumu</td><td>smallint</td></tr>
+<tr><td><code>IKRAMTARIHI</code></td><td>İkram zamanı</td><td>timestamp</td></tr>
+<tr><td><code>SRVROBOT_MIKTARI</code></td><td>Servis robotuna verilen miktar</td><td>double precision</td></tr>
+<tr><td><code>HH_INDIRIMORANI</code></td><td>Mutlu saat indirim oranı</td><td>double precision</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLFISKODU</code></td><td><a href="ADISYONFIS.html"><code>ADISYONFIS</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="ADISYONODEMEHR.html"><code>ADISYONODEMEHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/17-restoran.md#adisyonhareket">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>GM_CEKSENET tablosu: Çek ve senet muhasebe bağlantıları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox GM_CEKSENET tablosu: Çek ve senet muhasebe bağlantıları. 2 alanın Türkçe açıklaması ve tipi: BLKODU, SUBE_KODU.">
+<meta name="description" content="Akınsoft Wolvox GM_CEKSENET tablosu: Çek ve senet muhasebe bağlantıları. 12 alanın Türkçe açıklaması ve tipi: BLKODU, SUBE_KODU, MC_PORTFOY, MS_PORTFOY.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/GM_CEKSENET.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/GM_CEKSENET.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/GM_CEKSENET.html">
@@ -17,12 +17,21 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m10">Çek, Senet ve Döviz</a></nav>
 <h1><code>GM_CEKSENET</code> tablosu</h1>
 <p>Çek ve senet muhasebe bağlantıları. Akınsoft Wolvox veritabanında, Çek, Senet ve Döviz modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>MC_PORTFOY</code></td><td>Portföydeki müşteri çeki hesabı</td><td>varchar (30)</td></tr>
+<tr><td><code>MS_PORTFOY</code></td><td>Portföydeki müşteri senedi hesabı</td><td>varchar (30)</td></tr>
+<tr><td><code>MC_TAKAS</code></td><td>Takastaki müşteri çeki hesabı</td><td>varchar (30)</td></tr>
+<tr><td><code>MS_TAKAS</code></td><td>Takastaki müşteri senedi hesabı</td><td>varchar (30)</td></tr>
+<tr><td><code>MC_TEMINAT</code></td><td>Teminattaki müşteri çeki hesabı</td><td>varchar (30)</td></tr>
+<tr><td><code>MS_TEMINAT</code></td><td>Teminattaki müşteri senedi hesabı</td><td>varchar (30)</td></tr>
+<tr><td><code>KS_ODENMEDI</code></td><td>Ödenmeyen kendi senedimiz hesabı</td><td>varchar (30)</td></tr>
+<tr><td><code>KS_TEMINAT</code></td><td>Teminattaki kendi senedimiz hesabı</td><td>varchar (30)</td></tr>
+<tr><td><code>KC_ODENMEDI</code></td><td>Ödenmeyen kendi çekimiz hesabı</td><td>varchar (30)</td></tr>
+<tr><td><code>MC_BANKAKREDI</code></td><td>Banka kredisindeki müşteri çeki hesabı</td><td>varchar (30)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/11-cek-doviz.md#gm_ceksenet">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

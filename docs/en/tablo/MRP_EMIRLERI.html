@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MRP_EMIRLERI table: Production orders | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table MRP_EMIRLERI: Production orders. Descriptions and types of its 21 fields: BLKODU, BLCRKODU, BLSPKODU, URETIM_MIKTARI, BITIS_TARIHI.">
+<meta name="description" content="Akınsoft Wolvox table MRP_EMIRLERI: Production orders. Descriptions and types of its 37 fields: BLKODU, BLCRKODU, BLSPKODU, URETIM_MIKTARI, BITIS_TARIHI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_EMIRLERI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_EMIRLERI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_EMIRLERI.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m11">Production (MRP)</a></nav>
 <h1><code>MRP_EMIRLERI</code> table</h1>
 <p>Production orders. Part of the Production (MRP) module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -42,6 +41,22 @@
 <tr><td><code>KAYDEDEN</code></td><td>User who created the record</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Last change time</td><td>timestamp</td></tr>
 <tr><td><code>DEGISTIREN</code></td><td>User who last changed the record</td><td>varchar (20)</td></tr>
+<tr><td><code>GANTT_ZAMAN_TIPI</code></td><td>Time type on the Gantt chart</td><td>smallint</td></tr>
+<tr><td><code>GANTT_LEVEL_WIDTH</code></td><td>Level width on the Gantt chart</td><td>smallint</td></tr>
+<tr><td><code>GANTT_LEVEL_STEP</code></td><td>Level step on the Gantt chart</td><td>smallint</td></tr>
+<tr><td><code>GANTT_IS_EMRI</code></td><td>Work order option on the Gantt chart</td><td>smallint</td></tr>
+<tr><td><code>ISEMRI_ARALIK</code></td><td>Interval between work orders</td><td>smallint</td></tr>
+<tr><td><code>GANTT_YENILE</code></td><td>Option to refresh the Gantt chart</td><td>smallint</td></tr>
+<tr><td><code>MALIYET_HESAPLANDI</code></td><td>Whether the cost was calculated</td><td>smallint</td></tr>
+<tr><td><code>SONUC_MALIYETI_HESAPLANDI</code></td><td>Whether the actual cost was calculated</td><td>smallint</td></tr>
+<tr><td><code>AGAC_OPERASYON</code></td><td>Operation option in the product tree</td><td>smallint</td></tr>
+<tr><td><code>STOK_ENTEGRASYONU</code></td><td>Stock integration status</td><td>smallint</td></tr>
+<tr><td><code>GANTT_TEDARIKCI</code></td><td>Supplier option on the Gantt chart</td><td>smallint</td></tr>
+<tr><td><code>GANTT_MOLAYI_GOSTER</code></td><td>Option to show breaks on the Gantt chart</td><td>smallint</td></tr>
+<tr><td><code>ISEMRI_OPERASYON_BAZINDA</code></td><td>Option to open work orders per operation</td><td>smallint</td></tr>
+<tr><td><code>URETIM_ONCELIGI</code></td><td>Production priority</td><td>double precision</td></tr>
+<tr><td><code>STOK_ENT_TARIHI</code></td><td>Stock integration date</td><td>timestamp</td></tr>
+<tr><td><code>MLYHES_TARIHI_PLAN</code></td><td>Date the planned cost was calculated</td><td>timestamp</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -50,7 +65,7 @@
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="SIPARISHR.html"><code>SIPARISHR</code></a>, <a href="MRP_EMIRLERI_DETAY.html"><code>MRP_EMIRLERI_DETAY</code></a>, <a href="MRP_EMIRLERI_SIPARIS_DETAY.html"><code>MRP_EMIRLERI_SIPARIS_DETAY</code></a>, <a href="MRP_EMIRLERI_MAKINE.html"><code>MRP_EMIRLERI_MAKINE</code></a>, <a href="MRP_EMIRLERI_EKMALIYET.html"><code>MRP_EMIRLERI_EKMALIYET</code></a>, <a href="MRP_EMIRLERI_HURDA.html"><code>MRP_EMIRLERI_HURDA</code></a>, <a href="MRP_EMIRLERI_VERSIYON.html"><code>MRP_EMIRLERI_VERSIYON</code></a></p>
+<p><a href="SIPARISHR.html"><code>SIPARISHR</code></a>, <a href="MRP_EMIRLERI_DETAY.html"><code>MRP_EMIRLERI_DETAY</code></a>, <a href="MRP_EMIRLERI_DETAY_ESLESTIRME.html"><code>MRP_EMIRLERI_DETAY_ESLESTIRME</code></a>, <a href="MRP_EMIRLERI_SIPARIS_DETAY.html"><code>MRP_EMIRLERI_SIPARIS_DETAY</code></a>, <a href="MRP_EMIRLERI_OPERASYON.html"><code>MRP_EMIRLERI_OPERASYON</code></a>, <a href="MRP_EMIRLERI_MAKINE.html"><code>MRP_EMIRLERI_MAKINE</code></a>, <a href="MRP_EMIRLERI_IS_EMRI.html"><code>MRP_EMIRLERI_IS_EMRI</code></a>, <a href="MRP_EMIRLERI_IS_EMRI_DETAY.html"><code>MRP_EMIRLERI_IS_EMRI_DETAY</code></a>, <a href="MRP_EMIRLERI_EKMALIYET.html"><code>MRP_EMIRLERI_EKMALIYET</code></a>, <a href="MRP_EMIRLERI_FASON.html"><code>MRP_EMIRLERI_FASON</code></a>, <a href="MRP_EMIRLERI_FASON_STOK.html"><code>MRP_EMIRLERI_FASON_STOK</code></a>, <a href="MRP_EMIRLERI_GANTT.html"><code>MRP_EMIRLERI_GANTT</code></a>, <a href="MRP_EMIRLERI_GANTT_DETAY.html"><code>MRP_EMIRLERI_GANTT_DETAY</code></a>, <a href="MRP_EMIRLERI_GANTT_KZAMAN.html"><code>MRP_EMIRLERI_GANTT_KZAMAN</code></a>, <a href="MRP_EMIRLERI_HURDA.html"><code>MRP_EMIRLERI_HURDA</code></a>, <a href="MRP_EMIRLERI_HURDA_SONUC.html"><code>MRP_EMIRLERI_HURDA_SONUC</code></a>, <a href="MRP_EMIRLERI_KALITE.html"><code>MRP_EMIRLERI_KALITE</code></a>, <a href="MRP_EMIRLERI_KALITE_SONUCLAR.html"><code>MRP_EMIRLERI_KALITE_SONUCLAR</code></a>, <a href="MRP_EMIRLERI_VERSIYON.html"><code>MRP_EMIRLERI_VERSIYON</code></a>, <a href="URETIM_SERILOT.html"><code>URETIM_SERILOT</code></a>, <a href="MRP_EMIRLERI_MALIYET_TEMP.html"><code>MRP_EMIRLERI_MALIYET_TEMP</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/12-uretim.md#mrp_emirleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>UYARI_HATIRLATMA table: Alerts and reminders | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table UYARI_HATIRLATMA: Alerts and reminders. Descriptions and types of its 3 fields: BLKODU, MODUL, KONTROL_ET.">
+<meta name="description" content="Akınsoft Wolvox table UYARI_HATIRLATMA: Alerts and reminders. Descriptions and types of its 8 fields: BLKODU, MODUL, KONTROL_ET, UYARI_ONCESI_SURE.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/UYARI_HATIRLATMA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/UYARI_HATIRLATMA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/UYARI_HATIRLATMA.html">
@@ -17,13 +17,17 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m4">CRM and Follow-up</a></nav>
 <h1><code>UYARI_HATIRLATMA</code> table</h1>
 <p>Alerts and reminders. Part of the CRM and Follow-up module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>BLKODU</code></td><td>Record number (primary key)</td><td>bigint</td></tr>
 <tr><td><code>MODUL</code></td><td>Module</td><td>varchar (30)</td></tr>
 <tr><td><code>KONTROL_ET</code></td><td>Check it?</td><td>smallint</td></tr>
+<tr><td><code>UYARI_ONCESI_SURE</code></td><td>Lead time before the alert</td><td>smallint</td></tr>
+<tr><td><code>UYARI_EK_ALAN1</code></td><td>Extra field of the alert</td><td>double precision</td></tr>
+<tr><td><code>PERSONELLER</code></td><td>Related employees</td><td>blob</td></tr>
+<tr><td><code>UYARI_RENGI_NORMAL</code></td><td>Normal alert colour</td><td>bigint</td></tr>
+<tr><td><code>UYARI_RENGI_GECIKEN</code></td><td>Overdue alert colour</td><td>bigint</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/05-crm.md#uyari_hatirlatma">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

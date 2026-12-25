@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SERVIS_SERINO tablosu: Servis satırının seri numaraları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox SERVIS_SERINO tablosu: Servis satırının seri numaraları. 11 alanın Türkçe açıklaması ve tipi: BLKODU, BLMASKODU, BLSTKODU, TUTAR_TURU, SERINO.">
+<meta name="description" content="Akınsoft Wolvox SERVIS_SERINO tablosu: Servis satırının seri numaraları. 12 alanın Türkçe açıklaması ve tipi: BLKODU, BLMASKODU, BLSTKODU, TUTAR_TURU, SERINO.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SERVIS_SERINO.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SERVIS_SERINO.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SERVIS_SERINO.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m14">Teknik Servis</a></nav>
 <h1><code>SERVIS_SERINO</code> tablosu</h1>
 <p>Servis satırının seri numaraları. Akınsoft Wolvox veritabanında, Teknik Servis modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -32,11 +31,13 @@
 <tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (60)</td></tr>
 <tr><td><code>GARANTI_TARIHI</code></td><td>Garanti tarihi</td><td>timestamp</td></tr>
 <tr><td><code>MIKTARI</code></td><td>Miktar</td><td>double precision</td></tr>
+<tr><td><code>BLSRKODU</code></td><td>Bağlı kaydın numarası (<code>SERVIS.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLMASKODU</code></td><td><a href="SERVIS.html"><code>SERVIS</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLSRKODU</code></td><td><a href="SERVIS.html"><code>SERVIS</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/15-servis.md#servis_serino">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

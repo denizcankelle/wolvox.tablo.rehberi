@@ -1,55 +1,54 @@
 # Üretim (MRP) Modülü
 
-[← Ana sayfa](../README.md) · 40 tablo
+[← Ana sayfa](../README.md) · 41 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`BASIT_URETIM`](#basit_uretim) | Basit üretim fişleri | 21 |
-| [`BASIT_URETIMHR`](#basit_uretimhr) | Basit üretim fişinin satırları | 23 |
-| [`BASIT_URETIM_PRC`](#basit_uretim_prc) | Basit üretimde parçalama fişleri | 18 |
-| [`BASIT_URETIM_PRC_KAYNAK`](#basit_uretim_prc_kaynak) | Parçalanan (kaynak) stoklar | 17 |
-| [`BASIT_URETIM_PRC_HEDEF`](#basit_uretim_prc_hedef) | Parçalama sonucu çıkan stoklar | 16 |
-| [`MRP_EMIRLERI`](#mrp_emirleri) | Üretim emirleri | 21 |
-| [`MRP_EMIRLERI_DETAY`](#mrp_emirleri_detay) | Üretim emrinin satırları | 31 |
-| [`MRP_EMIRLERI_DETAY_ESLESTIRME`](#mrp_emirleri_detay_eslestirme) | Üretim emri satır eşleştirmeleri | 2 |
+| [`BASIT_URETIM`](#basit_uretim) | Basit üretim fişleri | 43 |
+| [`BASIT_URETIMHR`](#basit_uretimhr) | Basit üretim fişinin satırları | 27 |
+| [`BASIT_URETIM_PRC`](#basit_uretim_prc) | Basit üretimde parçalama fişleri | 19 |
+| [`BASIT_URETIM_PRC_KAYNAK`](#basit_uretim_prc_kaynak) | Parçalanan (kaynak) stoklar | 19 |
+| [`BASIT_URETIM_PRC_HEDEF`](#basit_uretim_prc_hedef) | Parçalama sonucu çıkan stoklar | 19 |
+| [`MRP_EMIRLERI`](#mrp_emirleri) | Üretim emirleri | 37 |
+| [`MRP_EMIRLERI_DETAY`](#mrp_emirleri_detay) | Üretim emrinin satırları | 52 |
+| [`MRP_EMIRLERI_DETAY_ESLESTIRME`](#mrp_emirleri_detay_eslestirme) | Üretim emri satır eşleştirmeleri | 5 |
 | [`MRP_EMIRLERI_SIPARIS_DETAY`](#mrp_emirleri_siparis_detay) | Üretim emrinin sipariş bağlantıları | 4 |
-| [`MRP_EMIRLERI_OPERASYON`](#mrp_emirleri_operasyon) | Üretim emrinin operasyonları | 10 |
-| [`MRP_EMIRLERI_MAKINE`](#mrp_emirleri_makine) | Üretim emrinde kullanılan makineler | 14 |
-| [`MRP_EMIRLERI_IS_EMRI`](#mrp_emirleri_is_emri) | İş emirleri | 9 |
-| [`MRP_EMIRLERI_IS_EMRI_DETAY`](#mrp_emirleri_is_emri_detay) | İş emrinin satırları | 28 |
+| [`MRP_EMIRLERI_OPERASYON`](#mrp_emirleri_operasyon) | Üretim emrinin operasyonları | 16 |
+| [`MRP_EMIRLERI_MAKINE`](#mrp_emirleri_makine) | Üretim emrinde kullanılan makineler | 17 |
+| [`MRP_EMIRLERI_IS_EMRI`](#mrp_emirleri_is_emri) | İş emirleri | 10 |
+| [`MRP_EMIRLERI_IS_EMRI_DETAY`](#mrp_emirleri_is_emri_detay) | İş emrinin satırları | 37 |
 | [`MRP_EMIRLERI_EKMALIYET`](#mrp_emirleri_ekmaliyet) | Üretim emrinin ek maliyetleri | 4 |
-| [`MRP_EMIRLERI_FASON`](#mrp_emirleri_fason) | Fason üretim kayıtları | 14 |
+| [`MRP_EMIRLERI_FASON`](#mrp_emirleri_fason) | Fason üretim kayıtları | 35 |
 | [`MRP_EMIRLERI_FASON_GIDEN`](#mrp_emirleri_fason_giden) | Fasona gönderilenler | 9 |
-| [`MRP_EMIRLERI_FASON_GELEN`](#mrp_emirleri_fason_gelen) | Fasondan gelenler | 9 |
-| [`MRP_EMIRLERI_FASON_STOK`](#mrp_emirleri_fason_stok) | Fasondaki stoklar | 12 |
-| [`MRP_EMIRLERI_GANTT`](#mrp_emirleri_gantt) | Üretim planı (Gantt) | 20 |
-| [`MRP_EMIRLERI_GANTT_DETAY`](#mrp_emirleri_gantt_detay) | Üretim planının satırları | 16 |
-| [`MRP_EMIRLERI_GANTT_KZAMAN`](#mrp_emirleri_gantt_kzaman) | Üretim planındaki kayıp zamanlar | 4 |
-| [`MRP_EMIRLERI_HURDA`](#mrp_emirleri_hurda) | Üretim emrinde öngörülen hurda | 7 |
-| [`MRP_EMIRLERI_HURDA_SONUC`](#mrp_emirleri_hurda_sonuc) | Üretim emrinde gerçekleşen hurda | 11 |
-| [`MRP_EMIRLERI_KALITE`](#mrp_emirleri_kalite) | Üretim emrinin kalite kontrolleri | 9 |
-| [`MRP_EMIRLERI_KALITE_SONUCLAR`](#mrp_emirleri_kalite_sonuclar) | Kalite kontrol sonuçları | 5 |
-| [`MRP_EMIRLERI_VERSIYON`](#mrp_emirleri_versiyon) | Üretim emri sürümleri | 9 |
-| [`MRP_HAMMADDE_GIRIS`](#mrp_hammadde_giris) | Üretime ham madde girişleri | 9 |
+| [`MRP_EMIRLERI_FASON_GELEN`](#mrp_emirleri_fason_gelen) | Fasondan gelenler | 11 |
+| [`MRP_EMIRLERI_FASON_STOK`](#mrp_emirleri_fason_stok) | Fasondaki stoklar | 23 |
+| [`MRP_EMIRLERI_GANTT`](#mrp_emirleri_gantt) | Üretim planı (Gantt) | 25 |
+| [`MRP_EMIRLERI_GANTT_DETAY`](#mrp_emirleri_gantt_detay) | Üretim planının satırları | 19 |
+| [`MRP_EMIRLERI_GANTT_KZAMAN`](#mrp_emirleri_gantt_kzaman) | Üretim planındaki kayıp zamanlar | 6 |
+| [`MRP_EMIRLERI_HURDA`](#mrp_emirleri_hurda) | Üretim emrinde öngörülen hurda | 9 |
+| [`MRP_EMIRLERI_HURDA_SONUC`](#mrp_emirleri_hurda_sonuc) | Üretim emrinde gerçekleşen hurda | 14 |
+| [`MRP_EMIRLERI_KALITE`](#mrp_emirleri_kalite) | Üretim emrinin kalite kontrolleri | 16 |
+| [`MRP_EMIRLERI_KALITE_SONUCLAR`](#mrp_emirleri_kalite_sonuclar) | Kalite kontrol sonuçları | 8 |
+| [`MRP_EMIRLERI_VERSIYON`](#mrp_emirleri_versiyon) | Üretim emri sürümleri | 10 |
+| [`MRP_HAMMADDE_GIRIS`](#mrp_hammadde_giris) | Üretime ham madde girişleri | 16 |
 | [`MRP_IS_MERKEZI`](#mrp_is_merkezi) | İş merkezleri | 4 |
-| [`MRP_MAKINE`](#mrp_makine) | Makineler | 7 |
-| [`MRP_MAKINE_PERSONEL`](#mrp_makine_personel) | Makinede çalışan personel | 5 |
-| [`MRP_MAKINE_STOK`](#mrp_makine_stok) | Makinede üretilen stoklar | 9 |
-| [`MRP_MAKINE_BAKIM_TANIM`](#mrp_makine_bakim_tanim) | Makine bakım tanımları | 6 |
+| [`MRP_MAKINE`](#mrp_makine) | Makineler | 11 |
+| [`MRP_MAKINE_PERSONEL`](#mrp_makine_personel) | Makinede çalışan personel | 9 |
+| [`MRP_MAKINE_STOK`](#mrp_makine_stok) | Makinede üretilen stoklar | 10 |
+| [`MRP_MAKINE_BAKIM_TANIM`](#mrp_makine_bakim_tanim) | Makine bakım tanımları | 8 |
 | [`MRP_MAKINE_BAKIM_HRK`](#mrp_makine_bakim_hrk) | Makine bakım kayıtları | 8 |
 | [`MRP_OPERASYON`](#mrp_operasyon) | Operasyon tanımları | 5 |
 | [`MRP_DURUS_TANIMLARI`](#mrp_durus_tanimlari) | Duruş nedeni tanımları | 2 |
-| [`MRP_KAYIP_ZAMAN`](#mrp_kayip_zaman) | Kayıp zaman kayıtları | 5 |
+| [`MRP_KAYIP_ZAMAN`](#mrp_kayip_zaman) | Kayıp zaman kayıtları | 6 |
 | [`MRP_MESAI_TAKVIMI`](#mrp_mesai_takvimi) | Çalışma takvimi | 4 |
 | [`MRP_MOLA`](#mrp_mola) | Mola tanımları | 4 |
-| [`STOK_MRP_KK`](#stok_mrp_kk) | Stokun üretim kalite kontrol tanımları | 5 |
-| [`URETIM_SERILOT`](#uretim_serilot) | Üretimin seri ve lot numaraları | 7 |
+| [`STOK_MRP_KK`](#stok_mrp_kk) | Stokun üretim kalite kontrol tanımları | 10 |
+| [`URETIM_SERILOT`](#uretim_serilot) | Üretimin seri ve lot numaraları | 9 |
+| [`MRP_EMIRLERI_MALIYET_TEMP`](#mrp_emirleri_maliyet_temp) | Üretim emri maliyetinin geçici hesap satırları | 13 |
 
 ## BASIT_URETIM
 
 Basit üretim fişleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -77,19 +76,40 @@ Basit üretim fişleri
 | `KAYDEDEN` | varchar | 20 | Kaydı açan kullanıcı |
 | `DEGISTIREN` | varchar | 20 | Son değiştiren kullanıcı |
 | `DEGISTIRME_TARIHI` | timestamp |  | Son değişiklik zamanı |
-| `SIPARIS_NO` | varchar |  | Sipariş numarası |
+| `SIPARIS_NO` | varchar | 30 | Sipariş numarası |
+| `DIGMLY_HESAP_KODU` | varchar | 30 | Diğer maliyetlerin hesap kodu |
+| `S_URETIM_MIKTARI` | double precision |  | Sonuçta üretim miktarı |
+| `S_FIRE_MIKTARI` | double precision |  | Sonuçta fire miktarı |
+| `S_BRM_MAMUL_MALIYETI` | double precision |  | Sonuçta birim mamul maliyeti |
+| `S_BRM_MAMUL_FIRE_MLY` | double precision |  | Sonuçta birim fire maliyeti |
+| `S_BRM_DIGER_MALIYETLER` | double precision |  | Sonuçta birim diğer maliyetler |
+| `S_BRM_ARA_MALIYET` | double precision |  | Sonuçta birim ara maliyet |
+| `S_BRM_TOPLAM_MALIYET` | double precision |  | Sonuçta birim toplam maliyet |
+| `S_TPL_MAMUL_MALIYETI` | double precision |  | Sonuçta toplam mamul maliyeti |
+| `S_TPL_MAMUL_FIRE_MLY` | double precision |  | Sonuçta toplam mamul fire maliyeti |
+| `S_TPL_DIGER_MALIYETLER` | double precision |  | Sonuçta toplam diğer maliyetler |
+| `S_TPL_FIRE_MALIYETI` | double precision |  | Sonuçta toplam fire maliyeti |
+| `S_TPL_TOPLAM_MALIYET` | double precision |  | Sonuçta genel toplam maliyet |
+| `S_FIRE_ORANI` | double precision |  | Sonuçta fire oranı |
+| `S_NET_URETILEN` | double precision |  | Sonuçta net üretilen miktar |
+| `S_BRM_URETIM_FIREMLYT` | double precision |  | Açıklaması bilinmiyor |
+| `S_URETIM_TARIHI` | timestamp |  | Sonuçta üretim tarihi |
+| `S_URETIM_ACIKLAMA` | varchar | 100 | Sonuçta üretim açıklaması |
+| `SUBE_ORTAK` | smallint |  | Şubelerde ortak kullanma seçeneği |
+| `BLRECETEKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `ENTEGRASYON_YAPILDI` | smallint |  | Entegrasyonun yapılma durumu |
+| `BLSPHRKODU` | bigint |  | Bağlı kaydın numarası (`SIPARISHR.BLKODU`) |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
+| `BLSPHRKODU` | [`SIPARISHR`](09-siparis.md#siparishr) | BLKODU ile eşleşir * |
 
 ## BASIT_URETIMHR
 
 Basit üretim fişinin satırları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -120,6 +140,10 @@ Basit üretim fişinin satırları
 | `BLHZMKODU` | bigint |  | Bağlı kaydın numarası (`HIZMET.BLKODU`) |
 | `EK_MALIYET` | smallint |  | Ek maliyet |
 | `SIRA_NO` | smallint |  | Sıra numarası |
+| `SERILOT_MALIYET_ESLESTIR` | smallint |  | Maliyeti seri veya lot ile eşleştirme seçeneği |
+| `KPB_KARSILIGI` | double precision |  | Ana para birimindeki karşılığı |
+| `SABIT_MIKTARMI` | smallint |  | Sabit miktar seçeneği |
+| `SABIT_FIREMI` | smallint |  | Sabit fire seçeneği |
 
 **İlişkiler**
 
@@ -132,8 +156,6 @@ Basit üretim fişinin satırları
 ## BASIT_URETIM_PRC
 
 Basit üretimde parçalama fişleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -159,12 +181,11 @@ Basit üretimde parçalama fişleri
 | `DEGISTIREN` | varchar | 20 | Son değiştiren kullanıcı |
 | `DEGISTIRME_TARIHI` | timestamp |  | Son değişiklik zamanı |
 | `DIGER_MALIYETLER` | double precision |  | Diğer maliyetler |
+| `BLRECETEKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
 
 ## BASIT_URETIM_PRC_KAYNAK
 
 Parçalanan (kaynak) stoklar
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -189,6 +210,8 @@ Parçalanan (kaynak) stoklar
 | `DEPO_ADI` | varchar | 30 | Depo adı |
 | `SERINO_KULLAN` | smallint |  | Seri numarası kullanılıyor mu? |
 | `EK_MALIYET` | smallint |  | Ek maliyet |
+| `GEREKLI_MIKTAR` | double precision |  | Gerekli miktar |
+| `SERILOT_MALIYET_ESLESTIR` | smallint |  | Maliyeti seri veya lot ile eşleştirme seçeneği |
 
 **İlişkiler**
 
@@ -200,8 +223,6 @@ Parçalanan (kaynak) stoklar
 ## BASIT_URETIM_PRC_HEDEF
 
 Parçalama sonucu çıkan stoklar
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -225,6 +246,9 @@ Parçalama sonucu çıkan stoklar
 | `DEPO_ADI` | varchar | 30 | Depo adı |
 | `URETILEN_MIKTAR` | double precision |  | Üretilen miktar |
 | `SERINO_KULLAN` | smallint |  | Seri numarası kullanılıyor mu? |
+| `MALIYET_FIYATI_TEMEL` | double precision |  | Temel maliyet fiyatı |
+| `SERILOT_MALIYET_ESLESTIR` | smallint |  | Maliyeti seri veya lot ile eşleştirme seçeneği |
+| `PLANLAMA_MIKTARI` | double precision |  | Planlanan miktar |
 
 **İlişkiler**
 
@@ -236,8 +260,6 @@ Parçalama sonucu çıkan stoklar
 ## MRP_EMIRLERI
 
 Üretim emirleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -266,6 +288,22 @@ Parçalama sonucu çıkan stoklar
 | `KAYDEDEN` | varchar | 20 | Kaydı açan kullanıcı |
 | `DEGISTIRME_TARIHI` | timestamp |  | Son değişiklik zamanı |
 | `DEGISTIREN` | varchar | 20 | Son değiştiren kullanıcı |
+| `GANTT_ZAMAN_TIPI` | smallint |  | Gantt çizelgesinde zaman tipi |
+| `GANTT_LEVEL_WIDTH` | smallint |  | Gantt çizelgesinde düzey genişliği |
+| `GANTT_LEVEL_STEP` | smallint |  | Gantt çizelgesinde düzey adımı |
+| `GANTT_IS_EMRI` | smallint |  | Gantt çizelgesinde iş emri seçeneği |
+| `ISEMRI_ARALIK` | smallint |  | İş emirleri arasındaki süre |
+| `GANTT_YENILE` | smallint |  | Gantt çizelgesini yenileme seçeneği |
+| `MALIYET_HESAPLANDI` | smallint |  | Maliyetin hesaplanma durumu |
+| `SONUC_MALIYETI_HESAPLANDI` | smallint |  | Sonuç maliyetinin hesaplanma durumu |
+| `AGAC_OPERASYON` | smallint |  | Ürün ağacında operasyon seçeneği |
+| `STOK_ENTEGRASYONU` | smallint |  | Stok entegrasyonunun durumu |
+| `GANTT_TEDARIKCI` | smallint |  | Gantt çizelgesinde tedarikçi seçeneği |
+| `GANTT_MOLAYI_GOSTER` | smallint |  | Gantt çizelgesinde molayı gösterme seçeneği |
+| `ISEMRI_OPERASYON_BAZINDA` | smallint |  | İş emrini operasyon bazında açma seçeneği |
+| `URETIM_ONCELIGI` | double precision |  | Üretim önceliği |
+| `STOK_ENT_TARIHI` | timestamp |  | Stok entegrasyon tarihi |
+| `MLYHES_TARIHI_PLAN` | timestamp |  | Planlanan maliyetin hesaplandığı tarih |
 
 **İlişkiler**
 
@@ -278,8 +316,6 @@ Parçalama sonucu çıkan stoklar
 ## MRP_EMIRLERI_DETAY
 
 Üretim emrinin satırları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -318,6 +354,27 @@ Parçalama sonucu çıkan stoklar
 | `MALIYET_HESAP` | varchar | 6 | Maliyet hesabı |
 | `SEVIYE` | smallint |  | Seviye |
 | `GENEL_BLOB` | blob |  | Ek veriler (ikili) |
+| `BLPARENTKODU` | bigint |  | Üst kaydın numarası |
+| `MIKTARI_YM` | double precision |  | Yarı mamul miktarı |
+| `FIRE_ALTURUN` | double precision |  | Alt üründeki fire |
+| `MIKTARI_URETILEBILIR` | double precision |  | Üretilebilir miktar |
+| `YARIMAMUL_MALIYETI_SNC` | double precision |  | Gerçekleşen yarı mamul maliyeti |
+| `ELEKTRIK_MALIYETI_SNC` | double precision |  | Gerçekleşen elektrik maliyeti |
+| `PERSONEL_MALIYETI_SNC` | double precision |  | Gerçekleşen personel maliyeti |
+| `DIGER_MALIYETLER_SNC` | double precision |  | Gerçekleşen diğer maliyetler |
+| `TOPLAM_MALIYET_SNC` | double precision |  | Gerçekleşen toplam maliyet |
+| `FIRE_MALIYETI_SNC` | double precision |  | Gerçekleşen fire maliyeti |
+| `ORTALAMA_MALIYET_SNC` | double precision |  | Gerçekleşen ortalama maliyet |
+| `BLFASONKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI_FASON.BLKODU`) |
+| `MALIYET_GERIDONUSUM_SNC` | double precision |  | Gerçekleşen geri dönüşüm maliyeti |
+| `SIRALAMA_TEMP` | smallint |  | Geçici sıralama |
+| `MIKTARI_STOK_KULLAN` | double precision |  | Stoktan kullanılacak miktar |
+| `MALIYET_GERIDONUSUM_PLN` | double precision |  | Planlanan geri dönüşüm maliyeti |
+| `SERILOT_MALIYET_ESLESTIR` | smallint |  | Maliyeti seri veya lot ile eşleştirme seçeneği |
+| `BLSTOKEKOZL_KODU` | bigint |  | Açıklaması bilinmiyor |
+| `RCTEDT_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `AGAC_FONT_RENK` | integer |  | Ürün ağacında yazı rengi |
+| `AGAC_ZEMIN_RENK` | integer |  | Ürün ağacında zemin rengi |
 
 **İlişkiler**
 
@@ -325,12 +382,11 @@ Parçalama sonucu çıkan stoklar
 |---|---|---|
 | `BLMASKODU` | [`MRP_EMIRLERI`](#mrp_emirleri) | BLKODU ile eşleşir * |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
+| `BLFASONKODU` | [`MRP_EMIRLERI_FASON`](#mrp_emirleri_fason) | BLKODU ile eşleşir * |
 
 ## MRP_EMIRLERI_DETAY_ESLESTIRME
 
 Üretim emri satır eşleştirmeleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -340,12 +396,18 @@ Parçalama sonucu çıkan stoklar
 |---|---|---|---|
 | `BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
 | `BLMASKODU` | bigint |  | Bağlı olduğu üst kaydın numarası |
+| `BLURKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI.BLKODU`) |
+| `MASTER_BLSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
+| `HAMMADDE_BLSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLMASKODU` | [`MRP_EMIRLERI_DETAY`](#mrp_emirleri_detay) | BLKODU ile eşleşir * |
+| `BLURKODU` | [`MRP_EMIRLERI`](#mrp_emirleri) | BLKODU ile eşleşir * |
+| `MASTER_BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir * |
+| `HAMMADDE_BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir * |
 
 ## MRP_EMIRLERI_SIPARIS_DETAY
 
@@ -373,8 +435,6 @@ Parçalama sonucu çıkan stoklar
 
 Üretim emrinin operasyonları
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -391,12 +451,22 @@ Parçalama sonucu çıkan stoklar
 | `ACIKLAMA_2` | varchar | 100 | Açıklama 2 |
 | `SIRA_NO` | integer |  | Sıra numarası |
 | `KALITE_KONTROL` | smallint |  | Kalite kontrol |
+| `BLOPERASYONKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLURKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI.BLKODU`) |
+| `BLHRKODU` | bigint |  | Bağlı hareket satırının numarası |
+| `FIRE_ALTURUN` | double precision |  | Alt üründeki fire |
+| `MIKTARI_URETILEBILIR` | double precision |  | Üretilebilir miktar |
+| `HAMMADDE_BLKODU` | blob |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `BLURKODU` | [`MRP_EMIRLERI`](#mrp_emirleri) | BLKODU ile eşleşir * |
 
 ## MRP_EMIRLERI_MAKINE
 
 Üretim emrinde kullanılan makineler
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -418,6 +488,9 @@ Parçalama sonucu çıkan stoklar
 | `TICARI_UNVANI` | varchar | 250 | Ticari unvan |
 | `PERSONEL` | varchar | 45 | Personel |
 | `SABIT_SURE` | double precision |  | Sabit süre |
+| `BLURKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI.BLKODU`) |
+| `BLHRKODU` | bigint |  | Bağlı hareket satırının numarası |
+| `BLPERSKODU` | bigint |  | Personel kaydının numarası |
 
 **İlişkiler**
 
@@ -426,12 +499,11 @@ Parçalama sonucu çıkan stoklar
 | `BLMASKODU` | [`MRP_EMIRLERI`](#mrp_emirleri) | BLKODU ile eşleşir * |
 | `BLMAKINEKODU` | [`MRP_MAKINE`](#mrp_makine) | BLKODU ile eşleşir |
 | `BLCRKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir |
+| `BLURKODU` | [`MRP_EMIRLERI`](#mrp_emirleri) | BLKODU ile eşleşir * |
 
 ## MRP_EMIRLERI_IS_EMRI
 
 İş emirleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -448,12 +520,17 @@ Parçalama sonucu çıkan stoklar
 | `MOLA_SURESI` | double precision |  | Mola süresi |
 | `KAYIP_ZAMAN` | double precision |  | Kayıp zaman |
 | `YAZDIRILDI` | smallint |  | Yazdırıldı mı? |
+| `BLURKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI.BLKODU`) |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `BLURKODU` | [`MRP_EMIRLERI`](#mrp_emirleri) | BLKODU ile eşleşir * |
 
 ## MRP_EMIRLERI_IS_EMRI_DETAY
 
 İş emrinin satırları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -489,6 +566,15 @@ Parçalama sonucu çıkan stoklar
 | `STOKKODU` | varchar | 30 | Stok kodu |
 | `BAG_KODU` | varchar | 40 | Bağlantı kodu |
 | `BIRIMI` | varchar | 20 | Birim |
+| `BLURKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI.BLKODU`) |
+| `BIRIM_SURE_ORT` | double precision |  | Ortalama birim süre |
+| `KK_ONAY_MIKTARI` | double precision |  | Kalite kontrolde onaylanan miktar |
+| `KK_IPTAL_MIKTARI` | double precision |  | Kalite kontrolde iptal edilen miktar |
+| `BLPERSKODU` | bigint |  | Personel kaydının numarası |
+| `BLURHRKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI_DETAY.BLKODU`) |
+| `BLOPRKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI_OPERASYON.BLKODU`) |
+| `OTO_UYARI` | smallint |  | Otomatik uyarı seçeneği |
+| `BLMKZKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
 
 **İlişkiler**
 
@@ -499,6 +585,9 @@ Parçalama sonucu çıkan stoklar
 | `BLCRKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir |
 | `BLMAKINEKODU` | [`MRP_MAKINE`](#mrp_makine) | BLKODU ile eşleşir |
 | `BLSPKODU` | [`SIPARIS`](09-siparis.md#siparis) | BLKODU ile eşleşir |
+| `BLURKODU` | [`MRP_EMIRLERI`](#mrp_emirleri) | BLKODU ile eşleşir * |
+| `BLURHRKODU` | [`MRP_EMIRLERI_DETAY`](#mrp_emirleri_detay) | BLKODU ile eşleşir * |
+| `BLOPRKODU` | [`MRP_EMIRLERI_OPERASYON`](#mrp_emirleri_operasyon) | BLKODU ile eşleşir * |
 
 ## MRP_EMIRLERI_EKMALIYET
 
@@ -525,8 +614,6 @@ Parçalama sonucu çıkan stoklar
 
 Fason üretim kayıtları
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -547,6 +634,27 @@ Fason üretim kayıtları
 | `FASON_MALIYET_TIPI` | smallint |  | Fason maliyet tipi |
 | `NAKLIYE_MALIYET_TIPI` | smallint |  | Nakliye maliyet tipi |
 | `OZEL_KODU` | varchar | 20 | Özel kod |
+| `BLURKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI.BLKODU`) |
+| `BLURHRKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI_DETAY.BLKODU`) |
+| `DIGER_MALIYET_TIPI` | smallint |  | Diğer maliyetin tipi |
+| `PLN_MALIYET_YM` | double precision |  | Planlanan yarı mamul maliyeti |
+| `PLN_MALIYET_FIRE` | double precision |  | Planlanan fire maliyeti |
+| `PLN_MALIYET_FASON` | double precision |  | Planlanan fason maliyeti |
+| `PLN_MALIYET_NAKLIYE` | double precision |  | Planlanan nakliye maliyeti |
+| `PLN_MALIYET_DIGER` | double precision |  | Planlanan diğer maliyet |
+| `PLN_MALIYET_TOPLAM` | double precision |  | Planlanan toplam maliyet |
+| `SNC_MALIYET_YM` | double precision |  | Gerçekleşen yarı mamul maliyeti |
+| `SNC_MALIYET_FIRE` | double precision |  | Gerçekleşen fire maliyeti |
+| `SNC_MALIYET_FASON` | double precision |  | Gerçekleşen fason maliyeti |
+| `SNC_MALIYET_NAKLIYE` | double precision |  | Gerçekleşen nakliye maliyeti |
+| `SNC_MALIYET_DIGER` | double precision |  | Gerçekleşen diğer maliyet |
+| `SNC_MALIYET_TOPLAM` | double precision |  | Gerçekleşen toplam maliyet |
+| `PLN_MALIYET_BIRIM` | double precision |  | Planlanan birim maliyet |
+| `SNC_MALIYET_BIRIM` | double precision |  | Gerçekleşen birim maliyet |
+| `PLN_MALIYET_HESAPLANDI` | smallint |  | Planlanan maliyetin hesaplanma durumu |
+| `SNC_MALIYET_HESAPLANDI` | smallint |  | Gerçekleşen maliyetin hesaplanma durumu |
+| `STOK_ENTEGRASYONU` | smallint |  | Stok entegrasyonunun durumu |
+| `URETIM_EMIR_KODU` | varchar | 20 | Üretim emri kodu |
 
 **İlişkiler**
 
@@ -554,6 +662,8 @@ Fason üretim kayıtları
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
 | `BLCRKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir |
+| `BLURKODU` | [`MRP_EMIRLERI`](#mrp_emirleri) | BLKODU ile eşleşir * |
+| `BLURHRKODU` | [`MRP_EMIRLERI_DETAY`](#mrp_emirleri_detay) | BLKODU ile eşleşir * |
 
 ## MRP_EMIRLERI_FASON_GIDEN
 
@@ -573,7 +683,7 @@ Fasona gönderilenler
 | `MIKTARI` | double precision |  | Miktar |
 | `STOK_ADI` | varchar | 250 | Stok adı |
 | `BLIRSKODU` | bigint |  | Bağlı kaydın numarası (`IRSALIYE.BLKODU`) |
-| `IRSALIYE_NO` | varchar |  | İrsaliye numarası |
+| `IRSALIYE_NO` | varchar | 30 | İrsaliye numarası |
 
 **İlişkiler**
 
@@ -586,8 +696,6 @@ Fasona gönderilenler
 ## MRP_EMIRLERI_FASON_GELEN
 
 Fasondan gelenler
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -604,6 +712,8 @@ Fasondan gelenler
 | `FIRE_MIKTARI` | double precision |  | Fire miktarı |
 | `STOK_ADI` | varchar | 250 | Stok adı |
 | `MIKTARI_TOPLAM` | double precision |  | Toplam miktar |
+| `TAH_GELIS_TARIHI` | timestamp |  | Tahmini geliş tarihi |
+| `TAH_MIKTARI` | double precision |  | Tahmini miktar |
 
 **İlişkiler**
 
@@ -615,8 +725,6 @@ Fasondan gelenler
 ## MRP_EMIRLERI_FASON_STOK
 
 Fasondaki stoklar
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -636,6 +744,17 @@ Fasondaki stoklar
 | `BIRIMI` | varchar | 15 | Birim |
 | `BIRIM_KATSAYI` | double precision |  | Birim katsayısı |
 | `STOK_TIPI` | smallint |  | Stok tipi |
+| `BLURKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI.BLKODU`) |
+| `BLURHRKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI_DETAY.BLKODU`) |
+| `PLN_MALIYET_YM` | double precision |  | Planlanan yarı mamul maliyeti |
+| `PLN_MALIYET_ARATOP` | double precision |  | Planlanan maliyetin ara toplamı |
+| `PLN_MALIYET_FIRE` | double precision |  | Planlanan fire maliyeti |
+| `PLN_MALIYET_GENTOP` | double precision |  | Planlanan maliyetin genel toplamı |
+| `SNC_MALIYET_YM` | double precision |  | Gerçekleşen yarı mamul maliyeti |
+| `SNC_MALIYET_ARATOP` | double precision |  | Gerçekleşen maliyetin ara toplamı |
+| `SNC_MALIYET_FIRE` | double precision |  | Gerçekleşen fire maliyeti |
+| `SNC_MALIYET_GENTOP` | double precision |  | Gerçekleşen maliyetin genel toplamı |
+| `MIKTARI_YM` | double precision |  | Yarı mamul miktarı |
 
 **İlişkiler**
 
@@ -643,12 +762,12 @@ Fasondaki stoklar
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
 | `BLMASKODU` | [`MRP_EMIRLERI_FASON`](#mrp_emirleri_fason) | BLKODU ile eşleşir * |
+| `BLURKODU` | [`MRP_EMIRLERI`](#mrp_emirleri) | BLKODU ile eşleşir * |
+| `BLURHRKODU` | [`MRP_EMIRLERI_DETAY`](#mrp_emirleri_detay) | BLKODU ile eşleşir * |
 
 ## MRP_EMIRLERI_GANTT
 
 Üretim planı (Gantt)
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -676,6 +795,11 @@ Fasondaki stoklar
 | `MIN_BITIS_ZAMANI` | timestamp |  | En erken bitiş zamanı |
 | `MOLA_KULLAN` | smallint |  | Mola kullanılıyor mu? |
 | `STOKKODU` | varchar | 30 | Stok kodu |
+| `BLURKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI.BLKODU`) |
+| `BLURHRKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI_DETAY.BLKODU`) |
+| `BLPARENTKODU` | bigint |  | Üst kaydın numarası |
+| `BLOPRKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI_OPERASYON.BLKODU`) |
+| `SIPARIS_VERILDI` | smallint |  | Siparişin verilme durumu |
 
 **İlişkiler**
 
@@ -683,12 +807,13 @@ Fasondaki stoklar
 |---|---|---|
 | `BLMAKINEKODU` | [`MRP_MAKINE`](#mrp_makine) | BLKODU ile eşleşir |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
+| `BLURKODU` | [`MRP_EMIRLERI`](#mrp_emirleri) | BLKODU ile eşleşir * |
+| `BLURHRKODU` | [`MRP_EMIRLERI_DETAY`](#mrp_emirleri_detay) | BLKODU ile eşleşir * |
+| `BLOPRKODU` | [`MRP_EMIRLERI_OPERASYON`](#mrp_emirleri_operasyon) | BLKODU ile eşleşir * |
 
 ## MRP_EMIRLERI_GANTT_DETAY
 
 Üretim planının satırları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -712,6 +837,9 @@ Fasondaki stoklar
 | `FIRE_MIKTARI` | double precision |  | Fire miktarı |
 | `DURUMU` | smallint |  | Durum |
 | `MOLA_SURESI` | double precision |  | Mola süresi |
+| `BLURKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI.BLKODU`) |
+| `BLURHRKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI_DETAY.BLKODU`) |
+| `IEDURUMU` | smallint |  | İş emrinin durumu |
 
 **İlişkiler**
 
@@ -720,12 +848,12 @@ Fasondaki stoklar
 | `BLMASKODU` | [`MRP_EMIRLERI_GANTT`](#mrp_emirleri_gantt) | BLKODU ile eşleşir * |
 | `BLISEMRIKODU` | [`MRP_EMIRLERI_IS_EMRI`](#mrp_emirleri_is_emri) | BLKODU ile eşleşir |
 | `BLMAKINEKODU` | [`MRP_MAKINE`](#mrp_makine) | BLKODU ile eşleşir |
+| `BLURKODU` | [`MRP_EMIRLERI`](#mrp_emirleri) | BLKODU ile eşleşir * |
+| `BLURHRKODU` | [`MRP_EMIRLERI_DETAY`](#mrp_emirleri_detay) | BLKODU ile eşleşir * |
 
 ## MRP_EMIRLERI_GANTT_KZAMAN
 
 Üretim planındaki kayıp zamanlar
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -737,6 +865,8 @@ Fasondaki stoklar
 | `BLMASKODU` | bigint |  | Bağlı olduğu üst kaydın numarası |
 | `DURUMU` | smallint |  | Durum |
 | `BLMAKINEKODU` | bigint |  | Bağlı kaydın numarası (`MRP_MAKINE.BLKODU`) |
+| `BLURKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI.BLKODU`) |
+| `BLKZKODU` | bigint |  | Bağlı kaydın numarası (`MRP_KAYIP_ZAMAN.BLKODU`) |
 
 **İlişkiler**
 
@@ -744,12 +874,12 @@ Fasondaki stoklar
 |---|---|---|
 | `BLMASKODU` | [`MRP_EMIRLERI_GANTT`](#mrp_emirleri_gantt) | BLKODU ile eşleşir * |
 | `BLMAKINEKODU` | [`MRP_MAKINE`](#mrp_makine) | BLKODU ile eşleşir |
+| `BLURKODU` | [`MRP_EMIRLERI`](#mrp_emirleri) | BLKODU ile eşleşir * |
+| `BLKZKODU` | [`MRP_KAYIP_ZAMAN`](#mrp_kayip_zaman) | BLKODU ile eşleşir * |
 
 ## MRP_EMIRLERI_HURDA
 
 Üretim emrinde öngörülen hurda
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -764,6 +894,8 @@ Fasondaki stoklar
 | `MIKTARI` | double precision |  | Miktar |
 | `BIRIMI` | varchar | 15 | Birim |
 | `GERI_DONUSUM` | smallint |  | Geri dönüşüm |
+| `BLURHRKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI_DETAY.BLKODU`) |
+| `BLOPRKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI_OPERASYON.BLKODU`) |
 
 **İlişkiler**
 
@@ -771,12 +903,12 @@ Fasondaki stoklar
 |---|---|---|
 | `BLMASKODU` | [`MRP_EMIRLERI`](#mrp_emirleri) | BLKODU ile eşleşir * |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
+| `BLURHRKODU` | [`MRP_EMIRLERI_DETAY`](#mrp_emirleri_detay) | BLKODU ile eşleşir * |
+| `BLOPRKODU` | [`MRP_EMIRLERI_OPERASYON`](#mrp_emirleri_operasyon) | BLKODU ile eşleşir * |
 
 ## MRP_EMIRLERI_HURDA_SONUC
 
 Üretim emrinde gerçekleşen hurda
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -795,6 +927,9 @@ Fasondaki stoklar
 | `BIRIMI` | varchar | 15 | Birim |
 | `MODUL` | varchar | 10 | Modül |
 | `GERI_DONUSUM` | smallint |  | Geri dönüşüm |
+| `BLURKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI.BLKODU`) |
+| `HURDA_STOGU` | smallint |  | Hurda stoğu seçeneği |
+| `MIKTARI_YM` | double precision |  | Yarı mamul miktarı |
 
 **İlişkiler**
 
@@ -802,12 +937,11 @@ Fasondaki stoklar
 |---|---|---|
 | `BLMASKODU` | [`MRP_EMIRLERI_HURDA`](#mrp_emirleri_hurda) | BLKODU ile eşleşir * |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
+| `BLURKODU` | [`MRP_EMIRLERI`](#mrp_emirleri) | BLKODU ile eşleşir * |
 
 ## MRP_EMIRLERI_KALITE
 
 Üretim emrinin kalite kontrolleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -824,18 +958,25 @@ Fasondaki stoklar
 | `ONAYLANMAYAN_MIKTAR` | double precision |  | Onaylanmayan miktar |
 | `ONAY_DURUMU` | smallint |  | Onay durumu |
 | `BAG_KODU` | varchar | 40 | Bağlantı kodu |
+| `BLISDTKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI_IS_EMRI_DETAY.BLKODU`) |
+| `DUZENLEYEN` | varchar | 40 | Düzenleyen |
+| `OLCULEN_MIKTAR` | double precision |  | Ölçülen miktar |
+| `BLURKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI.BLKODU`) |
+| `MAX_RED_MIKTARI` | double precision |  | En fazla ret miktarı |
+| `BLSTKKKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLRESIMKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLISEMRIKODU` | [`MRP_EMIRLERI_IS_EMRI`](#mrp_emirleri_is_emri) | BLKODU ile eşleşir |
+| `BLISDTKODU` | [`MRP_EMIRLERI_IS_EMRI_DETAY`](#mrp_emirleri_is_emri_detay) | BLKODU ile eşleşir * |
+| `BLURKODU` | [`MRP_EMIRLERI`](#mrp_emirleri) | BLKODU ile eşleşir * |
 
 ## MRP_EMIRLERI_KALITE_SONUCLAR
 
 Kalite kontrol sonuçları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -848,6 +989,9 @@ Kalite kontrol sonuçları
 | `BLSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
 | `ONAY` | smallint |  | Onay |
 | `ACIKLAMA` | varchar | 50 | Açıklama |
+| `OLCUM_NO` | integer |  | Ölçüm numarası |
+| `BLURKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI.BLKODU`) |
+| `OLCUM_DEGERI` | double precision |  | Ölçüm değeri |
 
 **İlişkiler**
 
@@ -855,12 +999,11 @@ Kalite kontrol sonuçları
 |---|---|---|
 | `BLMASKODU` | [`MRP_EMIRLERI_KALITE`](#mrp_emirleri_kalite) | BLKODU ile eşleşir * |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
+| `BLURKODU` | [`MRP_EMIRLERI`](#mrp_emirleri) | BLKODU ile eşleşir * |
 
 ## MRP_EMIRLERI_VERSIYON
 
 Üretim emri sürümleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -877,6 +1020,7 @@ Kalite kontrol sonuçları
 | `KAYDEDEN` | varchar | 20 | Kaydı açan kullanıcı |
 | `ONAY_TARIHI` | timestamp |  | Onay tarihi |
 | `ONAYLAYAN` | varchar | 20 | Onaylayan |
+| `BLMASPARENTKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
 
 **İlişkiler**
 
@@ -887,8 +1031,6 @@ Kalite kontrol sonuçları
 ## MRP_HAMMADDE_GIRIS
 
 Üretime ham madde girişleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -905,12 +1047,20 @@ Kalite kontrol sonuçları
 | `MIKTAR_SIPARIS` | double precision |  | Sipariş miktarı |
 | `ONAY_DURUMU` | smallint |  | Onay durumu |
 | `ACIKLAMA` | varchar | 200 | Açıklama |
+| `KONTROL_EDEN_PERS` | varchar | 30 | Kontrol eden personel |
+| `TED_BLCRKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
+| `MIKTAR_GELEN` | double precision |  | Gelen miktar |
+| `MIKTAR_OLCUM` | double precision |  | Ölçülen miktar |
+| `MIKTAR_MAXRED` | double precision |  | En fazla ret miktarı |
+| `MIKTAR_ONAYLANMAYAN` | double precision |  | Onaylanmayan miktar |
+| `MIKTAR_ONAYLANAN` | double precision |  | Onaylanan miktar |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
+| `TED_BLCRKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir * |
 
 ## MRP_IS_MERKEZI
 
@@ -931,8 +1081,6 @@ Kalite kontrol sonuçları
 
 Makineler
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -946,12 +1094,14 @@ Makineler
 | `PERSONEL_MALIYETI` | double precision |  | Personel maliyeti |
 | `MOLA_KULLAN` | smallint |  | Mola kullanılıyor mu? |
 | `YETKILI_PERSONELLER` | blob |  | Yetkili personel |
+| `ELEKTRIK_TUKETIMI` | double precision |  | Elektrik tüketimi |
+| `DOGALGAZ_TUKETIMI` | double precision |  | Doğal gaz tüketimi |
+| `IM_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `MESAI_GRUBU` | varchar | 300 | Mesai grubu |
 
 ## MRP_MAKINE_PERSONEL
 
 Makinede çalışan personel
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -964,6 +1114,10 @@ Makinede çalışan personel
 | `MAKINE_ADI` | varchar | 30 | Makine adı |
 | `PERSONEL` | varchar | 45 | Personel |
 | `VARSAYILAN` | smallint |  | Varsayılan mı? |
+| `BLPERSKODU` | bigint |  | Personel kaydının numarası |
+| `ORAN_ISYAPMA` | double precision |  | İş yapma oranı |
+| `ORAN_OGRENME` | double precision |  | Öğrenme oranı |
+| `ORAN_PERFORMANS` | double precision |  | Performans oranı |
 
 **İlişkiler**
 
@@ -974,8 +1128,6 @@ Makinede çalışan personel
 ## MRP_MAKINE_STOK
 
 Makinede üretilen stoklar
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -991,7 +1143,8 @@ Makinede üretilen stoklar
 | `PARTI_MIKTARI` | double precision |  | Parti miktarı |
 | `OPERASYON_TANIMI` | varchar | 50 | Operasyon tanımı |
 | `BIRIMI` | varchar | 15 | Birim |
-| `STOKKODU` | varchar |  | Stok kodu |
+| `STOKKODU` | varchar | 30 | Stok kodu |
+| `BLOPERASYONKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
 
 **İlişkiler**
 
@@ -1003,8 +1156,6 @@ Makinede üretilen stoklar
 ## MRP_MAKINE_BAKIM_TANIM
 
 Makine bakım tanımları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -1018,6 +1169,8 @@ Makine bakım tanımları
 | `PERSONEL` | varchar | 30 | Personel |
 | `ACIKLAMA` | varchar | 150 | Açıklama |
 | `RESMI_TATIL` | varchar | 30 | Resmî tatil mi? |
+| `BAKIM_ARALIGI_GUN` | smallint |  | Bakım aralığı, gün |
+| `BAKIM_ARALIGI_AY` | smallint |  | Bakım aralığı, ay |
 
 **İlişkiler**
 
@@ -1084,8 +1237,6 @@ Duruş nedeni tanımları
 
 Kayıp zaman kayıtları
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -1097,6 +1248,7 @@ Kayıp zaman kayıtları
 | `BITIS_ZAMANI` | timestamp |  | Bitiş zamanı |
 | `ACIKLAMA` | varchar | 100 | Açıklama |
 | `ISLEM_TIPI` | smallint |  | İşlem tipi |
+| `ETKILENEN_MAKINELER` | blob |  | Etkilenen makineler |
 
 ## MRP_MESAI_TAKVIMI
 
@@ -1132,8 +1284,6 @@ Mola tanımları
 
 Stokun üretim kalite kontrol tanımları
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -1145,6 +1295,11 @@ Stokun üretim kalite kontrol tanımları
 | `TANIM_ADI` | varchar | 40 | Tanım adı |
 | `TOLERANS_1` | double precision |  | Tolerans 1 |
 | `TOLERANS_2` | double precision |  | Tolerans 2 |
+| `OLCUM_YONTEMI` | varchar | 40 | Ölçüm yöntemi |
+| `OLCUM_TIPI` | smallint |  | Ölçüm tipi |
+| `STANDART_DEGER` | double precision |  | Standart değer |
+| `OPRS_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `OPRS_TANIMI` | varchar | 50 | Operasyonun tanımı |
 
 **İlişkiler**
 
@@ -1155,8 +1310,6 @@ Stokun üretim kalite kontrol tanımları
 ## URETIM_SERILOT
 
 Üretimin seri ve lot numaraları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -1171,9 +1324,43 @@ Stokun üretim kalite kontrol tanımları
 | `SON_KULLANMA_TARIHI` | timestamp |  | Son kullanma tarihi |
 | `URETIM_TARIHI` | timestamp |  | Üretim tarihi |
 | `BLSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
+| `BLURKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI.BLKODU`) |
+| `BLHRKODU` | bigint |  | Bağlı hareket satırının numarası |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
+| `BLURKODU` | [`MRP_EMIRLERI`](#mrp_emirleri) | BLKODU ile eşleşir * |
+
+## MRP_EMIRLERI_MALIYET_TEMP
+
+Üretim emri maliyetinin geçici hesap satırları
+
+**Birincil anahtar:** `BLKODU`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
+| `BLURKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI.BLKODU`) |
+| `BLURHRKODU` | bigint |  | Bağlı kaydın numarası (`MRP_EMIRLERI_DETAY.BLKODU`) |
+| `USER_ID` | bigint |  | Açıklaması bilinmiyor |
+| `YARIMAMUL_MALIYETI` | double precision |  | Yarı mamul maliyeti |
+| `ELEKTRIK_MALIYETI` | double precision |  | Elektrik maliyeti |
+| `PERSONEL_MALIYETI` | double precision |  | Personel maliyeti |
+| `DIGER_MALIYETLER` | double precision |  | Diğer maliyetler |
+| `BLPARENTKODU` | double precision |  | Üst kaydın numarası |
+| `FIRE_MALIYETI` | double precision |  | Fire maliyeti |
+| `TOPLAM_MALIYET` | double precision |  | Toplam maliyet |
+| `ORTALAMA_MALIYET` | double precision |  | Ortalama maliyet |
+| `GERI_DONUSUM` | double precision |  | Geri dönüşüm |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `BLURKODU` | [`MRP_EMIRLERI`](#mrp_emirleri) | BLKODU ile eşleşir * |
+| `BLURHRKODU` | [`MRP_EMIRLERI_DETAY`](#mrp_emirleri_detay) | BLKODU ile eşleşir * |

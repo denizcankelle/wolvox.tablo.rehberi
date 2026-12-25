@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_AKSIYON table: Special offer definitions | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table OTEL_AKSIYON: Special offer definitions. Descriptions and types of its 12 fields: BLKODU, BLACENTAKODU, TANIM, ONCELIK, BASLANGIC.">
+<meta name="description" content="Akınsoft Wolvox table OTEL_AKSIYON: Special offer definitions. Descriptions and types of its 32 fields: BLKODU, BLACENTAKODU, TANIM, ONCELIK, BASLANGIC.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_AKSIYON.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_AKSIYON.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_AKSIYON.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m17">Hotel</a></nav>
 <h1><code>OTEL_AKSIYON</code> table</h1>
 <p>Special offer definitions. Part of the Hotel module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -33,11 +32,34 @@
 <tr><td><code>DEGISTIREN</code></td><td>User who last changed the record</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Last change time</td><td>timestamp</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (20)</td></tr>
+<tr><td><code>BLODATIPIKODLARI</code></td><td>Numbers of the room types</td><td>blob</td></tr>
+<tr><td><code>UYGULAMA_ONAYI</code></td><td>Approval to apply</td><td>smallint</td></tr>
+<tr><td><code>REZ_BASLANGIC</code></td><td>Reservation start</td><td>timestamp</td></tr>
+<tr><td><code>REZ_BITIS</code></td><td>Reservation end</td><td>timestamp</td></tr>
+<tr><td><code>IND_UYGULAMA</code></td><td>How the discount is applied</td><td>smallint</td></tr>
+<tr><td><code>KAL1</code></td><td>Nights stayed in rule 1</td><td>integer</td></tr>
+<tr><td><code>KAL2</code></td><td>Nights stayed in rule 2</td><td>integer</td></tr>
+<tr><td><code>KAL3</code></td><td>Nights stayed in rule 3</td><td>integer</td></tr>
+<tr><td><code>KAL4</code></td><td>Nights stayed in rule 4</td><td>integer</td></tr>
+<tr><td><code>ODE1</code></td><td>Nights paid in rule 1</td><td>integer</td></tr>
+<tr><td><code>ODE2</code></td><td>Nights paid in rule 2</td><td>integer</td></tr>
+<tr><td><code>ODE3</code></td><td>Nights paid in rule 3</td><td>integer</td></tr>
+<tr><td><code>ODE4</code></td><td>Nights paid in rule 4</td><td>integer</td></tr>
+<tr><td><code>KIRILMADA</code></td><td>Meaning not known</td><td>smallint</td></tr>
+<tr><td><code>TAM_ESLESEN</code></td><td>Meaning not known</td><td>smallint</td></tr>
+<tr><td><code>IND_ISL_TUR</code></td><td>Discount transaction kind</td><td>smallint</td></tr>
+<tr><td><code>IND_ISL_TIP</code></td><td>Discount transaction type</td><td>smallint</td></tr>
+<tr><td><code>IND_GUN</code></td><td>Discount days</td><td>integer</td></tr>
+<tr><td><code>ISL_TARIHI</code></td><td>Meaning not known</td><td>smallint</td></tr>
+<tr><td><code>BLDONEMKODU</code></td><td>Number of the linked record (<code>OTEL_DONEM.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLACENTAKODU</code></td><td><a href="OTEL_ACENTA.html"><code>OTEL_ACENTA</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLDONEMKODU</code></td><td><a href="OTEL_DONEM.html"><code>OTEL_DONEM</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="OTEL_REZERVASYON.html"><code>OTEL_REZERVASYON</code></a>, <a href="OTEL_ODAUCRETHR.html"><code>OTEL_ODAUCRETHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/18-otel.md#otel_aksiyon">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

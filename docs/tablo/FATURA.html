@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FATURA tablosu: Fatura başlıkları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox FATURA tablosu: Fatura başlıkları. 175 alanın Türkçe açıklaması ve tipi: BLKODU, FATURA_DURUMU, BLCRKODU, CARIKODU, TICARI_UNVANI, ADI_SOYADI.">
+<meta name="description" content="Akınsoft Wolvox FATURA tablosu: Fatura başlıkları. 229 alanın Türkçe açıklaması ve tipi: BLKODU, FATURA_DURUMU, BLCRKODU, CARIKODU, TICARI_UNVANI, ADI_SOYADI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/FATURA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/FATURA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/FATURA.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m5">Fatura</a></nav>
 <h1><code>FATURA</code> tablosu</h1>
 <p>Fatura başlıkları. Akınsoft Wolvox veritabanında, Fatura modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -196,6 +195,60 @@
 <tr><td><code>OTO_GONDERIM_HATA</code></td><td>Otomatik gönderim hatası</td><td>varchar (500)</td></tr>
 <tr><td><code>ENTEGRATOR</code></td><td>e-Belge entegratörü</td><td>smallint</td></tr>
 <tr><td><code>EFATURA_SARJ_PLAKA</code></td><td>Şarj edilen aracın plakası</td><td>varchar (10)</td></tr>
+<tr><td><code>OTEL_ENTEGRASYON</code></td><td>Otel entegrasyon bilgisi</td><td>varchar (30)</td></tr>
+<tr><td><code>YDF_BLBNHSKODU</code></td><td>Bağlı kaydın numarası (<code>BANKA_HESAP.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>YDF_KPB_EKUC_SIGORTA</code></td><td>Yurt dışı faturada sigorta ücreti, ana para birimi</td><td>double precision</td></tr>
+<tr><td><code>YDF_KPB_EKUC_NAVLUN</code></td><td>Yurt dışı faturada navlun ücreti, ana para birimi</td><td>double precision</td></tr>
+<tr><td><code>YDF_KPB_EKUC_GUMRUK</code></td><td>Yurt dışı faturada gümrük ücreti, ana para birimi</td><td>double precision</td></tr>
+<tr><td><code>YDF_DVZ_EKUC_SIGORTA</code></td><td>Yurt dışı faturada sigorta ücreti, döviz</td><td>double precision</td></tr>
+<tr><td><code>YDF_DVZ_EKUC_NAVLUN</code></td><td>Yurt dışı faturada navlun ücreti, döviz</td><td>double precision</td></tr>
+<tr><td><code>YDF_DVZ_EKUC_GUMRUK</code></td><td>Yurt dışı faturada gümrük ücreti, döviz</td><td>double precision</td></tr>
+<tr><td><code>YDF_TUTAR_TIPI</code></td><td>Yurt dışı faturada tutar tipi</td><td>smallint</td></tr>
+<tr><td><code>YDF_TUTAR_TIPI_ACIKLAMA</code></td><td>Yurt dışı faturada tutar tipinin açıklaması</td><td>varchar (25)</td></tr>
+<tr><td><code>CARIHRKISLE_DISABLED</code></td><td>Cari hareket işlemeyi kapatma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>STOKHRKISLE_DISABLED</code></td><td>Stok hareketi işlemeyi kapatma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>BONUS_ISLE</code></td><td>Bonus işleme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>OFFLINE_BLKODU</code></td><td>Çevrim dışı çalışmadaki kayıt numarası</td><td>bigint</td></tr>
+<tr><td><code>GM_GGB_TESCIL_NO</code></td><td>Gümrük giriş beyannamesi tescil numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>GM_FAT_IND_DONEMI</code></td><td>Faturanın indirim dönemi</td><td>varchar (6)</td></tr>
+<tr><td><code>GM_ARACI_VRTC</code></td><td>Aracının vergi veya T.C. numarası</td><td>varchar (11)</td></tr>
+<tr><td><code>YEVMIYE_BELGETURU</code></td><td>Yevmiye belge türü</td><td>varchar (10)</td></tr>
+<tr><td><code>SEVK_BLKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>EFATURA_SABLONKODU</code></td><td>e-Fatura şablon kodu</td><td>varchar (20)</td></tr>
+<tr><td><code>EFATURA_MAILGOND</code></td><td>e-Faturayı e-posta ile gönderme durumu</td><td>smallint</td></tr>
+<tr><td><code>EFATURA_MAPCODE</code></td><td>e-Fatura eşleme kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>EFATURA_PASAPORT_NO</code></td><td>e-Faturada pasaport numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>EFATURA_PASAPORT_TARIHI</code></td><td>e-Faturada pasaport tarihi</td><td>timestamp</td></tr>
+<tr><td><code>EFATURA_UYRUK</code></td><td>e-Faturada uyruk</td><td>varchar (5)</td></tr>
+<tr><td><code>EFATURA_ARCKRM_VERGINO</code></td><td>e-Faturada aracı kurumun vergi numarası</td><td>varchar (15)</td></tr>
+<tr><td><code>EFATURA_ARCKRM_UNVANI</code></td><td>e-Faturada aracı kurumun unvanı</td><td>varchar (250)</td></tr>
+<tr><td><code>FATURA_NO_ERP</code></td><td>Programdaki fatura numarası</td><td>varchar (30)</td></tr>
+<tr><td><code>EFATURA_SGK_FATURA_TIPI</code></td><td>SGK faturasının tipi</td><td>varchar (20)</td></tr>
+<tr><td><code>EFATURA_SGK_MKL_KODU</code></td><td>SGK mükellef kodu</td><td>varchar (40)</td></tr>
+<tr><td><code>EFATURA_SGK_MKL_ADI</code></td><td>SGK mükellef adı</td><td>varchar (100)</td></tr>
+<tr><td><code>EFATURA_SGK_DOSYA_NO</code></td><td>SGK dosya numarası</td><td>varchar (40)</td></tr>
+<tr><td><code>EFATURA_SGK_DONEM_BSL</code></td><td>SGK döneminin başlangıcı</td><td>timestamp</td></tr>
+<tr><td><code>EFATURA_SGK_DONEM_BTS</code></td><td>SGK döneminin bitişi</td><td>timestamp</td></tr>
+<tr><td><code>VIRMAN_BLCRKODU</code></td><td>Bağlı kaydın numarası (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>TOPLAM_OTEL_KNKVR_KPB</code></td><td>Toplam konaklama vergisi, ana para birimi</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_OTEL_KNKVR_DVZ</code></td><td>Toplam konaklama vergisi, döviz</td><td>double precision</td></tr>
+<tr><td><code>BLSAYACKODU</code></td><td>Bağlı kaydın numarası (<code>FATURAFISSAYAC.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>OTO_EFATURA_GONDERIMI</code></td><td>e-Faturayı otomatik gönderme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>EFATURA_HBIRIMI_VERGINO</code></td><td>e-Faturada harcama biriminin vergi numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>EBELGE</code></td><td>e-Belge seçeneği</td><td>smallint</td></tr>
+<tr><td><code>SCR_KNVR_KULLAN</code></td><td>Açıklaması bilinmiyor *</td><td>smallint</td></tr>
+<tr><td><code>SOURCE_APP_OTHER</code></td><td>Kaynak uygulamanın diğer bilgisi</td><td>varchar (100)</td></tr>
+<tr><td><code>EFATURA_PDF_URL</code></td><td>e-Fatura PDF adresi</td><td>varchar (300)</td></tr>
+<tr><td><code>EFATURA_SARJ_BASTARIHI</code></td><td>Araç şarjının başlangıç zamanı</td><td>timestamp</td></tr>
+<tr><td><code>EFATURA_SARJ_BITTARIHI</code></td><td>Araç şarjının bitiş zamanı</td><td>timestamp</td></tr>
+<tr><td><code>EFATURA_SARJ_ESURAPORID</code></td><td>Araç şarjında ESÜ rapor numarası</td><td>varchar (50)</td></tr>
+<tr><td><code>EFATURA_SARJ_ESUTARIHI</code></td><td>Araç şarjında ESÜ rapor tarihi</td><td>timestamp</td></tr>
+<tr><td><code>EFATURA_SARJ_ARACKIMLIKNO</code></td><td>Şarj edilen aracın kimlik numarası</td><td>varchar (15)</td></tr>
+<tr><td><code>OKCANDROID_BELGE_BILGILERI</code></td><td>Android yazarkasa belge bilgileri</td><td>blob</td></tr>
+<tr><td><code>PAVO_ORDERNO</code></td><td>Pavo sipariş numarası</td><td>varchar (100)</td></tr>
+<tr><td><code>EFATURA_YTB_BELGENO</code></td><td>Yatırım teşvik belgesi numarası</td><td>varchar (30)</td></tr>
+<tr><td><code>EFATURA_YTB_BELGE_TARIHI</code></td><td>Yatırım teşvik belgesi tarihi</td><td>timestamp</td></tr>
+<tr><td><code>EFATURA_IDIS_SEVKIYATNO</code></td><td>İDİS sevkiyat numarası</td><td>varchar (10)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -203,6 +256,9 @@
 <tr><td><code>BLFIRSATKODU</code></td><td><a href="FIRSAT.html"><code>FIRSAT</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLKAMPANYAKODU</code></td><td><a href="KAMPANYA.html"><code>KAMPANYA</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLITHALATKODU</code></td><td><a href="ITHALAT.html"><code>ITHALAT</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>YDF_BLBNHSKODU</code></td><td><a href="BANKA_HESAP.html"><code>BANKA_HESAP</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>VIRMAN_BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLSAYACKODU</code></td><td><a href="FATURAFISSAYAC.html"><code>FATURAFISSAYAC</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="FATURAHR.html"><code>FATURAHR</code></a>, <a href="FATURA_KDV.html"><code>FATURA_KDV</code></a>, <a href="FATURA_KUR.html"><code>FATURA_KUR</code></a>, <a href="FATURA_SERINO.html"><code>FATURA_SERINO</code></a>, <a href="FATURA_ASORTI.html"><code>FATURA_ASORTI</code></a>, <a href="FATURA_IMEI.html"><code>FATURA_IMEI</code></a>, <a href="FATURA_DISMODUL.html"><code>FATURA_DISMODUL</code></a>, <a href="FATURA_TEVKIFAT_IADE.html"><code>FATURA_TEVKIFAT_IADE</code></a>, <a href="FATURA_TIBBICIHAZ.html"><code>FATURA_TIBBICIHAZ</code></a>, <a href="ONODEME_SATIS.html"><code>ONODEME_SATIS</code></a>, <a href="SATIR_IPTAL.html"><code>SATIR_IPTAL</code></a>, <a href="ADISYONFIS.html"><code>ADISYONFIS</code></a>, <a href="EADISYONHR.html"><code>EADISYONHR</code></a>, <a href="OTEL_FOLIOHR.html"><code>OTEL_FOLIOHR</code></a></p>

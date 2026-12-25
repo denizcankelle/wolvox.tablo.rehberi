@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PROMOSYON_SATIS table: Sales where a promotion was applied | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table PROMOSYON_SATIS: Sales where a promotion was applied. Descriptions and types of its 5 fields: BLKODU, BAG_KODU, HARCANAN_ADET.">
+<meta name="description" content="Akınsoft Wolvox table PROMOSYON_SATIS: Sales where a promotion was applied. Descriptions and types of its 7 fields: BLKODU, BAG_KODU, HARCANAN_ADET.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/PROMOSYON_SATIS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/PROMOSYON_SATIS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/PROMOSYON_SATIS.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m2">Prices, Discounts and Campaigns</a></nav>
 <h1><code>PROMOSYON_SATIS</code> table</h1>
 <p>Sales where a promotion was applied. Part of the Prices, Discounts and Campaigns module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -26,6 +25,12 @@
 <tr><td><code>HARCANAN_ADET</code></td><td>Spent quantity</td><td>integer</td></tr>
 <tr><td><code>KALAN_ADET</code></td><td>Remaining quantity</td><td>integer</td></tr>
 <tr><td><code>INDIRIM_TUTARI</code></td><td>Discount amount</td><td>double precision</td></tr>
+<tr><td><code>BLPRMKODU</code></td><td>Number of the linked record (<code>PROMOSYON_TANIM.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>KAZANILAN_ADET</code></td><td>Quantity earned</td><td>integer</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLPRMKODU</code></td><td><a href="PROMOSYON_TANIM.html"><code>PROMOSYON_TANIM</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="PROMOSYON_SATIS_DT.html"><code>PROMOSYON_SATIS_DT</code></a></p>

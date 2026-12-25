@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SERVIS table: Service slips | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table SERVIS: Service slips. Descriptions and types of its 109 fields: BLKODU, SERVIS_DURUMU, BLCRKODU, CARIKODU, TICARI_UNVANI, ADI_SOYADI.">
+<meta name="description" content="Akınsoft Wolvox table SERVIS: Service slips. Descriptions and types of its 127 fields: BLKODU, SERVIS_DURUMU, BLCRKODU, CARIKODU, TICARI_UNVANI, ADI_SOYADI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SERVIS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SERVIS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SERVIS.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m14">Technical Service</a></nav>
 <h1><code>SERVIS</code> table</h1>
 <p>Service slips. Part of the Technical Service module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -130,6 +129,24 @@
 <tr><td><code>ADRES_TANIMI</code></td><td>Address definition</td><td>varchar (30)</td></tr>
 <tr><td><code>MUSTERI_ARIZA_NOTU</code></td><td>Fault reported by the customer note</td><td>blob</td></tr>
 <tr><td><code>ACIKLAMA_2</code></td><td>Description 2</td><td>blob</td></tr>
+<tr><td><code>TOPLAM_PARCA_KPB</code></td><td>Parts total, main currency</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_PARCA_DVZ</code></td><td>Parts total, foreign currency</td><td>double precision</td></tr>
+<tr><td><code>MUHASEBE_FISTARIHI</code></td><td>Ledger slip date</td><td>timestamp</td></tr>
+<tr><td><code>EK_PARCALAR</code></td><td>Additional parts</td><td>blob</td></tr>
+<tr><td><code>TOPLAM_YPLISLEM_KPB</code></td><td>Total of the work done, main currency</td><td>double precision</td></tr>
+<tr><td><code>RANDEVU_DURUMU</code></td><td>Appointment status</td><td>smallint</td></tr>
+<tr><td><code>DIS_BLCRKODU</code></td><td>Number of the linked record (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>DIS_CARIKODU</code></td><td>Account code of the external service</td><td>varchar (30)</td></tr>
+<tr><td><code>DIS_TICARI_UNVANI</code></td><td>Trade name of the external service</td><td>varchar (250)</td></tr>
+<tr><td><code>DIS_ADI_SOYADI</code></td><td>Name of the person at the external service</td><td>varchar (40)</td></tr>
+<tr><td><code>DIS_GIDIS_TARIHI</code></td><td>Date sent to the external service</td><td>timestamp</td></tr>
+<tr><td><code>DIS_DONUS_TARIHI</code></td><td>Date returned from the external service</td><td>timestamp</td></tr>
+<tr><td><code>DIS_ACIKLAMA</code></td><td>External service note</td><td>varchar (500)</td></tr>
+<tr><td><code>BLSOZKODU</code></td><td>Number of the linked record (<code>SERVIS_SOZLESME.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>TOPLAM_DISSRV_1_KPB</code></td><td>External service total 1, main currency</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_DISSRV_2_KPB</code></td><td>External service total 2, main currency</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_DISSRV_FARK_KPB</code></td><td>External service total difference, main currency</td><td>double precision</td></tr>
+<tr><td><code>OZELALANTANIM_2</code></td><td>Custom field 2 *</td><td>varchar (30)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -137,9 +154,11 @@
 <tr><td><code>BLSERVISARACKODU</code></td><td><a href="SERVIS_ARAC.html"><code>SERVIS_ARAC</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLFIRSATKODU</code></td><td><a href="FIRSAT.html"><code>FIRSAT</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLKAMPANYAKODU</code></td><td><a href="KAMPANYA.html"><code>KAMPANYA</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>DIS_BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLSOZKODU</code></td><td><a href="SERVIS_SOZLESME.html"><code>SERVIS_SOZLESME</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="SERVISHR.html"><code>SERVISHR</code></a>, <a href="SERVIS_FIS_ISLEMLERI.html"><code>SERVIS_FIS_ISLEMLERI</code></a>, <a href="SERVIS_FIS_PERSONEL.html"><code>SERVIS_FIS_PERSONEL</code></a>, <a href="SERVIS_DISSRV.html"><code>SERVIS_DISSRV</code></a>, <a href="SERVIS_KDV.html"><code>SERVIS_KDV</code></a>, <a href="SERVIS_KUR.html"><code>SERVIS_KUR</code></a>, <a href="SERVIS_SERINO.html"><code>SERVIS_SERINO</code></a></p>
+<p><a href="SERVISHR.html"><code>SERVISHR</code></a>, <a href="SERVIS_FIS_ISLEMLERI.html"><code>SERVIS_FIS_ISLEMLERI</code></a>, <a href="SERVIS_FIS_PERSONEL.html"><code>SERVIS_FIS_PERSONEL</code></a>, <a href="SERVIS_DISSRV.html"><code>SERVIS_DISSRV</code></a>, <a href="SERVIS_DISMODUL.html"><code>SERVIS_DISMODUL</code></a>, <a href="SERVIS_KDV.html"><code>SERVIS_KDV</code></a>, <a href="SERVIS_KUR.html"><code>SERVIS_KUR</code></a>, <a href="SERVIS_SERINO.html"><code>SERVIS_SERINO</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/15-servis.md#servis">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

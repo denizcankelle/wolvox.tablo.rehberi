@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ADISYON_DISKO_FIYAT table: Special prices by time or day | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table ADISYON_DISKO_FIYAT: Special prices by time or day. Descriptions and types of its 28 fields: BLKODU, TANIMI, FATURA_ACIKLAMA, UCRET.">
+<meta name="description" content="Akınsoft Wolvox table ADISYON_DISKO_FIYAT: Special prices by time or day. Descriptions and types of its 55 fields: BLKODU, TANIMI, FATURA_ACIKLAMA, UCRET.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ADISYON_DISKO_FIYAT.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYON_DISKO_FIYAT.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ADISYON_DISKO_FIYAT.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m16">Restaurant</a></nav>
 <h1><code>ADISYON_DISKO_FIYAT</code> table</h1>
 <p>Special prices by time or day. Part of the Restaurant module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -49,6 +48,33 @@
 <tr><td><code>GRUP_9</code></td><td>Group 9</td><td>varchar (20)</td></tr>
 <tr><td><code>GRUP_10</code></td><td>Group 10</td><td>varchar (20)</td></tr>
 <tr><td><code>BLSTKODU</code></td><td>Number of the linked record (<code>STOK.BLKODU</code>) *</td><td>bigint</td></tr>
+<tr><td><code>GIRISTEFISYAZ</code></td><td>Option to print a slip on entry</td><td>smallint</td></tr>
+<tr><td><code>KISIBASIFISYAZ</code></td><td>Option to print a slip per person</td><td>smallint</td></tr>
+<tr><td><code>VARSAYILANKISISAYISI</code></td><td>Default number of people</td><td>smallint</td></tr>
+<tr><td><code>KREDILIKARTOLUSTUR</code></td><td>Option to create a balance card</td><td>smallint</td></tr>
+<tr><td><code>KREDILIMITI</code></td><td>Credit limit</td><td>double precision</td></tr>
+<tr><td><code>KARTNOBASAMAKSAYISI</code></td><td>Number of digits in the card number</td><td>smallint</td></tr>
+<tr><td><code>PESINTUTAR_KDV</code></td><td>VAT of the prepaid amount</td><td>double precision</td></tr>
+<tr><td><code>KAPIKREDI1</code></td><td>Credit for gate 1</td><td>integer</td></tr>
+<tr><td><code>KAPIKREDI2</code></td><td>Credit for gate 2</td><td>integer</td></tr>
+<tr><td><code>KAPIKREDI3</code></td><td>Credit for gate 3</td><td>integer</td></tr>
+<tr><td><code>KAPIKREDI4</code></td><td>Credit for gate 4</td><td>integer</td></tr>
+<tr><td><code>KAPIKREDI5</code></td><td>Credit for gate 5</td><td>integer</td></tr>
+<tr><td><code>GRUPLAR</code></td><td>Groups</td><td>blob</td></tr>
+<tr><td><code>YEMEKKREDI</code></td><td>Meal credit</td><td>integer</td></tr>
+<tr><td><code>PESINTUTAR_OZELKOD</code></td><td>Special code of the prepaid amount</td><td>varchar (30)</td></tr>
+<tr><td><code>PESINTUTAR_ACIKLAMA</code></td><td>Description of the prepaid amount</td><td>varchar (100)</td></tr>
+<tr><td><code>PESINTUTAR_MUHKODU</code></td><td>Ledger code of the prepaid amount</td><td>varchar (30)</td></tr>
+<tr><td><code>KAPIID1</code></td><td>Identifier of gate 1</td><td>varchar (100)</td></tr>
+<tr><td><code>KAPIID2</code></td><td>Identifier of gate 2</td><td>varchar (100)</td></tr>
+<tr><td><code>KAPIID3</code></td><td>Identifier of gate 3</td><td>varchar (100)</td></tr>
+<tr><td><code>KAPIID4</code></td><td>Identifier of gate 4</td><td>varchar (100)</td></tr>
+<tr><td><code>KAPIID5</code></td><td>Identifier of gate 5</td><td>varchar (100)</td></tr>
+<tr><td><code>YEMEKKREDISTOKKODU</code></td><td>Stock code of the meal credit</td><td>varchar (200)</td></tr>
+<tr><td><code>ALTGRUP_KODU</code></td><td>Subgroup code</td><td>varchar (10)</td></tr>
+<tr><td><code>MALISORUMLUCARIKODU</code></td><td>Account code of the financially responsible party</td><td>varchar (30)</td></tr>
+<tr><td><code>MALISORUMLUUCRET</code></td><td>Fee of the financially responsible party</td><td>double precision</td></tr>
+<tr><td><code>MALISORUMLUPARABIRIMI</code></td><td>Currency of the financially responsible party fee</td><td>varchar (6)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

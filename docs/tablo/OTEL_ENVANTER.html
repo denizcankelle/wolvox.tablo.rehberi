@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_ENVANTER tablosu: Oda envanteri (minibar gibi) | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox OTEL_ENVANTER tablosu: Oda envanteri (minibar gibi). 8 alanın Türkçe açıklaması ve tipi: BLKODU, KAYIT_TARIHI, DEGISTIRME_TARIHI, AKTIF.">
+<meta name="description" content="Akınsoft Wolvox OTEL_ENVANTER tablosu: Oda envanteri (minibar gibi). 16 alanın Türkçe açıklaması ve tipi: BLKODU, KAYIT_TARIHI, DEGISTIRME_TARIHI, AKTIF.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_ENVANTER.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_ENVANTER.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_ENVANTER.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m17">Otel</a></nav>
 <h1><code>OTEL_ENVANTER</code> tablosu</h1>
 <p>Oda envanteri (minibar gibi). Akınsoft Wolvox veritabanında, Otel modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -29,6 +28,14 @@
 <tr><td><code>KAYDEDEN</code></td><td>Kaydı açan kullanıcı</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIREN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (20)</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>BLBIRIMKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLKATEGORIKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLHESAPKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>ADETI</code></td><td>Adet</td><td>integer</td></tr>
+<tr><td><code>HAZIRLANMA_ZAMANI</code></td><td>Hazırlanma süresi</td><td>integer</td></tr>
+<tr><td><code>TOPLANMA_ZAMANI</code></td><td>Toplanma süresi</td><td>integer</td></tr>
+<tr><td><code>REZERVASYON_ENVANTER</code></td><td>Rezervasyon envanteri seçeneği</td><td>smallint</td></tr>
+<tr><td><code>ENVANTER_ADI</code></td><td>Envanter adı</td><td>varchar (100)</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="OTEL_ENVANTER_FIYAT.html"><code>OTEL_ENVANTER_FIYAT</code></a>, <a href="OTEL_ENVANTER_HAREKET.html"><code>OTEL_ENVANTER_HAREKET</code></a></p>

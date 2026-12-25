@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_ALT_URUNLER tablosu: Stok kartının alt ürünleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox STOK_ALT_URUNLER tablosu: Stok kartının alt ürünleri. 7 alanın Türkçe açıklaması ve tipi: BLKODU, BLSTKODU, MIKTARI, BARKODU, STOK_ADI.">
+<meta name="description" content="Akınsoft Wolvox STOK_ALT_URUNLER tablosu: Stok kartının alt ürünleri. 8 alanın Türkçe açıklaması ve tipi: BLKODU, BLSTKODU, MIKTARI, BARKODU, STOK_ADI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_ALT_URUNLER.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_ALT_URUNLER.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_ALT_URUNLER.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m0">Stok Kartları</a></nav>
 <h1><code>STOK_ALT_URUNLER</code> tablosu</h1>
 <p>Stok kartının alt ürünleri. Akınsoft Wolvox veritabanında, Stok Kartları modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -27,11 +26,13 @@
 <tr><td><code>BARKODU</code></td><td>Barkod</td><td>varchar (100)</td></tr>
 <tr><td><code>STOK_ADI</code></td><td>Stok adı</td><td>varchar (250)</td></tr>
 <tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (200)</td></tr>
-<tr><td><code>STOKKODU</code></td><td>Stok kodu</td><td>varchar</td></tr>
+<tr><td><code>STOKKODU</code></td><td>Stok kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>BLSTKODU2</code></td><td>Bağlı kaydın numarası (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLSTKODU2</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/01-stok-kart.md#stok_alt_urunler">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

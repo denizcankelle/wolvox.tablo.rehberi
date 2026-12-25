@@ -24,8 +24,6 @@
 
 Order headers
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -170,6 +168,10 @@ Order headers
 | `TEVKIFAT_LIMIT_KULLAN` | smallint |  | Apply the VAT withholding threshold? |
 | `HESAPLANAN_KDV_KPB` | double precision |  | Calculated VAT (local currency) |
 | `HESAPLANAN_KDV_DVZ` | double precision |  | Calculated VAT (foreign currency) |
+| `MUH_EVRAK_TARIHI` | timestamp |  | Ledger document date |
+| `ONODEMELI_SATIS` | smallint |  | Prepaid sale option |
+| `SEVK_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `VIRMAN_BLCRKODU` | bigint |  | Number of the linked record (`CARI.BLKODU`) |
 
 **Related tables**
 
@@ -180,12 +182,11 @@ Order headers
 | `BLSERVISARACKODU` | [`SERVIS_ARAC`](15-servis.md#servis_arac) | matches BLKODU |
 | `BLKAMPANYAKODU` | [`KAMPANYA`](03-fiyat.md#kampanya) | matches BLKODU |
 | `BLITHALATKODU` | [`ITHALAT`](14-ithalat.md#ithalat) | matches BLKODU |
+| `VIRMAN_BLCRKODU` | [`CARI`](04-cari.md#cari) | matches BLKODU * |
 
 ## SIPARISHR
 
 Order lines
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -296,6 +297,12 @@ Order lines
 | `TEVKIFAT_KODU` | varchar | 4 | VAT withholding code |
 | `VARYANT_KODU` | varchar | 50 | Variant code |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Variant description |
+| `PAZ_URUN_BF` | double precision |  | Salesperson unit price of the product |
+| `BLEKOZELLIK_KODU` | bigint |  | Meaning not known |
+| `BLBURTKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `DEPOZITO_BLSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
+| `DEPOZITO_BLMASTERKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLPAKETKODU` | bigint |  | Number of the linked record (`STOK_PAKET.BLKODU`) |
 
 **Related tables**
 
@@ -306,12 +313,12 @@ Order lines
 | `BLHZMKODU` | [`HIZMET`](01-stok-kart.md#hizmet) | matches BLKODU |
 | `BLMRPEMIRKODU` | [`MRP_EMIRLERI`](12-uretim.md#mrp_emirleri) | matches BLKODU |
 | `BLITHALATKODU` | [`ITHALAT`](14-ithalat.md#ithalat) | matches BLKODU |
+| `DEPOZITO_BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU * |
+| `BLPAKETKODU` | [`STOK_PAKET`](01-stok-kart.md#stok_paket) | matches BLKODU * |
 
 ## SIPARIS_TESLIM_DETAY
 
 Delivery links between orders and invoices or delivery notes
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -329,6 +336,7 @@ Delivery links between orders and invoices or delivery notes
 | `BLSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
 | `EK_MODUL` | varchar | 10 | Additional module |
 | `OFFLINE_GUID` | varchar | 40 | Offline synchronisation ID |
+| `BLHRKODU` | bigint |  | Number of the linked transaction line |
 
 **Related tables**
 
@@ -341,8 +349,6 @@ Delivery links between orders and invoices or delivery notes
 ## SIPARIS_DURUM_TANIM
 
 Order status definitions
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -360,6 +366,16 @@ Order status definitions
 | `BLOKE` | smallint |  | Is blocked? |
 | `TERMIN` | smallint |  | Due date |
 | `ONAY_TARIHI_KONTROL` | smallint |  | Approval date check |
+| `YETKI_KULLANIM_ALINAN` | blob |  | Permission to use on incoming documents |
+| `YETKI_KULLANIM_VERILEN` | blob |  | Permission to use on outgoing documents |
+| `NOTIFY_ALINAN` | smallint |  | Notification option for incoming documents |
+| `NOTIFY_VERILEN` | smallint |  | Notification option for outgoing documents |
+| `YETKI_NOTIFY_ALINAN` | blob |  | Who is notified for incoming documents |
+| `YETKI_NOTIFY_VERILEN` | blob |  | Who is notified for outgoing documents |
+| `TESLIM_RAPORU_ALINAN` | smallint |  | Delivery report option for incoming orders |
+| `TESLIM_RAPORU_VERILEN` | smallint |  | Delivery report option for outgoing orders |
+| `MUHASEBE_ALINAN` | smallint |  | Ledger option for incoming documents |
+| `MUHASEBE_VERILEN` | smallint |  | Ledger option for outgoing documents |
 
 ## SIPARIS_KDV
 
@@ -446,8 +462,6 @@ Serial numbers of an order line
 
 Production details of an order line
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -459,6 +473,7 @@ Production details of an order line
 | `BLSHKODU` | bigint |  | Number of the linked record (`STOKHR.BLKODU`) |
 | `URETIM_MODUL` | varchar | 30 | Production module |
 | `MIKTARI` | double precision |  | Quantity |
+| `BLURTKODU` | bigint |  | Number of the linked record; the target table is not certain |
 
 **Related tables**
 
@@ -470,8 +485,6 @@ Production details of an order line
 ## TEKLIF
 
 Quotation headers
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -595,6 +608,15 @@ Quotation headers
 | `TEVKIFAT_LIMIT_KULLAN` | smallint |  | Apply the VAT withholding threshold? |
 | `HESAPLANAN_KDV_KPB` | double precision |  | Calculated VAT (local currency) |
 | `HESAPLANAN_KDV_DVZ` | double precision |  | Calculated VAT (foreign currency) |
+| `MUH_EVRAK_TARIHI` | timestamp |  | Ledger document date |
+| `TEKLIF_BILGISI` | blob |  | Quotation data |
+| `E_ID` | varchar | 32 | Electronic quotation identifier |
+| `E_CEVAP_TARIHI` | timestamp |  | Date of the electronic reply |
+| `E_CEVAP_HAZIRLAYAN` | varchar | 40 | Person who prepared the electronic reply |
+| `SEVK_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `OZELALANTANIM_4` | varchar | 40 | Custom field 4 * |
+| `OZELALANTANIM_6` | varchar | 40 | Custom field 6 * |
+| `OZELALANTANIM_8` | varchar | 40 | Custom field 8 * |
 
 **Related tables**
 
@@ -606,8 +628,6 @@ Quotation headers
 ## TEKLIFHR
 
 Quotation lines
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -709,6 +729,17 @@ Quotation lines
 | `TEVKIFAT_KODU` | varchar | 4 | VAT withholding code |
 | `VARYANT_KODU` | varchar | 50 | Variant code |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Variant description |
+| `PAZ_URUN_BF` | double precision |  | Salesperson unit price of the product |
+| `BLEKOZELLIK_KODU` | bigint |  | Meaning not known |
+| `ETK_TESLIM_SURESI` | integer |  | Meaning not known |
+| `ETK_VADE_GUNU` | integer |  | Meaning not known |
+| `ETK_BLSPKODU` | bigint |  | Number of the linked record (`SIPARIS.BLKODU`) |
+| `DEPOZITO_BLSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
+| `DEPOZITO_BLMASTERKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLPAKETKODU` | bigint |  | Number of the linked record (`STOK_PAKET.BLKODU`) |
+| `OZELALANTANIM_13` | integer |  | Custom field 13 * |
+| `OZELALANTANIM_14` | integer |  | Custom field 14 * |
+| `OZELALANTANIM_15` | integer |  | Custom field 15 * |
 
 **Related tables**
 
@@ -717,6 +748,9 @@ Quotation lines
 | `BLTKKODU` | [`TEKLIF`](#teklif) | matches BLKODU |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
 | `BLHZMKODU` | [`HIZMET`](01-stok-kart.md#hizmet) | matches BLKODU |
+| `ETK_BLSPKODU` | [`SIPARIS`](#siparis) | matches BLKODU * |
+| `DEPOZITO_BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU * |
+| `BLPAKETKODU` | [`STOK_PAKET`](01-stok-kart.md#stok_paket) | matches BLKODU * |
 
 ## TEKLIF_BILGI
 
@@ -742,8 +776,6 @@ Extra details of a quotation
 
 Quotation status definitions
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -759,6 +791,14 @@ Quotation status definitions
 | `SIRALAMA` | smallint |  | Sort order |
 | `BLOKE` | smallint |  | Is blocked? |
 | `ONAY_TARIHI_KONTROL` | smallint |  | Approval date check |
+| `YETKI_KULLANIM_ALINAN` | blob |  | Permission to use on incoming documents |
+| `YETKI_KULLANIM_VERILEN` | blob |  | Permission to use on outgoing documents |
+| `NOTIFY_ALINAN` | smallint |  | Notification option for incoming documents |
+| `NOTIFY_VERILEN` | smallint |  | Notification option for outgoing documents |
+| `YETKI_NOTIFY_ALINAN` | blob |  | Who is notified for incoming documents |
+| `YETKI_NOTIFY_VERILEN` | blob |  | Who is notified for outgoing documents |
+| `MUHASEBE_ALINAN` | smallint |  | Ledger option for incoming documents |
+| `MUHASEBE_VERILEN` | smallint |  | Ledger option for outgoing documents |
 
 ## TEKLIF_KDV
 

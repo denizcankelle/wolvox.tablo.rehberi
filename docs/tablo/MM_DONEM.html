@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MM_DONEM tablosu: Maliyet merkezi dönemleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox MM_DONEM tablosu: Maliyet merkezi dönemleri. 5 alanın Türkçe açıklaması ve tipi: BLKODU, BASLANGIC_TARIHI, BITIS_TARIHI, DONEM_TANIMI.">
+<meta name="description" content="Akınsoft Wolvox MM_DONEM tablosu: Maliyet merkezi dönemleri. 10 alanın Türkçe açıklaması ve tipi: BLKODU, BASLANGIC_TARIHI, BITIS_TARIHI, DONEM_TANIMI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MM_DONEM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MM_DONEM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MM_DONEM.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m12">Maliyet Muhasebesi</a></nav>
 <h1><code>MM_DONEM</code> tablosu</h1>
 <p>Maliyet merkezi dönemleri. Akınsoft Wolvox veritabanında, Maliyet Muhasebesi modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -26,7 +25,14 @@
 <tr><td><code>BITIS_TARIHI</code></td><td>Bitiş tarihi</td><td>timestamp</td></tr>
 <tr><td><code>DONEM_TANIMI</code></td><td>Dönem tanımı</td><td>varchar (100)</td></tr>
 <tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (100)</td></tr>
+<tr><td><code>TOP_URETILEN_MIKTAR</code></td><td>Toplam üretilen miktar</td><td>double precision</td></tr>
+<tr><td><code>TOP_GENEL_GIDER</code></td><td>Toplam genel gider</td><td>double precision</td></tr>
+<tr><td><code>TOP_CKGIDERI</code></td><td>Toplam çalışmayan kısım gideri</td><td>double precision</td></tr>
+<tr><td><code>TOP_ILKMADDE</code></td><td>Toplam ilk madde</td><td>double precision</td></tr>
+<tr><td><code>CKISIM_GIDER_ORANI</code></td><td>Çalışmayan kısım gider oranı</td><td>double precision</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="MM_GIDER_DETAY.html"><code>MM_GIDER_DETAY</code></a>, <a href="MM_DAGITIM_GIDER.html"><code>MM_DAGITIM_GIDER</code></a>, <a href="MM_DAGITIM_URETIM.html"><code>MM_DAGITIM_URETIM</code></a>, <a href="MM_DAGITIM_YEVMIYE.html"><code>MM_DAGITIM_YEVMIYE</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/13-maliyet.md#mm_donem">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

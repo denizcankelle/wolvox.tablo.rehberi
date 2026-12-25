@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BANKAHR_IMPORT_ACIK tablosu: Aktarılan banka hareketi açıklama eşleştirmeleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox BANKAHR_IMPORT_ACIK tablosu: Aktarılan banka hareketi açıklama eşleştirmeleri. 15 alanın Türkçe açıklaması ve tipi: BLKODU, DURUM, BAGKODU.">
+<meta name="description" content="Akınsoft Wolvox BANKAHR_IMPORT_ACIK tablosu: Aktarılan banka hareketi açıklama eşleştirmeleri. 28 alanın Türkçe açıklaması ve tipi: BLKODU, DURUM, BAGKODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BANKAHR_IMPORT_ACIK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BANKAHR_IMPORT_ACIK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BANKAHR_IMPORT_ACIK.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m9">Kasa ve Banka</a></nav>
 <h1><code>BANKAHR_IMPORT_ACIK</code> tablosu</h1>
 <p>Aktarılan banka hareketi açıklama eşleştirmeleri. Akınsoft Wolvox veritabanında, Kasa ve Banka modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -36,10 +35,25 @@
 <tr><td><code>BANKA_ADI</code></td><td>Banka adı</td><td>varchar (30)</td></tr>
 <tr><td><code>BANKA_HESAP_KODU</code></td><td>Banka hesap kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>BANKA_IBAN</code></td><td>Banka IBAN</td><td>varchar (30)</td></tr>
+<tr><td><code>BLCARIKODU</code></td><td>Bağlı kaydın numarası (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLBANKAKODU_VIRMAN</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLHRKKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>TRANSFERKODU</code></td><td>Açıklaması bilinmiyor</td><td>bigint</td></tr>
+<tr><td><code>TRANSFER_TARIHI</code></td><td>Transfer tarihi</td><td>timestamp</td></tr>
+<tr><td><code>GELEN_VERGI_NO</code></td><td>Gelen işlemdeki vergi numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>GELEN_IBAN</code></td><td>Gelen işlemdeki IBAN</td><td>varchar (40)</td></tr>
+<tr><td><code>GIDEN_VERGI_NO</code></td><td>Giden işlemdeki vergi numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>GIDEN_IBAN</code></td><td>Giden işlemdeki IBAN</td><td>varchar (40)</td></tr>
+<tr><td><code>BANKA_ID</code></td><td>Bankanın kimliği</td><td>varchar (20)</td></tr>
+<tr><td><code>KURUM_ID</code></td><td>Kurumun kimliği</td><td>varchar (10)</td></tr>
+<tr><td><code>SOURCE_CARI_BLKODU</code></td><td>Bağlı kaydın numarası (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>SOURCE_ENT</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLBANKAKODU</code></td><td><a href="BANKA_ADI.html"><code>BANKA_ADI</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLCARIKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>SOURCE_CARI_BLKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/10-kasa-banka.md#bankahr_import_acik">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OTEL_AKBS table: Guest notifications sent to AKBS | Akınsoft Wolvox</title>
+<meta name="description" content="Akınsoft Wolvox table OTEL_AKBS: Guest notifications sent to AKBS. Descriptions and types of its 22 fields: BLKODU, BLREZERVASYONKODU, ODA_NO, TC_NO.">
+<link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_AKBS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_AKBS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_AKBS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Akınsoft Wolvox Table Guide", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "OTEL_AKBS", "item": "https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_AKBS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m17">Hotel</a></nav>
+<h1><code>OTEL_AKBS</code> table</h1>
+<p>Guest notifications sent to AKBS. Part of the Hotel module in the Akınsoft Wolvox database.</p>
+<p>Primary key: <code>BLKODU</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BLKODU</code></td><td>Record number (primary key)</td><td>bigint</td></tr>
+<tr><td><code>BLREZERVASYONKODU</code></td><td>Number of the linked record (<code>OTEL_REZERVASYON.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>ODA_NO</code></td><td>Room number</td><td>varchar (25)</td></tr>
+<tr><td><code>TC_NO</code></td><td>National ID number</td><td>varchar (11)</td></tr>
+<tr><td><code>BELGE_NO</code></td><td>ID or passport document number</td><td>varchar (20)</td></tr>
+<tr><td><code>ADI</code></td><td>First name</td><td>varchar (50)</td></tr>
+<tr><td><code>SOYADI</code></td><td>Surname</td><td>varchar (50)</td></tr>
+<tr><td><code>BABA_ADI</code></td><td>Father&#x27;s name</td><td>varchar (20)</td></tr>
+<tr><td><code>ANNE_ADI</code></td><td>Mother&#x27;s name</td><td>varchar (20)</td></tr>
+<tr><td><code>DOGUM_TARIHI</code></td><td>Date of birth</td><td>timestamp</td></tr>
+<tr><td><code>DOGUM_YERI</code></td><td>Place of birth</td><td>varchar (20)</td></tr>
+<tr><td><code>CINSIYET</code></td><td>Gender</td><td>smallint</td></tr>
+<tr><td><code>GIRIS_TARIHI</code></td><td>Entry date</td><td>timestamp</td></tr>
+<tr><td><code>CIKIS_TARIHI</code></td><td>Exit date</td><td>timestamp</td></tr>
+<tr><td><code>ULKE_KODU</code></td><td>Country code</td><td>varchar (20)</td></tr>
+<tr><td><code>PLAKA</code></td><td>Vehicle plate</td><td>varchar (10)</td></tr>
+<tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
+<tr><td><code>MEDENI_HALI</code></td><td>Marital status</td><td>smallint</td></tr>
+<tr><td><code>ISLEM_ZAMANI</code></td><td>Transaction time</td><td>timestamp</td></tr>
+<tr><td><code>ISLEM_TURU</code></td><td>Transaction type</td><td>smallint</td></tr>
+<tr><td><code>ISLEM_SONUC</code></td><td>Transaction result</td><td>smallint</td></tr>
+<tr><td><code>ISLEM_MESAJ</code></td><td>Message returned by the transaction</td><td>varchar (500)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLREZERVASYONKODU</code></td><td><a href="OTEL_REZERVASYON.html"><code>OTEL_REZERVASYON</code></a></td><td>matches BLKODU *</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/18-otel.md#otel_akbs">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/OTEL_AKBS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

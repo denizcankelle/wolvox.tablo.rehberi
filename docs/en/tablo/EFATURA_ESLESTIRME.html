@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EFATURA_ESLESTIRME table: Matching definitions for incoming e-invoices | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table EFATURA_ESLESTIRME: Matching definitions for incoming e-invoices. Descriptions and types of its 10 fields: BLKODU, BLCRKODU.">
+<meta name="description" content="Akınsoft Wolvox table EFATURA_ESLESTIRME: Matching definitions for incoming e-invoices. Descriptions and types of its 12 fields: BLKODU, BLCRKODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/EFATURA_ESLESTIRME.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/EFATURA_ESLESTIRME.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/EFATURA_ESLESTIRME.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m6">E-documents</a></nav>
 <h1><code>EFATURA_ESLESTIRME</code> table</h1>
 <p>Matching definitions for incoming e-invoices. Part of the E-documents module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -30,7 +29,9 @@
 <tr><td><code>EARSIV</code></td><td>E-archive invoice</td><td>smallint</td></tr>
 <tr><td><code>BLSTKODU</code></td><td>Number of the linked record (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>BLHZMKODU</code></td><td>Number of the linked record (<code>HIZMET.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>TICARI_UNVANI</code></td><td>Company name</td><td>varchar</td></tr>
+<tr><td><code>TICARI_UNVANI</code></td><td>Company name</td><td>varchar (250)</td></tr>
+<tr><td><code>HAREKET_ESLESTIRME</code></td><td>Line matching option</td><td>smallint</td></tr>
+<tr><td><code>TEK_SATIRA_BIRLESTIR</code></td><td>Option to merge into one line</td><td>smallint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

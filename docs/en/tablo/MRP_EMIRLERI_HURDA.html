@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MRP_EMIRLERI_HURDA table: Expected scrap of a production order | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table MRP_EMIRLERI_HURDA: Expected scrap of a production order. Descriptions and types of its 7 fields: BLKODU, BLMASKODU, BLSTKODU, STOK_ADI.">
+<meta name="description" content="Akınsoft Wolvox table MRP_EMIRLERI_HURDA: Expected scrap of a production order. Descriptions and types of its 9 fields: BLKODU, BLMASKODU, BLSTKODU, STOK_ADI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_EMIRLERI_HURDA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_EMIRLERI_HURDA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_EMIRLERI_HURDA.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m11">Production (MRP)</a></nav>
 <h1><code>MRP_EMIRLERI_HURDA</code> table</h1>
 <p>Expected scrap of a production order. Part of the Production (MRP) module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -28,11 +27,15 @@
 <tr><td><code>MIKTARI</code></td><td>Quantity</td><td>double precision</td></tr>
 <tr><td><code>BIRIMI</code></td><td>Unit</td><td>varchar (15)</td></tr>
 <tr><td><code>GERI_DONUSUM</code></td><td>Recycling</td><td>smallint</td></tr>
+<tr><td><code>BLURHRKODU</code></td><td>Number of the linked record (<code>MRP_EMIRLERI_DETAY.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLOPRKODU</code></td><td>Number of the linked record (<code>MRP_EMIRLERI_OPERASYON.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLMASKODU</code></td><td><a href="MRP_EMIRLERI.html"><code>MRP_EMIRLERI</code></a></td><td>matches BLKODU *</td></tr>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLURHRKODU</code></td><td><a href="MRP_EMIRLERI_DETAY.html"><code>MRP_EMIRLERI_DETAY</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLOPRKODU</code></td><td><a href="MRP_EMIRLERI_OPERASYON.html"><code>MRP_EMIRLERI_OPERASYON</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="MRP_EMIRLERI_HURDA_SONUC.html"><code>MRP_EMIRLERI_HURDA_SONUC</code></a></p>

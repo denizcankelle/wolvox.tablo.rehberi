@@ -38,8 +38,6 @@ Cost accounting periods
 
 Expense allocation definitions
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -51,12 +49,12 @@ Expense allocation definitions
 | `TOPLAM` | double precision |  | Total |
 | `DAGITIM_TIPI` | smallint |  | Allocation type |
 | `DAGITIM_BIRIMI` | varchar | 25 | Allocation unit |
+| `BLDNMKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLSRCKODU` | bigint |  | Number of the linked record; the target table is not certain |
 
 ## MLYMUH_DAGITIM_DETAY
 
 Lines of an expense allocation
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -68,6 +66,8 @@ Lines of an expense allocation
 | `BLMASKODU` | bigint |  | Number of the parent record |
 | `MODUL_KODU` | varchar | 15 | Module code |
 | `TUTAR` | double precision |  | Amount |
+| `BLDSTKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLDNMKODU` | bigint |  | Number of the linked record; the target table is not certain |
 
 **Related tables**
 
@@ -121,8 +121,6 @@ Ledger accounts of an overhead
 
 Cost centre periods
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -134,6 +132,11 @@ Cost centre periods
 | `BITIS_TARIHI` | timestamp |  | End date |
 | `DONEM_TANIMI` | varchar | 100 | Period definition |
 | `ACIKLAMA` | varchar | 100 | Description |
+| `TOP_URETILEN_MIKTAR` | double precision |  | Total quantity produced |
+| `TOP_GENEL_GIDER` | double precision |  | Total overhead |
+| `TOP_CKGIDERI` | double precision |  | Total idle capacity expense |
+| `TOP_ILKMADDE` | double precision |  | Total raw material |
+| `CKISIM_GIDER_ORANI` | double precision |  | Idle capacity expense rate |
 
 ## MM_GIDER
 
@@ -155,8 +158,6 @@ Cost centre expenses
 
 Lines of a cost centre expense
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -167,12 +168,20 @@ Lines of a cost centre expense
 | `HESAP_KODU` | varchar | 30 | Account code |
 | `HESAP_ADI` | varchar | 250 | Account name |
 | `GIDER_YANSIMA_HESKODU` | varchar | 30 | Expense reflection account code |
+| `BLGDKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLDNMKODU` | bigint |  | Number of the linked record (`MM_DONEM.BLKODU`) |
+| `CKISIM_GIDER_YANSIMA` | varchar | 30 | Idle capacity expense reflection account |
+| `MRP_MALIYET_ESLESME` | smallint |  | Production cost match |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BLDNMKODU` | [`MM_DONEM`](#mm_donem) | matches BLKODU * |
 
 ## MM_DAGITIM_GIDER
 
 Allocated expenses
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -191,18 +200,24 @@ Allocated expenses
 | `GIDER_TUTARI` | double precision |  | Expense amount |
 | `SIRALAMA` | integer |  | Sort order |
 | `SEVIYE` | integer |  | Level |
+| `BLDNMKODU` | bigint |  | Number of the linked record (`MM_DONEM.BLKODU`) |
+| `BLURTKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLURTDTKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLPARENTKODU` | bigint |  | Number of the parent record |
+| `BLGIDERKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `GIDER_TUTARI_ORJ` | double precision |  | Original expense amount |
+| `CKGIDER_TUTARI` | double precision |  | Idle capacity expense amount |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
+| `BLDNMKODU` | [`MM_DONEM`](#mm_donem) | matches BLKODU * |
 
 ## MM_DAGITIM_URETIM
 
 Allocation of expenses to production
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -227,18 +242,25 @@ Allocation of expenses to production
 | `KAYDEDEN` | varchar | 20 | User who created the record |
 | `DEGISTIREN` | varchar | 20 | User who last changed the record |
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
+| `BLDNMKODU` | bigint |  | Number of the linked record (`MM_DONEM.BLKODU`) |
+| `BLURTKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLURTDTKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLPARENTKODU` | bigint |  | Number of the parent record |
+| `ILKMADDE_MIKTAR` | double precision |  | Raw material quantity |
+| `ILKMADDE_TUTARI` | double precision |  | Raw material amount |
+| `GIDER_TUTARI_ORJ` | double precision |  | Original expense amount |
+| `CKGIDER_TUTARI` | double precision |  | Idle capacity expense amount |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
+| `BLDNMKODU` | [`MM_DONEM`](#mm_donem) | matches BLKODU * |
 
 ## MM_DAGITIM_YEVMIYE
 
 Journal entries of an expense allocation
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -253,12 +275,19 @@ Journal entries of an expense allocation
 | `GIDER_TUTARI` | double precision |  | Expense amount |
 | `KALAN_TUTAR` | double precision |  | Remaining amount |
 | `GIDER_YANSIMA_HESKODU` | varchar | 30 | Expense reflection account code |
+| `BLDNMKODU` | bigint |  | Number of the linked record (`MM_DONEM.BLKODU`) |
+| `CKISIM_GIDER_TUTARI` | double precision |  | Idle capacity expense amount |
+| `CKISIM_GIDER_YANSIMA` | varchar | 30 | Idle capacity expense reflection account |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BLDNMKODU` | [`MM_DONEM`](#mm_donem) | matches BLKODU * |
 
 ## MM_ILKMADDE
 
 Raw material slips
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -277,12 +306,13 @@ Raw material slips
 | `KAYDEDEN` | varchar | 20 | User who created the record |
 | `DEGISTIREN` | varchar | 20 | User who last changed the record |
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
+| `ILKMADDE_KODU` | varchar | 30 | Raw material code |
+| `ILKMADDE_TANIMI` | varchar | 150 | Raw material name |
+| `TOP_MIKTARI` | double precision |  | Total quantity |
 
 ## MM_ILKMADDE_DETAY
 
 Lines of a raw material slip
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -311,6 +341,11 @@ Lines of a raw material slip
 | `MALIYET_TIPI` | smallint |  | Cost type |
 | `MALIYET_EK` | smallint |  | Additional cost |
 | `MALIYET_TUTARI` | double precision |  | Cost amount |
+| `BLIMKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLURTKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLURTDTKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLPARENTKODU` | bigint |  | Number of the parent record |
+| `SERILOT_MALIYET_ESLESTIR` | smallint |  | Option to match cost by serial or lot |
 
 **Related tables**
 
@@ -321,8 +356,6 @@ Lines of a raw material slip
 ## MM_ILKMADDE_SERINO
 
 Serial numbers of a raw material line
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -340,6 +373,8 @@ Serial numbers of a raw material line
 | `MIKTARI` | double precision |  | Quantity |
 | `SON_KULLANMA_TARIHI` | timestamp |  | Expiry date |
 | `URETIM_TARIHI` | timestamp |  | Production date |
+| `BLMSKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLHRKODU` | bigint |  | Number of the linked transaction line |
 
 **Related tables**
 

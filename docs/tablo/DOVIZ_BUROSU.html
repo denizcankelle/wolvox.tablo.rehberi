@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DOVIZ_BUROSU tablosu: Döviz bürosu işlemleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox DOVIZ_BUROSU tablosu: Döviz bürosu işlemleri. 14 alanın Türkçe açıklaması ve tipi: BLKODU, BLCRKODU, ISLEM_TARIHI, TUTAR_TURU, DOVIZ_TUTARI.">
+<meta name="description" content="Akınsoft Wolvox DOVIZ_BUROSU tablosu: Döviz bürosu işlemleri. 21 alanın Türkçe açıklaması ve tipi: BLKODU, BLCRKODU, ISLEM_TARIHI, TUTAR_TURU, DOVIZ_TUTARI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/DOVIZ_BUROSU.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/DOVIZ_BUROSU.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/DOVIZ_BUROSU.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m10">Çek, Senet ve Döviz</a></nav>
 <h1><code>DOVIZ_BUROSU</code> tablosu</h1>
 <p>Döviz bürosu işlemleri. Akınsoft Wolvox veritabanında, Çek, Senet ve Döviz modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -35,6 +34,13 @@
 <tr><td><code>DEGISTIREN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>CIKAN_KASA</code></td><td>Çıkış yapılan kasa</td><td>varchar (20)</td></tr>
+<tr><td><code>GIREN_KASA</code></td><td>Giriş yapılan kasa</td><td>varchar (20)</td></tr>
+<tr><td><code>ALINACAK_TUTAR</code></td><td>Alınacak tutar</td><td>double precision</td></tr>
+<tr><td><code>ALINAN_TUTAR</code></td><td>Alınan tutar</td><td>double precision</td></tr>
+<tr><td><code>PARA_USTU</code></td><td>Para üstü</td><td>double precision</td></tr>
+<tr><td><code>BLKHKODU1</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLKHKODU2</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

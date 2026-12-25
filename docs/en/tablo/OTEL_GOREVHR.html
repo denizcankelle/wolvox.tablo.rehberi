@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_GOREVHR table: Task movements | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table OTEL_GOREVHR: Task movements. Descriptions and types of its 9 fields: BLKODU, BLODAKODU, ODAADI, KREDI, TEMIZLIKDURUM, ACIKLAMA.">
+<meta name="description" content="Akınsoft Wolvox table OTEL_GOREVHR: Task movements. Descriptions and types of its 19 fields: BLKODU, BLODAKODU, ODAADI, KREDI, TEMIZLIKDURUM, ACIKLAMA.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_GOREVHR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_GOREVHR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_GOREVHR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m17">Hotel</a></nav>
 <h1><code>OTEL_GOREVHR</code> table</h1>
 <p>Task movements. Part of the Hotel module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -30,11 +29,23 @@
 <tr><td><code>BLREZERVASYONKODU</code></td><td>Number of the linked record (<code>OTEL_REZERVASYON.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>ODATIPI_KOD</code></td><td>Room type code</td><td>varchar (10)</td></tr>
 <tr><td><code>ODATIPI</code></td><td>Room type</td><td>varchar (100)</td></tr>
+<tr><td><code>BLGOREVATAMAKODU</code></td><td>Number of the linked record (<code>OTEL_GOREV_ATAMA.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLGOREVKODU</code></td><td>Number of the linked record (<code>OTEL_GOREVLER.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLGOREVTANIMKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>integer</td></tr>
+<tr><td><code>GOREVTANIM</code></td><td>Task definition</td><td>varchar (10)</td></tr>
+<tr><td><code>BLOKELI</code></td><td>Whether the room is blocked</td><td>smallint</td></tr>
+<tr><td><code>ARIZALI</code></td><td>Whether it is out of order</td><td>smallint</td></tr>
+<tr><td><code>ARRIVAL</code></td><td>Arrival status of the room</td><td>smallint</td></tr>
+<tr><td><code>STAYOVER</code></td><td>Stayover status of the room</td><td>smallint</td></tr>
+<tr><td><code>REZ_CIKISTARIHI</code></td><td>Check-out date of the reservation</td><td>timestamp</td></tr>
+<tr><td><code>REZ_DURUMU</code></td><td>Reservation status</td><td>varchar (20)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLODAKODU</code></td><td><a href="OTEL_ODA.html"><code>OTEL_ODA</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLREZERVASYONKODU</code></td><td><a href="OTEL_REZERVASYON.html"><code>OTEL_REZERVASYON</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLGOREVATAMAKODU</code></td><td><a href="OTEL_GOREV_ATAMA.html"><code>OTEL_GOREV_ATAMA</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLGOREVKODU</code></td><td><a href="OTEL_GOREVLER.html"><code>OTEL_GOREVLER</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/18-otel.md#otel_gorevhr">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ROTA_HAREKET tablosu: Ziyaret rotası hareketleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox ROTA_HAREKET tablosu: Ziyaret rotası hareketleri. 8 alanın Türkçe açıklaması ve tipi: BLKODU, BLMASKODU, BLCRKODU, GIRIS_TARIHI, CIKIS_TARIHI.">
+<meta name="description" content="Akınsoft Wolvox ROTA_HAREKET tablosu: Ziyaret rotası hareketleri. 12 alanın Türkçe açıklaması ve tipi: BLKODU, BLMASKODU, BLCRKODU, GIRIS_TARIHI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ROTA_HAREKET.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ROTA_HAREKET.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ROTA_HAREKET.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m4">CRM ve Takip</a></nav>
 <h1><code>ROTA_HAREKET</code> tablosu</h1>
 <p>Ziyaret rotası hareketleri. Akınsoft Wolvox veritabanında, CRM ve Takip modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -27,8 +26,12 @@
 <tr><td><code>GIRIS_TARIHI</code></td><td>Giriş tarihi</td><td>timestamp</td></tr>
 <tr><td><code>CIKIS_TARIHI</code></td><td>Çıkış tarihi</td><td>timestamp</td></tr>
 <tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (100)</td></tr>
-<tr><td><code>CARI_KODU</code></td><td>Cari kodu</td><td>varchar</td></tr>
-<tr><td><code>TICARI_UNVANI</code></td><td>Ticari unvan</td><td>varchar</td></tr>
+<tr><td><code>CARI_KODU</code></td><td>Cari kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>TICARI_UNVANI</code></td><td>Ticari unvan</td><td>varchar (250)</td></tr>
+<tr><td><code>ZIYARET_EDILDI</code></td><td>Ziyaret edilme durumu</td><td>smallint</td></tr>
+<tr><td><code>SONRAKI_ZIYARET_TARIHI</code></td><td>Sonraki ziyaret tarihi</td><td>timestamp</td></tr>
+<tr><td><code>ROTA_DISI</code></td><td>Rota dışı ziyaret seçeneği</td><td>smallint</td></tr>
+<tr><td><code>ADRESE_UZAKLIK</code></td><td>Adrese uzaklık</td><td>integer</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

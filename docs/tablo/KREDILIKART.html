@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KREDILIKART tablosu: Kredili (ön ödemeli) kartlar | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox KREDILIKART tablosu: Kredili (ön ödemeli) kartlar. 26 alanın Türkçe açıklaması ve tipi: BLKODU, KARTNO, AKTIF, KAYITTARIHI, KARTTIPI.">
+<meta name="description" content="Akınsoft Wolvox KREDILIKART tablosu: Kredili (ön ödemeli) kartlar. 49 alanın Türkçe açıklaması ve tipi: BLKODU, KARTNO, AKTIF, KAYITTARIHI, KARTTIPI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/KREDILIKART.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/KREDILIKART.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/KREDILIKART.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m15">Perakende ve Hızlı Satış</a></nav>
 <h1><code>KREDILIKART</code> tablosu</h1>
 <p>Kredili (ön ödemeli) kartlar. Akınsoft Wolvox veritabanında, Perakende ve Hızlı Satış modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -47,13 +46,36 @@
 <tr><td><code>OFFLINE_DURUM</code></td><td>Çevrimdışı eşitleme durumu</td><td>smallint</td></tr>
 <tr><td><code>OFFLINE_GUID</code></td><td>Çevrimdışı eşitleme kimliği</td><td>varchar (40)</td></tr>
 <tr><td><code>DEPOZITO_UCRETI</code></td><td>Depozito ücreti</td><td>double precision</td></tr>
+<tr><td><code>SONKULLANIMTARIHI</code></td><td>Son kullanım tarihi</td><td>timestamp</td></tr>
+<tr><td><code>PESINHARCANAN</code></td><td>Peşin harcanan tutar</td><td>double precision</td></tr>
+<tr><td><code>GRUPLAR</code></td><td>Gruplar</td><td>varchar (250)</td></tr>
+<tr><td><code>MALISORUMLUCARIKODU</code></td><td>Mali sorumlunun cari kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>MALISORUMLUUCRET</code></td><td>Mali sorumlu ücreti</td><td>double precision</td></tr>
+<tr><td><code>MALISORUMLUPARABIRIMI</code></td><td>Mali sorumlu ücretinin para birimi</td><td>varchar (6)</td></tr>
+<tr><td><code>GUNLUKLIMIT</code></td><td>Günlük limit</td><td>double precision</td></tr>
+<tr><td><code>OPSIYONLIMIT</code></td><td>Opsiyon limiti</td><td>double precision</td></tr>
+<tr><td><code>MUAFIYET_1</code></td><td>1. muafiyet</td><td>double precision</td></tr>
+<tr><td><code>MUAFIYET_2</code></td><td>2. muafiyet</td><td>double precision</td></tr>
+<tr><td><code>MUAFIYET_3</code></td><td>3. muafiyet</td><td>double precision</td></tr>
+<tr><td><code>MUAFIYETISLEMTURU_1</code></td><td>1. muafiyetin işlem türü</td><td>smallint</td></tr>
+<tr><td><code>MUAFIYETISLEMTURU_2</code></td><td>2. muafiyetin işlem türü</td><td>smallint</td></tr>
+<tr><td><code>MUAFIYETISLEMTURU_3</code></td><td>3. muafiyetin işlem türü</td><td>smallint</td></tr>
+<tr><td><code>MUAFIYETBASLAMA_1</code></td><td>1. muafiyetin başlangıcı</td><td>timestamp</td></tr>
+<tr><td><code>MUAFIYETBASLAMA_2</code></td><td>2. muafiyetin başlangıcı</td><td>timestamp</td></tr>
+<tr><td><code>MUAFIYETBASLAMA_3</code></td><td>3. muafiyetin başlangıcı</td><td>timestamp</td></tr>
+<tr><td><code>MUAFIYETBITIS_1</code></td><td>1. muafiyetin bitişi</td><td>timestamp</td></tr>
+<tr><td><code>MUAFIYETBITIS_2</code></td><td>2. muafiyetin bitişi</td><td>timestamp</td></tr>
+<tr><td><code>MUAFIYETBITIS_3</code></td><td>3. muafiyetin bitişi</td><td>timestamp</td></tr>
+<tr><td><code>GUNLUKADET</code></td><td>Günlük adet</td><td>integer</td></tr>
+<tr><td><code>KARTVERILDI</code></td><td>Kartın verilme durumu</td><td>smallint</td></tr>
+<tr><td><code>KARTVERILIS_TARIHI</code></td><td>Kartın verildiği tarih</td><td>timestamp</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="KREDILIKARTHR.html"><code>KREDILIKARTHR</code></a>, <a href="KREDILIKARTKONTOR.html"><code>KREDILIKARTKONTOR</code></a></p>
+<p><a href="KREDILIKARTHR.html"><code>KREDILIKARTHR</code></a>, <a href="KREDILIKARTKONTOR.html"><code>KREDILIKARTKONTOR</code></a>, <a href="KREDILIKART_ADETLIHR.html"><code>KREDILIKART_ADETLIHR</code></a>, <a href="ADISYONFIS.html"><code>ADISYONFIS</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/16-perakende.md#kredilikart">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

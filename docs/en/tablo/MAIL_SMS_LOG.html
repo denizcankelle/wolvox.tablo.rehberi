@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MAIL_SMS_LOG table: Log of e-mails and SMS messages sent | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table MAIL_SMS_LOG: Log of e-mails and SMS messages sent. Descriptions and types of its 9 fields: BLKODU, MODUL, BLMASKODU, GONDERIM_TIPI.">
+<meta name="description" content="Akınsoft Wolvox table MAIL_SMS_LOG: Log of e-mails and SMS messages sent. Descriptions and types of its 11 fields: BLKODU, MODUL, BLMASKODU, GONDERIM_TIPI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MAIL_SMS_LOG.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MAIL_SMS_LOG.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MAIL_SMS_LOG.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m4">CRM and Follow-up</a></nav>
 <h1><code>MAIL_SMS_LOG</code> table</h1>
 <p>Log of e-mails and SMS messages sent. Part of the CRM and Follow-up module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -30,6 +29,8 @@
 <tr><td><code>TARIHI</code></td><td>Date</td><td>timestamp</td></tr>
 <tr><td><code>KAYDEDEN</code></td><td>User who created the record</td><td>varchar (20)</td></tr>
 <tr><td><code>MODUL2</code></td><td>Module 2</td><td>varchar (20)</td></tr>
+<tr><td><code>ALICI_ADRES</code></td><td>Recipient address</td><td>varchar (75)</td></tr>
+<tr><td><code>BLMASKODU2</code></td><td>Number of the second parent record</td><td>bigint</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/05-crm.md#mail_sms_log">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

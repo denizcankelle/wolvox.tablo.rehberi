@@ -57,8 +57,6 @@ Quick sales cash counts
 
 End-of-day closings
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -71,12 +69,14 @@ End-of-day closings
 | `ALACAK` | double precision |  | Credit |
 | `SUBE_KODU` | varchar | 30 | Branch code |
 | `TARIHI` | timestamp |  | Date |
+| `STENV_BAKIYE` | double precision |  | Stock inventory balance |
+| `RESTAURANT_GUNSONU` | timestamp |  | Restaurant end of day time |
+| `GUNSONUTIPI` | smallint |  | End of day type |
+| `BLGRKODU` | bigint |  | Number of the linked group record |
 
 ## GUNSONUHR
 
 Lines of an end-of-day closing
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -92,12 +92,13 @@ Lines of an end-of-day closing
 | `SUBE_KODU` | varchar | 30 | Branch code |
 | `KAYDEDEN` | varchar | 20 | User who created the record |
 | `NET_TOPLAM` | double precision |  | Net total |
+| `HESAPZAMANI` | timestamp |  | Account time |
+| `GUNSONUTIPI` | smallint |  | End of day type |
+| `BLGRKODU` | bigint |  | Number of the linked group record |
 
 ## VARDIYAHR
 
 Shift movements
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -112,6 +113,7 @@ Shift movements
 | `KAYDEDEN` | varchar | 20 | User who created the record |
 | `OFFLINE_DURUM` | smallint |  | Offline synchronisation status |
 | `OFFLINE_GUID` | varchar | 40 | Offline synchronisation ID |
+| `HESAPZAMANI` | timestamp |  | Account time |
 
 ## OKC_ANDROID_SATIS
 
@@ -150,8 +152,6 @@ Sales from Android cash registers *
 
 Credit (prepaid) cards
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -184,6 +184,29 @@ Credit (prepaid) cards
 | `OFFLINE_DURUM` | smallint |  | Offline synchronisation status |
 | `OFFLINE_GUID` | varchar | 40 | Offline synchronisation ID |
 | `DEPOZITO_UCRETI` | double precision |  | Deposit fee |
+| `SONKULLANIMTARIHI` | timestamp |  | Expiry date |
+| `PESINHARCANAN` | double precision |  | Prepaid amount spent |
+| `GRUPLAR` | varchar | 250 | Groups |
+| `MALISORUMLUCARIKODU` | varchar | 30 | Account code of the financially responsible party |
+| `MALISORUMLUUCRET` | double precision |  | Fee of the financially responsible party |
+| `MALISORUMLUPARABIRIMI` | varchar | 6 | Currency of the financially responsible party fee |
+| `GUNLUKLIMIT` | double precision |  | Daily limit |
+| `OPSIYONLIMIT` | double precision |  | Option limit |
+| `MUAFIYET_1` | double precision |  | Exemption 1 |
+| `MUAFIYET_2` | double precision |  | Exemption 2 |
+| `MUAFIYET_3` | double precision |  | Exemption 3 |
+| `MUAFIYETISLEMTURU_1` | smallint |  | Transaction type of exemption 1 |
+| `MUAFIYETISLEMTURU_2` | smallint |  | Transaction type of exemption 2 |
+| `MUAFIYETISLEMTURU_3` | smallint |  | Transaction type of exemption 3 |
+| `MUAFIYETBASLAMA_1` | timestamp |  | Start of exemption 1 |
+| `MUAFIYETBASLAMA_2` | timestamp |  | Start of exemption 2 |
+| `MUAFIYETBASLAMA_3` | timestamp |  | Start of exemption 3 |
+| `MUAFIYETBITIS_1` | timestamp |  | End of exemption 1 |
+| `MUAFIYETBITIS_2` | timestamp |  | End of exemption 2 |
+| `MUAFIYETBITIS_3` | timestamp |  | End of exemption 3 |
+| `GUNLUKADET` | integer |  | Daily count |
+| `KARTVERILDI` | smallint |  | Whether the card was issued |
+| `KARTVERILIS_TARIHI` | timestamp |  | Card issue date |
 
 **Related tables**
 
@@ -194,8 +217,6 @@ Credit (prepaid) cards
 ## KREDILIKARTHR
 
 Credit card (prepaid) movements
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -213,6 +234,8 @@ Credit card (prepaid) movements
 | `OFFLINE_DURUM` | smallint |  | Offline synchronisation status |
 | `OFFLINE_GUID` | varchar | 40 | Offline synchronisation ID |
 | `BLFISKODU` | bigint |  | Number of the linked record (`ADISYONFIS.BLKODU`) |
+| `SILINDI_DRM` | smallint |  | Deletion status |
+| `PESINTUTAR_OZELKOD` | varchar | 30 | Special code of the prepaid amount |
 
 **Related tables**
 
@@ -226,8 +249,6 @@ Credit card (prepaid) movements
 
 Prepaid card top-ups
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -240,6 +261,7 @@ Prepaid card top-ups
 | `TIP` | smallint |  | Type |
 | `ILK_KREDI` | integer |  | First credit |
 | `KAYITTARIHI` | timestamp |  | Creation time |
+| `TURNIKELER` | varchar | 100 | Turnstiles |
 
 **Related tables**
 
@@ -251,8 +273,6 @@ Prepaid card top-ups
 
 Quantity-based prepaid card movements
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -263,6 +283,16 @@ Quantity-based prepaid card movements
 | `TARIH` | timestamp |  | Date |
 | `KARTNO` | varchar | 32 | Card number |
 | `ISLEM_DETAY` | varchar | 100 | Transaction detail |
+| `BLKARTKODU` | bigint |  | Number of the linked record (`KREDILIKART.BLKODU`) |
+| `KKART_ISLEMTIPI` | smallint |  | Card transaction type |
+| `DUSULEN_KONTOR` | bigint |  | Units deducted |
+| `CIHAZSTOK_KODU` | varchar | 100 | Stock code of the device |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BLKARTKODU` | [`KREDILIKART`](#kredilikart) | matches BLKODU * |
 
 ## ONODEME_TANIM
 
@@ -343,8 +373,6 @@ Lines of a prepayment
 
 Gas cylinder and water orders
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -366,6 +394,9 @@ Gas cylinder and water orders
 | `TESLIM_EDEN` | varchar | 50 | Person delivering |
 | `TESLIM_TARIHI` | timestamp |  | Delivery date |
 | `DEPO_ADI` | varchar | 30 | Warehouse name |
+| `TESLIM_EDILDI` | smallint |  | Whether it was delivered |
+| `TOPLAM_TUTAR_HAR` | double precision |  | Total amount of the transactions |
+| `TOPLAM_TUTAR_DEG` | double precision |  | Total amount of the exchanges |
 
 **Related tables**
 
@@ -376,8 +407,6 @@ Gas cylinder and water orders
 ## TUPSU_DT
 
 Lines of a gas cylinder and water order
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -396,6 +425,9 @@ Lines of a gas cylinder and water order
 | `BLMASKODU` | bigint |  | Number of the parent record |
 | `ARA_TUTAR` | double precision |  | Subtotal |
 | `MUHASEBELENDI` | smallint |  | Has it been posted? |
+| `DEP_MIKTARI` | double precision |  | Deposit quantity |
+| `DEP_FIYATI` | double precision |  | Deposit price |
+| `DEP_TUTAR` | double precision |  | Deposit amount |
 
 **Related tables**
 
@@ -407,8 +439,6 @@ Lines of a gas cylinder and water order
 ## TUPSU_DEGISIM
 
 Gas cylinder exchange records
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -423,18 +453,22 @@ Gas cylinder exchange records
 | `TUTARI` | double precision |  | Amount |
 | `ACIKLAMA` | varchar | 150 | Description |
 | `MUHASEBELENDI` | smallint |  | Has it been posted? |
+| `BLDOLUSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
+| `BLBOSSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
+| `BOS_STOKKODU` | varchar | 30 | Stock code of the empty container |
+| `BOS_STOKADI` | varchar | 70 | Stock name of the empty container |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLMASKODU` | [`TUPSU`](#tupsu) | matches BLKODU * |
+| `BLDOLUSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU * |
+| `BLBOSSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU * |
 
 ## TUPSU_STOK_ESLESTIRME
 
 Matching of full and empty cylinder items
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -445,12 +479,19 @@ Matching of full and empty cylinder items
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `FIYATI` | double precision |  | Price |
 | `VARSAYILAN` | smallint |  | Is the default? |
+| `BLDOLUSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
+| `BLBOSSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BLDOLUSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU * |
+| `BLBOSSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU * |
 
 ## SATIR_IPTAL
 
 Cancelled sales lines
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -468,6 +509,7 @@ Cancelled sales lines
 | `MIKTARI` | double precision |  | Quantity |
 | `TUTARI` | double precision |  | Amount |
 | `SUBE_KODU` | varchar | 30 | Branch code |
+| `IPTAL_NEDENI` | varchar | 255 | Cancellation reason |
 
 **Related tables**
 

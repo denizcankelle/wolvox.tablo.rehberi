@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DEGISIM_LOG tablosu: Kayıt değişiklik günlüğü | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox DEGISIM_LOG tablosu: Kayıt değişiklik günlüğü. 5 alanın Türkçe açıklaması ve tipi: BLKODU, TARIHI, TABLO_ADI, BLMASKODU, KULLANICI.">
+<meta name="description" content="Akınsoft Wolvox DEGISIM_LOG tablosu: Kayıt değişiklik günlüğü. 8 alanın Türkçe açıklaması ve tipi: BLKODU, TARIHI, TABLO_ADI, BLMASKODU, KULLANICI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/DEGISIM_LOG.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/DEGISIM_LOG.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/DEGISIM_LOG.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m18">Sistem ve Ayarlar</a></nav>
 <h1><code>DEGISIM_LOG</code> tablosu</h1>
 <p>Kayıt değişiklik günlüğü. Akınsoft Wolvox veritabanında, Sistem ve Ayarlar modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -26,6 +25,9 @@
 <tr><td><code>TABLO_ADI</code></td><td>Tablo adı</td><td>varchar (32)</td></tr>
 <tr><td><code>BLMASKODU</code></td><td>Bağlı olduğu üst kaydın numarası</td><td>bigint</td></tr>
 <tr><td><code>KULLANICI</code></td><td>Kullanıcı</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISIM_LOGU</code></td><td>Değişikliğin kaydı</td><td>blob</td></tr>
+<tr><td><code>MAKINE_ID</code></td><td>Bilgisayarın kimliği</td><td>varchar (25)</td></tr>
+<tr><td><code>UYGULAMA</code></td><td>Uygulama</td><td>varchar (50)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/19-sistem.md#degisim_log">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

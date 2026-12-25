@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TEKLIF_DURUM_TANIM tablosu: Teklif durum tanımları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox TEKLIF_DURUM_TANIM tablosu: Teklif durum tanımları. 9 alanın Türkçe açıklaması ve tipi: BLKODU, KODU, TANIMI, VARSAYILAN, RENK_KODU, ACIKLAMA.">
+<meta name="description" content="Akınsoft Wolvox TEKLIF_DURUM_TANIM tablosu: Teklif durum tanımları. 17 alanın Türkçe açıklaması ve tipi: BLKODU, KODU, TANIMI, VARSAYILAN, RENK_KODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/TEKLIF_DURUM_TANIM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/TEKLIF_DURUM_TANIM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/TEKLIF_DURUM_TANIM.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m8">Sipariş ve Teklif</a></nav>
 <h1><code>TEKLIF_DURUM_TANIM</code> tablosu</h1>
 <p>Teklif durum tanımları. Akınsoft Wolvox veritabanında, Sipariş ve Teklif modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -30,6 +29,14 @@
 <tr><td><code>SIRALAMA</code></td><td>Sıralama</td><td>smallint</td></tr>
 <tr><td><code>BLOKE</code></td><td>Bloke mi?</td><td>smallint</td></tr>
 <tr><td><code>ONAY_TARIHI_KONTROL</code></td><td>Onay tarihi kontrolü</td><td>smallint</td></tr>
+<tr><td><code>YETKI_KULLANIM_ALINAN</code></td><td>Alınan belgede kullanma yetkisi</td><td>blob</td></tr>
+<tr><td><code>YETKI_KULLANIM_VERILEN</code></td><td>Verilen belgede kullanma yetkisi</td><td>blob</td></tr>
+<tr><td><code>NOTIFY_ALINAN</code></td><td>Alınan belgede bildirim seçeneği</td><td>smallint</td></tr>
+<tr><td><code>NOTIFY_VERILEN</code></td><td>Verilen belgede bildirim seçeneği</td><td>smallint</td></tr>
+<tr><td><code>YETKI_NOTIFY_ALINAN</code></td><td>Alınan belgede bildirim gidecekler</td><td>blob</td></tr>
+<tr><td><code>YETKI_NOTIFY_VERILEN</code></td><td>Verilen belgede bildirim gidecekler</td><td>blob</td></tr>
+<tr><td><code>MUHASEBE_ALINAN</code></td><td>Alınan belgede muhasebe seçeneği</td><td>smallint</td></tr>
+<tr><td><code>MUHASEBE_VERILEN</code></td><td>Verilen belgede muhasebe seçeneği</td><td>smallint</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/09-siparis.md#teklif_durum_tanim">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

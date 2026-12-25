@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CARI_MANUEL_YASLANDIRMA tablosu: Elle yapılan borç alacak eşleştirmeleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox CARI_MANUEL_YASLANDIRMA tablosu: Elle yapılan borç alacak eşleştirmeleri. 4 alanın Türkçe açıklaması ve tipi: BLKODU, BLCRKODU, TUTAR.">
+<meta name="description" content="Akınsoft Wolvox CARI_MANUEL_YASLANDIRMA tablosu: Elle yapılan borç alacak eşleştirmeleri. 7 alanın Türkçe açıklaması ve tipi: BLKODU, BLCRKODU, TUTAR.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CARI_MANUEL_YASLANDIRMA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CARI_MANUEL_YASLANDIRMA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CARI_MANUEL_YASLANDIRMA.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m3">Cari Hesaplar</a></nav>
 <h1><code>CARI_MANUEL_YASLANDIRMA</code> tablosu</h1>
 <p>Elle yapılan borç alacak eşleştirmeleri. Akınsoft Wolvox veritabanında, Cari Hesaplar modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -25,10 +24,15 @@
 <tr><td><code>BLCRKODU</code></td><td>Bağlı kaydın numarası (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>TUTAR</code></td><td>Tutar</td><td>double precision</td></tr>
 <tr><td><code>KAYDEDEN</code></td><td>Kaydı açan kullanıcı</td><td>varchar (20)</td></tr>
+<tr><td><code>BLBRCKODU</code></td><td>Bağlı kaydın numarası (<code>CARIHR.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLALCKODU</code></td><td>Bağlı kaydın numarası (<code>CARIHR.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>KAPATMA_TARIHI</code></td><td>Kapatma tarihi</td><td>timestamp</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLBRCKODU</code></td><td><a href="CARIHR.html"><code>CARIHR</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLALCKODU</code></td><td><a href="CARIHR.html"><code>CARIHR</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/04-cari.md#cari_manuel_yaslandirma">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

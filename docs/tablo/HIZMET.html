@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>HIZMET tablosu: Hizmet kartları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox HIZMET tablosu: Hizmet kartları. 20 alanın Türkçe açıklaması ve tipi: BLKODU, OZEL_KODU, KPB_FIYATI, DOVIZ_FIYATI, DOVIZ_BIRIMI, ACIKLAMA.">
+<meta name="description" content="Akınsoft Wolvox HIZMET tablosu: Hizmet kartları. 25 alanın Türkçe açıklaması ve tipi: BLKODU, OZEL_KODU, KPB_FIYATI, DOVIZ_FIYATI, DOVIZ_BIRIMI, ACIKLAMA.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/HIZMET.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/HIZMET.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/HIZMET.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m0">Stok Kartları</a></nav>
 <h1><code>HIZMET</code> tablosu</h1>
 <p>Hizmet kartları. Akınsoft Wolvox veritabanında, Stok Kartları modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -41,9 +40,18 @@
 <tr><td><code>MUH_KODU2</code></td><td>Muhasebe hesap kodu 2</td><td>varchar (30)</td></tr>
 <tr><td><code>MUH_KODU2_ORANI</code></td><td>Muhasebe hesap kodu 2 oranı</td><td>double precision</td></tr>
 <tr><td><code>KDV_DEPARTMANI</code></td><td>Yazarkasa KDV departmanı</td><td>smallint</td></tr>
+<tr><td><code>BONUS_BRFYT</code></td><td>Birim başına bonus tutarı</td><td>double precision</td></tr>
+<tr><td><code>ADI_YD</code></td><td>Yabancı dildeki adı</td><td>varchar (250)</td></tr>
+<tr><td><code>ITHALAT_TUMUNE_DAGIT</code></td><td>İthalatta bütün ürünlere dağıtma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>ITHALAT_BLFORMULKODU</code></td><td>Bağlı kaydın numarası (<code>ENBOY_FORMUL_TANIM.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>MUH_KODU2_KDVUYGULA</code></td><td>İkinci muhasebe koduna KDV uygulama seçeneği</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ITHALAT_BLFORMULKODU</code></td><td><a href="ENBOY_FORMUL_TANIM.html"><code>ENBOY_FORMUL_TANIM</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="FATURAHR.html"><code>FATURAHR</code></a>, <a href="EFATURA_ESLESTIRME.html"><code>EFATURA_ESLESTIRME</code></a>, <a href="EFATURA_ESL_DETAY2.html"><code>EFATURA_ESL_DETAY2</code></a>, <a href="IRSALIYEHR.html"><code>IRSALIYEHR</code></a>, <a href="SIPARISHR.html"><code>SIPARISHR</code></a>, <a href="TEKLIFHR.html"><code>TEKLIFHR</code></a>, <a href="BASIT_URETIMHR.html"><code>BASIT_URETIMHR</code></a>, <a href="SERVISHR.html"><code>SERVISHR</code></a></p>
+<p><a href="FATURAHR.html"><code>FATURAHR</code></a>, <a href="EFATURA_ESLESTIRME.html"><code>EFATURA_ESLESTIRME</code></a>, <a href="EFATURA_ESL_DETAY2.html"><code>EFATURA_ESL_DETAY2</code></a>, <a href="IRSALIYEHR.html"><code>IRSALIYEHR</code></a>, <a href="SIPARISHR.html"><code>SIPARISHR</code></a>, <a href="TEKLIFHR.html"><code>TEKLIFHR</code></a>, <a href="BASIT_URETIMHR.html"><code>BASIT_URETIMHR</code></a>, <a href="SERVISHR.html"><code>SERVISHR</code></a>, <a href="SERVIS_ISLEM.html"><code>SERVIS_ISLEM</code></a>, <a href="SERVIS_FIS_ISLEMLERI.html"><code>SERVIS_FIS_ISLEMLERI</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/01-stok-kart.md#hizmet">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

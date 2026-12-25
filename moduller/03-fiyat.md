@@ -4,34 +4,32 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`STOK_FIYAT`](#stok_fiyat) | Stok fiyatları (alış ve satış) | 16 |
+| [`STOK_FIYAT`](#stok_fiyat) | Stok fiyatları (alış ve satış) | 17 |
 | [`STOK_FIYAT_TANIM`](#stok_fiyat_tanim) | Fiyat tanımları (fiyat 1, fiyat 2 gibi) | 4 |
-| [`STOK_FIYAT_LISTE`](#stok_fiyat_liste) | Tarihli fiyat listeleri | 47 |
-| [`STOK_FIYAT_LISTE_DT`](#stok_fiyat_liste_dt) | Fiyat listesinin stok satırları | 17 |
-| [`STOK_FIYAT_LISTE_VARSAYILAN`](#stok_fiyat_liste_varsayilan) | Varsayılan fiyat listesi seçimleri | 4 |
-| [`STOK_FIYAT_DEGISIM_LOG`](#stok_fiyat_degisim_log) | Fiyat değişikliği geçmişi | 8 |
-| [`STOK_ISKONTO`](#stok_iskonto) | İskonto tanımları | 16 |
+| [`STOK_FIYAT_LISTE`](#stok_fiyat_liste) | Tarihli fiyat listeleri | 50 |
+| [`STOK_FIYAT_LISTE_DT`](#stok_fiyat_liste_dt) | Fiyat listesinin stok satırları | 18 |
+| [`STOK_FIYAT_LISTE_VARSAYILAN`](#stok_fiyat_liste_varsayilan) | Varsayılan fiyat listesi seçimleri | 9 |
+| [`STOK_FIYAT_DEGISIM_LOG`](#stok_fiyat_degisim_log) | Fiyat değişikliği geçmişi | 9 |
+| [`STOK_ISKONTO`](#stok_iskonto) | İskonto tanımları | 17 |
 | [`STOK_ISKONTO_DETAY`](#stok_iskonto_detay) | İskonto tanımının satırları | 15 |
-| [`STOK_ISK_KIST`](#stok_isk_kist) | İskonto kısıtları | 15 |
+| [`STOK_ISK_KIST`](#stok_isk_kist) | İskonto kısıtları | 18 |
 | [`STOK_ISK_KIST_DETAY`](#stok_isk_kist_detay) | İskonto kısıtının satırları | 10 |
-| [`KAMPANYA`](#kampanya) | Kampanya tanımları | 11 |
-| [`KAMPANYA_MUSTERI`](#kampanya_musteri) | Kampanyanın geçerli olduğu müşteriler | 3 |
-| [`PROMOSYON_TANIM`](#promosyon_tanim) | Promosyon tanımları | 42 |
+| [`KAMPANYA`](#kampanya) | Kampanya tanımları | 21 |
+| [`KAMPANYA_MUSTERI`](#kampanya_musteri) | Kampanyanın geçerli olduğu müşteriler | 4 |
+| [`PROMOSYON_TANIM`](#promosyon_tanim) | Promosyon tanımları | 45 |
 | [`PROMOSYON_TANIM_URUN`](#promosyon_tanim_urun) | Promosyonda verilen ürünler | 13 |
 | [`PROMOSYON_TANIM_SATIS_SART`](#promosyon_tanim_satis_sart) | Promosyonun satış şartları | 10 |
-| [`PROMOSYON_SATIS`](#promosyon_satis) | Promosyon uygulanan satışlar | 5 |
-| [`PROMOSYON_SATIS_DT`](#promosyon_satis_dt) | Promosyonlu satışın satırları | 4 |
-| [`BONUS_TANIM`](#bonus_tanim) | Bonus (puan) tanımları | 11 |
+| [`PROMOSYON_SATIS`](#promosyon_satis) | Promosyon uygulanan satışlar | 7 |
+| [`PROMOSYON_SATIS_DT`](#promosyon_satis_dt) | Promosyonlu satışın satırları | 5 |
+| [`BONUS_TANIM`](#bonus_tanim) | Bonus (puan) tanımları | 14 |
 | [`BONUS_TANIM_KADEME`](#bonus_tanim_kademe) | Bonus tanımının kademeleri | 5 |
-| [`BONUSHR`](#bonushr) | Bonus kazanma ve harcama hareketleri | 17 |
-| [`HEDIYE_KART`](#hediye_kart) | Hediye kartları | 13 |
-| [`VADEORANLARI`](#vadeoranlari) | Vade farkı oranları | 4 |
+| [`BONUSHR`](#bonushr) | Bonus kazanma ve harcama hareketleri | 18 |
+| [`HEDIYE_KART`](#hediye_kart) | Hediye kartları | 14 |
+| [`VADEORANLARI`](#vadeoranlari) | Vade farkı oranları | 6 |
 
 ## STOK_FIYAT
 
 Stok fiyatları (alış ve satış)
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -55,6 +53,7 @@ Stok fiyatları (alış ve satış)
 | `ALIS_FIYATI_DEGISTI` | smallint |  | Alış fiyatı değişti mi? |
 | `OFFLINE_GUID` | varchar | 40 | Çevrimdışı eşitleme kimliği |
 | `FIYAT_DEG_TARIHI` | timestamp |  | Fiyatın değiştiği tarih |
+| `SF_ETIKET_BASILACAK` | smallint |  | Etiket basılacak seçeneği |
 
 **İlişkiler**
 
@@ -80,8 +79,6 @@ Fiyat tanımları (fiyat 1, fiyat 2 gibi)
 ## STOK_FIYAT_LISTE
 
 Tarihli fiyat listeleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -136,12 +133,19 @@ Tarihli fiyat listeleri
 | `ALIS_FIYAT_NO` | smallint |  | Alış fiyat numarası |
 | `CARI_ADRES_TANIMI` | varchar | 30 | Cari adres tanımı |
 | `OFFLINE_GUID` | varchar | 40 | Çevrimdışı eşitleme kimliği |
+| `CARI_BLKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
+| `PUANI` | integer |  | Puanı |
+| `GUNLUK_LISTE` | smallint |  | Günlük liste seçeneği |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `CARI_BLKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir * |
 
 ## STOK_FIYAT_LISTE_DT
 
 Fiyat listesinin stok satırları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -164,8 +168,9 @@ Fiyat listesinin stok satırları
 | `OFFLINE_GUID` | varchar | 40 | Çevrimdışı eşitleme kimliği |
 | `VARYANT_KODU` | varchar | 50 | Varyant kodu |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Varyant açıklaması |
-| `STOK_KODU` | varchar |  | Stok kodu |
-| `STOK_ADI` | varchar |  | Stok adı |
+| `STOK_KODU` | varchar | 30 | Stok kodu |
+| `STOK_ADI` | varchar | 250 | Stok adı |
+| `KAR_ORANI` | double precision |  | Kâr oranı |
 
 **İlişkiler**
 
@@ -178,8 +183,6 @@ Fiyat listesinin stok satırları
 
 Varsayılan fiyat listesi seçimleri
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -190,12 +193,24 @@ Varsayılan fiyat listesi seçimleri
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
 | `HESAP` | varchar | 4 | Hesap |
 | `OFFLINE_GUID` | varchar | 40 | Çevrimdışı eşitleme kimliği |
+| `LISTE_INDEX` | smallint |  | Listenin sırası |
+| `LISTE1_BLKODU` | bigint |  | Bağlı kaydın numarası (`STOK_FIYAT_LISTE.BLKODU`) |
+| `LISTE2_BLKODU` | bigint |  | Bağlı kaydın numarası (`STOK_FIYAT_LISTE.BLKODU`) |
+| `LISTE3_BLKODU` | bigint |  | Bağlı kaydın numarası (`STOK_FIYAT_LISTE.BLKODU`) |
+| `LISTE4_BLKODU` | bigint |  | Bağlı kaydın numarası (`STOK_FIYAT_LISTE.BLKODU`) |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `LISTE1_BLKODU` | [`STOK_FIYAT_LISTE`](#stok_fiyat_liste) | BLKODU ile eşleşir * |
+| `LISTE2_BLKODU` | [`STOK_FIYAT_LISTE`](#stok_fiyat_liste) | BLKODU ile eşleşir * |
+| `LISTE3_BLKODU` | [`STOK_FIYAT_LISTE`](#stok_fiyat_liste) | BLKODU ile eşleşir * |
+| `LISTE4_BLKODU` | [`STOK_FIYAT_LISTE`](#stok_fiyat_liste) | BLKODU ile eşleşir * |
 
 ## STOK_FIYAT_DEGISIM_LOG
 
 Fiyat değişikliği geçmişi
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -211,6 +226,7 @@ Fiyat değişikliği geçmişi
 | `ALIS_SATIS` | smallint |  | Alış mı satış mı? (1 alış, 2 satış) |
 | `KAYDEDEN` | varchar | 20 | Kaydı açan kullanıcı |
 | `KAYIT_TARIHI` | timestamp |  | Kayıt zamanı |
+| `BLGFDTKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
 
 **İlişkiler**
 
@@ -221,8 +237,6 @@ Fiyat değişikliği geçmişi
 ## STOK_ISKONTO
 
 İskonto tanımları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -246,6 +260,13 @@ Fiyat değişikliği geçmişi
 | `ACIKLAMA` | varchar | 100 | Açıklama |
 | `BASLAMA_TARIHI` | timestamp |  | Başlangıç tarihi |
 | `BITIS_TARIHI` | timestamp |  | Bitiş tarihi |
+| `CARI_BLKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `CARI_BLKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir * |
 
 ## STOK_ISKONTO_DETAY
 
@@ -284,8 +305,6 @@ Fiyat değişikliği geçmişi
 
 İskonto kısıtları
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -307,6 +326,15 @@ Fiyat değişikliği geçmişi
 | `AKTIF` | smallint |  | Aktif mi? (1 aktif, 0 pasif) |
 | `ISKONTO_ORANI` | double precision |  | İskonto oranı |
 | `ACIKLAMA` | varchar | 100 | Açıklama |
+| `BLPERSKODU` | bigint |  | Personel kaydının numarası |
+| `CARI_BLKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
+| `ISKONTO_YONTEMI` | smallint |  | İskonto yöntemi |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `CARI_BLKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir * |
 
 ## STOK_ISK_KIST_DETAY
 
@@ -340,8 +368,6 @@ Fiyat değişikliği geçmişi
 
 Kampanya tanımları
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -359,12 +385,20 @@ Kampanya tanımları
 | `DEGISTIREN` | varchar | 20 | Son değiştiren kullanıcı |
 | `DEGISTIRME_TARIHI` | timestamp |  | Son değişiklik zamanı |
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
+| `KAMPANYAKODU` | varchar | 30 | Kampanya kodu |
+| `KAMPANYAADI` | varchar | 50 | Kampanya adı |
+| `TAHMINIBUTCE` | double precision |  | Tahmini bütçe |
+| `TAHMINIDONUS_ADET` | integer |  | Tahmini dönüş adedi |
+| `TAHMINIDONUS_YUZDE` | integer |  | Tahmini dönüş yüzdesi |
+| `TAHMINIGELIR` | double precision |  | Tahmini gelir |
+| `GERCEKBUTCE` | double precision |  | Gerçekleşen bütçe |
+| `GERCEKDONUS_ADET` | integer |  | Gerçekleşen dönüş adedi |
+| `GERCEKDONUS_YUZDE` | integer |  | Gerçekleşen dönüş yüzdesi |
+| `GERCEKGELIR` | double precision |  | Gerçekleşen gelir |
 
 ## KAMPANYA_MUSTERI
 
 Kampanyanın geçerli olduğu müşteriler
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -375,6 +409,7 @@ Kampanyanın geçerli olduğu müşteriler
 | `BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
 | `BLKAMPANYAKODU` | bigint |  | Bağlı kaydın numarası (`KAMPANYA.BLKODU`) |
 | `BLCRKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
+| `ULASILDI` | smallint |  | Müşteriye ulaşılma durumu |
 
 **İlişkiler**
 
@@ -386,8 +421,6 @@ Kampanyanın geçerli olduğu müşteriler
 ## PROMOSYON_TANIM
 
 Promosyon tanımları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -437,6 +470,15 @@ Promosyon tanımları
 | `DEGISTIRME_TARIHI` | timestamp |  | Son değişiklik zamanı |
 | `SIRA_NO` | integer |  | Sıra numarası |
 | `PROMOSYON_MAX_MIKTAR_2` | double precision |  | İkinci birimle en çok promosyon miktarı |
+| `CARI_BLKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
+| `FARKLI_PROMOSYONLA_KULLANMA` | smallint |  | Başka promosyonla birlikte kullanma seçeneği |
+| `IND_STOK_TIPI` | integer |  | İndirimdeki stok tipi |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `CARI_BLKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir * |
 
 ## PROMOSYON_TANIM_URUN
 
@@ -501,8 +543,6 @@ Promosyonun satış şartları
 
 Promosyon uygulanan satışlar
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -514,12 +554,18 @@ Promosyon uygulanan satışlar
 | `HARCANAN_ADET` | integer |  | Harcanan adet |
 | `KALAN_ADET` | integer |  | Kalan adet |
 | `INDIRIM_TUTARI` | double precision |  | İndirim tutarı |
+| `BLPRMKODU` | bigint |  | Bağlı kaydın numarası (`PROMOSYON_TANIM.BLKODU`) |
+| `KAZANILAN_ADET` | integer |  | Kazanılan adet |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `BLPRMKODU` | [`PROMOSYON_TANIM`](#promosyon_tanim) | BLKODU ile eşleşir * |
 
 ## PROMOSYON_SATIS_DT
 
 Promosyonlu satışın satırları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -531,6 +577,7 @@ Promosyonlu satışın satırları
 | `BLMASKODU` | bigint |  | Bağlı olduğu üst kaydın numarası |
 | `BLSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
 | `INDIRIM_TUTARI` | double precision |  | İndirim tutarı |
+| `BLHRKODU` | bigint |  | Bağlı hareket satırının numarası |
 
 **İlişkiler**
 
@@ -542,8 +589,6 @@ Promosyonlu satışın satırları
 ## BONUS_TANIM
 
 Bonus (puan) tanımları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -562,6 +607,9 @@ Bonus (puan) tanımları
 | `BONUS_YUZDE` | double precision |  | Bonus yüzdesi |
 | `BASLANGIC_TARIHI` | timestamp |  | Başlangıç tarihi |
 | `BITIS_TARIHI` | timestamp |  | Bitiş tarihi |
+| `KPB_KARSILIGI` | double precision |  | Ana para birimindeki karşılığı |
+| `DURUMU_C` | integer |  | Açıklaması bilinmiyor |
+| `KUSURATLI_BONUS_MIKTARI` | double precision |  | Küsuratlı bonus miktarı |
 
 ## BONUS_TANIM_KADEME
 
@@ -589,8 +637,6 @@ Bonus tanımının kademeleri
 
 Bonus kazanma ve harcama hareketleri
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -614,6 +660,7 @@ Bonus kazanma ve harcama hareketleri
 | `OFFLINE_DURUM` | smallint |  | Çevrimdışı eşitleme durumu |
 | `KAYIT_TARIHI` | timestamp |  | Kayıt zamanı |
 | `OFFLINE_GUID` | varchar | 40 | Çevrimdışı eşitleme kimliği |
+| `BLBNSTNKODU` | bigint |  | Bağlı kaydın numarası (`BONUS_TANIM.BLKODU`) |
 
 **İlişkiler**
 
@@ -621,12 +668,11 @@ Bonus kazanma ve harcama hareketleri
 |---|---|---|
 | `BLCRKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir |
 | `BLCHKODU` | [`CARIHR`](04-cari.md#carihr) | BLKODU ile eşleşir |
+| `BLBNSTNKODU` | [`BONUS_TANIM`](#bonus_tanim) | BLKODU ile eşleşir * |
 
 ## HEDIYE_KART
 
 Hediye kartları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -647,6 +693,7 @@ Hediye kartları
 | `KAYIT_TARIHI` | timestamp |  | Kayıt zamanı |
 | `DEGISTIREN` | varchar | 20 | Son değiştiren kullanıcı |
 | `DEGISTIRME_TARIHI` | timestamp |  | Son değişiklik zamanı |
+| `TEK_KULLANIMLIK` | smallint |  | Tek kullanımlık seçeneği |
 
 **İlişkiler**
 
@@ -658,8 +705,6 @@ Hediye kartları
 
 Vade farkı oranları
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -670,3 +715,5 @@ Vade farkı oranları
 | `BASLAMATARIHI` | timestamp |  | Başlangıç tarihi |
 | `BITISTARIHI` | timestamp |  | Bitiş tarihi |
 | `KPBDVZ` | smallint |  | Belge yerel parayla mı dövizle mi işlendi |
+| `VADEORANI` | double precision |  | Vade oranı |
+| `DOVIZBIRIMI` | varchar | 4 | Döviz birimi |

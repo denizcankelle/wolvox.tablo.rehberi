@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOKHR_MALIYET table: Costs of stock movements | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table STOKHR_MALIYET: Costs of stock movements. Descriptions and types of its 8 fields: BLKODU, BLSTKODU, BAG_KODU, ISLEM_TIPI, MIKTARI.">
+<meta name="description" content="Akınsoft Wolvox table STOKHR_MALIYET: Costs of stock movements. Descriptions and types of its 9 fields: BLKODU, BLSTKODU, BAG_KODU, ISLEM_TIPI, MIKTARI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOKHR_MALIYET.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOKHR_MALIYET.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOKHR_MALIYET.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m1">Stock Movements and Warehouses</a></nav>
 <h1><code>STOKHR_MALIYET</code> table</h1>
 <p>Costs of stock movements. Part of the Stock Movements and Warehouses module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -29,6 +28,7 @@
 <tr><td><code>KPB_FIYATI</code></td><td>Price (local currency)</td><td>double precision</td></tr>
 <tr><td><code>DVZ_FIYATI</code></td><td>Price (foreign currency)</td><td>double precision</td></tr>
 <tr><td><code>SILINDI</code></td><td>Is deleted? Filter with <code>SILINDI = 0</code> in reports</td><td>smallint</td></tr>
+<tr><td><code>BLHRKODU</code></td><td>Number of the linked transaction line</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

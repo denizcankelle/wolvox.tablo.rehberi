@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CARI tablosu: Cari kartlar (müşteri ve tedarikçi) | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox CARI tablosu: Cari kartlar (müşteri ve tedarikçi). 131 alanın Türkçe açıklaması ve tipi: BLKODU, CARIKODU, GRUBU, ARA_GRUBU, ALT_GRUBU.">
+<meta name="description" content="Akınsoft Wolvox CARI tablosu: Cari kartlar (müşteri ve tedarikçi). 176 alanın Türkçe açıklaması ve tipi: BLKODU, CARIKODU, GRUBU, ARA_GRUBU, ALT_GRUBU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CARI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CARI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CARI.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m3">Cari Hesaplar</a></nav>
 <h1><code>CARI</code> tablosu</h1>
 <p>Cari kartlar (müşteri ve tedarikçi). Akınsoft Wolvox veritabanında, Cari Hesaplar modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -123,7 +122,7 @@
 <tr><td><code>ILI_FATURA</code></td><td>Fatura ili</td><td>varchar (25)</td></tr>
 <tr><td><code>ILCESI_FATURA</code></td><td>Fatura ilçesi</td><td>varchar (25)</td></tr>
 <tr><td><code>ULKESI_FATURA</code></td><td>Fatura ülkesi</td><td>varchar (25)</td></tr>
-<tr><td><code>ADI_SOYADI</code></td><td>Ad ve soyad</td><td>varchar</td></tr>
+<tr><td><code>ADI_SOYADI</code></td><td>Ad ve soyad</td><td>varchar (101)</td></tr>
 <tr><td><code>EFATURA_KULLAN</code></td><td>e-Fatura kullanılıyor mu?</td><td>smallint</td></tr>
 <tr><td><code>ROTA_GRUBU</code></td><td>Rota grubu</td><td>varchar (20)</td></tr>
 <tr><td><code>ROTA_SIRASI</code></td><td>Rota sırası</td><td>integer</td></tr>
@@ -152,13 +151,58 @@
 <tr><td><code>POSTA_KODU_FATURA</code></td><td>Fatura adresinin posta kodu</td><td>varchar (10)</td></tr>
 <tr><td><code>POSTA_KODU_1</code></td><td>Posta kodu 1</td><td>varchar (10)</td></tr>
 <tr><td><code>POSTA_KODU_2</code></td><td>Posta kodu 2</td><td>varchar (10)</td></tr>
+<tr><td><code>ICQ</code></td><td>ICQ numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>K_KARTI1</code></td><td>Birinci kredi kartı bilgisi</td><td>varchar (40)</td></tr>
+<tr><td><code>K_KARTI2</code></td><td>İkinci kredi kartı bilgisi</td><td>varchar (40)</td></tr>
+<tr><td><code>HUVIYET_NO</code></td><td>Kimlik belgesi numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>HUVIYET_TURU</code></td><td>Kimlik belgesi türü</td><td>varchar (20)</td></tr>
+<tr><td><code>DINI</code></td><td>Dini</td><td>varchar (15)</td></tr>
+<tr><td><code>CILTNO</code></td><td>Nüfus cilt numarası</td><td>varchar (10)</td></tr>
+<tr><td><code>AILE_SIRA_NO</code></td><td>Nüfus aile sıra numarası</td><td>varchar (10)</td></tr>
+<tr><td><code>NUFUS_DAIRESI</code></td><td>Kimliği veren nüfus dairesi</td><td>varchar (20)</td></tr>
+<tr><td><code>VERILIS_NEDENI</code></td><td>Kimliğin veriliş nedeni</td><td>varchar (20)</td></tr>
+<tr><td><code>MAHKOY</code></td><td>Mahalle veya köy</td><td>varchar (20)</td></tr>
+<tr><td><code>GARSON</code></td><td>Garson olma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>PDASIFRE</code></td><td>El terminali şifresi</td><td>varchar (10)</td></tr>
+<tr><td><code>WEB_USER_NAME</code></td><td>Web kullanıcı adı</td><td>varchar (50)</td></tr>
+<tr><td><code>WEB_USER_PASSW</code></td><td>Web kullanıcı şifresi</td><td>varchar (32)</td></tr>
+<tr><td><code>PDA_ENTEGRASYON</code></td><td>El terminali entegrasyon bilgisi</td><td>varchar (50)</td></tr>
+<tr><td><code>PAZ_BLCRKODU</code></td><td>Aynı tablodaki bağlı kaydın numarası</td><td>bigint</td></tr>
+<tr><td><code>SERVIS_PERSONELI</code></td><td>Servis personeli olma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>POTANSIYELMUSTERIDURUMU</code></td><td>Potansiyel müşteri durumu</td><td>smallint</td></tr>
+<tr><td><code>POTANSIYELMUSTERIKAYNAGI</code></td><td>Potansiyel müşterinin kaynağı</td><td>smallint</td></tr>
+<tr><td><code>YILLIKKAZANC</code></td><td>Yıllık kazanç</td><td>double precision</td></tr>
+<tr><td><code>CALISANSAYISI</code></td><td>Çalışan sayısı</td><td>smallint</td></tr>
+<tr><td><code>RATING</code></td><td>Değerlendirme derecesi</td><td>smallint</td></tr>
+<tr><td><code>USTPAZ_BLKODU</code></td><td>Aynı tablodaki bağlı kaydın numarası</td><td>bigint</td></tr>
+<tr><td><code>USTPAZ_BAGTARIHI</code></td><td>Üst pazarlamacıya bağlanma tarihi</td><td>timestamp</td></tr>
+<tr><td><code>KAN_GRUBU</code></td><td>Kan grubu</td><td>varchar (10)</td></tr>
+<tr><td><code>ZP_UYE_PRIMI_VERILDI</code></td><td>Üye priminin verilme durumu</td><td>smallint</td></tr>
+<tr><td><code>OFFLINEBLCRKODU</code></td><td>Çevrim dışı çalışmadaki kayıt numarası</td><td>bigint</td></tr>
+<tr><td><code>KAREKOD_TRSALAN</code></td><td>Karekod transfer alanı</td><td>varchar (32)</td></tr>
+<tr><td><code>ALICI_GRUBU</code></td><td>Alıcı grubu</td><td>smallint</td></tr>
+<tr><td><code>KONUM1_LAT</code></td><td>Konumun enlemi</td><td>varchar (20)</td></tr>
+<tr><td><code>KONUM1_LNG</code></td><td>Konumun boylamı</td><td>varchar (20)</td></tr>
+<tr><td><code>EFATURA_ADR_ID</code></td><td>e-Fatura adres numarası</td><td>varchar (10)</td></tr>
+<tr><td><code>ROTA_ARALIK</code></td><td>Rota aralığı</td><td>integer</td></tr>
+<tr><td><code>PAZARLAMACI_USER</code></td><td>Pazarlamacının kullanıcı adı</td><td>varchar (20)</td></tr>
+<tr><td><code>KEFIL_TCNO</code></td><td>Kefilin T.C. kimlik numarası</td><td>varchar (11)</td></tr>
+<tr><td><code>RAPOR_RENGI</code></td><td>Rapordaki rengi</td><td>integer</td></tr>
+<tr><td><code>EFATURA_GERCEK_KISI</code></td><td>e-Fatura için gerçek kişi seçeneği</td><td>smallint</td></tr>
+<tr><td><code>AFT_EK_KESINTI_KULLAN</code></td><td>Alış faturasında ek kesinti kullanma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>PAZ_HEDEF_TIPI</code></td><td>Pazarlamacı hedef tipi</td><td>smallint</td></tr>
+<tr><td><code>SEVK_ADRESI_FATURADAN_AL</code></td><td>Sevk adresini faturadan alma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>FINCLOUDY_ID</code></td><td>FinCloudy kayıt numarası</td><td>integer</td></tr>
+<tr><td><code>ZODEME_YONTEMI</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
+<tr><td><code>ZODEME_TURU</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
+<tr><td><code>ZODEME_KISMI_ORANI</code></td><td>Açıklaması bilinmiyor</td><td>double precision</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLKAMPANYAKODU</code></td><td><a href="KAMPANYA.html"><code>KAMPANYA</code></a></td><td>BLKODU ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="STOK_TEDARIKCI.html"><code>STOK_TEDARIKCI</code></a>, <a href="STOK_BLOKE.html"><code>STOK_BLOKE</code></a>, <a href="KAMPANYA_MUSTERI.html"><code>KAMPANYA_MUSTERI</code></a>, <a href="BONUSHR.html"><code>BONUSHR</code></a>, <a href="HEDIYE_KART.html"><code>HEDIYE_KART</code></a>, <a href="CARIHR.html"><code>CARIHR</code></a>, <a href="CARI_ADRES.html"><code>CARI_ADRES</code></a>, <a href="CARI_YETKILI.html"><code>CARI_YETKILI</code></a>, <a href="CARI_NOTLAR.html"><code>CARI_NOTLAR</code></a>, <a href="CARI_DOVIZ.html"><code>CARI_DOVIZ</code></a>, <a href="CARI_MANUEL_YASLANDIRMA.html"><code>CARI_MANUEL_YASLANDIRMA</code></a>, <a href="CARIHR_VALOR.html"><code>CARIHR_VALOR</code></a>, <a href="CARI_PAZ_HEDEF.html"><code>CARI_PAZ_HEDEF</code></a>, <a href="CARI_EK_KESINTILER.html"><code>CARI_EK_KESINTILER</code></a>, <a href="CARI_SERVIS.html"><code>CARI_SERVIS</code></a>, <a href="TAKSITHR.html"><code>TAKSITHR</code></a>, <a href="FIRSAT.html"><code>FIRSAT</code></a>, <a href="CRM_CARI_LISTE_DETAY.html"><code>CRM_CARI_LISTE_DETAY</code></a>, <a href="ROTA_HAREKET.html"><code>ROTA_HAREKET</code></a>, <a href="FATURA.html"><code>FATURA</code></a>, <a href="EFATURA_ESLESTIRME.html"><code>EFATURA_ESLESTIRME</code></a>, <a href="IRSALIYE.html"><code>IRSALIYE</code></a>, <a href="SEVKIYAT_DETAY.html"><code>SEVKIYAT_DETAY</code></a>, <a href="SIPARIS.html"><code>SIPARIS</code></a>, <a href="TEKLIF.html"><code>TEKLIF</code></a>, <a href="KASAHR.html"><code>KASAHR</code></a>, <a href="BANKAHR.html"><code>BANKAHR</code></a>, <a href="CEK_SENET.html"><code>CEK_SENET</code></a>, <a href="CEK_SENET_BORDRO.html"><code>CEK_SENET_BORDRO</code></a>, <a href="DOVIZ_BUROSU.html"><code>DOVIZ_BUROSU</code></a>, <a href="MRP_EMIRLERI.html"><code>MRP_EMIRLERI</code></a>, <a href="MRP_EMIRLERI_MAKINE.html"><code>MRP_EMIRLERI_MAKINE</code></a>, <a href="MRP_EMIRLERI_IS_EMRI_DETAY.html"><code>MRP_EMIRLERI_IS_EMRI_DETAY</code></a>, <a href="MRP_EMIRLERI_FASON.html"><code>MRP_EMIRLERI_FASON</code></a>, <a href="ITHALAT.html"><code>ITHALAT</code></a>, <a href="SERVIS.html"><code>SERVIS</code></a>, <a href="SERVIS_FIS_PERSONEL.html"><code>SERVIS_FIS_PERSONEL</code></a>, <a href="SERVIS_SOZLESME.html"><code>SERVIS_SOZLESME</code></a>, <a href="SERVIS_DISSRV.html"><code>SERVIS_DISSRV</code></a>, <a href="TEKNIKDESTEK.html"><code>TEKNIKDESTEK</code></a>, <a href="OKC_ANDROID_SATIS.html"><code>OKC_ANDROID_SATIS</code></a>, <a href="KREDILIKART.html"><code>KREDILIKART</code></a>, <a href="ONODEME_SATIS.html"><code>ONODEME_SATIS</code></a>, <a href="TUPSU.html"><code>TUPSU</code></a>, <a href="ADISYONFIS.html"><code>ADISYONFIS</code></a>, <a href="ADISYONCARIHR.html"><code>ADISYONCARIHR</code></a>, <a href="ADISYON_FISTIPI.html"><code>ADISYON_FISTIPI</code></a>, <a href="ADISYON_REZERVASYON.html"><code>ADISYON_REZERVASYON</code></a>, <a href="EADISYONHR.html"><code>EADISYONHR</code></a>, <a href="OTEL_MUSTERI.html"><code>OTEL_MUSTERI</code></a>, <a href="OTEL_ACENTA.html"><code>OTEL_ACENTA</code></a>, <a href="DOKUMAN_KAYIT.html"><code>DOKUMAN_KAYIT</code></a>, <a href="EVENTS.html"><code>EVENTS</code></a></p>
+<p><a href="STOK_TEDARIKCI.html"><code>STOK_TEDARIKCI</code></a>, <a href="STOK_BLOKE.html"><code>STOK_BLOKE</code></a>, <a href="SERI_NO.html"><code>SERI_NO</code></a>, <a href="STOK_FIYAT_LISTE.html"><code>STOK_FIYAT_LISTE</code></a>, <a href="STOK_ISKONTO.html"><code>STOK_ISKONTO</code></a>, <a href="STOK_ISK_KIST.html"><code>STOK_ISK_KIST</code></a>, <a href="KAMPANYA_MUSTERI.html"><code>KAMPANYA_MUSTERI</code></a>, <a href="PROMOSYON_TANIM.html"><code>PROMOSYON_TANIM</code></a>, <a href="BONUSHR.html"><code>BONUSHR</code></a>, <a href="HEDIYE_KART.html"><code>HEDIYE_KART</code></a>, <a href="CARIHR.html"><code>CARIHR</code></a>, <a href="CARI_ADRES.html"><code>CARI_ADRES</code></a>, <a href="CARI_YETKILI.html"><code>CARI_YETKILI</code></a>, <a href="CARI_NOTLAR.html"><code>CARI_NOTLAR</code></a>, <a href="CARI_DOVIZ.html"><code>CARI_DOVIZ</code></a>, <a href="CARI_MANUEL_YASLANDIRMA.html"><code>CARI_MANUEL_YASLANDIRMA</code></a>, <a href="CARIHR_VALOR.html"><code>CARIHR_VALOR</code></a>, <a href="CARI_PAZ_HEDEF.html"><code>CARI_PAZ_HEDEF</code></a>, <a href="CARI_EK_KESINTILER.html"><code>CARI_EK_KESINTILER</code></a>, <a href="CARI_SERVIS.html"><code>CARI_SERVIS</code></a>, <a href="TAKSITHR.html"><code>TAKSITHR</code></a>, <a href="FIRSAT.html"><code>FIRSAT</code></a>, <a href="CRM_CARI_LISTE_DETAY.html"><code>CRM_CARI_LISTE_DETAY</code></a>, <a href="ROTA_HAREKET.html"><code>ROTA_HAREKET</code></a>, <a href="FATURA.html"><code>FATURA</code></a>, <a href="EFATURA_ESLESTIRME.html"><code>EFATURA_ESLESTIRME</code></a>, <a href="IRSALIYE.html"><code>IRSALIYE</code></a>, <a href="SEVKIYAT_DETAY.html"><code>SEVKIYAT_DETAY</code></a>, <a href="SIPARIS.html"><code>SIPARIS</code></a>, <a href="TEKLIF.html"><code>TEKLIF</code></a>, <a href="KASAHR.html"><code>KASAHR</code></a>, <a href="BANKAHR.html"><code>BANKAHR</code></a>, <a href="BANKAHR_IMPORT_ACIK.html"><code>BANKAHR_IMPORT_ACIK</code></a>, <a href="CEK_SENET.html"><code>CEK_SENET</code></a>, <a href="CEK_SENET_BORDRO.html"><code>CEK_SENET_BORDRO</code></a>, <a href="DOVIZ_BUROSU.html"><code>DOVIZ_BUROSU</code></a>, <a href="MRP_EMIRLERI.html"><code>MRP_EMIRLERI</code></a>, <a href="MRP_EMIRLERI_MAKINE.html"><code>MRP_EMIRLERI_MAKINE</code></a>, <a href="MRP_EMIRLERI_IS_EMRI_DETAY.html"><code>MRP_EMIRLERI_IS_EMRI_DETAY</code></a>, <a href="MRP_EMIRLERI_FASON.html"><code>MRP_EMIRLERI_FASON</code></a>, <a href="MRP_HAMMADDE_GIRIS.html"><code>MRP_HAMMADDE_GIRIS</code></a>, <a href="ITHALAT.html"><code>ITHALAT</code></a>, <a href="SERVIS.html"><code>SERVIS</code></a>, <a href="SERVIS_FIS_PERSONEL.html"><code>SERVIS_FIS_PERSONEL</code></a>, <a href="SERVIS_SOZLESME.html"><code>SERVIS_SOZLESME</code></a>, <a href="SERVIS_DISSRV.html"><code>SERVIS_DISSRV</code></a>, <a href="TEKNIKDESTEK.html"><code>TEKNIKDESTEK</code></a>, <a href="OKC_ANDROID_SATIS.html"><code>OKC_ANDROID_SATIS</code></a>, <a href="KREDILIKART.html"><code>KREDILIKART</code></a>, <a href="ONODEME_SATIS.html"><code>ONODEME_SATIS</code></a>, <a href="TUPSU.html"><code>TUPSU</code></a>, <a href="ADISYONFIS.html"><code>ADISYONFIS</code></a>, <a href="ADISYONCARIHR.html"><code>ADISYONCARIHR</code></a>, <a href="ADISYON_FISTIPI.html"><code>ADISYON_FISTIPI</code></a>, <a href="ADISYON_REZERVASYON.html"><code>ADISYON_REZERVASYON</code></a>, <a href="HHOURS_TANIM.html"><code>HHOURS_TANIM</code></a>, <a href="EADISYONHR.html"><code>EADISYONHR</code></a>, <a href="OTEL_MUSTERI.html"><code>OTEL_MUSTERI</code></a>, <a href="OTEL_ACENTA.html"><code>OTEL_ACENTA</code></a>, <a href="DOKUMAN_KAYIT.html"><code>DOKUMAN_KAYIT</code></a>, <a href="EVENTS.html"><code>EVENTS</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/04-cari.md#cari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

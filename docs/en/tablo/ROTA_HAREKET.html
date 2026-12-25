@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ROTA_HAREKET table: Visit route movements | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table ROTA_HAREKET: Visit route movements. Descriptions and types of its 8 fields: BLKODU, BLMASKODU, BLCRKODU, GIRIS_TARIHI, CIKIS_TARIHI.">
+<meta name="description" content="Akınsoft Wolvox table ROTA_HAREKET: Visit route movements. Descriptions and types of its 12 fields: BLKODU, BLMASKODU, BLCRKODU, GIRIS_TARIHI, CIKIS_TARIHI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ROTA_HAREKET.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ROTA_HAREKET.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ROTA_HAREKET.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m4">CRM and Follow-up</a></nav>
 <h1><code>ROTA_HAREKET</code> table</h1>
 <p>Visit route movements. Part of the CRM and Follow-up module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -27,8 +26,12 @@
 <tr><td><code>GIRIS_TARIHI</code></td><td>Entry date</td><td>timestamp</td></tr>
 <tr><td><code>CIKIS_TARIHI</code></td><td>Exit date</td><td>timestamp</td></tr>
 <tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (100)</td></tr>
-<tr><td><code>CARI_KODU</code></td><td>Account code</td><td>varchar</td></tr>
-<tr><td><code>TICARI_UNVANI</code></td><td>Company name</td><td>varchar</td></tr>
+<tr><td><code>CARI_KODU</code></td><td>Account code</td><td>varchar (30)</td></tr>
+<tr><td><code>TICARI_UNVANI</code></td><td>Company name</td><td>varchar (250)</td></tr>
+<tr><td><code>ZIYARET_EDILDI</code></td><td>Whether the visit was made</td><td>smallint</td></tr>
+<tr><td><code>SONRAKI_ZIYARET_TARIHI</code></td><td>Next visit date</td><td>timestamp</td></tr>
+<tr><td><code>ROTA_DISI</code></td><td>Off-route visit option</td><td>smallint</td></tr>
+<tr><td><code>ADRESE_UZAKLIK</code></td><td>Distance to the address</td><td>integer</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

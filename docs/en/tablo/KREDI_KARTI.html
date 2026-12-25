@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KREDI_KARTI table: Credit cards | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table KREDI_KARTI: Credit cards. Descriptions and types of its 17 fields: BLKODU, TARIHI, ACIKLAMA, TUTAR_TURU, TUTARI, BAG_NO.">
+<meta name="description" content="Akınsoft Wolvox table KREDI_KARTI: Credit cards. Descriptions and types of its 20 fields: BLKODU, TARIHI, ACIKLAMA, TUTAR_TURU, TUTARI, BAG_NO.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/KREDI_KARTI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/KREDI_KARTI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/KREDI_KARTI.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m9">Cash and Bank</a></nav>
 <h1><code>KREDI_KARTI</code> table</h1>
 <p>Credit cards. Part of the Cash and Bank module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -38,6 +37,13 @@
 <tr><td><code>DEGISTIREN</code></td><td>User who last changed the record</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Last change time</td><td>timestamp</td></tr>
 <tr><td><code>KAYIT_TARIHI</code></td><td>Creation time</td><td>timestamp</td></tr>
+<tr><td><code>BLBNKODU</code></td><td>Number of the linked record (<code>BANKA_ADI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLKKKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>SONODEME_TARIHI</code></td><td>Payment due date</td><td>timestamp</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLBNKODU</code></td><td><a href="BANKA_ADI.html"><code>BANKA_ADI</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/10-kasa-banka.md#kredi_karti">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

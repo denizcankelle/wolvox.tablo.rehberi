@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_MRP_KK table: Production quality check definitions of an item | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table STOK_MRP_KK: Production quality check definitions of an item. Descriptions and types of its 5 fields: BLKODU, BLSTKODU, TANIM_ADI.">
+<meta name="description" content="Akınsoft Wolvox table STOK_MRP_KK: Production quality check definitions of an item. Descriptions and types of its 10 fields: BLKODU, BLSTKODU, TANIM_ADI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_MRP_KK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_MRP_KK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_MRP_KK.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m11">Production (MRP)</a></nav>
 <h1><code>STOK_MRP_KK</code> table</h1>
 <p>Production quality check definitions of an item. Part of the Production (MRP) module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -26,6 +25,11 @@
 <tr><td><code>TANIM_ADI</code></td><td>Definition name</td><td>varchar (40)</td></tr>
 <tr><td><code>TOLERANS_1</code></td><td>Tolerance 1</td><td>double precision</td></tr>
 <tr><td><code>TOLERANS_2</code></td><td>Tolerance 2</td><td>double precision</td></tr>
+<tr><td><code>OLCUM_YONTEMI</code></td><td>Measurement method</td><td>varchar (40)</td></tr>
+<tr><td><code>OLCUM_TIPI</code></td><td>Measurement type</td><td>smallint</td></tr>
+<tr><td><code>STANDART_DEGER</code></td><td>Standard value</td><td>double precision</td></tr>
+<tr><td><code>OPRS_BLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>OPRS_TANIMI</code></td><td>Operation name</td><td>varchar (50)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

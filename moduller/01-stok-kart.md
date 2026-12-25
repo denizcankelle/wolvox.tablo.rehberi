@@ -4,24 +4,24 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`STOK`](#stok) | Stok kartları | 102 |
+| [`STOK`](#stok) | Stok kartları | 117 |
 | [`STOK_BARKOD`](#stok_barkod) | Stok kartının ek barkodları | 7 |
 | [`STOK_BIRIMLERI`](#stok_birimleri) | Stok kartının ek birimleri ve çevrim katsayıları | 4 |
 | [`STOK_TEDARIKCI`](#stok_tedarikci) | Stokun alındığı tedarikçiler | 7 |
-| [`STOK_ALTERNATIF`](#stok_alternatif) | Bir stokun yerine kullanılabilecek stoklar | 3 |
-| [`STOK_ALT_URUNLER`](#stok_alt_urunler) | Stok kartının alt ürünleri | 7 |
+| [`STOK_ALTERNATIF`](#stok_alternatif) | Bir stokun yerine kullanılabilecek stoklar | 4 |
+| [`STOK_ALT_URUNLER`](#stok_alt_urunler) | Stok kartının alt ürünleri | 8 |
 | [`STOK_UYUMLU_MARKALAR`](#stok_uyumlu_markalar) | Stokla uyumlu marka ve modeller | 6 |
 | [`STOK_KATEGORI`](#stok_kategori) | Stok kategorileri | 5 |
-| [`STOK_EK_DETAY`](#stok_ek_detay) | Stok kartının ek bilgileri | 9 |
+| [`STOK_EK_DETAY`](#stok_ek_detay) | Stok kartının ek bilgileri | 16 |
 | [`STOK_OZELLIK_TANIM`](#stok_ozellik_tanim) | Stok özellik tanımları | 3 |
-| [`STOK_OZELLIK_TANIM_DT`](#stok_ozellik_tanim_dt) | Stok özellik tanımının değerleri | 5 |
-| [`STOK_KAREKOD_TANIM`](#stok_karekod_tanim) | Karekod okuma tanımları | 4 |
+| [`STOK_OZELLIK_TANIM_DT`](#stok_ozellik_tanim_dt) | Stok özellik tanımının değerleri | 6 |
+| [`STOK_KAREKOD_TANIM`](#stok_karekod_tanim) | Karekod okuma tanımları | 6 |
 | [`STOK_ETICVARYANT`](#stok_eticvaryant) | Stokun e-ticaret varyantları | 3 |
-| [`STOK_PAKET`](#stok_paket) | Paket (set) ürün tanımları | 22 |
-| [`STOK_PAKET_DT`](#stok_paket_dt) | Paket ürünün içindeki stoklar | 10 |
+| [`STOK_PAKET`](#stok_paket) | Paket (set) ürün tanımları | 23 |
+| [`STOK_PAKET_DT`](#stok_paket_dt) | Paket ürünün içindeki stoklar | 11 |
 | [`STOK_PAKET_DT_SRV`](#stok_paket_dt_srv) | Paket ürünün servis satırları | 6 |
-| [`STOK_GMUHASEBE`](#stok_gmuhasebe) | Stokun muhasebe hesap bağlantıları | 6 |
-| [`VARYANT`](#varyant) | Varyant tanımları (renk, beden gibi) | 8 |
+| [`STOK_GMUHASEBE`](#stok_gmuhasebe) | Stokun muhasebe hesap bağlantıları | 14 |
+| [`VARYANT`](#varyant) | Varyant tanımları (renk, beden gibi) | 9 |
 | [`VARYANT_GRP`](#varyant_grp) | Varyant grupları | 9 |
 | [`GRUP`](#grup) | Ana gruplar (stok, cari ve diğer modüller) | 12 |
 | [`GRUP_ARA`](#grup_ara) | Ara gruplar | 10 |
@@ -30,16 +30,14 @@
 | [`MODEL`](#model) | Model tanımları | 3 |
 | [`RENK_TANIM`](#renk_tanim) | Renk tanımları | 3 |
 | [`BEDEN_TANIM`](#beden_tanim) | Beden tanımları | 4 |
-| [`BARKOD_TIPI`](#barkod_tipi) | Barkod tipleri | 5 |
-| [`HIZMET`](#hizmet) | Hizmet kartları | 20 |
+| [`BARKOD_TIPI`](#barkod_tipi) | Barkod tipleri | 7 |
+| [`HIZMET`](#hizmet) | Hizmet kartları | 25 |
 | [`ENBOY_FORMUL_TANIM`](#enboy_formul_tanim) | En boy hesaplama formülleri | 5 |
-| [`ENBOY_FORMUL_DETAY`](#enboy_formul_detay) | En boy formülünün ayrıntıları | 4 |
+| [`ENBOY_FORMUL_DETAY`](#enboy_formul_detay) | En boy formülünün ayrıntıları | 5 |
 
 ## STOK
 
 Stok kartları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -149,6 +147,21 @@ Stok kartları
 | `VARYANT_GRUPKODU` | varchar | 50 | Varyant grup kodu |
 | `IADE_EDILEMEZ_URUN` | smallint |  | İade edilemez ürün mü? |
 | `GTIN_NO` | varchar | 30 | GTIN numarası |
+| `ENTRYKDVDEPARTMAN` | integer |  | Yazarkasa KDV departmanı |
+| `BASIT_URETIM_BLKODU` | double precision |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `MRP_MAKINE_MINBSL_MIKTARI` | double precision |  | Makinede en az başlatma miktarı |
+| `PAZARLAMACI_PRIM_TUTARI` | double precision |  | Pazarlamacı prim tutarı |
+| `OFFLINEBLSTKODU` | bigint |  | Çevrim dışı çalışmadaki kayıt numarası |
+| `SERILOT_MALIYET_ESLESTIR` | smallint |  | Maliyeti seri veya lot ile eşleştirme seçeneği |
+| `PDA_ENTEGRASYON` | varchar | 50 | El terminali entegrasyon bilgisi |
+| `BONUS_BRFYT` | double precision |  | Birim başına bonus tutarı |
+| `MUH_SATIS_IND` | varchar | 30 | Satış indirimi muhasebe kodu |
+| `BLEKOZELLIK_KODU` | bigint |  | Açıklaması bilinmiyor |
+| `VARS_ISLEM_MIKTARI` | double precision |  | Varsayılan işlem miktarı |
+| `KDV_ISTISNA_KODU` | varchar | 6 | KDV istisna kodu |
+| `DEPOZITO_BLSTKODU` | bigint |  | Aynı tablodaki bağlı kaydın numarası |
+| `MUH_ILKMADDE_GIDER` | varchar | 30 | İlk madde gideri muhasebe kodu |
+| `TIBBI_CIHAZ_TURU` | varchar | 10 | Tıbbi cihaz türü |
 
 ## STOK_BARKOD
 
@@ -218,8 +231,6 @@ Stokun alındığı tedarikçiler
 
 Bir stokun yerine kullanılabilecek stoklar
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -229,6 +240,7 @@ Bir stokun yerine kullanılabilecek stoklar
 | `BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
 | `BLSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
 | `ONCELIK` | smallint |  | Öncelik |
+| `GRUP_ID` | bigint |  | Grubun numarası |
 
 **İlişkiler**
 
@@ -239,8 +251,6 @@ Bir stokun yerine kullanılabilecek stoklar
 ## STOK_ALT_URUNLER
 
 Stok kartının alt ürünleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -254,13 +264,15 @@ Stok kartının alt ürünleri
 | `BARKODU` | varchar | 100 | Barkod |
 | `STOK_ADI` | varchar | 250 | Stok adı |
 | `ACIKLAMA` | varchar | 200 | Açıklama |
-| `STOKKODU` | varchar |  | Stok kodu |
+| `STOKKODU` | varchar | 30 | Stok kodu |
+| `BLSTKODU2` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](#stok) | BLKODU ile eşleşir |
+| `BLSTKODU2` | [`STOK`](#stok) | BLKODU ile eşleşir * |
 
 ## STOK_UYUMLU_MARKALAR
 
@@ -311,8 +323,6 @@ Stok kategorileri
 
 Stok kartının ek bilgileri
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -328,6 +338,19 @@ Stok kartının ek bilgileri
 | `FARK_TUTARI` | double precision |  | Fark tutarı |
 | `HESAP` | varchar | 4 | Hesap |
 | `STOK_FIYAT_NO` | varchar | 4 | Stok fiyat numarası |
+| `BLPARENTKODU` | bigint |  | Üst kaydın numarası |
+| `VARS_BLSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
+| `STOK_FILTRE` | blob |  | Stok filtresi |
+| `BLFIRST_PARENTKODU` | bigint |  | Açıklaması bilinmiyor |
+| `VARS_STOKKODU` | varchar | 30 | Varsayılan stok kodu |
+| `ZORUNLU_TANIM` | smallint |  | Zorunlu tanım seçeneği |
+| `MRP_MIKTAR_GUNCELLENSIN` | smallint |  | Üretimde miktarı güncelleme seçeneği |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `VARS_BLSTKODU` | [`STOK`](#stok) | BLKODU ile eşleşir * |
 
 ## STOK_OZELLIK_TANIM
 
@@ -347,8 +370,6 @@ Stok özellik tanımları
 
 Stok özellik tanımının değerleri
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -360,6 +381,7 @@ Stok özellik tanımının değerleri
 | `OZELLIK` | varchar | 50 | Özellik |
 | `SIRA_NO` | smallint |  | Sıra numarası |
 | `ACIKLAMA` | varchar | 100 | Açıklama |
+| `OZELLIK_DEGERLERI` | blob |  | Özelliğin değerleri |
 
 **İlişkiler**
 
@@ -371,8 +393,6 @@ Stok özellik tanımının değerleri
 
 Karekod okuma tanımları
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -383,6 +403,8 @@ Karekod okuma tanımları
 | `KODU` | varchar | 2 | Kod |
 | `ALAN_ADI` | varchar | 40 | Alan adı |
 | `GRUPKODU` | integer |  | Grup kodu |
+| `KOD_FORMATI` | varchar | 40 | Kodun biçimi |
+| `KARAKTER_SAYISI` | integer |  | Karakter sayısı |
 
 ## STOK_ETICVARYANT
 
@@ -407,8 +429,6 @@ Stokun e-ticaret varyantları
 ## STOK_PAKET
 
 Paket (set) ürün tanımları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -438,6 +458,7 @@ Paket (set) ürün tanımları
 | `GRUBU` | varchar | 35 | Ana grup |
 | `ARA_GRUBU` | varchar | 35 | Ara grup |
 | `ALT_GRUBU` | varchar | 35 | Alt grup |
+| `ASORTI` | smallint |  | Asorti seçeneği |
 
 **İlişkiler**
 
@@ -448,8 +469,6 @@ Paket (set) ürün tanımları
 ## STOK_PAKET_DT
 
 Paket ürünün içindeki stoklar
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -467,6 +486,7 @@ Paket ürünün içindeki stoklar
 | `DOVIZ_FIYATI` | double precision |  | Dövizli fiyat |
 | `DOVIZ_BIRIMI` | varchar | 4 | Döviz birimi |
 | `SIRA_NO` | smallint |  | Sıra numarası |
+| `FIYAT_SECIMI` | smallint |  | Fiyat seçimi |
 
 **İlişkiler**
 
@@ -502,8 +522,6 @@ Paket ürünün servis satırları
 
 Stokun muhasebe hesap bağlantıları
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -516,6 +534,14 @@ Stokun muhasebe hesap bağlantıları
 | `DEPO_ADI` | varchar | 30 | Depo adı |
 | `ALIS_KODU` | varchar | 30 | Alış kodu |
 | `MALIYET_HESABI` | varchar | 30 | Maliyet hesabı |
+| `YI_SATIS_KODU` | varchar | 30 | Yurt içi satış hesap kodu |
+| `YD_SATIS_KODU` | varchar | 30 | Yurt dışı satış hesap kodu |
+| `YI_IADE_KODU` | varchar | 30 | Yurt içi iade hesap kodu |
+| `YD_IADE_KODU` | varchar | 30 | Yurt dışı iade hesap kodu |
+| `SATIS_IND_KODU` | varchar | 30 | Satış indirimi hesap kodu |
+| `MM_ILKMADDE_GIDER` | varchar | 30 | Maliyet muhasebesi ilk madde gider hesabı |
+| `MM_GIDER_YANSIMA` | varchar | 30 | Maliyet muhasebesi gider yansıtma hesabı |
+| `MM_MAMUL_YANSIMA` | varchar | 30 | Maliyet muhasebesi mamul yansıtma hesabı |
 
 **İlişkiler**
 
@@ -526,8 +552,6 @@ Stokun muhasebe hesap bağlantıları
 ## VARYANT
 
 Varyant tanımları (renk, beden gibi)
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -543,6 +567,7 @@ Varyant tanımları (renk, beden gibi)
 | `WEB_AKTIF` | smallint |  | Web sitesinde aktif mi? |
 | `OFFLINE_DURUM` | smallint |  | Çevrimdışı eşitleme durumu |
 | `OFFLINE_GUID` | varchar | 40 | Çevrimdışı eşitleme kimliği |
+| `BAGLANTI` | blob |  | Bağlantı bilgisi |
 
 ## VARYANT_GRP
 
@@ -696,8 +721,6 @@ Beden tanımları
 
 Barkod tipleri
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -709,12 +732,12 @@ Barkod tipleri
 | `HASSASIYET` | smallint |  | Ondalık basamak sayısı |
 | `SERILOT_BSL` | smallint |  | Seri veya lot başlangıcı |
 | `SERILOT_UZUNLUK` | smallint |  | Seri veya lot numarasının uzunluğu |
+| `STKODU_UZNLUGU` | integer |  | Stok kodunun uzunluğu |
+| `GRAMAJ_UZNLUGU` | integer |  | Gramaj bölümünün uzunluğu |
 
 ## HIZMET
 
 Hizmet kartları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -742,6 +765,17 @@ Hizmet kartları
 | `MUH_KODU2` | varchar | 30 | Muhasebe hesap kodu 2 |
 | `MUH_KODU2_ORANI` | double precision |  | Muhasebe hesap kodu 2 oranı |
 | `KDV_DEPARTMANI` | smallint |  | Yazarkasa KDV departmanı |
+| `BONUS_BRFYT` | double precision |  | Birim başına bonus tutarı |
+| `ADI_YD` | varchar | 250 | Yabancı dildeki adı |
+| `ITHALAT_TUMUNE_DAGIT` | smallint |  | İthalatta bütün ürünlere dağıtma seçeneği |
+| `ITHALAT_BLFORMULKODU` | bigint |  | Bağlı kaydın numarası (`ENBOY_FORMUL_TANIM.BLKODU`) |
+| `MUH_KODU2_KDVUYGULA` | smallint |  | İkinci muhasebe koduna KDV uygulama seçeneği |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `ITHALAT_BLFORMULKODU` | [`ENBOY_FORMUL_TANIM`](#enboy_formul_tanim) | BLKODU ile eşleşir * |
 
 ## ENBOY_FORMUL_TANIM
 
@@ -763,8 +797,6 @@ En boy hesaplama formülleri
 
 En boy formülünün ayrıntıları
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -775,3 +807,4 @@ En boy formülünün ayrıntıları
 | `BLMASKODU` | bigint |  | Bağlı olduğu üst kaydın numarası |
 | `TANIMI` | varchar | 30 | Tanım |
 | `SABIT_DEGER` | double precision |  | Sabit değer |
+| `DEGISKEN_ADI` | varchar | 30 | Değişkenin adı |

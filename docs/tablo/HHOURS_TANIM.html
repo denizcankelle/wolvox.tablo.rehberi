@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>HHOURS_TANIM tablosu: İndirimli saat (happy hour) tanımları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox HHOURS_TANIM tablosu: İndirimli saat (happy hour) tanımları. 37 alanın Türkçe açıklaması ve tipi: BLKODU, TANIMI, HESAP, TURU, DURUMU.">
+<meta name="description" content="Akınsoft Wolvox HHOURS_TANIM tablosu: İndirimli saat (happy hour) tanımları. 46 alanın Türkçe açıklaması ve tipi: BLKODU, TANIMI, HESAP, TURU, DURUMU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/HHOURS_TANIM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/HHOURS_TANIM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/HHOURS_TANIM.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m16">Restoran (Adisyon)</a></nav>
 <h1><code>HHOURS_TANIM</code> tablosu</h1>
 <p>İndirimli saat (happy hour) tanımları. Akınsoft Wolvox veritabanında, Restoran (Adisyon) modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -58,7 +57,22 @@
 <tr><td><code>SAAT_PAZ_1</code></td><td>Pazar saati 1</td><td>timestamp</td></tr>
 <tr><td><code>SAAT_PAZ_2</code></td><td>Pazar saati 2</td><td>timestamp</td></tr>
 <tr><td><code>OFFLINE_GUID</code></td><td>Çevrimdışı eşitleme kimliği</td><td>varchar (40)</td></tr>
+<tr><td><code>GECERLI_MASA_GRUPLAR</code></td><td>Geçerli masa grupları</td><td>blob</td></tr>
+<tr><td><code>GECERLI_MASALAR</code></td><td>Geçerli masalar</td><td>blob</td></tr>
+<tr><td><code>CARI_BLKODU</code></td><td>Bağlı kaydın numarası (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>HHOURS_BIRLESTIR</code></td><td>Mutlu saatleri birleştirme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>CRON_FORMUL</code></td><td>Zamanlama formülü (cron)</td><td>varchar (100)</td></tr>
+<tr><td><code>FISKOSUL_ANDOR</code></td><td>Fiş koşullarını ve/veya ile bağlama</td><td>smallint</td></tr>
+<tr><td><code>KAMPKOSUL_ANDOR</code></td><td>Kampanya koşullarını ve/veya ile bağlama</td><td>smallint</td></tr>
+<tr><td><code>KAMPKOSUL_TEKRARLI</code></td><td>Kampanya koşulunu tekrarlama seçeneği</td><td>smallint</td></tr>
+<tr><td><code>KAMPKOSUL_MAXTEKRAR</code></td><td>Kampanya koşulunda en fazla tekrar</td><td>integer</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CARI_BLKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="HHOURS_HAREKET.html"><code>HHOURS_HAREKET</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/17-restoran.md#hhours_tanim">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

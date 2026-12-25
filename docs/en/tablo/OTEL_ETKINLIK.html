@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_ETKINLIK table: Events | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table OTEL_ETKINLIK: Events. Descriptions and types of its 16 fields: BLKODU, AKTIF, BLACENTAKODU, BASLANGIC_TARIHI, BITIS_TARIHI.">
+<meta name="description" content="Akınsoft Wolvox table OTEL_ETKINLIK: Events. Descriptions and types of its 31 fields: BLKODU, AKTIF, BLACENTAKODU, BASLANGIC_TARIHI, BITIS_TARIHI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_ETKINLIK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_ETKINLIK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_ETKINLIK.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m17">Hotel</a></nav>
 <h1><code>OTEL_ETKINLIK</code> table</h1>
 <p>Events. Part of the Hotel module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -37,11 +36,30 @@
 <tr><td><code>DEGISTIREN</code></td><td>User who last changed the record</td><td>varchar (20)</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
 <tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (500)</td></tr>
+<tr><td><code>BLMUSKODU</code></td><td>Number of the linked record (<code>OTEL_MUSTERI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLKONTAKMUSKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLPERKODU</code></td><td>Number of the linked record (<code>OTEL_PERSONEL.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLPAZAR_SGMKODU</code></td><td>Meaning not known</td><td>bigint</td></tr>
+<tr><td><code>BLKAYNAKKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLSTATUSKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>KATILIM_SAYISI</code></td><td>Number of participants</td><td>integer</td></tr>
+<tr><td><code>OPSIYON_TARIHI</code></td><td>Option date</td><td>timestamp</td></tr>
+<tr><td><code>KONTRAT_TARIHI</code></td><td>Contract date</td><td>timestamp</td></tr>
+<tr><td><code>KESIN_TARIH</code></td><td>Confirmation date</td><td>timestamp</td></tr>
+<tr><td><code>BLETKTIPKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>KONTROL_EDILDI</code></td><td>Whether it was checked</td><td>smallint</td></tr>
+<tr><td><code>KONTRAT_NUMARASI</code></td><td>Contract number</td><td>varchar (40)</td></tr>
+<tr><td><code>TAMAMLANDI</code></td><td>Whether it is complete</td><td>smallint</td></tr>
+<tr><td><code>BANKET_ADI_SOYADI</code></td><td>Name of the banquet contact</td><td>varchar (101)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLACENTAKODU</code></td><td><a href="OTEL_ACENTA.html"><code>OTEL_ACENTA</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLMUSKODU</code></td><td><a href="OTEL_MUSTERI.html"><code>OTEL_MUSTERI</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLPERKODU</code></td><td><a href="OTEL_PERSONEL.html"><code>OTEL_PERSONEL</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="OTEL_SALONHR.html"><code>OTEL_SALONHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/18-otel.md#otel_etkinlik">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

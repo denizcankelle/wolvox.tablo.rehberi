@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_ENVANTER table: Room inventory (minibar and so on) | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table OTEL_ENVANTER: Room inventory (minibar and so on). Descriptions and types of its 8 fields: BLKODU, KAYIT_TARIHI, DEGISTIRME_TARIHI.">
+<meta name="description" content="Akınsoft Wolvox table OTEL_ENVANTER: Room inventory (minibar and so on). Descriptions and types of its 16 fields: BLKODU, KAYIT_TARIHI, DEGISTIRME_TARIHI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_ENVANTER.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_ENVANTER.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_ENVANTER.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m17">Hotel</a></nav>
 <h1><code>OTEL_ENVANTER</code> table</h1>
 <p>Room inventory (minibar and so on). Part of the Hotel module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -29,6 +28,14 @@
 <tr><td><code>KAYDEDEN</code></td><td>User who created the record</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIREN</code></td><td>User who last changed the record</td><td>varchar (20)</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
+<tr><td><code>BLBIRIMKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLKATEGORIKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLHESAPKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>ADETI</code></td><td>Quantity</td><td>integer</td></tr>
+<tr><td><code>HAZIRLANMA_ZAMANI</code></td><td>Preparation time</td><td>integer</td></tr>
+<tr><td><code>TOPLANMA_ZAMANI</code></td><td>Clearing time</td><td>integer</td></tr>
+<tr><td><code>REZERVASYON_ENVANTER</code></td><td>Reservation inventory option</td><td>smallint</td></tr>
+<tr><td><code>ENVANTER_ADI</code></td><td>Inventory item name</td><td>varchar (100)</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="OTEL_ENVANTER_FIYAT.html"><code>OTEL_ENVANTER_FIYAT</code></a>, <a href="OTEL_ENVANTER_HAREKET.html"><code>OTEL_ENVANTER_HAREKET</code></a></p>

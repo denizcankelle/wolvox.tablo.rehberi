@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_AKSIYON tablosu: Aksiyon (özel dönem) tanımları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox OTEL_AKSIYON tablosu: Aksiyon (özel dönem) tanımları. 12 alanın Türkçe açıklaması ve tipi: BLKODU, BLACENTAKODU, TANIM, ONCELIK, BASLANGIC.">
+<meta name="description" content="Akınsoft Wolvox OTEL_AKSIYON tablosu: Aksiyon (özel dönem) tanımları. 32 alanın Türkçe açıklaması ve tipi: BLKODU, BLACENTAKODU, TANIM, ONCELIK, BASLANGIC.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_AKSIYON.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_AKSIYON.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_AKSIYON.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m17">Otel</a></nav>
 <h1><code>OTEL_AKSIYON</code> tablosu</h1>
 <p>Aksiyon (özel dönem) tanımları. Akınsoft Wolvox veritabanında, Otel modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -33,11 +32,34 @@
 <tr><td><code>DEGISTIREN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (20)</td></tr>
+<tr><td><code>BLODATIPIKODLARI</code></td><td>Oda tiplerinin numaraları</td><td>blob</td></tr>
+<tr><td><code>UYGULAMA_ONAYI</code></td><td>Uygulama onayı</td><td>smallint</td></tr>
+<tr><td><code>REZ_BASLANGIC</code></td><td>Rezervasyon başlangıcı</td><td>timestamp</td></tr>
+<tr><td><code>REZ_BITIS</code></td><td>Rezervasyon bitişi</td><td>timestamp</td></tr>
+<tr><td><code>IND_UYGULAMA</code></td><td>İndirimin uygulanma şekli</td><td>smallint</td></tr>
+<tr><td><code>KAL1</code></td><td>1. kuralda kalınan gece</td><td>integer</td></tr>
+<tr><td><code>KAL2</code></td><td>2. kuralda kalınan gece</td><td>integer</td></tr>
+<tr><td><code>KAL3</code></td><td>3. kuralda kalınan gece</td><td>integer</td></tr>
+<tr><td><code>KAL4</code></td><td>4. kuralda kalınan gece</td><td>integer</td></tr>
+<tr><td><code>ODE1</code></td><td>1. kuralda ödenen gece</td><td>integer</td></tr>
+<tr><td><code>ODE2</code></td><td>2. kuralda ödenen gece</td><td>integer</td></tr>
+<tr><td><code>ODE3</code></td><td>3. kuralda ödenen gece</td><td>integer</td></tr>
+<tr><td><code>ODE4</code></td><td>4. kuralda ödenen gece</td><td>integer</td></tr>
+<tr><td><code>KIRILMADA</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
+<tr><td><code>TAM_ESLESEN</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
+<tr><td><code>IND_ISL_TUR</code></td><td>İndirim işlem türü</td><td>smallint</td></tr>
+<tr><td><code>IND_ISL_TIP</code></td><td>İndirim işlem tipi</td><td>smallint</td></tr>
+<tr><td><code>IND_GUN</code></td><td>İndirim günü</td><td>integer</td></tr>
+<tr><td><code>ISL_TARIHI</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
+<tr><td><code>BLDONEMKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_DONEM.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLACENTAKODU</code></td><td><a href="OTEL_ACENTA.html"><code>OTEL_ACENTA</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLDONEMKODU</code></td><td><a href="OTEL_DONEM.html"><code>OTEL_DONEM</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="OTEL_REZERVASYON.html"><code>OTEL_REZERVASYON</code></a>, <a href="OTEL_ODAUCRETHR.html"><code>OTEL_ODAUCRETHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/18-otel.md#otel_aksiyon">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

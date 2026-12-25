@@ -4,28 +4,26 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`SERVIS`](#servis) | Servis fişleri | 109 |
-| [`SERVISHR`](#servishr) | Servis fişinin satırları | 82 |
-| [`SERVIS_ISLEM`](#servis_islem) | Servis işlem tanımları | 4 |
-| [`SERVIS_FIS_ISLEMLERI`](#servis_fis_islemleri) | Servis fişinde yapılan işlemler | 11 |
-| [`SERVIS_FIS_PERSONEL`](#servis_fis_personel) | Servis fişinde çalışan personel | 5 |
-| [`SERVIS_FISDURUMU`](#servis_fisdurumu) | Servis fişi durum tanımları | 8 |
-| [`SERVIS_ARAC`](#servis_arac) | Servis araçları | 19 |
+| [`SERVIS`](#servis) | Servis fişleri | 127 |
+| [`SERVISHR`](#servishr) | Servis fişinin satırları | 83 |
+| [`SERVIS_ISLEM`](#servis_islem) | Servis işlem tanımları | 5 |
+| [`SERVIS_FIS_ISLEMLERI`](#servis_fis_islemleri) | Servis fişinde yapılan işlemler | 12 |
+| [`SERVIS_FIS_PERSONEL`](#servis_fis_personel) | Servis fişinde çalışan personel | 6 |
+| [`SERVIS_FISDURUMU`](#servis_fisdurumu) | Servis fişi durum tanımları | 10 |
+| [`SERVIS_ARAC`](#servis_arac) | Servis araçları | 20 |
 | [`SERVIS_URUN`](#servis_urun) | Servisteki ürünler | 3 |
-| [`SERVIS_SOZLESME`](#servis_sozlesme) | Servis sözleşmeleri | 19 |
-| [`SERVIS_SOZLESME_URUN`](#servis_sozlesme_urun) | Servis sözleşmesindeki ürünler | 2 |
+| [`SERVIS_SOZLESME`](#servis_sozlesme) | Servis sözleşmeleri | 22 |
+| [`SERVIS_SOZLESME_URUN`](#servis_sozlesme_urun) | Servis sözleşmesindeki ürünler | 3 |
 | [`SERVIS_DISSRV`](#servis_dissrv) | Dış servise gönderimler | 19 |
-| [`SERVIS_DISMODUL`](#servis_dismodul) | Servis fişinin dış modül bağlantıları | 5 |
+| [`SERVIS_DISMODUL`](#servis_dismodul) | Servis fişinin dış modül bağlantıları | 7 |
 | [`SERVIS_KDV`](#servis_kdv) | Servis fişinin KDV oranına göre toplamları | 5 |
 | [`SERVIS_KUR`](#servis_kur) | Servis fişinde kullanılan kurlar | 5 |
-| [`SERVIS_SERINO`](#servis_serino) | Servis satırının seri numaraları | 11 |
-| [`TEKNIKDESTEK`](#teknikdestek) | Teknik destek kayıtları | 30 |
+| [`SERVIS_SERINO`](#servis_serino) | Servis satırının seri numaraları | 12 |
+| [`TEKNIKDESTEK`](#teknikdestek) | Teknik destek kayıtları | 33 |
 
 ## SERVIS
 
 Servis fişleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -142,6 +140,24 @@ Servis fişleri
 | `ADRES_TANIMI` | varchar | 30 | Adres tanımı |
 | `MUSTERI_ARIZA_NOTU` | blob |  | Müşterinin bildirdiği arıza notu |
 | `ACIKLAMA_2` | blob |  | Açıklama 2 |
+| `TOPLAM_PARCA_KPB` | double precision |  | Parça toplamı, ana para birimi |
+| `TOPLAM_PARCA_DVZ` | double precision |  | Parça toplamı, döviz |
+| `MUHASEBE_FISTARIHI` | timestamp |  | Muhasebe fişinin tarihi |
+| `EK_PARCALAR` | blob |  | Ek parçalar |
+| `TOPLAM_YPLISLEM_KPB` | double precision |  | Yapılan işlemlerin toplamı, ana para birimi |
+| `RANDEVU_DURUMU` | smallint |  | Randevu durumu |
+| `DIS_BLCRKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
+| `DIS_CARIKODU` | varchar | 30 | Dış servisin cari kodu |
+| `DIS_TICARI_UNVANI` | varchar | 250 | Dış servisin ticari unvanı |
+| `DIS_ADI_SOYADI` | varchar | 40 | Dış servisteki kişinin adı soyadı |
+| `DIS_GIDIS_TARIHI` | timestamp |  | Dış servise gidiş tarihi |
+| `DIS_DONUS_TARIHI` | timestamp |  | Dış servisten dönüş tarihi |
+| `DIS_ACIKLAMA` | varchar | 500 | Dış servis açıklaması |
+| `BLSOZKODU` | bigint |  | Bağlı kaydın numarası (`SERVIS_SOZLESME.BLKODU`) |
+| `TOPLAM_DISSRV_1_KPB` | double precision |  | 1. dış servis toplamı, ana para birimi |
+| `TOPLAM_DISSRV_2_KPB` | double precision |  | 2. dış servis toplamı, ana para birimi |
+| `TOPLAM_DISSRV_FARK_KPB` | double precision |  | Dış servis toplam farkı, ana para birimi |
+| `OZELALANTANIM_2` | varchar | 30 | 2. özel alan * |
 
 **İlişkiler**
 
@@ -151,12 +167,12 @@ Servis fişleri
 | `BLSERVISARACKODU` | [`SERVIS_ARAC`](#servis_arac) | BLKODU ile eşleşir |
 | `BLFIRSATKODU` | [`FIRSAT`](05-crm.md#firsat) | BLKODU ile eşleşir |
 | `BLKAMPANYAKODU` | [`KAMPANYA`](03-fiyat.md#kampanya) | BLKODU ile eşleşir |
+| `DIS_BLCRKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir * |
+| `BLSOZKODU` | [`SERVIS_SOZLESME`](#servis_sozlesme) | BLKODU ile eşleşir * |
 
 ## SERVISHR
 
 Servis fişinin satırları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -246,6 +262,7 @@ Servis fişinin satırları
 | `STOK_ADI_YD` | varchar | 250 | Stok adının yabancı dildeki karşılığı |
 | `VARYANT_KODU` | varchar | 50 | Varyant kodu |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Varyant açıklaması |
+| `BLPAKETKODU` | bigint |  | Bağlı kaydın numarası (`STOK_PAKET.BLKODU`) |
 
 **İlişkiler**
 
@@ -254,12 +271,11 @@ Servis fişinin satırları
 | `BLMASKODU` | [`SERVIS`](#servis) | BLKODU ile eşleşir * |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
 | `BLHZMKODU` | [`HIZMET`](01-stok-kart.md#hizmet) | BLKODU ile eşleşir |
+| `BLPAKETKODU` | [`STOK_PAKET`](01-stok-kart.md#stok_paket) | BLKODU ile eşleşir * |
 
 ## SERVIS_ISLEM
 
 Servis işlem tanımları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -271,12 +287,17 @@ Servis işlem tanımları
 | `ISLEM_KODU` | varchar | 20 | İşlem kodu |
 | `ISLEM_TANIMI` | varchar | 150 | İşlem tanımı |
 | `UCRETI` | double precision |  | Ücret |
+| `BLHIZMETKODU` | integer |  | Bağlı kaydın numarası (`HIZMET.BLKODU`) |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `BLHIZMETKODU` | [`HIZMET`](01-stok-kart.md#hizmet) | BLKODU ile eşleşir * |
 
 ## SERVIS_FIS_ISLEMLERI
 
 Servis fişinde yapılan işlemler
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -295,18 +316,18 @@ Servis fişinde yapılan işlemler
 | `BTS_TARIHI` | timestamp |  | Bitiş tarihi |
 | `ISLEM_SAATI` | double precision |  | İşlem saati |
 | `SAATI_UCRETI` | double precision |  | Saat ücreti |
+| `BLHIZMETKODU` | integer |  | Bağlı kaydın numarası (`HIZMET.BLKODU`) |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLMASKODU` | [`SERVIS`](#servis) | BLKODU ile eşleşir * |
+| `BLHIZMETKODU` | [`HIZMET`](01-stok-kart.md#hizmet) | BLKODU ile eşleşir * |
 
 ## SERVIS_FIS_PERSONEL
 
 Servis fişinde çalışan personel
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -319,6 +340,7 @@ Servis fişinde çalışan personel
 | `BLCRKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
 | `ADI_SOYADI` | varchar | 101 | Ad ve soyad |
 | `MODUL` | varchar | 20 | Modül |
+| `BLSRKODU` | bigint |  | Bağlı kaydın numarası (`SERVIS.BLKODU`) |
 
 **İlişkiler**
 
@@ -326,12 +348,11 @@ Servis fişinde çalışan personel
 |---|---|---|
 | `BLMASKODU` | [`SERVIS`](#servis) | BLKODU ile eşleşir * |
 | `BLCRKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir |
+| `BLSRKODU` | [`SERVIS`](#servis) | BLKODU ile eşleşir * |
 
 ## SERVIS_FISDURUMU
 
 Servis fişi durum tanımları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -347,12 +368,12 @@ Servis fişi durum tanımları
 | `RENK` | integer |  | Renk |
 | `SIRA_NO` | smallint |  | Sıra numarası |
 | `YETKI_KULLANIM` | blob |  | Kullanım yetkisi |
+| `ISYUKU` | smallint |  | İş yükü |
+| `FIS_EDITONAY_KNT` | smallint |  | Fiş düzenlemede onay kontrolü |
 
 ## SERVIS_ARAC
 
 Servis araçları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -379,6 +400,7 @@ Servis araçları
 | `DORSE_PLAKA` | varchar | 10 | Dorse plakası |
 | `OFFLINE_GUID` | varchar | 40 | Çevrimdışı eşitleme kimliği |
 | `OFFLINE_DURUM` | smallint |  | Çevrimdışı eşitleme durumu |
+| `KAPASITE_TONAJ` | double precision |  | Tonaj kapasitesi |
 
 ## SERVIS_URUN
 
@@ -397,8 +419,6 @@ Servisteki ürünler
 ## SERVIS_SOZLESME
 
 Servis sözleşmeleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -425,6 +445,9 @@ Servis sözleşmeleri
 | `OZEL_KODU` | varchar | 20 | Özel kod |
 | `DOVIZ_BIRIMI` | varchar | 4 | Döviz birimi |
 | `ISLEM_KODU` | varchar | 20 | İşlem kodu |
+| `TEKNIK_PERSONEL` | varchar | 50 | Teknik personel |
+| `PERIYODIK_RAKAM` | smallint |  | Periyot sayısı |
+| `GELECEK_BAKIM_TARIHI` | timestamp |  | Gelecek bakım tarihi |
 
 **İlişkiler**
 
@@ -436,8 +459,6 @@ Servis sözleşmeleri
 
 Servis sözleşmesindeki ürünler
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -446,6 +467,7 @@ Servis sözleşmesindeki ürünler
 |---|---|---|---|
 | `BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
 | `BLMASKODU` | bigint |  | Bağlı olduğu üst kaydın numarası |
+| `BLCARISERVISKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
 
 **İlişkiler**
 
@@ -494,8 +516,6 @@ Dış servise gönderimler
 
 Servis fişinin dış modül bağlantıları
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -507,6 +527,14 @@ Servis fişinin dış modül bağlantıları
 | `TARIHI` | timestamp |  | Tarih |
 | `EVRAK_NO` | varchar | 30 | Evrak numarası |
 | `MODUL_ADI` | varchar | 20 | Modül adı |
+| `BLSRVKODU` | bigint |  | Bağlı kaydın numarası (`SERVIS.BLKODU`) |
+| `BLDMKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `BLSRVKODU` | [`SERVIS`](#servis) | BLKODU ile eşleşir * |
 
 ## SERVIS_KDV
 
@@ -556,8 +584,6 @@ Servis fişinde kullanılan kurlar
 
 Servis satırının seri numaraları
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -575,6 +601,7 @@ Servis satırının seri numaraları
 | `ACIKLAMA` | varchar | 60 | Açıklama |
 | `GARANTI_TARIHI` | timestamp |  | Garanti tarihi |
 | `MIKTARI` | double precision |  | Miktar |
+| `BLSRKODU` | bigint |  | Bağlı kaydın numarası (`SERVIS.BLKODU`) |
 
 **İlişkiler**
 
@@ -582,12 +609,11 @@ Servis satırının seri numaraları
 |---|---|---|
 | `BLMASKODU` | [`SERVIS`](#servis) | BLKODU ile eşleşir * |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
+| `BLSRKODU` | [`SERVIS`](#servis) | BLKODU ile eşleşir * |
 
 ## TEKNIKDESTEK
 
 Teknik destek kayıtları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -625,6 +651,9 @@ Teknik destek kayıtları
 | `KODU` | varchar | 30 | Kod |
 | `ENTEGRASYON` | varchar | 30 | Hareketi oluşturan modülün bağlantı bilgisi |
 | `ADRESI` | varchar | 250 | Adres |
+| `BILDIRIMSEKLI` | smallint |  | Bildirim şekli |
+| `BLCRSRKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `DESTEK_SURESI` | smallint |  | Destek süresi |
 
 **İlişkiler**
 

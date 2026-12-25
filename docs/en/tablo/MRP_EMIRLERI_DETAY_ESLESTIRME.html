@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MRP_EMIRLERI_DETAY_ESLESTIRME table: Line matching of a production order | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table MRP_EMIRLERI_DETAY_ESLESTIRME: Line matching of a production order. Descriptions and types of its 2 fields: BLKODU, BLMASKODU.">
+<meta name="description" content="Akınsoft Wolvox table MRP_EMIRLERI_DETAY_ESLESTIRME: Line matching of a production order. Descriptions and types of its 5 fields: BLKODU, BLMASKODU, BLURKODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_EMIRLERI_DETAY_ESLESTIRME.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_EMIRLERI_DETAY_ESLESTIRME.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_EMIRLERI_DETAY_ESLESTIRME.html">
@@ -17,16 +17,21 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m11">Production (MRP)</a></nav>
 <h1><code>MRP_EMIRLERI_DETAY_ESLESTIRME</code> table</h1>
 <p>Line matching of a production order. Part of the Production (MRP) module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>BLKODU</code></td><td>Record number (primary key)</td><td>bigint</td></tr>
 <tr><td><code>BLMASKODU</code></td><td>Number of the parent record</td><td>bigint</td></tr>
+<tr><td><code>BLURKODU</code></td><td>Number of the linked record (<code>MRP_EMIRLERI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>MASTER_BLSTKODU</code></td><td>Number of the linked record (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>HAMMADDE_BLSTKODU</code></td><td>Number of the linked record (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLMASKODU</code></td><td><a href="MRP_EMIRLERI_DETAY.html"><code>MRP_EMIRLERI_DETAY</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLURKODU</code></td><td><a href="MRP_EMIRLERI.html"><code>MRP_EMIRLERI</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>MASTER_BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>HAMMADDE_BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/12-uretim.md#mrp_emirleri_detay_eslestirme">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_FIYAT_LISTE_VARSAYILAN table: Default price list choices | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table STOK_FIYAT_LISTE_VARSAYILAN: Default price list choices. Descriptions and types of its 4 fields: BLKODU, SUBE_KODU, HESAP, OFFLINE_GUID.">
+<meta name="description" content="Akınsoft Wolvox table STOK_FIYAT_LISTE_VARSAYILAN: Default price list choices. Descriptions and types of its 9 fields: BLKODU, SUBE_KODU, HESAP, OFFLINE_GUID.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_FIYAT_LISTE_VARSAYILAN.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_FIYAT_LISTE_VARSAYILAN.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_FIYAT_LISTE_VARSAYILAN.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m2">Prices, Discounts and Campaigns</a></nav>
 <h1><code>STOK_FIYAT_LISTE_VARSAYILAN</code> table</h1>
 <p>Default price list choices. Part of the Prices, Discounts and Campaigns module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -25,6 +24,18 @@
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
 <tr><td><code>HESAP</code></td><td>Account</td><td>varchar (4)</td></tr>
 <tr><td><code>OFFLINE_GUID</code></td><td>Offline synchronisation ID</td><td>varchar (40)</td></tr>
+<tr><td><code>LISTE_INDEX</code></td><td>List index</td><td>smallint</td></tr>
+<tr><td><code>LISTE1_BLKODU</code></td><td>Number of the linked record (<code>STOK_FIYAT_LISTE.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>LISTE2_BLKODU</code></td><td>Number of the linked record (<code>STOK_FIYAT_LISTE.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>LISTE3_BLKODU</code></td><td>Number of the linked record (<code>STOK_FIYAT_LISTE.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>LISTE4_BLKODU</code></td><td>Number of the linked record (<code>STOK_FIYAT_LISTE.BLKODU</code>)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>LISTE1_BLKODU</code></td><td><a href="STOK_FIYAT_LISTE.html"><code>STOK_FIYAT_LISTE</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>LISTE2_BLKODU</code></td><td><a href="STOK_FIYAT_LISTE.html"><code>STOK_FIYAT_LISTE</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>LISTE3_BLKODU</code></td><td><a href="STOK_FIYAT_LISTE.html"><code>STOK_FIYAT_LISTE</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>LISTE4_BLKODU</code></td><td><a href="STOK_FIYAT_LISTE.html"><code>STOK_FIYAT_LISTE</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/03-fiyat.md#stok_fiyat_liste_varsayilan">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

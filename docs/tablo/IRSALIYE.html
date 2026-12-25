@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>IRSALIYE tablosu: İrsaliye başlıkları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox IRSALIYE tablosu: İrsaliye başlıkları. 163 alanın Türkçe açıklaması ve tipi: BLKODU, IRSALIYE_DURUMU, BLCRKODU, CARIKODU, TICARI_UNVANI.">
+<meta name="description" content="Akınsoft Wolvox IRSALIYE tablosu: İrsaliye başlıkları. 177 alanın Türkçe açıklaması ve tipi: BLKODU, IRSALIYE_DURUMU, BLCRKODU, CARIKODU, TICARI_UNVANI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/IRSALIYE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/IRSALIYE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/IRSALIYE.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m7">İrsaliye ve Sevkiyat</a></nav>
 <h1><code>IRSALIYE</code> tablosu</h1>
 <p>İrsaliye başlıkları. Akınsoft Wolvox veritabanında, İrsaliye ve Sevkiyat modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -184,11 +183,27 @@
 <tr><td><code>HESAPLANAN_KDV_KPB</code></td><td>Hesaplanan KDV (yerel para)</td><td>double precision</td></tr>
 <tr><td><code>HESAPLANAN_KDV_DVZ</code></td><td>Hesaplanan KDV (döviz)</td><td>double precision</td></tr>
 <tr><td><code>ENTEGRATOR</code></td><td>e-Belge entegratörü</td><td>smallint</td></tr>
+<tr><td><code>TRS_KAYNAK_PERSONEL</code></td><td>Transferi veren personel</td><td>varchar (40)</td></tr>
+<tr><td><code>TRS_HEDEF_PERSONEL</code></td><td>Transferi alan personel</td><td>varchar (40)</td></tr>
+<tr><td><code>SEVK_BLKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>IRSALIYE_NO_ERP</code></td><td>Programdaki irsaliye numarası</td><td>varchar (30)</td></tr>
+<tr><td><code>EIRSALIYE_MAPCODE</code></td><td>e-İrsaliye eşleme kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>EIRSALIYE_SABLONKODU</code></td><td>e-İrsaliye şablon kodu</td><td>varchar (20)</td></tr>
+<tr><td><code>EIRSALIYE_TFIRMA_VKN</code></td><td>Taşıyıcı firmanın vergi numarası</td><td>varchar (11)</td></tr>
+<tr><td><code>EIRSALIYE_TFIRMA_TICARI_UNVANI</code></td><td>Taşıyıcı firmanın ticari unvanı</td><td>varchar (250)</td></tr>
+<tr><td><code>EIRSALIYE_MAILGOND</code></td><td>e-İrsaliyeyi e-posta ile gönderme durumu</td><td>smallint</td></tr>
+<tr><td><code>VIRMAN_BLCRKODU</code></td><td>Bağlı kaydın numarası (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLSAYACKODU</code></td><td>Bağlı kaydın numarası (<code>FATURAFISSAYAC.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>OZELALANTANIM_10</code></td><td>10. özel alan *</td><td>varchar (200)</td></tr>
+<tr><td><code>OTO_EIRSALIYE_GONDERIMI</code></td><td>e-İrsaliyeyi otomatik gönderme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>EIRSALIYE_IDIS_SEVKIYATNO</code></td><td>e-İrsaliyede İDİS sevkiyat numarası</td><td>varchar (10)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLFIRSATKODU</code></td><td><a href="FIRSAT.html"><code>FIRSAT</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>VIRMAN_BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLSAYACKODU</code></td><td><a href="FATURAFISSAYAC.html"><code>FATURAFISSAYAC</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="IRSALIYEHR.html"><code>IRSALIYEHR</code></a>, <a href="IRSALIYE_KDV.html"><code>IRSALIYE_KDV</code></a>, <a href="IRSALIYE_KUR.html"><code>IRSALIYE_KUR</code></a>, <a href="IRSALIYE_SERINO.html"><code>IRSALIYE_SERINO</code></a>, <a href="IRSALIYE_DISMODUL.html"><code>IRSALIYE_DISMODUL</code></a>, <a href="SEVKIYAT_DETAY.html"><code>SEVKIYAT_DETAY</code></a>, <a href="MRP_EMIRLERI_FASON_GIDEN.html"><code>MRP_EMIRLERI_FASON_GIDEN</code></a></p>

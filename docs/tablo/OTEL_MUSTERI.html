@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_MUSTERI tablosu: Otel müşterileri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox OTEL_MUSTERI tablosu: Otel müşterileri. 55 alanın Türkçe açıklaması ve tipi: BLKODU, ADI, SOYADI, TICARI_UNVANI, VERGI_DAIRESI, VERGI_NO.">
+<meta name="description" content="Akınsoft Wolvox OTEL_MUSTERI tablosu: Otel müşterileri. 91 alanın Türkçe açıklaması ve tipi: BLKODU, ADI, SOYADI, TICARI_UNVANI, VERGI_DAIRESI, VERGI_NO.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_MUSTERI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_MUSTERI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_MUSTERI.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m17">Otel</a></nav>
 <h1><code>OTEL_MUSTERI</code> tablosu</h1>
 <p>Otel müşterileri. Akınsoft Wolvox veritabanında, Otel modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -59,7 +58,7 @@
 <tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>MUSTERI_TURU</code></td><td>Müşteri türü</td><td>varchar (25)</td></tr>
 <tr><td><code>GRUBU</code></td><td>Ana grup</td><td>varchar (35)</td></tr>
-<tr><td><code>ADI_SOYADI</code></td><td>Ad ve soyad</td><td>varchar</td></tr>
+<tr><td><code>ADI_SOYADI</code></td><td>Ad ve soyad</td><td>varchar (101)</td></tr>
 <tr><td><code>DOVIZ_KULLAN</code></td><td>Döviz kullanılıyor mu?</td><td>smallint</td></tr>
 <tr><td><code>DOVIZ_BIRIMI</code></td><td>Döviz birimi</td><td>varchar (6)</td></tr>
 <tr><td><code>EFATURA_KULLAN</code></td><td>e-Fatura kullanılıyor mu?</td><td>smallint</td></tr>
@@ -76,11 +75,49 @@
 <tr><td><code>EFATURA_HESAP</code></td><td>e-Fatura hesabı</td><td>smallint</td></tr>
 <tr><td><code>EFATURA_POSTA_KUTUSU</code></td><td>e-Fatura posta kutusu etiketi</td><td>varchar (100)</td></tr>
 <tr><td><code>AKTIF</code></td><td>Aktif mi? (1 aktif, 0 pasif)</td><td>smallint</td></tr>
+<tr><td><code>HITAP</code></td><td>Hitap</td><td>varchar (50)</td></tr>
+<tr><td><code>EVTEL</code></td><td>Ev telefonu</td><td>varchar (20)</td></tr>
+<tr><td><code>FAX</code></td><td>Faks</td><td>varchar (15)</td></tr>
+<tr><td><code>ISADRESI</code></td><td>İş adresi</td><td>varchar (250)</td></tr>
+<tr><td><code>TCKIMLIKNO</code></td><td>T.C. kimlik numarası</td><td>varchar (11)</td></tr>
+<tr><td><code>BABAADI</code></td><td>Baba adı</td><td>varchar (20)</td></tr>
+<tr><td><code>ANAADI</code></td><td>Ana adı</td><td>varchar (20)</td></tr>
+<tr><td><code>DOGUMYERI</code></td><td>Doğum yeri</td><td>varchar (20)</td></tr>
+<tr><td><code>DOGUMTARIHI</code></td><td>Doğum tarihi</td><td>timestamp</td></tr>
+<tr><td><code>HUVIYETNO</code></td><td>Kimlik belgesi numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>HUVIYETTURU</code></td><td>Kimlik belgesi türü</td><td>varchar (15)</td></tr>
+<tr><td><code>MEDENIHALI</code></td><td>Medeni hali</td><td>smallint</td></tr>
+<tr><td><code>DINI</code></td><td>Dini</td><td>varchar (10)</td></tr>
+<tr><td><code>CILTNO</code></td><td>Nüfus cilt numarası</td><td>varchar (10)</td></tr>
+<tr><td><code>AILESIRANO</code></td><td>Nüfus aile sıra numarası</td><td>varchar (10)</td></tr>
+<tr><td><code>SIRANO</code></td><td>Nüfus sıra numarası</td><td>varchar (10)</td></tr>
+<tr><td><code>NUFUSDAIRESI</code></td><td>Kimliği veren nüfus dairesi</td><td>varchar (20)</td></tr>
+<tr><td><code>VERILISNEDENI</code></td><td>Kimliğin veriliş nedeni</td><td>varchar (10)</td></tr>
+<tr><td><code>MAHKOY</code></td><td>Mahalle veya köy</td><td>varchar (20)</td></tr>
+<tr><td><code>ARACPLAKA</code></td><td>Araç plakası</td><td>varchar (10)</td></tr>
+<tr><td><code>SMSGONDER</code></td><td>SMS gönderme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>VERILISTARIHI</code></td><td>Kimliğin veriliş tarihi</td><td>timestamp</td></tr>
+<tr><td><code>MUSTERI_EDIT</code></td><td>Müşteri kaydını düzenleme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>KREDIKARTNO</code></td><td>Kredi kartı numarası</td><td>varchar (30)</td></tr>
+<tr><td><code>KREDIKARTAY</code></td><td>Kredi kartı son kullanma ayı</td><td>varchar (2)</td></tr>
+<tr><td><code>KREDIKARTYIL</code></td><td>Kredi kartı son kullanma yılı</td><td>varchar (2)</td></tr>
+<tr><td><code>KREDIKARTCVC</code></td><td>Kredi kartı güvenlik kodu</td><td>varchar (10)</td></tr>
+<tr><td><code>KALE_KILIT_KARTI</code></td><td>Kale kilit kartı</td><td>varchar (20)</td></tr>
+<tr><td><code>EVLILIK_TARIHI</code></td><td>Evlilik tarihi</td><td>timestamp</td></tr>
+<tr><td><code>KARTGUNCELLE</code></td><td>Açıklaması bilinmiyor</td><td>bigint</td></tr>
+<tr><td><code>SORUNLU</code></td><td>Sorunlu müşteri seçeneği</td><td>smallint</td></tr>
+<tr><td><code>SORUNLUACIKLAMA</code></td><td>Sorunun açıklaması</td><td>varchar (150)</td></tr>
+<tr><td><code>BLMALISORUMLUKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>HES_KODU</code></td><td>HES kodu</td><td>varchar (12)</td></tr>
+<tr><td><code>EFATURA_ADR_ID</code></td><td>e-Fatura adres numarası</td><td>varchar (10)</td></tr>
+<tr><td><code>BRASSCO_KILIT_KARTI</code></td><td>Brassco kilit kartı</td><td>varchar (20)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="OTEL_REZERVASYON.html"><code>OTEL_REZERVASYON</code></a>, <a href="OTEL_REZERVASYON_MUSTERI.html"><code>OTEL_REZERVASYON_MUSTERI</code></a>, <a href="OTEL_BLOKAJ.html"><code>OTEL_BLOKAJ</code></a>, <a href="OTEL_TARIFE_MUSTERI.html"><code>OTEL_TARIFE_MUSTERI</code></a>, <a href="OTEL_ETKINLIK.html"><code>OTEL_ETKINLIK</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/18-otel.md#otel_musteri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

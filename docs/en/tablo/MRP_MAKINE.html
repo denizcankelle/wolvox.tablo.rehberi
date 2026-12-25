@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MRP_MAKINE table: Machines | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table MRP_MAKINE: Machines. Descriptions and types of its 7 fields: BLKODU, MAKINE_ADI, ALIS_TARIHI, SERI_NO, PERSONEL_MALIYETI, MOLA_KULLAN.">
+<meta name="description" content="Akınsoft Wolvox table MRP_MAKINE: Machines. Descriptions and types of its 11 fields: BLKODU, MAKINE_ADI, ALIS_TARIHI, SERI_NO, PERSONEL_MALIYETI, MOLA_KULLAN.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_MAKINE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_MAKINE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_MAKINE.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m11">Production (MRP)</a></nav>
 <h1><code>MRP_MAKINE</code> table</h1>
 <p>Machines. Part of the Production (MRP) module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -28,6 +27,10 @@
 <tr><td><code>PERSONEL_MALIYETI</code></td><td>Staff cost</td><td>double precision</td></tr>
 <tr><td><code>MOLA_KULLAN</code></td><td>Uses breaks?</td><td>smallint</td></tr>
 <tr><td><code>YETKILI_PERSONELLER</code></td><td>Authorised staff</td><td>blob</td></tr>
+<tr><td><code>ELEKTRIK_TUKETIMI</code></td><td>Electricity consumption</td><td>double precision</td></tr>
+<tr><td><code>DOGALGAZ_TUKETIMI</code></td><td>Natural gas consumption</td><td>double precision</td></tr>
+<tr><td><code>IM_BLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>MESAI_GRUBU</code></td><td>Shift group</td><td>varchar (300)</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="MRP_EMIRLERI_MAKINE.html"><code>MRP_EMIRLERI_MAKINE</code></a>, <a href="MRP_EMIRLERI_IS_EMRI_DETAY.html"><code>MRP_EMIRLERI_IS_EMRI_DETAY</code></a>, <a href="MRP_EMIRLERI_GANTT.html"><code>MRP_EMIRLERI_GANTT</code></a>, <a href="MRP_EMIRLERI_GANTT_DETAY.html"><code>MRP_EMIRLERI_GANTT_DETAY</code></a>, <a href="MRP_EMIRLERI_GANTT_KZAMAN.html"><code>MRP_EMIRLERI_GANTT_KZAMAN</code></a>, <a href="MRP_MAKINE_PERSONEL.html"><code>MRP_MAKINE_PERSONEL</code></a>, <a href="MRP_MAKINE_STOK.html"><code>MRP_MAKINE_STOK</code></a>, <a href="MRP_MAKINE_BAKIM_TANIM.html"><code>MRP_MAKINE_BAKIM_TANIM</code></a>, <a href="MRP_MAKINE_BAKIM_HRK.html"><code>MRP_MAKINE_BAKIM_HRK</code></a></p>

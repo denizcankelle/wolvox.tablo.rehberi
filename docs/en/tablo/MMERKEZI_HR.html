@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MMERKEZI_HR table: Customer centre call records | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table MMERKEZI_HR: Customer centre call records. Descriptions and types of its 5 fields: BLKODU, MODUL_KODU, BLMASKODU, ORAN, TUTAR.">
+<meta name="description" content="Akınsoft Wolvox table MMERKEZI_HR: Customer centre call records. Descriptions and types of its 8 fields: BLKODU, MODUL_KODU, BLMASKODU, ORAN, TUTAR, BLHRKODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MMERKEZI_HR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MMERKEZI_HR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MMERKEZI_HR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m4">CRM and Follow-up</a></nav>
 <h1><code>MMERKEZI_HR</code> table</h1>
 <p>Customer centre call records. Part of the CRM and Follow-up module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -26,6 +25,9 @@
 <tr><td><code>BLMASKODU</code></td><td>Number of the parent record</td><td>bigint</td></tr>
 <tr><td><code>ORAN</code></td><td>Rate</td><td>double precision</td></tr>
 <tr><td><code>TUTAR</code></td><td>Amount</td><td>double precision</td></tr>
+<tr><td><code>BLHRKODU</code></td><td>Number of the linked transaction line</td><td>bigint</td></tr>
+<tr><td><code>MM_KODU</code></td><td>Cost centre code</td><td>varchar (30)</td></tr>
+<tr><td><code>MM_TANIMI</code></td><td>Cost centre name</td><td>varchar (50)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/05-crm.md#mmerkezi_hr">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

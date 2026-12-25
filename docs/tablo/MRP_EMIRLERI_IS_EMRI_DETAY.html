@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MRP_EMIRLERI_IS_EMRI_DETAY tablosu: İş emrinin satırları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox MRP_EMIRLERI_IS_EMRI_DETAY tablosu: İş emrinin satırları. 28 alanın Türkçe açıklaması ve tipi: BLKODU, BLMASKODU, MAKINE_ADI, STOK_ADI.">
+<meta name="description" content="Akınsoft Wolvox MRP_EMIRLERI_IS_EMRI_DETAY tablosu: İş emrinin satırları. 37 alanın Türkçe açıklaması ve tipi: BLKODU, BLMASKODU, MAKINE_ADI, STOK_ADI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_EMIRLERI_IS_EMRI_DETAY.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_EMIRLERI_IS_EMRI_DETAY.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_EMIRLERI_IS_EMRI_DETAY.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m11">Üretim (MRP)</a></nav>
 <h1><code>MRP_EMIRLERI_IS_EMRI_DETAY</code> tablosu</h1>
 <p>İş emrinin satırları. Akınsoft Wolvox veritabanında, Üretim (MRP) modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -49,6 +48,15 @@
 <tr><td><code>STOKKODU</code></td><td>Stok kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>BAG_KODU</code></td><td>Bağlantı kodu</td><td>varchar (40)</td></tr>
 <tr><td><code>BIRIMI</code></td><td>Birim</td><td>varchar (20)</td></tr>
+<tr><td><code>BLURKODU</code></td><td>Bağlı kaydın numarası (<code>MRP_EMIRLERI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BIRIM_SURE_ORT</code></td><td>Ortalama birim süre</td><td>double precision</td></tr>
+<tr><td><code>KK_ONAY_MIKTARI</code></td><td>Kalite kontrolde onaylanan miktar</td><td>double precision</td></tr>
+<tr><td><code>KK_IPTAL_MIKTARI</code></td><td>Kalite kontrolde iptal edilen miktar</td><td>double precision</td></tr>
+<tr><td><code>BLPERSKODU</code></td><td>Personel kaydının numarası</td><td>bigint</td></tr>
+<tr><td><code>BLURHRKODU</code></td><td>Bağlı kaydın numarası (<code>MRP_EMIRLERI_DETAY.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLOPRKODU</code></td><td>Bağlı kaydın numarası (<code>MRP_EMIRLERI_OPERASYON.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>OTO_UYARI</code></td><td>Otomatik uyarı seçeneği</td><td>smallint</td></tr>
+<tr><td><code>BLMKZKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -57,7 +65,12 @@
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLMAKINEKODU</code></td><td><a href="MRP_MAKINE.html"><code>MRP_MAKINE</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLSPKODU</code></td><td><a href="SIPARIS.html"><code>SIPARIS</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLURKODU</code></td><td><a href="MRP_EMIRLERI.html"><code>MRP_EMIRLERI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLURHRKODU</code></td><td><a href="MRP_EMIRLERI_DETAY.html"><code>MRP_EMIRLERI_DETAY</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLOPRKODU</code></td><td><a href="MRP_EMIRLERI_OPERASYON.html"><code>MRP_EMIRLERI_OPERASYON</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="MRP_EMIRLERI_KALITE.html"><code>MRP_EMIRLERI_KALITE</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/12-uretim.md#mrp_emirleri_is_emri_detay">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

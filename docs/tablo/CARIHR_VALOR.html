@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CARIHR_VALOR tablosu: Cari hareketlerin valör bilgileri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox CARIHR_VALOR tablosu: Cari hareketlerin valör bilgileri. 4 alanın Türkçe açıklaması ve tipi: BLKODU, BLCRKODU, KPBDVZ, DOVIZ_BIRIMI.">
+<meta name="description" content="Akınsoft Wolvox CARIHR_VALOR tablosu: Cari hareketlerin valör bilgileri. 10 alanın Türkçe açıklaması ve tipi: BLKODU, BLCRKODU, KPBDVZ, DOVIZ_BIRIMI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CARIHR_VALOR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CARIHR_VALOR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CARIHR_VALOR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m3">Cari Hesaplar</a></nav>
 <h1><code>CARIHR_VALOR</code> tablosu</h1>
 <p>Cari hareketlerin valör bilgileri. Akınsoft Wolvox veritabanında, Cari Hesaplar modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -25,6 +24,12 @@
 <tr><td><code>BLCRKODU</code></td><td>Bağlı kaydın numarası (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>KPBDVZ</code></td><td>Belge yerel parayla mı dövizle mi işlendi</td><td>smallint</td></tr>
 <tr><td><code>DOVIZ_BIRIMI</code></td><td>Döviz birimi</td><td>varchar (4)</td></tr>
+<tr><td><code>BRC_TUTARI</code></td><td>Borç tutarı</td><td>double precision</td></tr>
+<tr><td><code>ALC_TUTARI</code></td><td>Alacak tutarı</td><td>double precision</td></tr>
+<tr><td><code>BRC_ISLEM_TARIHI</code></td><td>Borcun işlem tarihi</td><td>timestamp</td></tr>
+<tr><td><code>BRC_VADE_TARIHI</code></td><td>Borcun vade tarihi</td><td>timestamp</td></tr>
+<tr><td><code>ALC_ISLEM_TARIHI</code></td><td>Alacağın işlem tarihi</td><td>timestamp</td></tr>
+<tr><td><code>ALC_VADE_TARIHI</code></td><td>Alacağın vade tarihi</td><td>timestamp</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

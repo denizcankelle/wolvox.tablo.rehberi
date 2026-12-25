@@ -4,22 +4,20 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`IRSALIYE`](#irsaliye) | İrsaliye başlıkları | 163 |
-| [`IRSALIYEHR`](#irsaliyehr) | İrsaliye satırları | 99 |
+| [`IRSALIYE`](#irsaliye) | İrsaliye başlıkları | 177 |
+| [`IRSALIYEHR`](#irsaliyehr) | İrsaliye satırları | 105 |
 | [`IRSALIYE_KDV`](#irsaliye_kdv) | İrsaliyenin KDV oranına göre toplamları | 10 |
 | [`IRSALIYE_KUR`](#irsaliye_kur) | İrsaliyede kullanılan kurlar | 6 |
-| [`IRSALIYE_SERINO`](#irsaliye_serino) | İrsaliye satırının seri numaraları | 15 |
-| [`IRSALIYE_DISMODUL`](#irsaliye_dismodul) | İrsaliyenin dış modül bağlantıları | 6 |
-| [`SEVKIYAT`](#sevkiyat) | Sevkiyat kayıtları | 18 |
-| [`SEVKIYAT_DETAY`](#sevkiyat_detay) | Sevkiyatın satırları | 15 |
-| [`SEVKIYAT_SAYIM`](#sevkiyat_sayim) | Sevkiyat sayım kayıtları | 9 |
-| [`CEKI_LISTESI`](#ceki_listesi) | Çeki listesi (koli ve ağırlık) | 17 |
+| [`IRSALIYE_SERINO`](#irsaliye_serino) | İrsaliye satırının seri numaraları | 16 |
+| [`IRSALIYE_DISMODUL`](#irsaliye_dismodul) | İrsaliyenin dış modül bağlantıları | 7 |
+| [`SEVKIYAT`](#sevkiyat) | Sevkiyat kayıtları | 20 |
+| [`SEVKIYAT_DETAY`](#sevkiyat_detay) | Sevkiyatın satırları | 18 |
+| [`SEVKIYAT_SAYIM`](#sevkiyat_sayim) | Sevkiyat sayım kayıtları | 14 |
+| [`CEKI_LISTESI`](#ceki_listesi) | Çeki listesi (koli ve ağırlık) | 18 |
 
 ## IRSALIYE
 
 İrsaliye başlıkları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -190,6 +188,20 @@
 | `HESAPLANAN_KDV_KPB` | double precision |  | Hesaplanan KDV (yerel para) |
 | `HESAPLANAN_KDV_DVZ` | double precision |  | Hesaplanan KDV (döviz) |
 | `ENTEGRATOR` | smallint |  | e-Belge entegratörü |
+| `TRS_KAYNAK_PERSONEL` | varchar | 40 | Transferi veren personel |
+| `TRS_HEDEF_PERSONEL` | varchar | 40 | Transferi alan personel |
+| `SEVK_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `IRSALIYE_NO_ERP` | varchar | 30 | Programdaki irsaliye numarası |
+| `EIRSALIYE_MAPCODE` | varchar | 30 | e-İrsaliye eşleme kodu |
+| `EIRSALIYE_SABLONKODU` | varchar | 20 | e-İrsaliye şablon kodu |
+| `EIRSALIYE_TFIRMA_VKN` | varchar | 11 | Taşıyıcı firmanın vergi numarası |
+| `EIRSALIYE_TFIRMA_TICARI_UNVANI` | varchar | 250 | Taşıyıcı firmanın ticari unvanı |
+| `EIRSALIYE_MAILGOND` | smallint |  | e-İrsaliyeyi e-posta ile gönderme durumu |
+| `VIRMAN_BLCRKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
+| `BLSAYACKODU` | bigint |  | Bağlı kaydın numarası (`FATURAFISSAYAC.BLKODU`) |
+| `OZELALANTANIM_10` | varchar | 200 | 10. özel alan * |
+| `OTO_EIRSALIYE_GONDERIMI` | smallint |  | e-İrsaliyeyi otomatik gönderme seçeneği |
+| `EIRSALIYE_IDIS_SEVKIYATNO` | varchar | 10 | e-İrsaliyede İDİS sevkiyat numarası |
 
 **İlişkiler**
 
@@ -197,12 +209,12 @@
 |---|---|---|
 | `BLCRKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir |
 | `BLFIRSATKODU` | [`FIRSAT`](05-crm.md#firsat) | BLKODU ile eşleşir |
+| `VIRMAN_BLCRKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir * |
+| `BLSAYACKODU` | [`FATURAFISSAYAC`](06-fatura.md#faturafissayac) | BLKODU ile eşleşir * |
 
 ## IRSALIYEHR
 
 İrsaliye satırları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -309,6 +321,12 @@
 | `TEVKIFAT_KODU` | varchar | 4 | Tevkifat kodu |
 | `VARYANT_KODU` | varchar | 50 | Varyant kodu |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Varyant açıklaması |
+| `PAZ_URUN_BF` | double precision |  | Pazarlamacının ürün birim fiyatı |
+| `DEPOZITO_BLSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
+| `DEPOZITO_BLMASTERKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLPAKETKODU` | bigint |  | Bağlı kaydın numarası (`STOK_PAKET.BLKODU`) |
+| `BLTRSTLPKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `EIRSALIYE_IDIS_ETIKETNO` | varchar | 9 | e-İrsaliyede İDİS etiket numarası |
 
 **İlişkiler**
 
@@ -317,6 +335,8 @@
 | `BLIRKODU` | [`IRSALIYE`](#irsaliye) | BLKODU ile eşleşir |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
 | `BLHZMKODU` | [`HIZMET`](01-stok-kart.md#hizmet) | BLKODU ile eşleşir |
+| `DEPOZITO_BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir * |
+| `BLPAKETKODU` | [`STOK_PAKET`](01-stok-kart.md#stok_paket) | BLKODU ile eşleşir * |
 
 ## IRSALIYE_KDV
 
@@ -372,8 +392,6 @@
 
 İrsaliye satırının seri numaraları
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -395,6 +413,7 @@
 | `SON_KULLANMA_TARIHI` | timestamp |  | Son kullanma tarihi |
 | `OFFLINE_GUID` | varchar | 40 | Çevrimdışı eşitleme kimliği |
 | `URETIM_TARIHI` | timestamp |  | Üretim tarihi |
+| `BLIHKODU` | bigint |  | Bağlı kaydın numarası (`IRSALIYEHR.BLKODU`) |
 
 **İlişkiler**
 
@@ -402,12 +421,11 @@
 |---|---|---|
 | `BLIRKODU` | [`IRSALIYE`](#irsaliye) | BLKODU ile eşleşir |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
+| `BLIHKODU` | [`IRSALIYEHR`](#irsaliyehr) | BLKODU ile eşleşir * |
 
 ## IRSALIYE_DISMODUL
 
 İrsaliyenin dış modül bağlantıları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -421,6 +439,7 @@
 | `EVRAK_NO` | varchar | 30 | Evrak numarası |
 | `BLIRKODU` | bigint |  | Bağlı kaydın numarası (`IRSALIYE.BLKODU`) |
 | `MODUL_ADI` | varchar | 20 | Modül adı |
+| `BLDMKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
 
 **İlişkiler**
 
@@ -431,8 +450,6 @@
 ## SEVKIYAT
 
 Sevkiyat kayıtları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -458,12 +475,12 @@ Sevkiyat kayıtları
 | `YUKLENEN_HACIM` | double precision |  | Yüklenen hacim |
 | `ARAC_SOFOR_TEL` | varchar | 20 | Araç şoförünün telefonu |
 | `MODUL` | varchar | 30 | Modül |
+| `ARAC_TONAJ` | double precision |  | Aracın tonajı |
+| `YUKLENEN_TONAJ` | double precision |  | Yüklenen tonaj |
 
 ## SEVKIYAT_DETAY
 
 Sevkiyatın satırları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -486,6 +503,9 @@ Sevkiyatın satırları
 | `BIRIMI` | varchar | 15 | Birim |
 | `VARYANT_KODU` | varchar | 50 | Varyant kodu |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Varyant açıklaması |
+| `BLMODULKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLMODULHRKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `YM_MIKTARI` | double precision |  | Yarı mamul miktarı |
 
 **İlişkiler**
 
@@ -499,8 +519,6 @@ Sevkiyatın satırları
 ## SEVKIYAT_SAYIM
 
 Sevkiyat sayım kayıtları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -517,6 +535,11 @@ Sevkiyat sayım kayıtları
 | `SERINO` | varchar | 100 | Seri numarası |
 | `KAYNAK_MIKTAR` | double precision |  | Kaynak miktarı |
 | `VARYANT_KODU` | varchar | 50 | Varyant kodu |
+| `BLDTKODU` | bigint |  | Bağlı detay satırının numarası |
+| `ALTURUN_KAYNAK` | varchar | 10 | Alt ürünün kaynağı |
+| `ALTURUN_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `ALTURUN_BLSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
+| `YM_MIKTARI` | double precision |  | Yarı mamul miktarı |
 
 **İlişkiler**
 
@@ -524,12 +547,11 @@ Sevkiyat sayım kayıtları
 |---|---|---|
 | `BLMASKODU` | [`SEVKIYAT`](#sevkiyat) | BLKODU ile eşleşir * |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
+| `ALTURUN_BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir * |
 
 ## CEKI_LISTESI
 
 Çeki listesi (koli ve ağırlık)
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -554,6 +576,7 @@ Sevkiyat sayım kayıtları
 | `BIRIM_AGIRLIK_BRUT` | double precision |  | Brüt birim ağırlığı |
 | `HACIM_TOPLAMI` | double precision |  | Hacim toplamı |
 | `STOK_ADI_YD` | varchar | 250 | Stok adının yabancı dildeki karşılığı |
+| `KUTU_TOPLAMI` | integer |  | Toplam kutu sayısı |
 
 **İlişkiler**
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MRP_EMIRLERI_DETAY table: Lines of a production order | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table MRP_EMIRLERI_DETAY: Lines of a production order. Descriptions and types of its 31 fields: BLKODU, BLMASKODU, MIKTARI_MAMUL.">
+<meta name="description" content="Akınsoft Wolvox table MRP_EMIRLERI_DETAY: Lines of a production order. Descriptions and types of its 52 fields: BLKODU, BLMASKODU, MIKTARI_MAMUL.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_EMIRLERI_DETAY.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_EMIRLERI_DETAY.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_EMIRLERI_DETAY.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m11">Production (MRP)</a></nav>
 <h1><code>MRP_EMIRLERI_DETAY</code> table</h1>
 <p>Lines of a production order. Part of the Production (MRP) module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -52,14 +51,36 @@
 <tr><td><code>MALIYET_HESAP</code></td><td>Cost account</td><td>varchar (6)</td></tr>
 <tr><td><code>SEVIYE</code></td><td>Level</td><td>smallint</td></tr>
 <tr><td><code>GENEL_BLOB</code></td><td>Extra data (binary)</td><td>blob</td></tr>
+<tr><td><code>BLPARENTKODU</code></td><td>Number of the parent record</td><td>bigint</td></tr>
+<tr><td><code>MIKTARI_YM</code></td><td>Semi-finished quantity</td><td>double precision</td></tr>
+<tr><td><code>FIRE_ALTURUN</code></td><td>Waste on the sub-product</td><td>double precision</td></tr>
+<tr><td><code>MIKTARI_URETILEBILIR</code></td><td>Quantity that can be produced</td><td>double precision</td></tr>
+<tr><td><code>YARIMAMUL_MALIYETI_SNC</code></td><td>Actual semi-finished cost</td><td>double precision</td></tr>
+<tr><td><code>ELEKTRIK_MALIYETI_SNC</code></td><td>Actual electricity cost</td><td>double precision</td></tr>
+<tr><td><code>PERSONEL_MALIYETI_SNC</code></td><td>Actual labour cost</td><td>double precision</td></tr>
+<tr><td><code>DIGER_MALIYETLER_SNC</code></td><td>Actual other costs</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_MALIYET_SNC</code></td><td>Actual total cost</td><td>double precision</td></tr>
+<tr><td><code>FIRE_MALIYETI_SNC</code></td><td>Actual waste cost</td><td>double precision</td></tr>
+<tr><td><code>ORTALAMA_MALIYET_SNC</code></td><td>Actual average cost</td><td>double precision</td></tr>
+<tr><td><code>BLFASONKODU</code></td><td>Number of the linked record (<code>MRP_EMIRLERI_FASON.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>MALIYET_GERIDONUSUM_SNC</code></td><td>Actual recycling cost</td><td>double precision</td></tr>
+<tr><td><code>SIRALAMA_TEMP</code></td><td>Temporary sort order</td><td>smallint</td></tr>
+<tr><td><code>MIKTARI_STOK_KULLAN</code></td><td>Quantity to use from stock</td><td>double precision</td></tr>
+<tr><td><code>MALIYET_GERIDONUSUM_PLN</code></td><td>Planned recycling cost</td><td>double precision</td></tr>
+<tr><td><code>SERILOT_MALIYET_ESLESTIR</code></td><td>Option to match cost by serial or lot</td><td>smallint</td></tr>
+<tr><td><code>BLSTOKEKOZL_KODU</code></td><td>Meaning not known</td><td>bigint</td></tr>
+<tr><td><code>RCTEDT_BLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>AGAC_FONT_RENK</code></td><td>Font colour in the product tree</td><td>integer</td></tr>
+<tr><td><code>AGAC_ZEMIN_RENK</code></td><td>Background colour in the product tree</td><td>integer</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLMASKODU</code></td><td><a href="MRP_EMIRLERI.html"><code>MRP_EMIRLERI</code></a></td><td>matches BLKODU *</td></tr>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLFASONKODU</code></td><td><a href="MRP_EMIRLERI_FASON.html"><code>MRP_EMIRLERI_FASON</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="MRP_EMIRLERI_DETAY_ESLESTIRME.html"><code>MRP_EMIRLERI_DETAY_ESLESTIRME</code></a></p>
+<p><a href="MRP_EMIRLERI_DETAY_ESLESTIRME.html"><code>MRP_EMIRLERI_DETAY_ESLESTIRME</code></a>, <a href="MRP_EMIRLERI_IS_EMRI_DETAY.html"><code>MRP_EMIRLERI_IS_EMRI_DETAY</code></a>, <a href="MRP_EMIRLERI_FASON.html"><code>MRP_EMIRLERI_FASON</code></a>, <a href="MRP_EMIRLERI_FASON_STOK.html"><code>MRP_EMIRLERI_FASON_STOK</code></a>, <a href="MRP_EMIRLERI_GANTT.html"><code>MRP_EMIRLERI_GANTT</code></a>, <a href="MRP_EMIRLERI_GANTT_DETAY.html"><code>MRP_EMIRLERI_GANTT_DETAY</code></a>, <a href="MRP_EMIRLERI_HURDA.html"><code>MRP_EMIRLERI_HURDA</code></a>, <a href="MRP_EMIRLERI_MALIYET_TEMP.html"><code>MRP_EMIRLERI_MALIYET_TEMP</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/12-uretim.md#mrp_emirleri_detay">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

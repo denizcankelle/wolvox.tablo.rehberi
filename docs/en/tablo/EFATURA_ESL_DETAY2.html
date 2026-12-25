@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EFATURA_ESL_DETAY2 table: Second-level details of an e-invoice matching | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table EFATURA_ESL_DETAY2: Second-level details of an e-invoice matching. Descriptions and types of its 7 fields: BLKODU, BLMASKODU, KDV_ORANI.">
+<meta name="description" content="Akınsoft Wolvox table EFATURA_ESL_DETAY2: Second-level details of an e-invoice matching. Descriptions and types of its 8 fields: BLKODU, BLMASKODU, KDV_ORANI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/EFATURA_ESL_DETAY2.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/EFATURA_ESL_DETAY2.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/EFATURA_ESL_DETAY2.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m6">E-documents</a></nav>
 <h1><code>EFATURA_ESL_DETAY2</code> table</h1>
 <p>Second-level details of an e-invoice matching. Part of the E-documents module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -27,7 +26,8 @@
 <tr><td><code>BLHZMKODU</code></td><td>Number of the linked record (<code>HIZMET.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>MODUL_KODU</code></td><td>Module code</td><td>smallint</td></tr>
 <tr><td><code>VERGI_KODU</code></td><td>Tax code</td><td>varchar (10)</td></tr>
-<tr><td><code>HIZMET_ADI</code></td><td>Service name</td><td>varchar</td></tr>
+<tr><td><code>HIZMET_ADI</code></td><td>Service name</td><td>varchar (250)</td></tr>
+<tr><td><code>BLESLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

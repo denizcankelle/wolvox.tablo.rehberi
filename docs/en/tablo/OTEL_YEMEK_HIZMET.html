@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_YEMEK_HIZMET table: Meal service records | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table OTEL_YEMEK_HIZMET: Meal service records. Descriptions and types of its 5 fields: BLKODU, KISI_SAYISI, HIZMET_TARIHI, HIZMET, SUBE_KODU.">
+<meta name="description" content="Akınsoft Wolvox table OTEL_YEMEK_HIZMET: Meal service records. Descriptions and types of its 7 fields: BLKODU, KISI_SAYISI, HIZMET_TARIHI, HIZMET, SUBE_KODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_YEMEK_HIZMET.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_YEMEK_HIZMET.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_YEMEK_HIZMET.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m17">Hotel</a></nav>
 <h1><code>OTEL_YEMEK_HIZMET</code> table</h1>
 <p>Meal service records. Part of the Hotel module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -26,6 +25,12 @@
 <tr><td><code>HIZMET_TARIHI</code></td><td>Service date</td><td>timestamp</td></tr>
 <tr><td><code>HIZMET</code></td><td>Service</td><td>varchar (50)</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
+<tr><td><code>BLRZKODU</code></td><td>Number of the linked record (<code>OTEL_REZERVASYON.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLHIZKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLRZKODU</code></td><td><a href="OTEL_REZERVASYON.html"><code>OTEL_REZERVASYON</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/18-otel.md#otel_yemek_hizmet">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

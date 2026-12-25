@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FATURA table: Invoice headers | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table FATURA: Invoice headers. Descriptions and types of its 175 fields: BLKODU, FATURA_DURUMU, BLCRKODU, CARIKODU, TICARI_UNVANI, ADI_SOYADI.">
+<meta name="description" content="Akınsoft Wolvox table FATURA: Invoice headers. Descriptions and types of its 229 fields: BLKODU, FATURA_DURUMU, BLCRKODU, CARIKODU, TICARI_UNVANI, ADI_SOYADI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/FATURA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/FATURA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/FATURA.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m5">Invoices</a></nav>
 <h1><code>FATURA</code> table</h1>
 <p>Invoice headers. Part of the Invoices module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -196,6 +195,60 @@
 <tr><td><code>OTO_GONDERIM_HATA</code></td><td>Automatic sending error</td><td>varchar (500)</td></tr>
 <tr><td><code>ENTEGRATOR</code></td><td>E-document service provider</td><td>smallint</td></tr>
 <tr><td><code>EFATURA_SARJ_PLAKA</code></td><td>Plate of the charged vehicle</td><td>varchar (10)</td></tr>
+<tr><td><code>OTEL_ENTEGRASYON</code></td><td>Hotel integration data</td><td>varchar (30)</td></tr>
+<tr><td><code>YDF_BLBNHSKODU</code></td><td>Number of the linked record (<code>BANKA_HESAP.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>YDF_KPB_EKUC_SIGORTA</code></td><td>Insurance fee on a foreign invoice, main currency</td><td>double precision</td></tr>
+<tr><td><code>YDF_KPB_EKUC_NAVLUN</code></td><td>Freight fee on a foreign invoice, main currency</td><td>double precision</td></tr>
+<tr><td><code>YDF_KPB_EKUC_GUMRUK</code></td><td>Customs fee on a foreign invoice, main currency</td><td>double precision</td></tr>
+<tr><td><code>YDF_DVZ_EKUC_SIGORTA</code></td><td>Insurance fee on a foreign invoice, foreign currency</td><td>double precision</td></tr>
+<tr><td><code>YDF_DVZ_EKUC_NAVLUN</code></td><td>Freight fee on a foreign invoice, foreign currency</td><td>double precision</td></tr>
+<tr><td><code>YDF_DVZ_EKUC_GUMRUK</code></td><td>Customs fee on a foreign invoice, foreign currency</td><td>double precision</td></tr>
+<tr><td><code>YDF_TUTAR_TIPI</code></td><td>Amount type on a foreign invoice</td><td>smallint</td></tr>
+<tr><td><code>YDF_TUTAR_TIPI_ACIKLAMA</code></td><td>Description of the amount type on a foreign invoice</td><td>varchar (25)</td></tr>
+<tr><td><code>CARIHRKISLE_DISABLED</code></td><td>Option to turn off posting to account transactions</td><td>smallint</td></tr>
+<tr><td><code>STOKHRKISLE_DISABLED</code></td><td>Option to turn off posting to stock transactions</td><td>smallint</td></tr>
+<tr><td><code>BONUS_ISLE</code></td><td>Option to post the bonus</td><td>smallint</td></tr>
+<tr><td><code>OFFLINE_BLKODU</code></td><td>Record number in offline work</td><td>bigint</td></tr>
+<tr><td><code>GM_GGB_TESCIL_NO</code></td><td>Import customs declaration registration number</td><td>varchar (20)</td></tr>
+<tr><td><code>GM_FAT_IND_DONEMI</code></td><td>Deduction period of the invoice</td><td>varchar (6)</td></tr>
+<tr><td><code>GM_ARACI_VRTC</code></td><td>Tax or national ID number of the intermediary</td><td>varchar (11)</td></tr>
+<tr><td><code>YEVMIYE_BELGETURU</code></td><td>Journal document type</td><td>varchar (10)</td></tr>
+<tr><td><code>SEVK_BLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>EFATURA_SABLONKODU</code></td><td>e-Invoice template code</td><td>varchar (20)</td></tr>
+<tr><td><code>EFATURA_MAILGOND</code></td><td>Status of sending the e-Invoice by email</td><td>smallint</td></tr>
+<tr><td><code>EFATURA_MAPCODE</code></td><td>e-Invoice mapping code</td><td>varchar (30)</td></tr>
+<tr><td><code>EFATURA_PASAPORT_NO</code></td><td>Passport number on the e-Invoice</td><td>varchar (20)</td></tr>
+<tr><td><code>EFATURA_PASAPORT_TARIHI</code></td><td>Passport date on the e-Invoice</td><td>timestamp</td></tr>
+<tr><td><code>EFATURA_UYRUK</code></td><td>Nationality on the e-Invoice</td><td>varchar (5)</td></tr>
+<tr><td><code>EFATURA_ARCKRM_VERGINO</code></td><td>Tax number of the intermediary on the e-Invoice</td><td>varchar (15)</td></tr>
+<tr><td><code>EFATURA_ARCKRM_UNVANI</code></td><td>Name of the intermediary on the e-Invoice</td><td>varchar (250)</td></tr>
+<tr><td><code>FATURA_NO_ERP</code></td><td>Invoice number in the program</td><td>varchar (30)</td></tr>
+<tr><td><code>EFATURA_SGK_FATURA_TIPI</code></td><td>Social security invoice type</td><td>varchar (20)</td></tr>
+<tr><td><code>EFATURA_SGK_MKL_KODU</code></td><td>Social security payer code</td><td>varchar (40)</td></tr>
+<tr><td><code>EFATURA_SGK_MKL_ADI</code></td><td>Social security payer name</td><td>varchar (100)</td></tr>
+<tr><td><code>EFATURA_SGK_DOSYA_NO</code></td><td>Social security file number</td><td>varchar (40)</td></tr>
+<tr><td><code>EFATURA_SGK_DONEM_BSL</code></td><td>Start of the social security period</td><td>timestamp</td></tr>
+<tr><td><code>EFATURA_SGK_DONEM_BTS</code></td><td>End of the social security period</td><td>timestamp</td></tr>
+<tr><td><code>VIRMAN_BLCRKODU</code></td><td>Number of the linked record (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>TOPLAM_OTEL_KNKVR_KPB</code></td><td>Total accommodation tax, main currency</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_OTEL_KNKVR_DVZ</code></td><td>Total accommodation tax, foreign currency</td><td>double precision</td></tr>
+<tr><td><code>BLSAYACKODU</code></td><td>Number of the linked record (<code>FATURAFISSAYAC.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>OTO_EFATURA_GONDERIMI</code></td><td>Option to send the e-Invoice automatically</td><td>smallint</td></tr>
+<tr><td><code>EFATURA_HBIRIMI_VERGINO</code></td><td>Tax number of the spending unit on the e-Invoice</td><td>varchar (20)</td></tr>
+<tr><td><code>EBELGE</code></td><td>e-Document option</td><td>smallint</td></tr>
+<tr><td><code>SCR_KNVR_KULLAN</code></td><td>Meaning not known *</td><td>smallint</td></tr>
+<tr><td><code>SOURCE_APP_OTHER</code></td><td>Other data of the source application</td><td>varchar (100)</td></tr>
+<tr><td><code>EFATURA_PDF_URL</code></td><td>e-Invoice PDF address</td><td>varchar (300)</td></tr>
+<tr><td><code>EFATURA_SARJ_BASTARIHI</code></td><td>Start time of the vehicle charging</td><td>timestamp</td></tr>
+<tr><td><code>EFATURA_SARJ_BITTARIHI</code></td><td>End time of the vehicle charging</td><td>timestamp</td></tr>
+<tr><td><code>EFATURA_SARJ_ESURAPORID</code></td><td>Charging unit report number</td><td>varchar (50)</td></tr>
+<tr><td><code>EFATURA_SARJ_ESUTARIHI</code></td><td>Charging unit report date</td><td>timestamp</td></tr>
+<tr><td><code>EFATURA_SARJ_ARACKIMLIKNO</code></td><td>Identification number of the charged vehicle</td><td>varchar (15)</td></tr>
+<tr><td><code>OKCANDROID_BELGE_BILGILERI</code></td><td>Android cash register document data</td><td>blob</td></tr>
+<tr><td><code>PAVO_ORDERNO</code></td><td>Pavo order number</td><td>varchar (100)</td></tr>
+<tr><td><code>EFATURA_YTB_BELGENO</code></td><td>Investment incentive certificate number</td><td>varchar (30)</td></tr>
+<tr><td><code>EFATURA_YTB_BELGE_TARIHI</code></td><td>Investment incentive certificate date</td><td>timestamp</td></tr>
+<tr><td><code>EFATURA_IDIS_SEVKIYATNO</code></td><td>IDIS shipment number</td><td>varchar (10)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -203,6 +256,9 @@
 <tr><td><code>BLFIRSATKODU</code></td><td><a href="FIRSAT.html"><code>FIRSAT</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLKAMPANYAKODU</code></td><td><a href="KAMPANYA.html"><code>KAMPANYA</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLITHALATKODU</code></td><td><a href="ITHALAT.html"><code>ITHALAT</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>YDF_BLBNHSKODU</code></td><td><a href="BANKA_HESAP.html"><code>BANKA_HESAP</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>VIRMAN_BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLSAYACKODU</code></td><td><a href="FATURAFISSAYAC.html"><code>FATURAFISSAYAC</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="FATURAHR.html"><code>FATURAHR</code></a>, <a href="FATURA_KDV.html"><code>FATURA_KDV</code></a>, <a href="FATURA_KUR.html"><code>FATURA_KUR</code></a>, <a href="FATURA_SERINO.html"><code>FATURA_SERINO</code></a>, <a href="FATURA_ASORTI.html"><code>FATURA_ASORTI</code></a>, <a href="FATURA_IMEI.html"><code>FATURA_IMEI</code></a>, <a href="FATURA_DISMODUL.html"><code>FATURA_DISMODUL</code></a>, <a href="FATURA_TEVKIFAT_IADE.html"><code>FATURA_TEVKIFAT_IADE</code></a>, <a href="FATURA_TIBBICIHAZ.html"><code>FATURA_TIBBICIHAZ</code></a>, <a href="ONODEME_SATIS.html"><code>ONODEME_SATIS</code></a>, <a href="SATIR_IPTAL.html"><code>SATIR_IPTAL</code></a>, <a href="ADISYONFIS.html"><code>ADISYONFIS</code></a>, <a href="EADISYONHR.html"><code>EADISYONHR</code></a>, <a href="OTEL_FOLIOHR.html"><code>OTEL_FOLIOHR</code></a></p>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SIPARIS_DURUM_TANIM table: Order status definitions | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table SIPARIS_DURUM_TANIM: Order status definitions. Descriptions and types of its 10 fields: BLKODU, KODU, TANIMI, VARSAYILAN, RENK_KODU.">
+<meta name="description" content="Akınsoft Wolvox table SIPARIS_DURUM_TANIM: Order status definitions. Descriptions and types of its 20 fields: BLKODU, KODU, TANIMI, VARSAYILAN, RENK_KODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SIPARIS_DURUM_TANIM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SIPARIS_DURUM_TANIM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SIPARIS_DURUM_TANIM.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m8">Orders and Quotations</a></nav>
 <h1><code>SIPARIS_DURUM_TANIM</code> table</h1>
 <p>Order status definitions. Part of the Orders and Quotations module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -31,6 +30,16 @@
 <tr><td><code>BLOKE</code></td><td>Is blocked?</td><td>smallint</td></tr>
 <tr><td><code>TERMIN</code></td><td>Due date</td><td>smallint</td></tr>
 <tr><td><code>ONAY_TARIHI_KONTROL</code></td><td>Approval date check</td><td>smallint</td></tr>
+<tr><td><code>YETKI_KULLANIM_ALINAN</code></td><td>Permission to use on incoming documents</td><td>blob</td></tr>
+<tr><td><code>YETKI_KULLANIM_VERILEN</code></td><td>Permission to use on outgoing documents</td><td>blob</td></tr>
+<tr><td><code>NOTIFY_ALINAN</code></td><td>Notification option for incoming documents</td><td>smallint</td></tr>
+<tr><td><code>NOTIFY_VERILEN</code></td><td>Notification option for outgoing documents</td><td>smallint</td></tr>
+<tr><td><code>YETKI_NOTIFY_ALINAN</code></td><td>Who is notified for incoming documents</td><td>blob</td></tr>
+<tr><td><code>YETKI_NOTIFY_VERILEN</code></td><td>Who is notified for outgoing documents</td><td>blob</td></tr>
+<tr><td><code>TESLIM_RAPORU_ALINAN</code></td><td>Delivery report option for incoming orders</td><td>smallint</td></tr>
+<tr><td><code>TESLIM_RAPORU_VERILEN</code></td><td>Delivery report option for outgoing orders</td><td>smallint</td></tr>
+<tr><td><code>MUHASEBE_ALINAN</code></td><td>Ledger option for incoming documents</td><td>smallint</td></tr>
+<tr><td><code>MUHASEBE_VERILEN</code></td><td>Ledger option for outgoing documents</td><td>smallint</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/09-siparis.md#siparis_durum_tanim">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

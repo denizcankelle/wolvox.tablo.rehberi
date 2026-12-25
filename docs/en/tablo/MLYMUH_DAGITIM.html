@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MLYMUH_DAGITIM table: Expense allocation definitions | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table MLYMUH_DAGITIM: Expense allocation definitions. Descriptions and types of its 5 fields: BLKODU, MODUL_KODU, TOPLAM, DAGITIM_TIPI.">
+<meta name="description" content="Akınsoft Wolvox table MLYMUH_DAGITIM: Expense allocation definitions. Descriptions and types of its 7 fields: BLKODU, MODUL_KODU, TOPLAM, DAGITIM_TIPI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MLYMUH_DAGITIM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MLYMUH_DAGITIM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MLYMUH_DAGITIM.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m12">Cost Accounting</a></nav>
 <h1><code>MLYMUH_DAGITIM</code> table</h1>
 <p>Expense allocation definitions. Part of the Cost Accounting module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -26,6 +25,8 @@
 <tr><td><code>TOPLAM</code></td><td>Total</td><td>double precision</td></tr>
 <tr><td><code>DAGITIM_TIPI</code></td><td>Allocation type</td><td>smallint</td></tr>
 <tr><td><code>DAGITIM_BIRIMI</code></td><td>Allocation unit</td><td>varchar (25)</td></tr>
+<tr><td><code>BLDNMKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLSRCKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="MLYMUH_DAGITIM_DETAY.html"><code>MLYMUH_DAGITIM_DETAY</code></a></p>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MM_DAGITIM_YEVMIYE table: Journal entries of an expense allocation | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table MM_DAGITIM_YEVMIYE: Journal entries of an expense allocation. Descriptions and types of its 7 fields: BLKODU, GIDER_TANIMI, HESAP_KODU.">
+<meta name="description" content="Akınsoft Wolvox table MM_DAGITIM_YEVMIYE: Journal entries of an expense allocation. Descriptions and types of its 10 fields: BLKODU, GIDER_TANIMI, HESAP_KODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MM_DAGITIM_YEVMIYE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MM_DAGITIM_YEVMIYE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MM_DAGITIM_YEVMIYE.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m12">Cost Accounting</a></nav>
 <h1><code>MM_DAGITIM_YEVMIYE</code> table</h1>
 <p>Journal entries of an expense allocation. Part of the Cost Accounting module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -28,6 +27,13 @@
 <tr><td><code>GIDER_TUTARI</code></td><td>Expense amount</td><td>double precision</td></tr>
 <tr><td><code>KALAN_TUTAR</code></td><td>Remaining amount</td><td>double precision</td></tr>
 <tr><td><code>GIDER_YANSIMA_HESKODU</code></td><td>Expense reflection account code</td><td>varchar (30)</td></tr>
+<tr><td><code>BLDNMKODU</code></td><td>Number of the linked record (<code>MM_DONEM.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>CKISIM_GIDER_TUTARI</code></td><td>Idle capacity expense amount</td><td>double precision</td></tr>
+<tr><td><code>CKISIM_GIDER_YANSIMA</code></td><td>Idle capacity expense reflection account</td><td>varchar (30)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLDNMKODU</code></td><td><a href="MM_DONEM.html"><code>MM_DONEM</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/13-maliyet.md#mm_dagitim_yevmiye">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

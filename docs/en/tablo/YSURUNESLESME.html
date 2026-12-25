@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>YSURUNESLESME table: Food delivery site item matching | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table YSURUNESLESME: Food delivery site item matching. Descriptions and types of its 6 fields: BLKODU, MENU, BLSTKODU, STOK_BIRIMI2.">
+<meta name="description" content="Akınsoft Wolvox table YSURUNESLESME: Food delivery site item matching. Descriptions and types of its 13 fields: BLKODU, MENU, BLSTKODU, STOK_BIRIMI2.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/YSURUNESLESME.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/YSURUNESLESME.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/YSURUNESLESME.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m16">Restaurant</a></nav>
 <h1><code>YSURUNESLESME</code> table</h1>
 <p>Food delivery site item matching. Part of the Restaurant module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -27,6 +26,13 @@
 <tr><td><code>STOK_BIRIMI2</code></td><td>Item second unit</td><td>varchar (15)</td></tr>
 <tr><td><code>BIRIM_ISLEM</code></td><td>Unit transaction</td><td>smallint</td></tr>
 <tr><td><code>BIRIM_KATSAYI</code></td><td>Unit factor</td><td>double precision</td></tr>
+<tr><td><code>REMOTEID</code></td><td>Identifier in the remote system</td><td>varchar (50)</td></tr>
+<tr><td><code>YSGUID</code></td><td>Yemeksepeti identifier</td><td>varchar (40)</td></tr>
+<tr><td><code>YSGUID2</code></td><td>Second Yemeksepeti identifier</td><td>varchar (40)</td></tr>
+<tr><td><code>YSGUID3</code></td><td>Third Yemeksepeti identifier</td><td>varchar (40)</td></tr>
+<tr><td><code>URUN_ERPTIPI</code></td><td>Product type in the program</td><td>smallint</td></tr>
+<tr><td><code>DETAY_BLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>DETAY_ACKBLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

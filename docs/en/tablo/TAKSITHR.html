@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TAKSITHR table: Instalment movements | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table TAKSITHR: Instalment movements. Descriptions and types of its 10 fields: BLKODU, TARIH, VADE, DOVIZ_BIRIMI, TUTAR, ACIKLAMA.">
+<meta name="description" content="Akınsoft Wolvox table TAKSITHR: Instalment movements. Descriptions and types of its 14 fields: BLKODU, TARIH, VADE, DOVIZ_BIRIMI, TUTAR, ACIKLAMA.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/TAKSITHR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/TAKSITHR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/TAKSITHR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m3">Customers and Vendors</a></nav>
 <h1><code>TAKSITHR</code> table</h1>
 <p>Instalment movements. Part of the Customers and Vendors module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -31,10 +30,15 @@
 <tr><td><code>BLCRKODU</code></td><td>Number of the linked record (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>ISLEMTURU</code></td><td>Transaction type</td><td>smallint</td></tr>
 <tr><td><code>IPTAL</code></td><td>Is cancelled?</td><td>smallint</td></tr>
+<tr><td><code>FAIZISLET</code></td><td>Option to charge interest</td><td>smallint</td></tr>
+<tr><td><code>ODEDI</code></td><td>Whether it was paid</td><td>smallint</td></tr>
+<tr><td><code>BLCRHRKODU</code></td><td>Number of the linked record (<code>CARIHR.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>ODEMETARIHI</code></td><td>Payment date</td><td>timestamp</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLCRHRKODU</code></td><td><a href="CARIHR.html"><code>CARIHR</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/04-cari.md#taksithr">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

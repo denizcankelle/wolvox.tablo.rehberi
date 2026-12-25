@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_PAKET table: Package (set) item definitions | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table STOK_PAKET: Package (set) item definitions. Descriptions and types of its 22 fields: BLKODU, PAKET_KODU, PAKET_ADI, KAYDEDEN.">
+<meta name="description" content="Akınsoft Wolvox table STOK_PAKET: Package (set) item definitions. Descriptions and types of its 23 fields: BLKODU, PAKET_KODU, PAKET_ADI, KAYDEDEN.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_PAKET.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_PAKET.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_PAKET.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m0">Item Cards</a></nav>
 <h1><code>STOK_PAKET</code> table</h1>
 <p>Package (set) item definitions. Part of the Item Cards module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -43,13 +42,14 @@
 <tr><td><code>GRUBU</code></td><td>Main group</td><td>varchar (35)</td></tr>
 <tr><td><code>ARA_GRUBU</code></td><td>Middle group</td><td>varchar (35)</td></tr>
 <tr><td><code>ALT_GRUBU</code></td><td>Sub group</td><td>varchar (35)</td></tr>
+<tr><td><code>ASORTI</code></td><td>Assortment option</td><td>smallint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="STOK_PAKET_DT.html"><code>STOK_PAKET_DT</code></a></p>
+<p><a href="STOK_PAKET_DT.html"><code>STOK_PAKET_DT</code></a>, <a href="FATURAHR.html"><code>FATURAHR</code></a>, <a href="IRSALIYEHR.html"><code>IRSALIYEHR</code></a>, <a href="SIPARISHR.html"><code>SIPARISHR</code></a>, <a href="TEKLIFHR.html"><code>TEKLIFHR</code></a>, <a href="SERVISHR.html"><code>SERVISHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/01-stok-kart.md#stok_paket">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

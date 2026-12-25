@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MRP_MAKINE_PERSONEL table: Staff working on a machine | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table MRP_MAKINE_PERSONEL: Staff working on a machine. Descriptions and types of its 5 fields: BLKODU, BLMASKODU, MAKINE_ADI, PERSONEL.">
+<meta name="description" content="Akınsoft Wolvox table MRP_MAKINE_PERSONEL: Staff working on a machine. Descriptions and types of its 9 fields: BLKODU, BLMASKODU, MAKINE_ADI, PERSONEL.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_MAKINE_PERSONEL.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_MAKINE_PERSONEL.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_MAKINE_PERSONEL.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m11">Production (MRP)</a></nav>
 <h1><code>MRP_MAKINE_PERSONEL</code> table</h1>
 <p>Staff working on a machine. Part of the Production (MRP) module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -26,6 +25,10 @@
 <tr><td><code>MAKINE_ADI</code></td><td>Machine name</td><td>varchar (30)</td></tr>
 <tr><td><code>PERSONEL</code></td><td>Staff</td><td>varchar (45)</td></tr>
 <tr><td><code>VARSAYILAN</code></td><td>Is the default?</td><td>smallint</td></tr>
+<tr><td><code>BLPERSKODU</code></td><td>Number of the employee record</td><td>bigint</td></tr>
+<tr><td><code>ORAN_ISYAPMA</code></td><td>Work rate</td><td>double precision</td></tr>
+<tr><td><code>ORAN_OGRENME</code></td><td>Learning rate</td><td>double precision</td></tr>
+<tr><td><code>ORAN_PERFORMANS</code></td><td>Performance rate</td><td>double precision</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

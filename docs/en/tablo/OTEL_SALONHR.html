@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_SALONHR table: Hall usage movements | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table OTEL_SALONHR: Hall usage movements. Descriptions and types of its 7 fields: BLKODU, BLSALONKODU, FIYATI, SAATLIK_CALISTIR.">
+<meta name="description" content="Akınsoft Wolvox table OTEL_SALONHR: Hall usage movements. Descriptions and types of its 10 fields: BLKODU, BLSALONKODU, FIYATI, SAATLIK_CALISTIR.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_SALONHR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_SALONHR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_SALONHR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m17">Hotel</a></nav>
 <h1><code>OTEL_SALONHR</code> table</h1>
 <p>Hall usage movements. Part of the Hotel module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -28,10 +27,14 @@
 <tr><td><code>BASLAMA_TARIHI</code></td><td>Start date</td><td>timestamp</td></tr>
 <tr><td><code>BITIS_TARIHI</code></td><td>End date</td><td>timestamp</td></tr>
 <tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (500)</td></tr>
+<tr><td><code>BLETKINLIKKODU</code></td><td>Number of the linked record (<code>OTEL_ETKINLIK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLOTURMADUZENI</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLFIYATKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLSALONKODU</code></td><td><a href="OTEL_SALON.html"><code>OTEL_SALON</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLETKINLIKKODU</code></td><td><a href="OTEL_ETKINLIK.html"><code>OTEL_ETKINLIK</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/18-otel.md#otel_salonhr">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DEGISIM_LOG table: Record change log | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table DEGISIM_LOG: Record change log. Descriptions and types of its 5 fields: BLKODU, TARIHI, TABLO_ADI, BLMASKODU, KULLANICI.">
+<meta name="description" content="Akınsoft Wolvox table DEGISIM_LOG: Record change log. Descriptions and types of its 8 fields: BLKODU, TARIHI, TABLO_ADI, BLMASKODU, KULLANICI, DEGISIM_LOGU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/DEGISIM_LOG.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/DEGISIM_LOG.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/DEGISIM_LOG.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m18">System and Settings</a></nav>
 <h1><code>DEGISIM_LOG</code> table</h1>
 <p>Record change log. Part of the System and Settings module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -26,6 +25,9 @@
 <tr><td><code>TABLO_ADI</code></td><td>Table name</td><td>varchar (32)</td></tr>
 <tr><td><code>BLMASKODU</code></td><td>Number of the parent record</td><td>bigint</td></tr>
 <tr><td><code>KULLANICI</code></td><td>User</td><td>varchar (20)</td></tr>
+<tr><td><code>DEGISIM_LOGU</code></td><td>Change log</td><td>blob</td></tr>
+<tr><td><code>MAKINE_ID</code></td><td>Computer identifier</td><td>varchar (25)</td></tr>
+<tr><td><code>UYGULAMA</code></td><td>Application</td><td>varchar (50)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/19-sistem.md#degisim_log">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

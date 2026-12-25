@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SIPARISHR table: Order lines | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table SIPARISHR: Order lines. Descriptions and types of its 103 fields: BLKODU, BLMASKODU, BLSTKODU, STOKKODU, STOK_ADI, BIRIMI.">
+<meta name="description" content="Akınsoft Wolvox table SIPARISHR: Order lines. Descriptions and types of its 109 fields: BLKODU, BLMASKODU, BLSTKODU, STOKKODU, STOK_ADI, BIRIMI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SIPARISHR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SIPARISHR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SIPARISHR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m8">Orders and Quotations</a></nav>
 <h1><code>SIPARISHR</code> table</h1>
 <p>Order lines. Part of the Orders and Quotations module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -124,6 +123,12 @@
 <tr><td><code>TEVKIFAT_KODU</code></td><td>VAT withholding code</td><td>varchar (4)</td></tr>
 <tr><td><code>VARYANT_KODU</code></td><td>Variant code</td><td>varchar (50)</td></tr>
 <tr><td><code>VARYANT_ACIKLAMA</code></td><td>Variant description</td><td>varchar (200)</td></tr>
+<tr><td><code>PAZ_URUN_BF</code></td><td>Salesperson unit price of the product</td><td>double precision</td></tr>
+<tr><td><code>BLEKOZELLIK_KODU</code></td><td>Meaning not known</td><td>bigint</td></tr>
+<tr><td><code>BLBURTKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>DEPOZITO_BLSTKODU</code></td><td>Number of the linked record (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>DEPOZITO_BLMASTERKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLPAKETKODU</code></td><td>Number of the linked record (<code>STOK_PAKET.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -132,7 +137,11 @@
 <tr><td><code>BLHZMKODU</code></td><td><a href="HIZMET.html"><code>HIZMET</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLMRPEMIRKODU</code></td><td><a href="MRP_EMIRLERI.html"><code>MRP_EMIRLERI</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLITHALATKODU</code></td><td><a href="ITHALAT.html"><code>ITHALAT</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>DEPOZITO_BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLPAKETKODU</code></td><td><a href="STOK_PAKET.html"><code>STOK_PAKET</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="BASIT_URETIM.html"><code>BASIT_URETIM</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/09-siparis.md#siparishr">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

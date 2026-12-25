@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>HHOURS_TANIM table: Happy hour definitions | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table HHOURS_TANIM: Happy hour definitions. Descriptions and types of its 37 fields: BLKODU, TANIMI, HESAP, TURU, DURUMU, BSL_TARIHI.">
+<meta name="description" content="Akınsoft Wolvox table HHOURS_TANIM: Happy hour definitions. Descriptions and types of its 46 fields: BLKODU, TANIMI, HESAP, TURU, DURUMU, BSL_TARIHI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/HHOURS_TANIM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/HHOURS_TANIM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/HHOURS_TANIM.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m16">Restaurant</a></nav>
 <h1><code>HHOURS_TANIM</code> table</h1>
 <p>Happy hour definitions. Part of the Restaurant module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -58,7 +57,22 @@
 <tr><td><code>SAAT_PAZ_1</code></td><td>Sunday time 1</td><td>timestamp</td></tr>
 <tr><td><code>SAAT_PAZ_2</code></td><td>Sunday time 2</td><td>timestamp</td></tr>
 <tr><td><code>OFFLINE_GUID</code></td><td>Offline synchronisation ID</td><td>varchar (40)</td></tr>
+<tr><td><code>GECERLI_MASA_GRUPLAR</code></td><td>Table groups it applies to</td><td>blob</td></tr>
+<tr><td><code>GECERLI_MASALAR</code></td><td>Tables it applies to</td><td>blob</td></tr>
+<tr><td><code>CARI_BLKODU</code></td><td>Number of the linked record (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>HHOURS_BIRLESTIR</code></td><td>Option to combine happy hours</td><td>smallint</td></tr>
+<tr><td><code>CRON_FORMUL</code></td><td>Schedule formula (cron)</td><td>varchar (100)</td></tr>
+<tr><td><code>FISKOSUL_ANDOR</code></td><td>And/or link between slip conditions</td><td>smallint</td></tr>
+<tr><td><code>KAMPKOSUL_ANDOR</code></td><td>And/or link between campaign conditions</td><td>smallint</td></tr>
+<tr><td><code>KAMPKOSUL_TEKRARLI</code></td><td>Option to repeat the campaign condition</td><td>smallint</td></tr>
+<tr><td><code>KAMPKOSUL_MAXTEKRAR</code></td><td>Maximum repeats of the campaign condition</td><td>integer</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CARI_BLKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU *</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="HHOURS_HAREKET.html"><code>HHOURS_HAREKET</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/17-restoran.md#hhours_tanim">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

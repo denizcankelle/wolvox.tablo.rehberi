@@ -2,7 +2,7 @@
 
 # Akınsoft Wolvox Table Guide
 
-English reference for the Akınsoft Wolvox ERP 8 and 9 database (Firebird or SQL Server), split into modules. 374 tables and 5,218 fields with their types, descriptions, codes and relations.
+English reference for the Akınsoft Wolvox ERP 8 and 9 database (Firebird or SQL Server), split into modules. 389 tables and 7,166 fields with their types, descriptions, codes and relations.
 
 > **Note:** The descriptions were prepared with the help of AI. This is not official documentation and may contain mistakes. Most field descriptions were worked out from the field names. Check against your own database before use.
 
@@ -23,14 +23,14 @@ English reference for the Akınsoft Wolvox ERP 8 and 9 database (Firebird or SQL
 | [Orders and Quotations](modules/09-siparis.md) | 15 |
 | [Cash and Bank](modules/10-kasa-banka.md) | 22 |
 | [Cheques, Notes and Currency](modules/11-cek-doviz.md) | 7 |
-| [Production (MRP)](modules/12-uretim.md) | 40 |
+| [Production (MRP)](modules/12-uretim.md) | 41 |
 | [Cost Accounting](modules/13-maliyet.md) | 14 |
 | [Imports](modules/14-ithalat.md) | 5 |
 | [Technical Service](modules/15-servis.md) | 16 |
 | [Retail and Quick Sales](modules/16-perakende.md) | 17 |
-| [Restaurant](modules/17-restoran.md) | 29 |
-| [Hotel](modules/18-otel.md) | 57 |
-| [System and Settings](modules/19-sistem.md) | 17 |
+| [Restaurant](modules/17-restoran.md) | 30 |
+| [Hotel](modules/18-otel.md) | 66 |
+| [System and Settings](modules/19-sistem.md) | 21 |
 
 ## Other files
 
@@ -48,14 +48,14 @@ AI tools such as Claude can read table and field names straight from this guide:
 
 ## Reading notes
 
-- **Marks:** `*` means the table or field was seen in only one source; check it in your installation. Unmarked tables appear in at least two separate sources. In relationships, `*` means the link was worked out from the table name.
+- **Marks:** `*` means the table or field was seen in only one source; check it in your installation. Unmarked tables appear in at least two separate sources. In relationships, `*` means the link was worked out from the table or field name. Fields marked "Meaning not known" appear in the sources, but their meaning is unclear.
 - **Types** are Firebird types. SQL Server installations use their equivalents (such as `datetime` for `timestamp`).
 - **Not included:** temporary tables (starting with `PTMP_`), hotel settings tables and fields whose meaning is not clear from the name.
 - The sample queries only read data.
 
 ## How it was prepared
 
-Table, field and type names were read from the public field list of a demo database and compared with two MIT-licensed repositories that describe a separate Wolvox installation. The names were also compared with the column list of a Wolvox 9 installation. 373 tables appear in at least two sources. The descriptions were written for this guide. The reports were run on DuckDB with made-up data, not on a real Wolvox database, and the results were compared with values worked out by hand.
+Table, field and type names were read from the public field list of a demo database and compared with two MIT-licensed repositories that describe a separate Wolvox installation. The names were also compared with the column list of a Wolvox 9 installation. 386 tables appear in at least two sources. The descriptions were written for this guide. The reports were run on DuckDB with made-up data, not on a real Wolvox database, and the results were compared with values worked out by hand.
 
 ## Sources
 
@@ -63,7 +63,7 @@ Table, field and type names were read from the public field list of a demo datab
 - [Ozcelik-Anil/akinsofterp](https://github.com/Ozcelik-Anil/akinsofterp), MIT: main tables, naming rules and codes
 - [Birikim Teknoloji: sales report by price list](http://www.birikimteknoloji.com/index.php/kurumsal/ak%C4%B1nsoft-wolvox-efaturadestek-ear%C5%9Fiv-destek-eirsaliye-destek/110-wolvox-erp-program%C4%B1-fiyat-listesine-g%C3%B6re-sat%C4%B1%C5%9F-raporu.html) (in Turkish): names of the price list tables
 
-Only table, field and type names were taken from a public review of a demo database that has no licence stated. A public Wolvox 9 invoice integration project with no licence stated was used only to check that the names exist; no data or code was taken. No text was copied from Akınsoft documents.
+Only table, field and type names were taken from a public review of a demo database that has no licence stated. A public Wolvox 9 invoice integration project with no licence stated was used only for table, field and type names; no data or code was taken. No text was copied from Akınsoft documents.
 
 ## Contributing
 

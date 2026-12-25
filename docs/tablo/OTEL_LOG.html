@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_LOG tablosu: Otel işlem günlüğü | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox OTEL_LOG tablosu: Otel işlem günlüğü. 9 alanın Türkçe açıklaması ve tipi: BLKODU, KAYIT_TARIHI, ISLEM_YAPAN_KULLANICI, ISLEM_TURU, BILGI.">
+<meta name="description" content="Akınsoft Wolvox OTEL_LOG tablosu: Otel işlem günlüğü. 13 alanın Türkçe açıklaması ve tipi: BLKODU, KAYIT_TARIHI, ISLEM_YAPAN_KULLANICI, ISLEM_TURU, BILGI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_LOG.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_LOG.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_LOG.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m17">Otel</a></nav>
 <h1><code>OTEL_LOG</code> tablosu</h1>
 <p>Otel işlem günlüğü. Akınsoft Wolvox veritabanında, Otel modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -30,6 +29,14 @@
 <tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>ODA_ADI</code></td><td>Oda adı</td><td>varchar (25)</td></tr>
 <tr><td><code>ESKI_ODA_ADI</code></td><td>Eski oda adı *</td><td>varchar (25)</td></tr>
+<tr><td><code>PRIMARYKEY_VALUE</code></td><td>Kaydın birincil anahtar değeri</td><td>bigint</td></tr>
+<tr><td><code>BLREZKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_REZERVASYON.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>LOGTURU</code></td><td>Log türü</td><td>smallint</td></tr>
+<tr><td><code>TRS_ACIKLAMASI</code></td><td>Transfer açıklaması</td><td>varchar (250)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLREZKODU</code></td><td><a href="OTEL_REZERVASYON.html"><code>OTEL_REZERVASYON</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/18-otel.md#otel_log">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TEKLIF tablosu: Teklif başlıkları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox TEKLIF tablosu: Teklif başlıkları. 116 alanın Türkçe açıklaması ve tipi: BLKODU, TEKLIF_TURU, BLCRKODU, CARIKODU, TICARI_UNVANI, ADI_SOYADI.">
+<meta name="description" content="Akınsoft Wolvox TEKLIF tablosu: Teklif başlıkları. 125 alanın Türkçe açıklaması ve tipi: BLKODU, TEKLIF_TURU, BLCRKODU, CARIKODU, TICARI_UNVANI, ADI_SOYADI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/TEKLIF.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/TEKLIF.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/TEKLIF.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m8">Sipariş ve Teklif</a></nav>
 <h1><code>TEKLIF</code> tablosu</h1>
 <p>Teklif başlıkları. Akınsoft Wolvox veritabanında, Sipariş ve Teklif modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -137,6 +136,15 @@
 <tr><td><code>TEVKIFAT_LIMIT_KULLAN</code></td><td>Tevkifat alt sınırı uygulansın mı?</td><td>smallint</td></tr>
 <tr><td><code>HESAPLANAN_KDV_KPB</code></td><td>Hesaplanan KDV (yerel para)</td><td>double precision</td></tr>
 <tr><td><code>HESAPLANAN_KDV_DVZ</code></td><td>Hesaplanan KDV (döviz)</td><td>double precision</td></tr>
+<tr><td><code>MUH_EVRAK_TARIHI</code></td><td>Muhasebe evrak tarihi</td><td>timestamp</td></tr>
+<tr><td><code>TEKLIF_BILGISI</code></td><td>Teklif bilgisi</td><td>blob</td></tr>
+<tr><td><code>E_ID</code></td><td>Elektronik teklif kimliği</td><td>varchar (32)</td></tr>
+<tr><td><code>E_CEVAP_TARIHI</code></td><td>Elektronik cevabın tarihi</td><td>timestamp</td></tr>
+<tr><td><code>E_CEVAP_HAZIRLAYAN</code></td><td>Elektronik cevabı hazırlayan</td><td>varchar (40)</td></tr>
+<tr><td><code>SEVK_BLKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>OZELALANTANIM_4</code></td><td>4. özel alan *</td><td>varchar (40)</td></tr>
+<tr><td><code>OZELALANTANIM_6</code></td><td>6. özel alan *</td><td>varchar (40)</td></tr>
+<tr><td><code>OZELALANTANIM_8</code></td><td>8. özel alan *</td><td>varchar (40)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

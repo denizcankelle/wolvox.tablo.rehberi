@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_EK_DETAY tablosu: Stok kartının ek bilgileri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox STOK_EK_DETAY tablosu: Stok kartının ek bilgileri. 9 alanın Türkçe açıklaması ve tipi: BLKODU, SEVIYE, TANIMI, ACIKLAMA, STOK_TIPI.">
+<meta name="description" content="Akınsoft Wolvox STOK_EK_DETAY tablosu: Stok kartının ek bilgileri. 16 alanın Türkçe açıklaması ve tipi: BLKODU, SEVIYE, TANIMI, ACIKLAMA, STOK_TIPI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_EK_DETAY.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_EK_DETAY.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_EK_DETAY.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m0">Stok Kartları</a></nav>
 <h1><code>STOK_EK_DETAY</code> tablosu</h1>
 <p>Stok kartının ek bilgileri. Akınsoft Wolvox veritabanında, Stok Kartları modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -30,6 +29,17 @@
 <tr><td><code>FARK_TUTARI</code></td><td>Fark tutarı</td><td>double precision</td></tr>
 <tr><td><code>HESAP</code></td><td>Hesap</td><td>varchar (4)</td></tr>
 <tr><td><code>STOK_FIYAT_NO</code></td><td>Stok fiyat numarası</td><td>varchar (4)</td></tr>
+<tr><td><code>BLPARENTKODU</code></td><td>Üst kaydın numarası</td><td>bigint</td></tr>
+<tr><td><code>VARS_BLSTKODU</code></td><td>Bağlı kaydın numarası (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>STOK_FILTRE</code></td><td>Stok filtresi</td><td>blob</td></tr>
+<tr><td><code>BLFIRST_PARENTKODU</code></td><td>Açıklaması bilinmiyor</td><td>bigint</td></tr>
+<tr><td><code>VARS_STOKKODU</code></td><td>Varsayılan stok kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>ZORUNLU_TANIM</code></td><td>Zorunlu tanım seçeneği</td><td>smallint</td></tr>
+<tr><td><code>MRP_MIKTAR_GUNCELLENSIN</code></td><td>Üretimde miktarı güncelleme seçeneği</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>VARS_BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/01-stok-kart.md#stok_ek_detay">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_SANTRAL table: Switchboard call records | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table OTEL_SANTRAL: Switchboard call records. Descriptions and types of its 9 fields: BLKODU, TIPI, BASLAMA_ZAMANI, BITIS_ZAMANI, NUMARA.">
+<meta name="description" content="Akınsoft Wolvox table OTEL_SANTRAL: Switchboard call records. Descriptions and types of its 17 fields: BLKODU, TIPI, BASLAMA_ZAMANI, BITIS_ZAMANI, NUMARA.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_SANTRAL.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_SANTRAL.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_SANTRAL.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m17">Hotel</a></nav>
 <h1><code>OTEL_SANTRAL</code> table</h1>
 <p>Switchboard call records. Part of the Hotel module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -30,6 +29,14 @@
 <tr><td><code>KAYDEDEN</code></td><td>User who created the record</td><td>varchar (20)</td></tr>
 <tr><td><code>ISLENDI</code></td><td>Has it been processed?</td><td>smallint</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
+<tr><td><code>KAYITNO</code></td><td>Record number</td><td>varchar (5)</td></tr>
+<tr><td><code>TOPLAMSURE</code></td><td>Total duration</td><td>integer</td></tr>
+<tr><td><code>DAHILI1</code></td><td>Extension number 1</td><td>varchar (10)</td></tr>
+<tr><td><code>DAHILI2</code></td><td>Extension number 2</td><td>varchar (10)</td></tr>
+<tr><td><code>HAT</code></td><td>Line</td><td>varchar (3)</td></tr>
+<tr><td><code>KONTUR</code></td><td>Call units</td><td>integer</td></tr>
+<tr><td><code>TOPLAMUCRET</code></td><td>Total charge</td><td>double precision</td></tr>
+<tr><td><code>ODANO</code></td><td>Room number</td><td>varchar (25)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

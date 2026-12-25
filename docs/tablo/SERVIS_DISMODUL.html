@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SERVIS_DISMODUL tablosu: Servis fişinin dış modül bağlantıları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox SERVIS_DISMODUL tablosu: Servis fişinin dış modül bağlantıları. 5 alanın Türkçe açıklaması ve tipi: BLKODU, MODUL, TARIHI, EVRAK_NO.">
+<meta name="description" content="Akınsoft Wolvox SERVIS_DISMODUL tablosu: Servis fişinin dış modül bağlantıları. 7 alanın Türkçe açıklaması ve tipi: BLKODU, MODUL, TARIHI, EVRAK_NO.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SERVIS_DISMODUL.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SERVIS_DISMODUL.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SERVIS_DISMODUL.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m14">Teknik Servis</a></nav>
 <h1><code>SERVIS_DISMODUL</code> tablosu</h1>
 <p>Servis fişinin dış modül bağlantıları. Akınsoft Wolvox veritabanında, Teknik Servis modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -26,6 +25,12 @@
 <tr><td><code>TARIHI</code></td><td>Tarih</td><td>timestamp</td></tr>
 <tr><td><code>EVRAK_NO</code></td><td>Evrak numarası</td><td>varchar (30)</td></tr>
 <tr><td><code>MODUL_ADI</code></td><td>Modül adı</td><td>varchar (20)</td></tr>
+<tr><td><code>BLSRVKODU</code></td><td>Bağlı kaydın numarası (<code>SERVIS.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLDMKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLSRVKODU</code></td><td><a href="SERVIS.html"><code>SERVIS</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/15-servis.md#servis_dismodul">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

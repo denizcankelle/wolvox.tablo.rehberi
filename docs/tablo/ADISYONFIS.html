@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ADISYONFIS tablosu: Adisyon fişleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox ADISYONFIS tablosu: Adisyon fişleri. 40 alanın Türkçe açıklaması ve tipi: BLKODU, MASAADI, ADISYONNO, BLCRKODU, DURUMU, ACILISTARIHI.">
+<meta name="description" content="Akınsoft Wolvox ADISYONFIS tablosu: Adisyon fişleri. 101 alanın Türkçe açıklaması ve tipi: BLKODU, MASAADI, ADISYONNO, BLCRKODU, DURUMU, ACILISTARIHI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYONFIS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYONFIS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ADISYONFIS.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m16">Restoran (Adisyon)</a></nav>
 <h1><code>ADISYONFIS</code> tablosu</h1>
 <p>Adisyon fişleri. Akınsoft Wolvox veritabanında, Restoran (Adisyon) modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -61,15 +60,78 @@
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
 <tr><td><code>MASATIPI</code></td><td>Masa tipi</td><td>smallint</td></tr>
 <tr><td><code>OZELKODU2</code></td><td>Özel kod 2</td><td>varchar (100)</td></tr>
+<tr><td><code>BLGRKODU</code></td><td>Bağlı grup kaydının numarası</td><td>bigint</td></tr>
+<tr><td><code>ALARMTARIH</code></td><td>Alarm zamanı</td><td>timestamp</td></tr>
+<tr><td><code>INDIRIMVAR</code></td><td>İndirim olma durumu</td><td>smallint</td></tr>
+<tr><td><code>RESMIADISYONSONSATIR</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
+<tr><td><code>OTOMATIKEKSTRA</code></td><td>Otomatik ekstra tutarı</td><td>double precision</td></tr>
+<tr><td><code>KREDIKARTBLKODU</code></td><td>Bağlı kaydın numarası (<code>KREDILIKART.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>ADISYONNO_GORUNTU</code></td><td>Adisyon numarasının görünen biçimi</td><td>varchar (20)</td></tr>
+<tr><td><code>IPTALTOPLAM</code></td><td>İptal toplamı</td><td>double precision</td></tr>
+<tr><td><code>PAKETICDIS</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
+<tr><td><code>CARIGRUBU</code></td><td>Cari grubu</td><td>varchar (35)</td></tr>
+<tr><td><code>ADISYONNO_PRINT</code></td><td>Adisyon numarasının yazdırılan biçimi</td><td>varchar (20)</td></tr>
+<tr><td><code>IPTALTOPLAM_DVZ</code></td><td>İptal toplamı, döviz</td><td>double precision</td></tr>
+<tr><td><code>OTOMATIKEKSTRA_DVZ</code></td><td>Otomatik ekstra tutarı, döviz</td><td>double precision</td></tr>
+<tr><td><code>FISIACAN</code></td><td>Fişi açan</td><td>varchar (50)</td></tr>
+<tr><td><code>FISIKAPATAN</code></td><td>Fişi kapatan</td><td>varchar (50)</td></tr>
+<tr><td><code>ONCEKIMASAADI</code></td><td>Önceki masanın adı</td><td>varchar (20)</td></tr>
+<tr><td><code>AKTARIMZAMANI</code></td><td>Aktarım zamanı</td><td>timestamp</td></tr>
+<tr><td><code>PAKETODEMETIPI</code></td><td>Paket serviste ödeme tipi</td><td>smallint</td></tr>
+<tr><td><code>TSM_DURUMU</code></td><td>TSM durumu</td><td>smallint</td></tr>
+<tr><td><code>YSEPETI_DURUMU</code></td><td>Yemeksepeti durumu</td><td>smallint</td></tr>
+<tr><td><code>FISTIPIKODU</code></td><td>Bağlı kaydın numarası (<code>ADISYON_FISTIPI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>PRINTSESSIONID</code></td><td>Açıklaması bilinmiyor</td><td>bigint</td></tr>
+<tr><td><code>TSM_IDKODU</code></td><td>Açıklaması bilinmiyor</td><td>bigint</td></tr>
+<tr><td><code>TIPTOPLAMI</code></td><td>Bahşiş toplamı</td><td>double precision</td></tr>
+<tr><td><code>TIPTOPLAMI_DVZ</code></td><td>Bahşiş toplamı, döviz</td><td>double precision</td></tr>
+<tr><td><code>SON_YAZDIRMA_TARIHI</code></td><td>Son yazdırma zamanı</td><td>timestamp</td></tr>
+<tr><td><code>ONCEKI_TOPLAMTUTAR</code></td><td>Önceki toplam tutar</td><td>double precision</td></tr>
+<tr><td><code>KOMISYONTOPLAMI</code></td><td>Komisyon toplamı</td><td>double precision</td></tr>
+<tr><td><code>KOMISYONTOPLAMI_DVZ</code></td><td>Komisyon toplamı, döviz</td><td>double precision</td></tr>
+<tr><td><code>ONLINE_KOORDINAT</code></td><td>Çevrim içi siparişin koordinatı</td><td>varchar (50)</td></tr>
+<tr><td><code>GELAL_DURUM</code></td><td>Gel al durumu</td><td>smallint</td></tr>
+<tr><td><code>GETIR_DURUMU</code></td><td>Getir durumu</td><td>smallint</td></tr>
+<tr><td><code>GETIR_TIPI</code></td><td>Getir sipariş tipi</td><td>smallint</td></tr>
+<tr><td><code>GETIR_KURYETIPI</code></td><td>Getir kurye tipi</td><td>smallint</td></tr>
+<tr><td><code>ONLINE_ODEME</code></td><td>Çevrim içi ödeme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>MANUELEKSTRA</code></td><td>Elle eklenen ekstra tutarı</td><td>double precision</td></tr>
+<tr><td><code>MANUELEKSTRA_DVZ</code></td><td>Elle eklenen ekstra tutarı, döviz</td><td>double precision</td></tr>
+<tr><td><code>ERP_BELGE_TIPI</code></td><td>Programdaki belge tipi</td><td>smallint</td></tr>
+<tr><td><code>OTOMATIKEKSTRA_IPTAL</code></td><td>Otomatik ekstrayı iptal seçeneği</td><td>smallint</td></tr>
+<tr><td><code>GETIR_RESTORANID</code></td><td>Getir restoran kimliği</td><td>varchar (150)</td></tr>
+<tr><td><code>DISARDANEKSTRA</code></td><td>Dışarıdan gelen ekstra tutarı</td><td>double precision</td></tr>
+<tr><td><code>DISARDANEKSTRA_DVZ</code></td><td>Dışarıdan gelen ekstra tutarı, döviz</td><td>double precision</td></tr>
+<tr><td><code>INDIRIMACIKLAMA</code></td><td>İndirim açıklaması</td><td>varchar (400)</td></tr>
+<tr><td><code>REZZTA_CRID</code></td><td>Rezzta müşteri kimliği</td><td>varchar (16)</td></tr>
+<tr><td><code>REZZTA_PUAN</code></td><td>Rezzta puanı</td><td>double precision</td></tr>
+<tr><td><code>REZZTA_PUAN_KPB</code></td><td>Rezzta puanı, ana para birimi</td><td>double precision</td></tr>
+<tr><td><code>REZZTA_PUAN_SITE</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
+<tr><td><code>REZZTA_UYEID</code></td><td>Rezzta üye numarası</td><td>bigint</td></tr>
+<tr><td><code>SIRAMATIKNO</code></td><td>Sıramatik numarası</td><td>integer</td></tr>
+<tr><td><code>GETIR_SON_DURUM_TARIHI</code></td><td>Getir son durum zamanı</td><td>timestamp</td></tr>
+<tr><td><code>KIOSK_INVOICEID</code></td><td>Kiosk fatura kimliği</td><td>smallint</td></tr>
+<tr><td><code>KIOSK_INVOICENO</code></td><td>Kiosk fatura numarası</td><td>varchar (100)</td></tr>
+<tr><td><code>KIOSK_SALEUID</code></td><td>Kiosk satış kimliği</td><td>varchar (50)</td></tr>
+<tr><td><code>KIOSK_DOCUMENTNO</code></td><td>Kiosk belge numarası</td><td>varchar (50)</td></tr>
+<tr><td><code>ANDROIDPOS_ORDERNO</code></td><td>Android POS sipariş numarası</td><td>bigint</td></tr>
+<tr><td><code>ANDROIDPOS_ODEMELER</code></td><td>Android POS ödemeleri</td><td>blob</td></tr>
+<tr><td><code>KIOSK</code></td><td>Kiosk siparişi seçeneği</td><td>smallint</td></tr>
+<tr><td><code>TSMGUID</code></td><td>TSM kayıt kimliği</td><td>varchar (40)</td></tr>
+<tr><td><code>TSMSEND</code></td><td>TSM&#x27;ye gönderilme durumu</td><td>smallint</td></tr>
+<tr><td><code>HH_INDIRIM</code></td><td>Mutlu saat indirimi</td><td>double precision</td></tr>
+<tr><td><code>HH_INDIRIM_DVZ</code></td><td>Mutlu saat indirimi, döviz</td><td>double precision</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLFTKODU</code></td><td><a href="FATURA.html"><code>FATURA</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLRZVKODU</code></td><td><a href="ADISYON_REZERVASYON.html"><code>ADISYON_REZERVASYON</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>KREDIKARTBLKODU</code></td><td><a href="KREDILIKART.html"><code>KREDILIKART</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>FISTIPIKODU</code></td><td><a href="ADISYON_FISTIPI.html"><code>ADISYON_FISTIPI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="OKC_ANDROID_SATIS.html"><code>OKC_ANDROID_SATIS</code></a>, <a href="KREDILIKARTHR.html"><code>KREDILIKARTHR</code></a>, <a href="ADISYONHAREKET.html"><code>ADISYONHAREKET</code></a>, <a href="ADISYONODEME.html"><code>ADISYONODEME</code></a>, <a href="ADISYONODEMEHR.html"><code>ADISYONODEMEHR</code></a>, <a href="ADISYONCARIHR.html"><code>ADISYONCARIHR</code></a>, <a href="ADISYONHAREKETPRINT.html"><code>ADISYONHAREKETPRINT</code></a>, <a href="ADISYONMUTFAKPRINT.html"><code>ADISYONMUTFAKPRINT</code></a>, <a href="ADISYON_MUTFAK.html"><code>ADISYON_MUTFAK</code></a>, <a href="ADISYON_MUTFAK_MESAJ.html"><code>ADISYON_MUTFAK_MESAJ</code></a>, <a href="HHOURS_HAREKET.html"><code>HHOURS_HAREKET</code></a>, <a href="EADISYONHR.html"><code>EADISYONHR</code></a></p>
+<p><a href="OKC_ANDROID_SATIS.html"><code>OKC_ANDROID_SATIS</code></a>, <a href="KREDILIKARTHR.html"><code>KREDILIKARTHR</code></a>, <a href="ADISYONHAREKET.html"><code>ADISYONHAREKET</code></a>, <a href="ADISYONODEME.html"><code>ADISYONODEME</code></a>, <a href="ADISYONODEMEHR.html"><code>ADISYONODEMEHR</code></a>, <a href="ADISYONCARIHR.html"><code>ADISYONCARIHR</code></a>, <a href="ADISYONHAREKETPRINT.html"><code>ADISYONHAREKETPRINT</code></a>, <a href="ADISYONMUTFAKPRINT.html"><code>ADISYONMUTFAKPRINT</code></a>, <a href="ADISYON_MUTFAK.html"><code>ADISYON_MUTFAK</code></a>, <a href="ADISYON_MUTFAK_MESAJ.html"><code>ADISYON_MUTFAK_MESAJ</code></a>, <a href="HHOURS_HAREKET.html"><code>HHOURS_HAREKET</code></a>, <a href="EADISYONHR.html"><code>EADISYONHR</code></a>, <a href="TSMLOG.html"><code>TSMLOG</code></a>, <a href="OTEL_FOLIOHR.html"><code>OTEL_FOLIOHR</code></a>, <a href="OTEL_ADISYONHR.html"><code>OTEL_ADISYONHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/17-restoran.md#adisyonfis">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

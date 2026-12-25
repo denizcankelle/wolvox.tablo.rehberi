@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KULLANICI_OZELRAPOR table: Custom reports of a user | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table KULLANICI_OZELRAPOR: Custom reports of a user. Descriptions and types of its 6 fields: BLKODU, SURUM, KAYDEDEN, DEGISTIREN.">
+<meta name="description" content="Akınsoft Wolvox table KULLANICI_OZELRAPOR: Custom reports of a user. Descriptions and types of its 17 fields: BLKODU, SURUM, KAYDEDEN, DEGISTIREN.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/KULLANICI_OZELRAPOR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/KULLANICI_OZELRAPOR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/KULLANICI_OZELRAPOR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m18">System and Settings</a></nav>
 <h1><code>KULLANICI_OZELRAPOR</code> table</h1>
 <p>Custom reports of a user. Part of the System and Settings module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -27,6 +26,17 @@
 <tr><td><code>DEGISTIREN</code></td><td>User who last changed the record</td><td>varchar (20)</td></tr>
 <tr><td><code>KAYIT_TARIHI</code></td><td>Creation time</td><td>timestamp</td></tr>
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>DBINDEX</code></td><td>Database index</td><td>smallint</td></tr>
+<tr><td><code>RAPORADI</code></td><td>Report name</td><td>varchar (100)</td></tr>
+<tr><td><code>PRGKODU</code></td><td>Program code</td><td>varchar (20)</td></tr>
+<tr><td><code>SQL</code></td><td>SQL query</td><td>blob</td></tr>
+<tr><td><code>PARAMS</code></td><td>Parameters</td><td>blob</td></tr>
+<tr><td><code>PARAMSTYPE</code></td><td>Parameter types</td><td>blob</td></tr>
+<tr><td><code>ONCALCFIELDS</code></td><td>Meaning not known</td><td>blob</td></tr>
+<tr><td><code>ONGETCELLPARAMS</code></td><td>Meaning not known</td><td>blob</td></tr>
+<tr><td><code>GRIDDBLCLICK</code></td><td>Meaning not known</td><td>blob</td></tr>
+<tr><td><code>YETKILER</code></td><td>Permissions</td><td>blob</td></tr>
+<tr><td><code>PSSCRIPT</code></td><td>Meaning not known</td><td>smallint</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/19-sistem.md#kullanici_ozelrapor">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

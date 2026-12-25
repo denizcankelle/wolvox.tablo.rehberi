@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SERI_NO table: Serial numbers | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table SERI_NO: Serial numbers. Descriptions and types of its 28 fields: BLKODU, BLSTKODU, BLFHKODU, ISLEM_TURU, SERINO, ANA_SERINO.">
+<meta name="description" content="Akınsoft Wolvox table SERI_NO: Serial numbers. Descriptions and types of its 41 fields: BLKODU, BLSTKODU, BLFHKODU, ISLEM_TURU, SERINO, ANA_SERINO.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SERI_NO.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SERI_NO.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SERI_NO.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m1">Stock Movements and Warehouses</a></nav>
 <h1><code>SERI_NO</code> table</h1>
 <p>Serial numbers. Part of the Stock Movements and Warehouses module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -49,12 +48,26 @@
 <tr><td><code>SON_KULLANMA_TARIHI</code></td><td>Expiry date</td><td>timestamp</td></tr>
 <tr><td><code>KAYIT_TARIHI</code></td><td>Creation time</td><td>timestamp</td></tr>
 <tr><td><code>URETIM_TARIHI</code></td><td>Production date</td><td>timestamp</td></tr>
+<tr><td><code>GARANTIDE</code></td><td>Whether it is at warranty service</td><td>smallint</td></tr>
+<tr><td><code>GARANTIYE_GIDIS</code></td><td>Date sent to warranty service</td><td>timestamp</td></tr>
+<tr><td><code>GARANTIDEN_DONUS</code></td><td>Date returned from warranty service</td><td>timestamp</td></tr>
+<tr><td><code>GARANTIDEN_DEGISTI</code></td><td>Whether it was replaced under warranty</td><td>smallint</td></tr>
+<tr><td><code>GARANTI_BLCRKODU</code></td><td>Number of the linked record (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>IZLEME_TIPI</code></td><td>Tracking type</td><td>smallint</td></tr>
+<tr><td><code>MLY_KPB_FIYATI</code></td><td>Cost price in the main currency</td><td>double precision</td></tr>
+<tr><td><code>MLY_KPB_EK_MALIYET</code></td><td>Additional cost in the main currency</td><td>double precision</td></tr>
+<tr><td><code>MLY_DOVIZ_FIYATI</code></td><td>Cost price in foreign currency</td><td>double precision</td></tr>
+<tr><td><code>MLY_DOVIZ_BIRIMI</code></td><td>Currency of the cost</td><td>varchar (6)</td></tr>
+<tr><td><code>MLY_DOVIZ_KULLAN</code></td><td>Option to use foreign currency for the cost</td><td>smallint</td></tr>
+<tr><td><code>MLY_DOVIZ_HES_ISLE</code></td><td>Option to post the cost to the foreign currency account</td><td>smallint</td></tr>
+<tr><td><code>MLY_DOVIZ_EK_MALIYET</code></td><td>Additional cost in foreign currency</td><td>double precision</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLFHKODU</code></td><td><a href="FATURAHR.html"><code>FATURAHR</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLSHKODU</code></td><td><a href="STOKHR.html"><code>STOKHR</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>GARANTI_BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/02-stok-hareket.md#seri_no">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

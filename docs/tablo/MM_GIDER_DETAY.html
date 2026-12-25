@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MM_GIDER_DETAY tablosu: Maliyet merkezi giderinin satırları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox MM_GIDER_DETAY tablosu: Maliyet merkezi giderinin satırları. 4 alanın Türkçe açıklaması ve tipi: BLKODU, HESAP_KODU, HESAP_ADI.">
+<meta name="description" content="Akınsoft Wolvox MM_GIDER_DETAY tablosu: Maliyet merkezi giderinin satırları. 8 alanın Türkçe açıklaması ve tipi: BLKODU, HESAP_KODU, HESAP_ADI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MM_GIDER_DETAY.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MM_GIDER_DETAY.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MM_GIDER_DETAY.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m12">Maliyet Muhasebesi</a></nav>
 <h1><code>MM_GIDER_DETAY</code> tablosu</h1>
 <p>Maliyet merkezi giderinin satırları. Akınsoft Wolvox veritabanında, Maliyet Muhasebesi modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -25,6 +24,14 @@
 <tr><td><code>HESAP_KODU</code></td><td>Hesap kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>HESAP_ADI</code></td><td>Hesap adı</td><td>varchar (250)</td></tr>
 <tr><td><code>GIDER_YANSIMA_HESKODU</code></td><td>Gider yansıtma hesap kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>BLGDKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLDNMKODU</code></td><td>Bağlı kaydın numarası (<code>MM_DONEM.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>CKISIM_GIDER_YANSIMA</code></td><td>Çalışmayan kısım gider yansıtma hesabı</td><td>varchar (30)</td></tr>
+<tr><td><code>MRP_MALIYET_ESLESME</code></td><td>Üretim maliyeti eşleştirmesi</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLDNMKODU</code></td><td><a href="MM_DONEM.html"><code>MM_DONEM</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/13-maliyet.md#mm_gider_detay">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

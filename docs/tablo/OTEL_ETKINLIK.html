@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_ETKINLIK tablosu: Etkinlikler | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox OTEL_ETKINLIK tablosu: Etkinlikler. 16 alanın Türkçe açıklaması ve tipi: BLKODU, AKTIF, BLACENTAKODU, BASLANGIC_TARIHI, BITIS_TARIHI.">
+<meta name="description" content="Akınsoft Wolvox OTEL_ETKINLIK tablosu: Etkinlikler. 31 alanın Türkçe açıklaması ve tipi: BLKODU, AKTIF, BLACENTAKODU, BASLANGIC_TARIHI, BITIS_TARIHI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_ETKINLIK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_ETKINLIK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_ETKINLIK.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m17">Otel</a></nav>
 <h1><code>OTEL_ETKINLIK</code> tablosu</h1>
 <p>Etkinlikler. Akınsoft Wolvox veritabanında, Otel modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -37,11 +36,30 @@
 <tr><td><code>DEGISTIREN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (20)</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (500)</td></tr>
+<tr><td><code>BLMUSKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_MUSTERI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLKONTAKMUSKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLPERKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_PERSONEL.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLPAZAR_SGMKODU</code></td><td>Açıklaması bilinmiyor</td><td>bigint</td></tr>
+<tr><td><code>BLKAYNAKKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLSTATUSKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>KATILIM_SAYISI</code></td><td>Katılımcı sayısı</td><td>integer</td></tr>
+<tr><td><code>OPSIYON_TARIHI</code></td><td>Opsiyon tarihi</td><td>timestamp</td></tr>
+<tr><td><code>KONTRAT_TARIHI</code></td><td>Kontrat tarihi</td><td>timestamp</td></tr>
+<tr><td><code>KESIN_TARIH</code></td><td>Kesinleşme tarihi</td><td>timestamp</td></tr>
+<tr><td><code>BLETKTIPKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>KONTROL_EDILDI</code></td><td>Kontrol edilme durumu</td><td>smallint</td></tr>
+<tr><td><code>KONTRAT_NUMARASI</code></td><td>Kontrat numarası</td><td>varchar (40)</td></tr>
+<tr><td><code>TAMAMLANDI</code></td><td>Tamamlanma durumu</td><td>smallint</td></tr>
+<tr><td><code>BANKET_ADI_SOYADI</code></td><td>Banket sorumlusunun adı soyadı</td><td>varchar (101)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLACENTAKODU</code></td><td><a href="OTEL_ACENTA.html"><code>OTEL_ACENTA</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLMUSKODU</code></td><td><a href="OTEL_MUSTERI.html"><code>OTEL_MUSTERI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLPERKODU</code></td><td><a href="OTEL_PERSONEL.html"><code>OTEL_PERSONEL</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="OTEL_SALONHR.html"><code>OTEL_SALONHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/18-otel.md#otel_etkinlik">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

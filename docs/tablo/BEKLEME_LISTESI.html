@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BEKLEME_LISTESI tablosu: Beklemeye alınan belgeler | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox BEKLEME_LISTESI tablosu: Beklemeye alınan belgeler. 16 alanın Türkçe açıklaması ve tipi: BLKODU, KAYDEDEN, CARIKODU, FATURA_NO, UNVANI.">
+<meta name="description" content="Akınsoft Wolvox BEKLEME_LISTESI tablosu: Beklemeye alınan belgeler. 22 alanın Türkçe açıklaması ve tipi: BLKODU, KAYDEDEN, CARIKODU, FATURA_NO, UNVANI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BEKLEME_LISTESI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BEKLEME_LISTESI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BEKLEME_LISTESI.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m5">Fatura</a></nav>
 <h1><code>BEKLEME_LISTESI</code> tablosu</h1>
 <p>Beklemeye alınan belgeler. Akınsoft Wolvox veritabanında, Fatura modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -37,6 +36,12 @@
 <tr><td><code>OFFLINE_DURUM</code></td><td>Çevrimdışı eşitleme durumu</td><td>smallint</td></tr>
 <tr><td><code>ISLEM_TURU</code></td><td>İşlem türü</td><td>smallint</td></tr>
 <tr><td><code>DOVIZ_BIRIMI</code></td><td>Döviz birimi</td><td>varchar (4)</td></tr>
+<tr><td><code>BEKLEME_ADI</code></td><td>Bekleyen kaydın adı</td><td>varchar (100)</td></tr>
+<tr><td><code>FIS_NOTU</code></td><td>Fişin notu</td><td>varchar (500)</td></tr>
+<tr><td><code>DATASET</code></td><td>Bekleyen belgenin verisi</td><td>blob</td></tr>
+<tr><td><code>FAT_TARIHI</code></td><td>Fatura tarihi</td><td>timestamp</td></tr>
+<tr><td><code>DEGISIM_DURUMU</code></td><td>Değişim durumu</td><td>smallint</td></tr>
+<tr><td><code>ODEME_BLOB</code></td><td>Ödeme verisi</td><td>blob</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/06-fatura.md#bekleme_listesi">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

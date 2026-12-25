@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FATURA_KESINTI_TANIM tablosu: Fatura kesinti tanımları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox FATURA_KESINTI_TANIM tablosu: Fatura kesinti tanımları. 7 alanın Türkçe açıklaması ve tipi: BLKODU, TANIMI, KESINTI_ORANI.">
+<meta name="description" content="Akınsoft Wolvox FATURA_KESINTI_TANIM tablosu: Fatura kesinti tanımları. 17 alanın Türkçe açıklaması ve tipi: BLKODU, TANIMI, KESINTI_ORANI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/FATURA_KESINTI_TANIM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/FATURA_KESINTI_TANIM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/FATURA_KESINTI_TANIM.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m5">Fatura</a></nav>
 <h1><code>FATURA_KESINTI_TANIM</code> tablosu</h1>
 <p>Fatura kesinti tanımları. Akınsoft Wolvox veritabanında, Fatura modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -28,6 +27,16 @@
 <tr><td><code>MUHKODU_ALIS</code></td><td>Alış muhasebe hesap kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>MUHKODU_SATIS</code></td><td>Satış muhasebe hesap kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>BLFORMULKODU</code></td><td>Bağlı kaydın numarası (<code>ENBOY_FORMUL_TANIM.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>KAYNAK_FIYAT_FIELD</code></td><td>Kaynak fiyat alanı</td><td>varchar (30)</td></tr>
+<tr><td><code>KAYNAK_FIYAT_FIELD_DISP</code></td><td>Kaynak fiyat alanının görünen adı</td><td>varchar (30)</td></tr>
+<tr><td><code>KAYNAK_FIYAT_FIELD_1</code></td><td>1. kaynak fiyat alanı</td><td>varchar (30)</td></tr>
+<tr><td><code>KAYNAK_FIYAT_FIELD_2</code></td><td>2. kaynak fiyat alanı</td><td>varchar (30)</td></tr>
+<tr><td><code>KAYNAK_FIYAT_FIELD_3</code></td><td>3. kaynak fiyat alanı</td><td>varchar (30)</td></tr>
+<tr><td><code>INT_KESINTI_KODU</code></td><td>Kesintinin iç kodu</td><td>varchar (15)</td></tr>
+<tr><td><code>UST_SINIR</code></td><td>Üst sınır</td><td>double precision</td></tr>
+<tr><td><code>BYN_TURU</code></td><td>Beyanname türü</td><td>varchar (15)</td></tr>
+<tr><td><code>BYN_ALANI</code></td><td>Beyanname alanı</td><td>smallint</td></tr>
+<tr><td><code>BYN_ISLEM_TURU</code></td><td>Beyanname işlem türü</td><td>varchar (10)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

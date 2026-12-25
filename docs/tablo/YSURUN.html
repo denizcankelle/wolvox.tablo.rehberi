@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>YSURUN tablosu: Yemek sitesi ürünleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox YSURUN tablosu: Yemek sitesi ürünleri. 7 alanın Türkçe açıklaması ve tipi: BLKODU, TIPI, ADI, ACIKLAMA, SIRA, GUNLER.">
+<meta name="description" content="Akınsoft Wolvox YSURUN tablosu: Yemek sitesi ürünleri. 18 alanın Türkçe açıklaması ve tipi: BLKODU, TIPI, ADI, ACIKLAMA, SIRA, GUNLER.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/YSURUN.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/YSURUN.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/YSURUN.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m16">Restoran (Adisyon)</a></nav>
 <h1><code>YSURUN</code> tablosu</h1>
 <p>Yemek sitesi ürünleri. Akınsoft Wolvox veritabanında, Restoran (Adisyon) modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -28,6 +27,17 @@
 <tr><td><code>SIRA</code></td><td>Sıra</td><td>integer</td></tr>
 <tr><td><code>GUNLER</code></td><td>Günler</td><td>varchar (50)</td></tr>
 <tr><td><code>FIYATI</code></td><td>Fiyat</td><td>double precision</td></tr>
+<tr><td><code>REMOTEID</code></td><td>Uzak sistemdeki kimlik</td><td>varchar (50)</td></tr>
+<tr><td><code>BASSAAT</code></td><td>Başlangıç saati</td><td>varchar (5)</td></tr>
+<tr><td><code>BITSAAT</code></td><td>Bitiş saati</td><td>varchar (5)</td></tr>
+<tr><td><code>MINMIKTAR</code></td><td>En az miktar</td><td>double precision</td></tr>
+<tr><td><code>MAXMIKTAR</code></td><td>En çok miktar</td><td>double precision</td></tr>
+<tr><td><code>PRODUCTACTIVE</code></td><td>Ürünün aktiflik durumu</td><td>varchar (1)</td></tr>
+<tr><td><code>PRODUCTVARIANT</code></td><td>Ürünün seçenekli olma durumu</td><td>varchar (1)</td></tr>
+<tr><td><code>MENUTIPI</code></td><td>Menü tipi</td><td>smallint</td></tr>
+<tr><td><code>YSGUID</code></td><td>Yemeksepeti kimliği</td><td>varchar (40)</td></tr>
+<tr><td><code>YSREFERENCEGUID</code></td><td>Yemeksepeti referans kimliği</td><td>varchar (50)</td></tr>
+<tr><td><code>YSREFERENCEGUID2</code></td><td>İkinci Yemeksepeti referans kimliği</td><td>varchar (50)</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="YSURUNDETAY.html"><code>YSURUNDETAY</code></a></p>

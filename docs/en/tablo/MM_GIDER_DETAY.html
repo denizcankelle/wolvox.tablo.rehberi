@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MM_GIDER_DETAY table: Lines of a cost centre expense | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table MM_GIDER_DETAY: Lines of a cost centre expense. Descriptions and types of its 4 fields: BLKODU, HESAP_KODU, HESAP_ADI.">
+<meta name="description" content="Akınsoft Wolvox table MM_GIDER_DETAY: Lines of a cost centre expense. Descriptions and types of its 8 fields: BLKODU, HESAP_KODU, HESAP_ADI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MM_GIDER_DETAY.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MM_GIDER_DETAY.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MM_GIDER_DETAY.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m12">Cost Accounting</a></nav>
 <h1><code>MM_GIDER_DETAY</code> table</h1>
 <p>Lines of a cost centre expense. Part of the Cost Accounting module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -25,6 +24,14 @@
 <tr><td><code>HESAP_KODU</code></td><td>Account code</td><td>varchar (30)</td></tr>
 <tr><td><code>HESAP_ADI</code></td><td>Account name</td><td>varchar (250)</td></tr>
 <tr><td><code>GIDER_YANSIMA_HESKODU</code></td><td>Expense reflection account code</td><td>varchar (30)</td></tr>
+<tr><td><code>BLGDKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLDNMKODU</code></td><td>Number of the linked record (<code>MM_DONEM.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>CKISIM_GIDER_YANSIMA</code></td><td>Idle capacity expense reflection account</td><td>varchar (30)</td></tr>
+<tr><td><code>MRP_MALIYET_ESLESME</code></td><td>Production cost match</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLDNMKODU</code></td><td><a href="MM_DONEM.html"><code>MM_DONEM</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/13-maliyet.md#mm_gider_detay">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

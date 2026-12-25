@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_DONEM table: Price periods | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table OTEL_DONEM: Price periods. Descriptions and types of its 17 fields: BLKODU, BLTARIFEKODU, TANIMI, BASLANGIC, BITIS, ODATIPI.">
+<meta name="description" content="Akınsoft Wolvox table OTEL_DONEM: Price periods. Descriptions and types of its 56 fields: BLKODU, BLTARIFEKODU, TANIMI, BASLANGIC, BITIS, ODATIPI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_DONEM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_DONEM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_DONEM.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m17">Hotel</a></nav>
 <h1><code>OTEL_DONEM</code> table</h1>
 <p>Price periods. Part of the Hotel module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -38,11 +37,52 @@
 <tr><td><code>MIN_KISI</code></td><td>Minimum person</td><td>smallint</td></tr>
 <tr><td><code>MAX_KISI</code></td><td>Maximum person</td><td>smallint</td></tr>
 <tr><td><code>KDV_ORANI</code></td><td>VAT rate</td><td>double precision</td></tr>
+<tr><td><code>GECEKLIKUCRET_SNG</code></td><td>Nightly rate, single room</td><td>double precision</td></tr>
+<tr><td><code>GECEKLIKUCRET_DBL</code></td><td>Nightly rate, double room</td><td>double precision</td></tr>
+<tr><td><code>GECEKLIKUCRET_TRP</code></td><td>Nightly rate, triple room</td><td>double precision</td></tr>
+<tr><td><code>GECEKLIKUCRET_QUAD</code></td><td>Nightly rate, quadruple room</td><td>double precision</td></tr>
+<tr><td><code>GECEKLIKUCRET_EKYATAK</code></td><td>Nightly rate, extra bed</td><td>double precision</td></tr>
+<tr><td><code>KISIBASI_ODA</code></td><td>Per person or per room option</td><td>smallint</td></tr>
+<tr><td><code>FARK_BB</code></td><td>Board difference: bed and breakfast</td><td>double precision</td></tr>
+<tr><td><code>FARK_HB</code></td><td>Board difference: half board</td><td>double precision</td></tr>
+<tr><td><code>FARK_FB</code></td><td>Board difference: full board</td><td>double precision</td></tr>
+<tr><td><code>FARK_AI</code></td><td>Board difference: all inclusive</td><td>double precision</td></tr>
+<tr><td><code>FARK_UAI</code></td><td>Board difference: ultra all inclusive</td><td>double precision</td></tr>
+<tr><td><code>FARK_DIGER</code></td><td>Board difference: other board</td><td>double precision</td></tr>
+<tr><td><code>FARK_C1_BB</code></td><td>Board difference: child 1, bed and breakfast</td><td>double precision</td></tr>
+<tr><td><code>FARK_C1_HB</code></td><td>Board difference: child 1, half board</td><td>double precision</td></tr>
+<tr><td><code>FARK_C1_FB</code></td><td>Board difference: child 1, full board</td><td>double precision</td></tr>
+<tr><td><code>FARK_C1_AI</code></td><td>Board difference: child 1, all inclusive</td><td>double precision</td></tr>
+<tr><td><code>FARK_C1_UAI</code></td><td>Board difference: child 1, ultra all inclusive</td><td>double precision</td></tr>
+<tr><td><code>FARK_C1_DIGER</code></td><td>Board difference: child 1, other board</td><td>double precision</td></tr>
+<tr><td><code>FARK_C2_BB</code></td><td>Board difference: child 2, bed and breakfast</td><td>double precision</td></tr>
+<tr><td><code>FARK_C2_HB</code></td><td>Board difference: child 2, half board</td><td>double precision</td></tr>
+<tr><td><code>FARK_C2_FB</code></td><td>Board difference: child 2, full board</td><td>double precision</td></tr>
+<tr><td><code>FARK_C2_AI</code></td><td>Board difference: child 2, all inclusive</td><td>double precision</td></tr>
+<tr><td><code>FARK_C2_UAI</code></td><td>Board difference: child 2, ultra all inclusive</td><td>double precision</td></tr>
+<tr><td><code>FARK_C2_DIGER</code></td><td>Board difference: child 2, other board</td><td>double precision</td></tr>
+<tr><td><code>FARK_C3_BB</code></td><td>Board difference: child 3, bed and breakfast</td><td>double precision</td></tr>
+<tr><td><code>FARK_C3_HB</code></td><td>Board difference: child 3, half board</td><td>double precision</td></tr>
+<tr><td><code>FARK_C3_FB</code></td><td>Board difference: child 3, full board</td><td>double precision</td></tr>
+<tr><td><code>FARK_C3_AI</code></td><td>Board difference: child 3, all inclusive</td><td>double precision</td></tr>
+<tr><td><code>FARK_C3_UAI</code></td><td>Board difference: child 3, ultra all inclusive</td><td>double precision</td></tr>
+<tr><td><code>FARK_C3_DIGER</code></td><td>Board difference: child 3, other board</td><td>double precision</td></tr>
+<tr><td><code>REZ_BASLANGIC</code></td><td>Reservation start</td><td>timestamp</td></tr>
+<tr><td><code>REZ_BITIS</code></td><td>Reservation end</td><td>timestamp</td></tr>
+<tr><td><code>BLERRZDONEMI</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>KONTRATNO</code></td><td>Contract number</td><td>varchar (100)</td></tr>
+<tr><td><code>GIRIS_GUNLERI</code></td><td>Days when check-in is allowed</td><td>blob</td></tr>
+<tr><td><code>CIKIS_GUNLERI</code></td><td>Days when check-out is allowed</td><td>blob</td></tr>
+<tr><td><code>KONAKLAMA_GUNLERI</code></td><td>Stay days</td><td>blob</td></tr>
+<tr><td><code>KDV_EKLE</code></td><td>Option to add VAT</td><td>smallint</td></tr>
+<tr><td><code>KONTRAT_NOTU</code></td><td>Contract note</td><td>varchar (1000)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLTARIFEKODU</code></td><td><a href="OTEL_TARIFE.html"><code>OTEL_TARIFE</code></a></td><td>matches BLKODU</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="OTEL_ODAUCRETHR.html"><code>OTEL_ODAUCRETHR</code></a>, <a href="OTEL_AKSIYON.html"><code>OTEL_AKSIYON</code></a>, <a href="OTEL_DONEM_UCRET.html"><code>OTEL_DONEM_UCRET</code></a>, <a href="OTEL_DONEM_PAN_FARK.html"><code>OTEL_DONEM_PAN_FARK</code></a>, <a href="OTEL_DONEM_EXTRA_INDIRIM.html"><code>OTEL_DONEM_EXTRA_INDIRIM</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/18-otel.md#otel_donem">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

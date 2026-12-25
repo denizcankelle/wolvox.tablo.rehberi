@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_SIPARIS_LISTESI tablosu: Sipariş edilecek stokların listesi | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox STOK_SIPARIS_LISTESI tablosu: Sipariş edilecek stokların listesi. 17 alanın Türkçe açıklaması ve tipi: BLKODU, BLSTKODU, MIKTARI, EVRAK_NO.">
+<meta name="description" content="Akınsoft Wolvox STOK_SIPARIS_LISTESI tablosu: Sipariş edilecek stokların listesi. 21 alanın Türkçe açıklaması ve tipi: BLKODU, BLSTKODU, MIKTARI, EVRAK_NO.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_SIPARIS_LISTESI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_SIPARIS_LISTESI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_SIPARIS_LISTESI.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m1">Stok Hareketleri ve Depo</a></nav>
 <h1><code>STOK_SIPARIS_LISTESI</code> tablosu</h1>
 <p>Sipariş edilecek stokların listesi. Akınsoft Wolvox veritabanında, Stok Hareketleri ve Depo modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -38,6 +37,10 @@
 <tr><td><code>OZEL_KODU</code></td><td>Özel kod</td><td>varchar (20)</td></tr>
 <tr><td><code>BIRIMI</code></td><td>Birim</td><td>varchar (15)</td></tr>
 <tr><td><code>VARYANT_KODU</code></td><td>Varyant kodu</td><td>varchar (50)</td></tr>
+<tr><td><code>BLTEDKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>TLP_DEPO_ADI</code></td><td>Talep eden deponun adı</td><td>varchar (30)</td></tr>
+<tr><td><code>HDF_SUBE_KODU</code></td><td>Hedef şube kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>HDF_DEPO_ADI</code></td><td>Hedef deponun adı</td><td>varchar (30)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

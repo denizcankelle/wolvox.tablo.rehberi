@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ADISYON_DISKO_FIYAT tablosu: Saate veya güne göre özel fiyatlar | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox ADISYON_DISKO_FIYAT tablosu: Saate veya güne göre özel fiyatlar. 28 alanın Türkçe açıklaması ve tipi: BLKODU, TANIMI, FATURA_ACIKLAMA, UCRET.">
+<meta name="description" content="Akınsoft Wolvox ADISYON_DISKO_FIYAT tablosu: Saate veya güne göre özel fiyatlar. 55 alanın Türkçe açıklaması ve tipi: BLKODU, TANIMI, FATURA_ACIKLAMA, UCRET.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYON_DISKO_FIYAT.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYON_DISKO_FIYAT.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ADISYON_DISKO_FIYAT.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m16">Restoran (Adisyon)</a></nav>
 <h1><code>ADISYON_DISKO_FIYAT</code> tablosu</h1>
 <p>Saate veya güne göre özel fiyatlar. Akınsoft Wolvox veritabanında, Restoran (Adisyon) modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -49,6 +48,33 @@
 <tr><td><code>GRUP_9</code></td><td>Grup 9</td><td>varchar (20)</td></tr>
 <tr><td><code>GRUP_10</code></td><td>Grup 10</td><td>varchar (20)</td></tr>
 <tr><td><code>BLSTKODU</code></td><td>Bağlı kaydın numarası (<code>STOK.BLKODU</code>) *</td><td>bigint</td></tr>
+<tr><td><code>GIRISTEFISYAZ</code></td><td>Girişte fiş yazdırma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>KISIBASIFISYAZ</code></td><td>Kişi başı fiş yazdırma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>VARSAYILANKISISAYISI</code></td><td>Varsayılan kişi sayısı</td><td>smallint</td></tr>
+<tr><td><code>KREDILIKARTOLUSTUR</code></td><td>Kredili kart oluşturma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>KREDILIMITI</code></td><td>Kredi limiti</td><td>double precision</td></tr>
+<tr><td><code>KARTNOBASAMAKSAYISI</code></td><td>Kart numarasının basamak sayısı</td><td>smallint</td></tr>
+<tr><td><code>PESINTUTAR_KDV</code></td><td>Peşin tutarın KDV&#x27;si</td><td>double precision</td></tr>
+<tr><td><code>KAPIKREDI1</code></td><td>1. kapı kredisi</td><td>integer</td></tr>
+<tr><td><code>KAPIKREDI2</code></td><td>2. kapı kredisi</td><td>integer</td></tr>
+<tr><td><code>KAPIKREDI3</code></td><td>3. kapı kredisi</td><td>integer</td></tr>
+<tr><td><code>KAPIKREDI4</code></td><td>4. kapı kredisi</td><td>integer</td></tr>
+<tr><td><code>KAPIKREDI5</code></td><td>5. kapı kredisi</td><td>integer</td></tr>
+<tr><td><code>GRUPLAR</code></td><td>Gruplar</td><td>blob</td></tr>
+<tr><td><code>YEMEKKREDI</code></td><td>Yemek kredisi</td><td>integer</td></tr>
+<tr><td><code>PESINTUTAR_OZELKOD</code></td><td>Peşin tutarın özel kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>PESINTUTAR_ACIKLAMA</code></td><td>Peşin tutar açıklaması</td><td>varchar (100)</td></tr>
+<tr><td><code>PESINTUTAR_MUHKODU</code></td><td>Peşin tutarın muhasebe kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>KAPIID1</code></td><td>1. kapının kimliği</td><td>varchar (100)</td></tr>
+<tr><td><code>KAPIID2</code></td><td>2. kapının kimliği</td><td>varchar (100)</td></tr>
+<tr><td><code>KAPIID3</code></td><td>3. kapının kimliği</td><td>varchar (100)</td></tr>
+<tr><td><code>KAPIID4</code></td><td>4. kapının kimliği</td><td>varchar (100)</td></tr>
+<tr><td><code>KAPIID5</code></td><td>5. kapının kimliği</td><td>varchar (100)</td></tr>
+<tr><td><code>YEMEKKREDISTOKKODU</code></td><td>Yemek kredisinin stok kodu</td><td>varchar (200)</td></tr>
+<tr><td><code>ALTGRUP_KODU</code></td><td>Alt grup kodu</td><td>varchar (10)</td></tr>
+<tr><td><code>MALISORUMLUCARIKODU</code></td><td>Mali sorumlunun cari kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>MALISORUMLUUCRET</code></td><td>Mali sorumlu ücreti</td><td>double precision</td></tr>
+<tr><td><code>MALISORUMLUPARABIRIMI</code></td><td>Mali sorumlu ücretinin para birimi</td><td>varchar (6)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

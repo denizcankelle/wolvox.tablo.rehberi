@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_BLOKAJ table: Room blocks | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table OTEL_BLOKAJ: Room blocks. Descriptions and types of its 11 fields: BLKODU, TURU, DURUMU, GIRIS_TARIHI, CIKIS_TARIHI, ACIKLAMA.">
+<meta name="description" content="Akınsoft Wolvox table OTEL_BLOKAJ: Room blocks. Descriptions and types of its 12 fields: BLKODU, TURU, DURUMU, GIRIS_TARIHI, CIKIS_TARIHI, ACIKLAMA.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_BLOKAJ.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_BLOKAJ.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_BLOKAJ.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m17">Hotel</a></nav>
 <h1><code>OTEL_BLOKAJ</code> table</h1>
 <p>Room blocks. Part of the Hotel module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -32,6 +31,11 @@
 <tr><td><code>DEGISTIREN</code></td><td>User who last changed the record</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Last change time</td><td>timestamp</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
+<tr><td><code>BLMUSTERIKODU</code></td><td>Number of the linked record (<code>OTEL_MUSTERI.BLKODU</code>)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLMUSTERIKODU</code></td><td><a href="OTEL_MUSTERI.html"><code>OTEL_MUSTERI</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="OTEL_REZERVASYON.html"><code>OTEL_REZERVASYON</code></a>, <a href="OTEL_BLOKAJHR.html"><code>OTEL_BLOKAJHR</code></a>, <a href="OTEL_BLOKAJ_ODA.html"><code>OTEL_BLOKAJ_ODA</code></a></p>

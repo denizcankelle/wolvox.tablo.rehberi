@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BEKLEME_LISTESI table: Documents put on hold | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table BEKLEME_LISTESI: Documents put on hold. Descriptions and types of its 16 fields: BLKODU, KAYDEDEN, CARIKODU, FATURA_NO, UNVANI.">
+<meta name="description" content="Akınsoft Wolvox table BEKLEME_LISTESI: Documents put on hold. Descriptions and types of its 22 fields: BLKODU, KAYDEDEN, CARIKODU, FATURA_NO, UNVANI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BEKLEME_LISTESI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BEKLEME_LISTESI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BEKLEME_LISTESI.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m5">Invoices</a></nav>
 <h1><code>BEKLEME_LISTESI</code> table</h1>
 <p>Documents put on hold. Part of the Invoices module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -37,6 +36,12 @@
 <tr><td><code>OFFLINE_DURUM</code></td><td>Offline synchronisation status</td><td>smallint</td></tr>
 <tr><td><code>ISLEM_TURU</code></td><td>Transaction type</td><td>smallint</td></tr>
 <tr><td><code>DOVIZ_BIRIMI</code></td><td>Currency</td><td>varchar (4)</td></tr>
+<tr><td><code>BEKLEME_ADI</code></td><td>Name of the record on hold</td><td>varchar (100)</td></tr>
+<tr><td><code>FIS_NOTU</code></td><td>Slip note</td><td>varchar (500)</td></tr>
+<tr><td><code>DATASET</code></td><td>Data of the document on hold</td><td>blob</td></tr>
+<tr><td><code>FAT_TARIHI</code></td><td>Invoice date</td><td>timestamp</td></tr>
+<tr><td><code>DEGISIM_DURUMU</code></td><td>Exchange status</td><td>smallint</td></tr>
+<tr><td><code>ODEME_BLOB</code></td><td>Payment data</td><td>blob</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/06-fatura.md#bekleme_listesi">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

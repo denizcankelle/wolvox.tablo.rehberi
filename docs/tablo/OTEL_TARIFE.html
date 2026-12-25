@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_TARIFE tablosu: Oda tarifeleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox OTEL_TARIFE tablosu: Oda tarifeleri. 15 alanın Türkçe açıklaması ve tipi: BLKODU, TANIMI, DOVIZ_BIRIMI, AKTIF, BLACENTAKODU, BASLANGIC.">
+<meta name="description" content="Akınsoft Wolvox OTEL_TARIFE tablosu: Oda tarifeleri. 27 alanın Türkçe açıklaması ve tipi: BLKODU, TANIMI, DOVIZ_BIRIMI, AKTIF, BLACENTAKODU, BASLANGIC.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_TARIFE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_TARIFE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_TARIFE.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m17">Otel</a></nav>
 <h1><code>OTEL_TARIFE</code> tablosu</h1>
 <p>Oda tarifeleri. Akınsoft Wolvox veritabanında, Otel modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -36,10 +35,23 @@
 <tr><td><code>COCUK_1</code></td><td>Çocuk 1</td><td>integer</td></tr>
 <tr><td><code>COCUK_2</code></td><td>Çocuk 2</td><td>integer</td></tr>
 <tr><td><code>COCUK_3</code></td><td>Çocuk 3</td><td>integer</td></tr>
+<tr><td><code>KPB_DVZ</code></td><td>Ana para birimi veya döviz seçimi</td><td>smallint</td></tr>
+<tr><td><code>KURHESAPGUNU</code></td><td>Kurun hesaplandığı gün</td><td>smallint</td></tr>
+<tr><td><code>DONEMFIYAT</code></td><td>Dönem fiyatı seçeneği</td><td>smallint</td></tr>
+<tr><td><code>SOZLESMETARIHI</code></td><td>Sözleşme tarihi</td><td>timestamp</td></tr>
+<tr><td><code>STDPANSIYON</code></td><td>Standart pansiyon</td><td>integer</td></tr>
+<tr><td><code>CHECKINSAAT</code></td><td>Giriş saati</td><td>timestamp</td></tr>
+<tr><td><code>CHECKOUTSAAT</code></td><td>Çıkış saati</td><td>timestamp</td></tr>
+<tr><td><code>OTEL_YETKILI</code></td><td>Otel yetkilisi</td><td>varchar (101)</td></tr>
+<tr><td><code>RELEASEDAY</code></td><td>Bırakma (release) günü</td><td>integer</td></tr>
+<tr><td><code>MAKSIMUMNOSHOW</code></td><td>En fazla gelmeme sayısı</td><td>integer</td></tr>
+<tr><td><code>ORTAK_KULLANIM</code></td><td>Ortak kullanım seçeneği</td><td>smallint</td></tr>
+<tr><td><code>BLFTACENTAKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_ACENTA.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLACENTAKODU</code></td><td><a href="OTEL_ACENTA.html"><code>OTEL_ACENTA</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLFTACENTAKODU</code></td><td><a href="OTEL_ACENTA.html"><code>OTEL_ACENTA</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="OTEL_REZERVASYON.html"><code>OTEL_REZERVASYON</code></a>, <a href="OTEL_GRUP_REZERVASYON.html"><code>OTEL_GRUP_REZERVASYON</code></a>, <a href="OTEL_DONEM.html"><code>OTEL_DONEM</code></a>, <a href="OTEL_TARIFE_MUSTERI.html"><code>OTEL_TARIFE_MUSTERI</code></a></p>

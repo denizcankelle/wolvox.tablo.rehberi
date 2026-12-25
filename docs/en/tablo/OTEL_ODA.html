@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_ODA table: Rooms | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table OTEL_ODA: Rooms. Descriptions and types of its 14 fields: BLKODU, ODAADI, ODATIPI, MANZARA, BLOK, DAHILI_TEL.">
+<meta name="description" content="Akınsoft Wolvox table OTEL_ODA: Rooms. Descriptions and types of its 19 fields: BLKODU, ODAADI, ODATIPI, MANZARA, BLOK, DAHILI_TEL.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_ODA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_ODA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_ODA.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m17">Hotel</a></nav>
 <h1><code>OTEL_ODA</code> table</h1>
 <p>Rooms. Part of the Hotel module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -35,6 +34,11 @@
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
 <tr><td><code>RENK</code></td><td>Colour</td><td>integer</td></tr>
 <tr><td><code>AKTIF</code></td><td>Is active? (1 active, 0 inactive)</td><td>smallint</td></tr>
+<tr><td><code>KAPASITEHARICI</code></td><td>Room outside capacity option</td><td>smallint</td></tr>
+<tr><td><code>TEMIZLIK_ISTE</code></td><td>Whether cleaning was requested</td><td>smallint</td></tr>
+<tr><td><code>SORUMLUPER</code></td><td>Responsible staff</td><td>blob</td></tr>
+<tr><td><code>HOUSE_KEEPING_DURUMU</code></td><td>Housekeeping status</td><td>smallint</td></tr>
+<tr><td><code>ODAOZELLIKLER</code></td><td>Room features</td><td>blob</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="OTEL_REZERVASYON.html"><code>OTEL_REZERVASYON</code></a>, <a href="OTEL_REZERVASYON_ODA.html"><code>OTEL_REZERVASYON_ODA</code></a>, <a href="OTEL_REZERVASYON_MUSTERI.html"><code>OTEL_REZERVASYON_MUSTERI</code></a>, <a href="OTEL_ODAUCRETHR.html"><code>OTEL_ODAUCRETHR</code></a>, <a href="OTEL_BLOKAJHR.html"><code>OTEL_BLOKAJHR</code></a>, <a href="OTEL_BLOKAJ_ODA.html"><code>OTEL_BLOKAJ_ODA</code></a>, <a href="OTEL_GOREVHR.html"><code>OTEL_GOREVHR</code></a></p>

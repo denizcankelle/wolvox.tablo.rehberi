@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ADISYONODEMEHR tablosu: Adisyon ödemesinin satırları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox ADISYONODEMEHR tablosu: Adisyon ödemesinin satırları. 3 alanın Türkçe açıklaması ve tipi: BLKODU, BLFISKODU, MIKTAR.">
+<meta name="description" content="Akınsoft Wolvox ADISYONODEMEHR tablosu: Adisyon ödemesinin satırları. 5 alanın Türkçe açıklaması ve tipi: BLKODU, BLFISKODU, MIKTAR, ODEMEBLKODU, FISHRBLKODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYONODEMEHR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYONODEMEHR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ADISYONODEMEHR.html">
@@ -17,17 +17,20 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m16">Restoran (Adisyon)</a></nav>
 <h1><code>ADISYONODEMEHR</code> tablosu</h1>
 <p>Adisyon ödemesinin satırları. Akınsoft Wolvox veritabanında, Restoran (Adisyon) modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
 <tr><td><code>BLFISKODU</code></td><td>Bağlı kaydın numarası (<code>ADISYONFIS.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>MIKTAR</code></td><td>Miktar</td><td>double precision</td></tr>
+<tr><td><code>ODEMEBLKODU</code></td><td>Bağlı kaydın numarası (<code>ADISYONODEME.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>FISHRBLKODU</code></td><td>Bağlı kaydın numarası (<code>ADISYONHAREKET.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLFISKODU</code></td><td><a href="ADISYONFIS.html"><code>ADISYONFIS</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>ODEMEBLKODU</code></td><td><a href="ADISYONODEME.html"><code>ADISYONODEME</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>FISHRBLKODU</code></td><td><a href="ADISYONHAREKET.html"><code>ADISYONHAREKET</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/17-restoran.md#adisyonodemehr">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

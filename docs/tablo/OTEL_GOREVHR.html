@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_GOREVHR tablosu: Görev hareketleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox OTEL_GOREVHR tablosu: Görev hareketleri. 9 alanın Türkçe açıklaması ve tipi: BLKODU, BLODAKODU, ODAADI, KREDI, TEMIZLIKDURUM, ACIKLAMA.">
+<meta name="description" content="Akınsoft Wolvox OTEL_GOREVHR tablosu: Görev hareketleri. 19 alanın Türkçe açıklaması ve tipi: BLKODU, BLODAKODU, ODAADI, KREDI, TEMIZLIKDURUM, ACIKLAMA.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_GOREVHR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_GOREVHR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_GOREVHR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m17">Otel</a></nav>
 <h1><code>OTEL_GOREVHR</code> tablosu</h1>
 <p>Görev hareketleri. Akınsoft Wolvox veritabanında, Otel modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -30,11 +29,23 @@
 <tr><td><code>BLREZERVASYONKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_REZERVASYON.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>ODATIPI_KOD</code></td><td>Oda tipi kodu</td><td>varchar (10)</td></tr>
 <tr><td><code>ODATIPI</code></td><td>Oda tipi</td><td>varchar (100)</td></tr>
+<tr><td><code>BLGOREVATAMAKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_GOREV_ATAMA.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLGOREVKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_GOREVLER.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLGOREVTANIMKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>integer</td></tr>
+<tr><td><code>GOREVTANIM</code></td><td>Görev tanımı</td><td>varchar (10)</td></tr>
+<tr><td><code>BLOKELI</code></td><td>Oda bloke durumu</td><td>smallint</td></tr>
+<tr><td><code>ARIZALI</code></td><td>Arızalı olma durumu</td><td>smallint</td></tr>
+<tr><td><code>ARRIVAL</code></td><td>Giriş yapacak oda durumu</td><td>smallint</td></tr>
+<tr><td><code>STAYOVER</code></td><td>Konaklamaya devam eden oda durumu</td><td>smallint</td></tr>
+<tr><td><code>REZ_CIKISTARIHI</code></td><td>Rezervasyonun çıkış tarihi</td><td>timestamp</td></tr>
+<tr><td><code>REZ_DURUMU</code></td><td>Rezervasyonun durumu</td><td>varchar (20)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLODAKODU</code></td><td><a href="OTEL_ODA.html"><code>OTEL_ODA</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLREZERVASYONKODU</code></td><td><a href="OTEL_REZERVASYON.html"><code>OTEL_REZERVASYON</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLGOREVATAMAKODU</code></td><td><a href="OTEL_GOREV_ATAMA.html"><code>OTEL_GOREV_ATAMA</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLGOREVKODU</code></td><td><a href="OTEL_GOREVLER.html"><code>OTEL_GOREVLER</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/18-otel.md#otel_gorevhr">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

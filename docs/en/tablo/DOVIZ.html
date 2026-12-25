@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DOVIZ table: Currencies and rates | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table DOVIZ: Currencies and rates. Descriptions and types of its 13 fields: BLKODU, DOVIZ_BIRIMI, DOVIZ_SIMGESI, TARIHI, ALIS_FIYATI.">
+<meta name="description" content="Akınsoft Wolvox table DOVIZ: Currencies and rates. Descriptions and types of its 17 fields: BLKODU, DOVIZ_BIRIMI, DOVIZ_SIMGESI, TARIHI, ALIS_FIYATI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/DOVIZ.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/DOVIZ.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/DOVIZ.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m10">Cheques, Notes and Currency</a></nav>
 <h1><code>DOVIZ</code> table</h1>
 <p>Currencies and rates. Part of the Cheques, Notes and Currency module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -34,6 +33,10 @@
 <tr><td><code>KAYDEDEN</code></td><td>User who created the record</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIREN</code></td><td>User who last changed the record</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>GUNLUK_KUR_UYARISI</code></td><td>Daily exchange rate alert option</td><td>smallint</td></tr>
+<tr><td><code>KUR_HASSASIYETI</code></td><td>Decimal precision of the rate</td><td>integer</td></tr>
+<tr><td><code>KUCUK_BIRIMI</code></td><td>Minor currency unit</td><td>varchar (25)</td></tr>
+<tr><td><code>KUCUK_SIMGESI</code></td><td>Symbol of the minor currency unit</td><td>varchar (4)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/11-cek-doviz.md#doviz">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

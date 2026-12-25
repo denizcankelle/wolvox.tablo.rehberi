@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FIRSAT table: Sales opportunities | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table FIRSAT: Sales opportunities. Descriptions and types of its 13 fields: BLKODU, BLCRKODU, BLKAMPANYAKODU, DURUMU, OZEL_KODU1, OZEL_KODU2.">
+<meta name="description" content="Akınsoft Wolvox table FIRSAT: Sales opportunities. Descriptions and types of its 23 fields: BLKODU, BLCRKODU, BLKAMPANYAKODU, DURUMU, OZEL_KODU1, OZEL_KODU2.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/FIRSAT.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/FIRSAT.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/FIRSAT.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m4">CRM and Follow-up</a></nav>
 <h1><code>FIRSAT</code> table</h1>
 <p>Sales opportunities. Part of the CRM and Follow-up module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -34,6 +33,16 @@
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Last change time</td><td>timestamp</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
 <tr><td><code>BLCARIYETKILIKODU</code></td><td>Number of the linked record (<code>CARI_YETKILI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>FIRSATADI</code></td><td>Opportunity name</td><td>varchar (50)</td></tr>
+<tr><td><code>FIRSATKODU</code></td><td>Opportunity code</td><td>varchar (30)</td></tr>
+<tr><td><code>TAHMINISATISTUTARI</code></td><td>Estimated sales amount</td><td>double precision</td></tr>
+<tr><td><code>TAHMINITAMAMLANMATARIHI</code></td><td>Estimated completion date</td><td>timestamp</td></tr>
+<tr><td><code>TAHMINITESLIMATTARIHI</code></td><td>Estimated delivery date</td><td>timestamp</td></tr>
+<tr><td><code>OLASILIK</code></td><td>Probability</td><td>smallint</td></tr>
+<tr><td><code>SONRAKIADIM</code></td><td>Next step</td><td>varchar (50)</td></tr>
+<tr><td><code>SATISKANALI</code></td><td>Sales channel</td><td>smallint</td></tr>
+<tr><td><code>BAYIBLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>SORUMLULAR</code></td><td>People responsible</td><td>varchar (500)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

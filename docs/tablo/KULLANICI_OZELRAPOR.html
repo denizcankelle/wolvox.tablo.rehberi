@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KULLANICI_OZELRAPOR tablosu: Kullanıcının özel raporları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox KULLANICI_OZELRAPOR tablosu: Kullanıcının özel raporları. 6 alanın Türkçe açıklaması ve tipi: BLKODU, SURUM, KAYDEDEN, DEGISTIREN.">
+<meta name="description" content="Akınsoft Wolvox KULLANICI_OZELRAPOR tablosu: Kullanıcının özel raporları. 17 alanın Türkçe açıklaması ve tipi: BLKODU, SURUM, KAYDEDEN, DEGISTIREN.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/KULLANICI_OZELRAPOR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/KULLANICI_OZELRAPOR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/KULLANICI_OZELRAPOR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m18">Sistem ve Ayarlar</a></nav>
 <h1><code>KULLANICI_OZELRAPOR</code> tablosu</h1>
 <p>Kullanıcının özel raporları. Akınsoft Wolvox veritabanında, Sistem ve Ayarlar modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -27,6 +26,17 @@
 <tr><td><code>DEGISTIREN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (20)</td></tr>
 <tr><td><code>KAYIT_TARIHI</code></td><td>Kayıt zamanı</td><td>timestamp</td></tr>
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
+<tr><td><code>DBINDEX</code></td><td>Veritabanı sırası</td><td>smallint</td></tr>
+<tr><td><code>RAPORADI</code></td><td>Rapor adı</td><td>varchar (100)</td></tr>
+<tr><td><code>PRGKODU</code></td><td>Program kodu</td><td>varchar (20)</td></tr>
+<tr><td><code>SQL</code></td><td>SQL sorgusu</td><td>blob</td></tr>
+<tr><td><code>PARAMS</code></td><td>Parametreler</td><td>blob</td></tr>
+<tr><td><code>PARAMSTYPE</code></td><td>Parametre tipleri</td><td>blob</td></tr>
+<tr><td><code>ONCALCFIELDS</code></td><td>Açıklaması bilinmiyor</td><td>blob</td></tr>
+<tr><td><code>ONGETCELLPARAMS</code></td><td>Açıklaması bilinmiyor</td><td>blob</td></tr>
+<tr><td><code>GRIDDBLCLICK</code></td><td>Açıklaması bilinmiyor</td><td>blob</td></tr>
+<tr><td><code>YETKILER</code></td><td>Yetkiler</td><td>blob</td></tr>
+<tr><td><code>PSSCRIPT</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/19-sistem.md#kullanici_ozelrapor">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

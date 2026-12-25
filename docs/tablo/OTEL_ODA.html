@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_ODA tablosu: Odalar | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox OTEL_ODA tablosu: Odalar. 14 alanın Türkçe açıklaması ve tipi: BLKODU, ODAADI, ODATIPI, MANZARA, BLOK, DAHILI_TEL.">
+<meta name="description" content="Akınsoft Wolvox OTEL_ODA tablosu: Odalar. 19 alanın Türkçe açıklaması ve tipi: BLKODU, ODAADI, ODATIPI, MANZARA, BLOK, DAHILI_TEL.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_ODA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_ODA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_ODA.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m17">Otel</a></nav>
 <h1><code>OTEL_ODA</code> tablosu</h1>
 <p>Odalar. Akınsoft Wolvox veritabanında, Otel modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -35,6 +34,11 @@
 <tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>RENK</code></td><td>Renk</td><td>integer</td></tr>
 <tr><td><code>AKTIF</code></td><td>Aktif mi? (1 aktif, 0 pasif)</td><td>smallint</td></tr>
+<tr><td><code>KAPASITEHARICI</code></td><td>Kapasite dışı oda seçeneği</td><td>smallint</td></tr>
+<tr><td><code>TEMIZLIK_ISTE</code></td><td>Temizlik isteme durumu</td><td>smallint</td></tr>
+<tr><td><code>SORUMLUPER</code></td><td>Sorumlu personeller</td><td>blob</td></tr>
+<tr><td><code>HOUSE_KEEPING_DURUMU</code></td><td>Kat hizmetleri durumu</td><td>smallint</td></tr>
+<tr><td><code>ODAOZELLIKLER</code></td><td>Oda özellikleri</td><td>blob</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="OTEL_REZERVASYON.html"><code>OTEL_REZERVASYON</code></a>, <a href="OTEL_REZERVASYON_ODA.html"><code>OTEL_REZERVASYON_ODA</code></a>, <a href="OTEL_REZERVASYON_MUSTERI.html"><code>OTEL_REZERVASYON_MUSTERI</code></a>, <a href="OTEL_ODAUCRETHR.html"><code>OTEL_ODAUCRETHR</code></a>, <a href="OTEL_BLOKAJHR.html"><code>OTEL_BLOKAJHR</code></a>, <a href="OTEL_BLOKAJ_ODA.html"><code>OTEL_BLOKAJ_ODA</code></a>, <a href="OTEL_GOREVHR.html"><code>OTEL_GOREVHR</code></a></p>

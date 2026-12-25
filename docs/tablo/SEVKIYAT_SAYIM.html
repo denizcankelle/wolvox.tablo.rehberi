@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SEVKIYAT_SAYIM tablosu: Sevkiyat sayım kayıtları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox SEVKIYAT_SAYIM tablosu: Sevkiyat sayım kayıtları. 9 alanın Türkçe açıklaması ve tipi: BLKODU, BLMASKODU, BLSTKODU, YUKLENEN_MIKTARI.">
+<meta name="description" content="Akınsoft Wolvox SEVKIYAT_SAYIM tablosu: Sevkiyat sayım kayıtları. 14 alanın Türkçe açıklaması ve tipi: BLKODU, BLMASKODU, BLSTKODU, YUKLENEN_MIKTARI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SEVKIYAT_SAYIM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SEVKIYAT_SAYIM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SEVKIYAT_SAYIM.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m7">İrsaliye ve Sevkiyat</a></nav>
 <h1><code>SEVKIYAT_SAYIM</code> tablosu</h1>
 <p>Sevkiyat sayım kayıtları. Akınsoft Wolvox veritabanında, İrsaliye ve Sevkiyat modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -30,11 +29,17 @@
 <tr><td><code>SERINO</code></td><td>Seri numarası</td><td>varchar (100)</td></tr>
 <tr><td><code>KAYNAK_MIKTAR</code></td><td>Kaynak miktarı</td><td>double precision</td></tr>
 <tr><td><code>VARYANT_KODU</code></td><td>Varyant kodu</td><td>varchar (50)</td></tr>
+<tr><td><code>BLDTKODU</code></td><td>Bağlı detay satırının numarası</td><td>bigint</td></tr>
+<tr><td><code>ALTURUN_KAYNAK</code></td><td>Alt ürünün kaynağı</td><td>varchar (10)</td></tr>
+<tr><td><code>ALTURUN_BLKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>ALTURUN_BLSTKODU</code></td><td>Bağlı kaydın numarası (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>YM_MIKTARI</code></td><td>Yarı mamul miktarı</td><td>double precision</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLMASKODU</code></td><td><a href="SEVKIYAT.html"><code>SEVKIYAT</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>ALTURUN_BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/08-irsaliye.md#sevkiyat_sayim">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
