@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TEKLIF table: Quotation headers | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table TEKLIF: Quotation headers. Descriptions and types of its 116 fields: BLKODU, TEKLIF_TURU, BLCRKODU, CARIKODU, TICARI_UNVANI, ADI_SOYADI.">
+<meta name="description" content="Akınsoft Wolvox table TEKLIF: Quotation headers. Descriptions and types of its 125 fields: BLKODU, TEKLIF_TURU, BLCRKODU, CARIKODU, TICARI_UNVANI, ADI_SOYADI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/TEKLIF.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/TEKLIF.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/TEKLIF.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m8">Orders and Quotations</a></nav>
 <h1><code>TEKLIF</code> table</h1>
 <p>Quotation headers. Part of the Orders and Quotations module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -137,6 +136,15 @@
 <tr><td><code>TEVKIFAT_LIMIT_KULLAN</code></td><td>Apply the VAT withholding threshold?</td><td>smallint</td></tr>
 <tr><td><code>HESAPLANAN_KDV_KPB</code></td><td>Calculated VAT (local currency)</td><td>double precision</td></tr>
 <tr><td><code>HESAPLANAN_KDV_DVZ</code></td><td>Calculated VAT (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>MUH_EVRAK_TARIHI</code></td><td>Ledger document date</td><td>timestamp</td></tr>
+<tr><td><code>TEKLIF_BILGISI</code></td><td>Quotation data</td><td>blob</td></tr>
+<tr><td><code>E_ID</code></td><td>Electronic quotation identifier</td><td>varchar (32)</td></tr>
+<tr><td><code>E_CEVAP_TARIHI</code></td><td>Date of the electronic reply</td><td>timestamp</td></tr>
+<tr><td><code>E_CEVAP_HAZIRLAYAN</code></td><td>Person who prepared the electronic reply</td><td>varchar (40)</td></tr>
+<tr><td><code>SEVK_BLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>OZELALANTANIM_4</code></td><td>Custom field 4 *</td><td>varchar (40)</td></tr>
+<tr><td><code>OZELALANTANIM_6</code></td><td>Custom field 6 *</td><td>varchar (40)</td></tr>
+<tr><td><code>OZELALANTANIM_8</code></td><td>Custom field 8 *</td><td>varchar (40)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

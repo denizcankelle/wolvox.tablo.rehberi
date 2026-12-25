@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_SERVIS tablosu: Otel servis (transfer) kayıtları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox OTEL_SERVIS tablosu: Otel servis (transfer) kayıtları. 10 alanın Türkçe açıklaması ve tipi: BLKODU, ISLEM, SAYI, CIKIS_TARIHI, DONUS_TARIHI.">
+<meta name="description" content="Akınsoft Wolvox OTEL_SERVIS tablosu: Otel servis (transfer) kayıtları. 11 alanın Türkçe açıklaması ve tipi: BLKODU, ISLEM, SAYI, CIKIS_TARIHI, DONUS_TARIHI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_SERVIS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_SERVIS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_SERVIS.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m17">Otel</a></nav>
 <h1><code>OTEL_SERVIS</code> tablosu</h1>
 <p>Otel servis (transfer) kayıtları. Akınsoft Wolvox veritabanında, Otel modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -31,6 +30,11 @@
 <tr><td><code>OZELKODU2</code></td><td>Özel kod 2</td><td>varchar (30)</td></tr>
 <tr><td><code>OZELKODU3</code></td><td>Özel kod 3</td><td>varchar (30)</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (20)</td></tr>
+<tr><td><code>BLPERKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_PERSONEL.BLKODU</code>)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLPERKODU</code></td><td><a href="OTEL_PERSONEL.html"><code>OTEL_PERSONEL</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/18-otel.md#otel_servis">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

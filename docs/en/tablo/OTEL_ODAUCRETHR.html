@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_ODAUCRETHR table: Room charge movements | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table OTEL_ODAUCRETHR: Room charge movements. Descriptions and types of its 24 fields: BLKODU, BLREZERVASYONKODU, TARIH, NET_TUTAR.">
+<meta name="description" content="Akınsoft Wolvox table OTEL_ODAUCRETHR: Room charge movements. Descriptions and types of its 29 fields: BLKODU, BLREZERVASYONKODU, TARIH, NET_TUTAR.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_ODAUCRETHR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_ODAUCRETHR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_ODAUCRETHR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m17">Hotel</a></nav>
 <h1><code>OTEL_ODAUCRETHR</code> table</h1>
 <p>Room charge movements. Part of the Hotel module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -45,12 +44,21 @@
 <tr><td><code>ISKONTO</code></td><td>Discount</td><td>double precision</td></tr>
 <tr><td><code>ISKONTO_TUTAR</code></td><td>Discount amount</td><td>double precision</td></tr>
 <tr><td><code>DOVIZ_TUTAR</code></td><td>Amount in foreign currency</td><td>double precision</td></tr>
+<tr><td><code>BLDONEMKODU</code></td><td>Number of the linked record (<code>OTEL_DONEM.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLAKSIYONKODU</code></td><td>Number of the linked record (<code>OTEL_AKSIYON.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BURUT_TUTAR</code></td><td>Gross amount</td><td>double precision</td></tr>
+<tr><td><code>BLKNKSEKLI</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>ACIKHESAP</code></td><td>Open account option</td><td>smallint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLREZERVASYONKODU</code></td><td><a href="OTEL_REZERVASYON.html"><code>OTEL_REZERVASYON</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLODAKODU</code></td><td><a href="OTEL_ODA.html"><code>OTEL_ODA</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLDONEMKODU</code></td><td><a href="OTEL_DONEM.html"><code>OTEL_DONEM</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLAKSIYONKODU</code></td><td><a href="OTEL_AKSIYON.html"><code>OTEL_AKSIYON</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="OTEL_FOLIOHR.html"><code>OTEL_FOLIOHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/18-otel.md#otel_odaucrethr">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BANKAHR tablosu: Banka hareketleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox BANKAHR tablosu: Banka hareketleri. 31 alanın Türkçe açıklaması ve tipi: BLKODU, EVRAK_NO, OZEL_KODU, TARIHI, VADESI, ISLEM_TURU.">
+<meta name="description" content="Akınsoft Wolvox BANKAHR tablosu: Banka hareketleri. 32 alanın Türkçe açıklaması ve tipi: BLKODU, EVRAK_NO, OZEL_KODU, TARIHI, VADESI, ISLEM_TURU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BANKAHR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BANKAHR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BANKAHR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m9">Kasa ve Banka</a></nav>
 <h1><code>BANKAHR</code> tablosu</h1>
 <p>Banka hareketleri. Akınsoft Wolvox veritabanında, Kasa ve Banka modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -52,6 +51,7 @@
 <tr><td><code>DOVIZ_ALIS</code></td><td>Belge anındaki alış kuru</td><td>double precision</td></tr>
 <tr><td><code>DOVIZ_SATIS</code></td><td>Belge anındaki satış kuru</td><td>double precision</td></tr>
 <tr><td><code>SOURCE_APP</code></td><td>Kaydı oluşturan uygulama</td><td>varchar (20)</td></tr>
+<tr><td><code>BLTRSKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -59,7 +59,7 @@
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="BANKAHR_GMDETAY.html"><code>BANKAHR_GMDETAY</code></a></p>
+<p><a href="BANKAHR_GMDETAY.html"><code>BANKAHR_GMDETAY</code></a>, <a href="FIN_EMIRLER.html"><code>FIN_EMIRLER</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/10-kasa-banka.md#bankahr">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

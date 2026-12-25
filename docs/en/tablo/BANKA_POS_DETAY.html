@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BANKA_POS_DETAY table: POS definitions and commissions | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table BANKA_POS_DETAY: POS definitions and commissions. Descriptions and types of its 9 fields: BLKODU, BLMASKODU, TANIMI, VADE_ORANI.">
+<meta name="description" content="Akınsoft Wolvox table BANKA_POS_DETAY: POS definitions and commissions. Descriptions and types of its 12 fields: BLKODU, BLMASKODU, TANIMI, VADE_ORANI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BANKA_POS_DETAY.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BANKA_POS_DETAY.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BANKA_POS_DETAY.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m9">Cash and Bank</a></nav>
 <h1><code>BANKA_POS_DETAY</code> table</h1>
 <p>POS definitions and commissions. Part of the Cash and Bank module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -30,6 +29,9 @@
 <tr><td><code>SATIS_VADE_ORANI</code></td><td>Sales term rate</td><td>double precision</td></tr>
 <tr><td><code>ORTALAMA_VADE_GUNU</code></td><td>Average payment term in days</td><td>smallint</td></tr>
 <tr><td><code>AKTIF</code></td><td>Is active? (1 active, 0 inactive)</td><td>smallint</td></tr>
+<tr><td><code>BAGLI_HESAPNO</code></td><td>Linked account number</td><td>varchar (30)</td></tr>
+<tr><td><code>PRVZ_KESINTI_TIPI</code></td><td>Provision deduction type</td><td>smallint</td></tr>
+<tr><td><code>MUH_KODUPOS</code></td><td>Ledger code for POS</td><td>varchar (30)</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="BANKA_POS_DETAY_VADE.html"><code>BANKA_POS_DETAY_VADE</code></a></p>

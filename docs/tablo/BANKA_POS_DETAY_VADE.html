@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BANKA_POS_DETAY_VADE tablosu: POS taksit ve vade oranları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox BANKA_POS_DETAY_VADE tablosu: POS taksit ve vade oranları. 4 alanın Türkçe açıklaması ve tipi: BLKODU, BLMASKODU, BLBNHSKODU, VADE_GUNU.">
+<meta name="description" content="Akınsoft Wolvox BANKA_POS_DETAY_VADE tablosu: POS taksit ve vade oranları. 5 alanın Türkçe açıklaması ve tipi: BLKODU, BLMASKODU, BLBNHSKODU, VADE_GUNU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BANKA_POS_DETAY_VADE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BANKA_POS_DETAY_VADE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BANKA_POS_DETAY_VADE.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m9">Kasa ve Banka</a></nav>
 <h1><code>BANKA_POS_DETAY_VADE</code> tablosu</h1>
 <p>POS taksit ve vade oranları. Akınsoft Wolvox veritabanında, Kasa ve Banka modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -25,11 +24,13 @@
 <tr><td><code>BLMASKODU</code></td><td>Bağlı olduğu üst kaydın numarası</td><td>bigint</td></tr>
 <tr><td><code>BLBNHSKODU</code></td><td>Bağlı kaydın numarası (<code>BANKA_HESAP.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>VADE_GUNU</code></td><td>Vade günü</td><td>smallint</td></tr>
+<tr><td><code>BLBNKODU</code></td><td>Bağlı kaydın numarası (<code>BANKA_ADI.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLMASKODU</code></td><td><a href="BANKA_POS_DETAY.html"><code>BANKA_POS_DETAY</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 <tr><td><code>BLBNHSKODU</code></td><td><a href="BANKA_HESAP.html"><code>BANKA_HESAP</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLBNKODU</code></td><td><a href="BANKA_ADI.html"><code>BANKA_ADI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/10-kasa-banka.md#banka_pos_detay_vade">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

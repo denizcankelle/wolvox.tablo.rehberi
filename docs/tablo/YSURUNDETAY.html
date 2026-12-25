@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>YSURUNDETAY tablosu: Yemek sitesi ürün ayrıntıları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox YSURUNDETAY tablosu: Yemek sitesi ürün ayrıntıları. 4 alanın Türkçe açıklaması ve tipi: BLKODU, BLMASKODU, SIRA, FIYATI.">
+<meta name="description" content="Akınsoft Wolvox YSURUNDETAY tablosu: Yemek sitesi ürün ayrıntıları. 10 alanın Türkçe açıklaması ve tipi: BLKODU, BLMASKODU, SIRA, FIYATI, REFERANSTIPI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/YSURUNDETAY.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/YSURUNDETAY.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/YSURUNDETAY.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m16">Restoran (Adisyon)</a></nav>
 <h1><code>YSURUNDETAY</code> tablosu</h1>
 <p>Yemek sitesi ürün ayrıntıları. Akınsoft Wolvox veritabanında, Restoran (Adisyon) modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -25,6 +24,12 @@
 <tr><td><code>BLMASKODU</code></td><td>Bağlı olduğu üst kaydın numarası</td><td>bigint</td></tr>
 <tr><td><code>SIRA</code></td><td>Sıra</td><td>integer</td></tr>
 <tr><td><code>FIYATI</code></td><td>Fiyat</td><td>double precision</td></tr>
+<tr><td><code>REFERANSTIPI</code></td><td>Referans tipi</td><td>smallint</td></tr>
+<tr><td><code>REFERANSBLKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>REFERANSADI</code></td><td>Referansın adı</td><td>varchar (250)</td></tr>
+<tr><td><code>YSGUID</code></td><td>Yemeksepeti kimliği</td><td>varchar (40)</td></tr>
+<tr><td><code>YSREFERENCEGUID</code></td><td>Yemeksepeti referans kimliği</td><td>varchar (50)</td></tr>
+<tr><td><code>YSREFERENCEGUID2</code></td><td>İkinci Yemeksepeti referans kimliği</td><td>varchar (50)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

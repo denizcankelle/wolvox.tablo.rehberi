@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BELGE_ONAY_HRK table: Document approval movements | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table BELGE_ONAY_HRK: Document approval movements. Descriptions and types of its 9 fields: BLKODU, MODUL, BLMASKODU, KAYIT_TARIHI.">
+<meta name="description" content="Akınsoft Wolvox table BELGE_ONAY_HRK: Document approval movements. Descriptions and types of its 13 fields: BLKODU, MODUL, BLMASKODU, KAYIT_TARIHI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BELGE_ONAY_HRK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BELGE_ONAY_HRK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BELGE_ONAY_HRK.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m5">Invoices</a></nav>
 <h1><code>BELGE_ONAY_HRK</code> table</h1>
 <p>Document approval movements. Part of the Invoices module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -30,6 +29,10 @@
 <tr><td><code>DURUM_ACIKLAMA</code></td><td>Status description</td><td>varchar (200)</td></tr>
 <tr><td><code>SEVIYE</code></td><td>Level</td><td>integer</td></tr>
 <tr><td><code>ISLEMI_YAPAN</code></td><td>Person who did it</td><td>varchar (20)</td></tr>
+<tr><td><code>DURUM_DEG_TARIHI</code></td><td>Date the status changed</td><td>timestamp</td></tr>
+<tr><td><code>YETER_SAYISI</code></td><td>Number of approvals needed</td><td>integer</td></tr>
+<tr><td><code>MAIL_GONDERILDI</code></td><td>Whether the email was sent</td><td>smallint</td></tr>
+<tr><td><code>ARSIV</code></td><td>Archive option</td><td>smallint</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/06-fatura.md#belge_onay_hrk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

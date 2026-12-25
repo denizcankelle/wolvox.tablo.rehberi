@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>IRSALIYEHR tablosu: İrsaliye satırları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox IRSALIYEHR tablosu: İrsaliye satırları. 99 alanın Türkçe açıklaması ve tipi: BLKODU, BLIRKODU, BLSTKODU, STOKKODU, STOK_ADI, BIRIMI.">
+<meta name="description" content="Akınsoft Wolvox IRSALIYEHR tablosu: İrsaliye satırları. 105 alanın Türkçe açıklaması ve tipi: BLKODU, BLIRKODU, BLSTKODU, STOKKODU, STOK_ADI, BIRIMI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/IRSALIYEHR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/IRSALIYEHR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/IRSALIYEHR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m7">İrsaliye ve Sevkiyat</a></nav>
 <h1><code>IRSALIYEHR</code> tablosu</h1>
 <p>İrsaliye satırları. Akınsoft Wolvox veritabanında, İrsaliye ve Sevkiyat modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -120,13 +119,23 @@
 <tr><td><code>TEVKIFAT_KODU</code></td><td>Tevkifat kodu</td><td>varchar (4)</td></tr>
 <tr><td><code>VARYANT_KODU</code></td><td>Varyant kodu</td><td>varchar (50)</td></tr>
 <tr><td><code>VARYANT_ACIKLAMA</code></td><td>Varyant açıklaması</td><td>varchar (200)</td></tr>
+<tr><td><code>PAZ_URUN_BF</code></td><td>Pazarlamacının ürün birim fiyatı</td><td>double precision</td></tr>
+<tr><td><code>DEPOZITO_BLSTKODU</code></td><td>Bağlı kaydın numarası (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>DEPOZITO_BLMASTERKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLPAKETKODU</code></td><td>Bağlı kaydın numarası (<code>STOK_PAKET.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLTRSTLPKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>EIRSALIYE_IDIS_ETIKETNO</code></td><td>e-İrsaliyede İDİS etiket numarası</td><td>varchar (9)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLIRKODU</code></td><td><a href="IRSALIYE.html"><code>IRSALIYE</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLHZMKODU</code></td><td><a href="HIZMET.html"><code>HIZMET</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>DEPOZITO_BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLPAKETKODU</code></td><td><a href="STOK_PAKET.html"><code>STOK_PAKET</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="IRSALIYE_SERINO.html"><code>IRSALIYE_SERINO</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/08-irsaliye.md#irsaliyehr">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

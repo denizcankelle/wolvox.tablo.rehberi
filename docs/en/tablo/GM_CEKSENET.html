@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>GM_CEKSENET table: General ledger links of cheques and notes | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table GM_CEKSENET: General ledger links of cheques and notes. Descriptions and types of its 2 fields: BLKODU, SUBE_KODU.">
+<meta name="description" content="Akınsoft Wolvox table GM_CEKSENET: General ledger links of cheques and notes. Descriptions and types of its 12 fields: BLKODU, SUBE_KODU, MC_PORTFOY.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/GM_CEKSENET.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/GM_CEKSENET.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/GM_CEKSENET.html">
@@ -17,12 +17,21 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m10">Cheques, Notes and Currency</a></nav>
 <h1><code>GM_CEKSENET</code> table</h1>
 <p>General ledger links of cheques and notes. Part of the Cheques, Notes and Currency module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>BLKODU</code></td><td>Record number (primary key)</td><td>bigint</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
+<tr><td><code>MC_PORTFOY</code></td><td>Account for customer cheques in portfolio</td><td>varchar (30)</td></tr>
+<tr><td><code>MS_PORTFOY</code></td><td>Account for customer notes in portfolio</td><td>varchar (30)</td></tr>
+<tr><td><code>MC_TAKAS</code></td><td>Account for customer cheques in clearing</td><td>varchar (30)</td></tr>
+<tr><td><code>MS_TAKAS</code></td><td>Account for customer notes in clearing</td><td>varchar (30)</td></tr>
+<tr><td><code>MC_TEMINAT</code></td><td>Account for customer cheques given as collateral</td><td>varchar (30)</td></tr>
+<tr><td><code>MS_TEMINAT</code></td><td>Account for customer notes given as collateral</td><td>varchar (30)</td></tr>
+<tr><td><code>KS_ODENMEDI</code></td><td>Account for own unpaid notes</td><td>varchar (30)</td></tr>
+<tr><td><code>KS_TEMINAT</code></td><td>Account for own notes given as collateral</td><td>varchar (30)</td></tr>
+<tr><td><code>KC_ODENMEDI</code></td><td>Account for own unpaid cheques</td><td>varchar (30)</td></tr>
+<tr><td><code>MC_BANKAKREDI</code></td><td>Account for customer cheques in a bank loan</td><td>varchar (30)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/11-cek-doviz.md#gm_ceksenet">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

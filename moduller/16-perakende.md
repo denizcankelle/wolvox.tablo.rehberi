@@ -5,22 +5,22 @@
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`HSATIS_KASA_SAYIM`](#hsatis_kasa_sayim) | Hızlı satış kasa sayımları | 14 |
-| [`GUN_SONU`](#gun_sonu) | Gün sonu kapanışları | 6 |
-| [`GUNSONUHR`](#gunsonuhr) | Gün sonu kapanışının satırları | 8 |
-| [`VARDIYAHR`](#vardiyahr) | Vardiya hareketleri | 7 |
+| [`GUN_SONU`](#gun_sonu) | Gün sonu kapanışları | 10 |
+| [`GUNSONUHR`](#gunsonuhr) | Gün sonu kapanışının satırları | 11 |
+| [`VARDIYAHR`](#vardiyahr) | Vardiya hareketleri | 8 |
 | [`OKC_ANDROID_SATIS`](#okc_android_satis) | Android yazarkasa satışları * | 11 |
-| [`KREDILIKART`](#kredilikart) | Kredili (ön ödemeli) kartlar | 26 |
-| [`KREDILIKARTHR`](#kredilikarthr) | Kredili kart hareketleri | 10 |
-| [`KREDILIKARTKONTOR`](#kredilikartkontor) | Kredili kart kontör yüklemeleri | 6 |
-| [`KREDILIKART_ADETLIHR`](#kredilikart_adetlihr) | Adetli kredili kart hareketleri | 4 |
+| [`KREDILIKART`](#kredilikart) | Kredili (ön ödemeli) kartlar | 49 |
+| [`KREDILIKARTHR`](#kredilikarthr) | Kredili kart hareketleri | 12 |
+| [`KREDILIKARTKONTOR`](#kredilikartkontor) | Kredili kart kontör yüklemeleri | 7 |
+| [`KREDILIKART_ADETLIHR`](#kredilikart_adetlihr) | Adetli kredili kart hareketleri | 8 |
 | [`ONODEME_TANIM`](#onodeme_tanim) | Ön ödeme tanımları | 8 |
 | [`ONODEME_SATIS`](#onodeme_satis) | Ön ödemeli satışlar | 14 |
 | [`ONODEME_DETAY`](#onodeme_detay) | Ön ödemenin satırları | 6 |
-| [`TUPSU`](#tupsu) | Tüp ve su satış siparişleri | 15 |
-| [`TUPSU_DT`](#tupsu_dt) | Tüp ve su siparişinin satırları | 11 |
-| [`TUPSU_DEGISIM`](#tupsu_degisim) | Tüp değişim kayıtları | 7 |
-| [`TUPSU_STOK_ESLESTIRME`](#tupsu_stok_eslestirme) | Dolu ve boş tüp stok eşleştirmeleri | 3 |
-| [`SATIR_IPTAL`](#satir_iptal) | İptal edilen satış satırları | 10 |
+| [`TUPSU`](#tupsu) | Tüp ve su satış siparişleri | 18 |
+| [`TUPSU_DT`](#tupsu_dt) | Tüp ve su siparişinin satırları | 14 |
+| [`TUPSU_DEGISIM`](#tupsu_degisim) | Tüp değişim kayıtları | 11 |
+| [`TUPSU_STOK_ESLESTIRME`](#tupsu_stok_eslestirme) | Dolu ve boş tüp stok eşleştirmeleri | 5 |
+| [`SATIR_IPTAL`](#satir_iptal) | İptal edilen satış satırları | 11 |
 
 ## HSATIS_KASA_SAYIM
 
@@ -57,8 +57,6 @@ Hızlı satış kasa sayımları
 
 Gün sonu kapanışları
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -71,12 +69,14 @@ Gün sonu kapanışları
 | `ALACAK` | double precision |  | Alacak |
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
 | `TARIHI` | timestamp |  | Tarih |
+| `STENV_BAKIYE` | double precision |  | Stok envanter bakiyesi |
+| `RESTAURANT_GUNSONU` | timestamp |  | Restoran gün sonu zamanı |
+| `GUNSONUTIPI` | smallint |  | Gün sonu tipi |
+| `BLGRKODU` | bigint |  | Bağlı grup kaydının numarası |
 
 ## GUNSONUHR
 
 Gün sonu kapanışının satırları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -92,12 +92,13 @@ Gün sonu kapanışının satırları
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
 | `KAYDEDEN` | varchar | 20 | Kaydı açan kullanıcı |
 | `NET_TOPLAM` | double precision |  | Net toplam |
+| `HESAPZAMANI` | timestamp |  | Hesap zamanı |
+| `GUNSONUTIPI` | smallint |  | Gün sonu tipi |
+| `BLGRKODU` | bigint |  | Bağlı grup kaydının numarası |
 
 ## VARDIYAHR
 
 Vardiya hareketleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -112,6 +113,7 @@ Vardiya hareketleri
 | `KAYDEDEN` | varchar | 20 | Kaydı açan kullanıcı |
 | `OFFLINE_DURUM` | smallint |  | Çevrimdışı eşitleme durumu |
 | `OFFLINE_GUID` | varchar | 40 | Çevrimdışı eşitleme kimliği |
+| `HESAPZAMANI` | timestamp |  | Hesap zamanı |
 
 ## OKC_ANDROID_SATIS
 
@@ -150,8 +152,6 @@ Android yazarkasa satışları *
 
 Kredili (ön ödemeli) kartlar
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -184,6 +184,29 @@ Kredili (ön ödemeli) kartlar
 | `OFFLINE_DURUM` | smallint |  | Çevrimdışı eşitleme durumu |
 | `OFFLINE_GUID` | varchar | 40 | Çevrimdışı eşitleme kimliği |
 | `DEPOZITO_UCRETI` | double precision |  | Depozito ücreti |
+| `SONKULLANIMTARIHI` | timestamp |  | Son kullanım tarihi |
+| `PESINHARCANAN` | double precision |  | Peşin harcanan tutar |
+| `GRUPLAR` | varchar | 250 | Gruplar |
+| `MALISORUMLUCARIKODU` | varchar | 30 | Mali sorumlunun cari kodu |
+| `MALISORUMLUUCRET` | double precision |  | Mali sorumlu ücreti |
+| `MALISORUMLUPARABIRIMI` | varchar | 6 | Mali sorumlu ücretinin para birimi |
+| `GUNLUKLIMIT` | double precision |  | Günlük limit |
+| `OPSIYONLIMIT` | double precision |  | Opsiyon limiti |
+| `MUAFIYET_1` | double precision |  | 1. muafiyet |
+| `MUAFIYET_2` | double precision |  | 2. muafiyet |
+| `MUAFIYET_3` | double precision |  | 3. muafiyet |
+| `MUAFIYETISLEMTURU_1` | smallint |  | 1. muafiyetin işlem türü |
+| `MUAFIYETISLEMTURU_2` | smallint |  | 2. muafiyetin işlem türü |
+| `MUAFIYETISLEMTURU_3` | smallint |  | 3. muafiyetin işlem türü |
+| `MUAFIYETBASLAMA_1` | timestamp |  | 1. muafiyetin başlangıcı |
+| `MUAFIYETBASLAMA_2` | timestamp |  | 2. muafiyetin başlangıcı |
+| `MUAFIYETBASLAMA_3` | timestamp |  | 3. muafiyetin başlangıcı |
+| `MUAFIYETBITIS_1` | timestamp |  | 1. muafiyetin bitişi |
+| `MUAFIYETBITIS_2` | timestamp |  | 2. muafiyetin bitişi |
+| `MUAFIYETBITIS_3` | timestamp |  | 3. muafiyetin bitişi |
+| `GUNLUKADET` | integer |  | Günlük adet |
+| `KARTVERILDI` | smallint |  | Kartın verilme durumu |
+| `KARTVERILIS_TARIHI` | timestamp |  | Kartın verildiği tarih |
 
 **İlişkiler**
 
@@ -194,8 +217,6 @@ Kredili (ön ödemeli) kartlar
 ## KREDILIKARTHR
 
 Kredili kart hareketleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -213,6 +234,8 @@ Kredili kart hareketleri
 | `OFFLINE_DURUM` | smallint |  | Çevrimdışı eşitleme durumu |
 | `OFFLINE_GUID` | varchar | 40 | Çevrimdışı eşitleme kimliği |
 | `BLFISKODU` | bigint |  | Bağlı kaydın numarası (`ADISYONFIS.BLKODU`) |
+| `SILINDI_DRM` | smallint |  | Silinme durumu |
+| `PESINTUTAR_OZELKOD` | varchar | 30 | Peşin tutarın özel kodu |
 
 **İlişkiler**
 
@@ -226,8 +249,6 @@ Kredili kart hareketleri
 
 Kredili kart kontör yüklemeleri
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -240,6 +261,7 @@ Kredili kart kontör yüklemeleri
 | `TIP` | smallint |  | Tip |
 | `ILK_KREDI` | integer |  | İlk kredi |
 | `KAYITTARIHI` | timestamp |  | Kayıt zamanı |
+| `TURNIKELER` | varchar | 100 | Turnikeler |
 
 **İlişkiler**
 
@@ -251,8 +273,6 @@ Kredili kart kontör yüklemeleri
 
 Adetli kredili kart hareketleri
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -263,6 +283,16 @@ Adetli kredili kart hareketleri
 | `TARIH` | timestamp |  | Tarih |
 | `KARTNO` | varchar | 32 | Kart numarası |
 | `ISLEM_DETAY` | varchar | 100 | İşlem ayrıntısı |
+| `BLKARTKODU` | bigint |  | Bağlı kaydın numarası (`KREDILIKART.BLKODU`) |
+| `KKART_ISLEMTIPI` | smallint |  | Kart işlem tipi |
+| `DUSULEN_KONTOR` | bigint |  | Düşülen kontör |
+| `CIHAZSTOK_KODU` | varchar | 100 | Cihazın stok kodu |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `BLKARTKODU` | [`KREDILIKART`](#kredilikart) | BLKODU ile eşleşir * |
 
 ## ONODEME_TANIM
 
@@ -343,8 +373,6 @@ Adetli kredili kart hareketleri
 
 Tüp ve su satış siparişleri
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -366,6 +394,9 @@ Tüp ve su satış siparişleri
 | `TESLIM_EDEN` | varchar | 50 | Teslim eden |
 | `TESLIM_TARIHI` | timestamp |  | Teslim tarihi |
 | `DEPO_ADI` | varchar | 30 | Depo adı |
+| `TESLIM_EDILDI` | smallint |  | Teslim edilme durumu |
+| `TOPLAM_TUTAR_HAR` | double precision |  | Hareketlerin toplam tutarı |
+| `TOPLAM_TUTAR_DEG` | double precision |  | Değişimlerin toplam tutarı |
 
 **İlişkiler**
 
@@ -376,8 +407,6 @@ Tüp ve su satış siparişleri
 ## TUPSU_DT
 
 Tüp ve su siparişinin satırları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -396,6 +425,9 @@ Tüp ve su siparişinin satırları
 | `BLMASKODU` | bigint |  | Bağlı olduğu üst kaydın numarası |
 | `ARA_TUTAR` | double precision |  | Ara tutar |
 | `MUHASEBELENDI` | smallint |  | Muhasebeleşti mi? |
+| `DEP_MIKTARI` | double precision |  | Depozito miktarı |
+| `DEP_FIYATI` | double precision |  | Depozito fiyatı |
+| `DEP_TUTAR` | double precision |  | Depozito tutarı |
 
 **İlişkiler**
 
@@ -407,8 +439,6 @@ Tüp ve su siparişinin satırları
 ## TUPSU_DEGISIM
 
 Tüp değişim kayıtları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -423,18 +453,22 @@ Tüp değişim kayıtları
 | `TUTARI` | double precision |  | Tutar |
 | `ACIKLAMA` | varchar | 150 | Açıklama |
 | `MUHASEBELENDI` | smallint |  | Muhasebeleşti mi? |
+| `BLDOLUSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
+| `BLBOSSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
+| `BOS_STOKKODU` | varchar | 30 | Boş tüpün stok kodu |
+| `BOS_STOKADI` | varchar | 70 | Boş tüpün stok adı |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLMASKODU` | [`TUPSU`](#tupsu) | BLKODU ile eşleşir * |
+| `BLDOLUSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir * |
+| `BLBOSSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir * |
 
 ## TUPSU_STOK_ESLESTIRME
 
 Dolu ve boş tüp stok eşleştirmeleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -445,12 +479,19 @@ Dolu ve boş tüp stok eşleştirmeleri
 | `BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
 | `FIYATI` | double precision |  | Fiyat |
 | `VARSAYILAN` | smallint |  | Varsayılan mı? |
+| `BLDOLUSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
+| `BLBOSSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `BLDOLUSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir * |
+| `BLBOSSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir * |
 
 ## SATIR_IPTAL
 
 İptal edilen satış satırları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -468,6 +509,7 @@ Dolu ve boş tüp stok eşleştirmeleri
 | `MIKTARI` | double precision |  | Miktar |
 | `TUTARI` | double precision |  | Tutar |
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
+| `IPTAL_NEDENI` | varchar | 255 | İptal nedeni |
 
 **İlişkiler**
 

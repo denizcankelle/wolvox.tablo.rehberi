@@ -58,8 +58,6 @@ Cash accounts
 
 Cash movements
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -102,6 +100,7 @@ Cash movements
 | `EDF_BELGE_TURU` | varchar | 30 | E-ledger document type |
 | `EDF_BELGE_TURU_DIG` | varchar | 30 | E-ledger other document type note |
 | `OFFLINE_GUID` | varchar | 40 | Offline synchronisation ID |
+| `BLTRANSFERKODU` | bigint |  | Number of the linked record; the target table is not certain |
 
 **Related tables**
 
@@ -115,8 +114,6 @@ Cash movements
 ## BANKA_ADI
 
 Banks
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -143,12 +140,26 @@ Banks
 | `SUBE_KODU` | varchar | 30 | Branch code |
 | `OFFLINE_DURUM` | smallint |  | Offline synchronisation status |
 | `KAYIT_TARIHI` | timestamp |  | Creation time |
+| `POS_KULLAN` | smallint |  | Option to use POS |
+| `KK_KULLAN` | smallint |  | Option to use credit cards |
+| `MUH_KODUSLIP` | varchar | 30 | Ledger code for card slips |
+| `MUH_KODUKREDI` | varchar | 30 | Ledger code for loans |
+| `MUH_KODUSLIP2` | varchar | 30 | Second ledger code for card slips |
+| `CEK_KULLAN` | smallint |  | Option to use cheques |
+| `MUH_KODUCEK` | varchar | 30 | Ledger code for cheques |
+| `RESMI_TATIL_TANIMI` | varchar | 30 | Public holiday definition |
+| `SANALPOS_KULLAN` | smallint |  | Option to use virtual POS |
+| `SANALPOS_ISLETMEKODU` | varchar | 30 | Virtual POS merchant code |
+| `SANALPOS_KULLANICIADI` | varchar | 30 | Virtual POS user name |
+| `SANALPOS_KULLANICISIFRE` | varchar | 30 | Virtual POS user password |
+| `SANALPOS_HOST` | varchar | 100 | Virtual POS host address |
+| `SANALPOS_DIGERBANKA` | smallint |  | Other bank option for virtual POS |
+| `BANKA_SUBEKODU` | varchar | 10 | Bank branch code |
+| `MUHKODU_POSIADEKES` | varchar | 30 | Ledger code for POS refund deductions |
 
 ## BANKA_HESAP
 
 Bank accounts
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -170,12 +181,34 @@ Bank accounts
 | `SWIFT` | varchar | 25 | SWIFT code |
 | `MUH_KODU_CEK_TEMINAT` | varchar | 30 | Ledger account code for cheques as guarantee |
 | `NOT_1` | varchar | 150 | Note 1 |
+| `BLBNKODU` | bigint |  | Number of the linked record (`BANKA_ADI.BLKODU`) |
+| `ROTATIF_KRLIMITI` | double precision |  | Revolving credit limit |
+| `SUBE_ORTAK_KULLAN` | smallint |  | Option to share between branches |
+| `MUH_KODU_CEK_TAKAS` | varchar | 30 | Ledger code for cheques in clearing |
+| `MUH_KODU_SENET_TAKAS` | varchar | 30 | Ledger code for notes in clearing |
+| `API_KULLAN` | smallint |  | Option to use the bank service |
+| `API_KUL_ADI` | varchar | 50 | Bank service user name |
+| `API_KUL_PAROLA` | varchar | 50 | Bank service password |
+| `API_SON_ISLEM_TARIHI` | timestamp |  | Last transaction date from the bank service |
+| `API_ENTEGRASYON` | smallint |  | Bank service integration type |
+| `API_FIRMA_NO` | varchar | 50 | Bank service company number |
+| `API_CLIENT_ID` | varchar | 200 | Bank service client ID |
+| `API_CLIENT_SECRET` | varchar | 200 | Bank service client secret |
+| `API_HOSTNAME` | varchar | 200 | Bank service host name |
+| `API_REMOTEPATH` | varchar | 400 | Bank service remote path |
+| `API_PORT` | integer |  | Bank service port |
+| `API_SERVICEID` | varchar | 10 | Bank service ID |
+| `FIN_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BLBNKODU` | [`BANKA_ADI`](#banka_adi) | matches BLKODU * |
 
 ## BANKAHR
 
 Bank movements
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -214,6 +247,7 @@ Bank movements
 | `DOVIZ_ALIS` | double precision |  | Buying rate at document time |
 | `DOVIZ_SATIS` | double precision |  | Selling rate at document time |
 | `SOURCE_APP` | varchar | 20 | Application that created the record |
+| `BLTRSKODU` | bigint |  | Number of the linked record; the target table is not certain |
 
 **Related tables**
 
@@ -247,8 +281,6 @@ General ledger details of a bank movement
 
 Account movements imported from the bank
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -264,12 +296,28 @@ Account movements imported from the bank
 | `BAG_KODU` | varchar | 30 | Link code |
 | `TUTAR_TURU` | smallint |  | Direction of the movement (1 in, 0 out) |
 | `SUBE_KODU` | varchar | 30 | Branch code |
+| `API_SOURCE` | varchar | 30 | Source of the bank service |
+| `API_VERSION` | varchar | 20 | Bank service version |
+| `API_ID` | varchar | 250 | Record identifier in the bank service |
+| `BORCLU_IBAN` | varchar | 40 | Debtor IBAN |
+| `ALACAKLI_IBAN` | varchar | 40 | Creditor IBAN |
+| `REFERANS_NO` | varchar | 250 | Reference number |
+| `ERP_BLBNHSKODU` | bigint |  | Number of the linked record (`BANKA_HESAP.BLKODU`) |
+| `ERP_HESAP_TURU` | varchar | 6 | Type of the matched account |
+| `ERP_KAYNAK_BANKA_TANIM` | varchar | 250 | Name of the source bank |
+| `ERP_ESLESTIRME_MODUL` | smallint |  | Matched module |
+| `ERP_ESLESTIRME_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `ERP_ESLESTIRME_TANIM` | varchar | 250 | Name of the matched record |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ERP_BLBNHSKODU` | [`BANKA_HESAP`](#banka_hesap) | matches BLKODU * |
 
 ## BANKAHR_IMPORT_ACIK
 
 Description matching for imported bank movements
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -292,18 +340,31 @@ Description matching for imported bank movements
 | `BANKA_ADI` | varchar | 30 | Bank name |
 | `BANKA_HESAP_KODU` | varchar | 30 | Bank account code |
 | `BANKA_IBAN` | varchar | 30 | Bank IBAN |
+| `BLCARIKODU` | bigint |  | Number of the linked record (`CARI.BLKODU`) |
+| `BLBANKAKODU_VIRMAN` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLHRKKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `TRANSFERKODU` | bigint |  | Meaning not known |
+| `TRANSFER_TARIHI` | timestamp |  | Transfer date |
+| `GELEN_VERGI_NO` | varchar | 20 | Tax number on the incoming transaction |
+| `GELEN_IBAN` | varchar | 40 | IBAN on the incoming transaction |
+| `GIDEN_VERGI_NO` | varchar | 20 | Tax number on the outgoing transaction |
+| `GIDEN_IBAN` | varchar | 40 | IBAN on the outgoing transaction |
+| `BANKA_ID` | varchar | 20 | Bank identifier |
+| `KURUM_ID` | varchar | 10 | Institution identifier |
+| `SOURCE_CARI_BLKODU` | bigint |  | Number of the linked record (`CARI.BLKODU`) |
+| `SOURCE_ENT` | smallint |  | Meaning not known |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLBANKAKODU` | [`BANKA_ADI`](#banka_adi) | matches BLKODU |
+| `BLCARIKODU` | [`CARI`](04-cari.md#cari) | matches BLKODU * |
+| `SOURCE_CARI_BLKODU` | [`CARI`](04-cari.md#cari) | matches BLKODU * |
 
 ## BANKA_POS_DETAY
 
 POS definitions and commissions
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -320,12 +381,13 @@ POS definitions and commissions
 | `SATIS_VADE_ORANI` | double precision |  | Sales term rate |
 | `ORTALAMA_VADE_GUNU` | smallint |  | Average payment term in days |
 | `AKTIF` | smallint |  | Is active? (1 active, 0 inactive) |
+| `BAGLI_HESAPNO` | varchar | 30 | Linked account number |
+| `PRVZ_KESINTI_TIPI` | smallint |  | Provision deduction type |
+| `MUH_KODUPOS` | varchar | 30 | Ledger code for POS |
 
 ## BANKA_POS_DETAY_VADE
 
 POS instalment and term rates
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -337,6 +399,7 @@ POS instalment and term rates
 | `BLMASKODU` | bigint |  | Number of the parent record |
 | `BLBNHSKODU` | bigint |  | Number of the linked record (`BANKA_HESAP.BLKODU`) |
 | `VADE_GUNU` | smallint |  | Payment term in days |
+| `BLBNKODU` | bigint |  | Number of the linked record (`BANKA_ADI.BLKODU`) |
 
 **Related tables**
 
@@ -344,12 +407,11 @@ POS instalment and term rates
 |---|---|---|
 | `BLMASKODU` | [`BANKA_POS_DETAY`](#banka_pos_detay) | matches BLKODU * |
 | `BLBNHSKODU` | [`BANKA_HESAP`](#banka_hesap) | matches BLKODU |
+| `BLBNKODU` | [`BANKA_ADI`](#banka_adi) | matches BLKODU * |
 
 ## BANKA_KK_DETAY
 
 Credit card details of a bank
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -366,12 +428,15 @@ Credit card details of a bank
 | `AKTIF` | smallint |  | Is active? (1 active, 0 inactive) |
 | `MIN_ODEME_ORANI` | double precision |  | Minimum payment rate |
 | `MUH_KODU` | varchar | 30 | Ledger account code |
+| `KK_NO` | varchar | 20 | Credit card number |
+| `HESKES_GUNU` | smallint |  | Statement day |
+| `SONODM_GUNU` | smallint |  | Payment due day |
+| `KK_SUBE_ORTAK_KULLAN` | smallint |  | Option to share the card between branches |
+| `ASIL_KK_NO` | varchar | 20 | Number of the main card |
 
 ## KREDI_KARTI
 
 Credit cards
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -396,12 +461,19 @@ Credit cards
 | `DEGISTIREN` | varchar | 20 | User who last changed the record |
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
 | `KAYIT_TARIHI` | timestamp |  | Creation time |
+| `BLBNKODU` | bigint |  | Number of the linked record (`BANKA_ADI.BLKODU`) |
+| `BLKKKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `SONODEME_TARIHI` | timestamp |  | Payment due date |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BLBNKODU` | [`BANKA_ADI`](#banka_adi) | matches BLKODU * |
 
 ## BANKA_CEKSENET
 
 Cheques and notes given to a bank
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Fields**
 
@@ -412,12 +484,15 @@ Cheques and notes given to a bank
 | `BASLANGIC_NO` | integer |  | Start number |
 | `BITIS_NO` | integer |  | End number |
 | `BLKODU` | bigint |  | Record number (primary key) |
+| `HAZIR_NO` | integer |  | Prepared number |
+| `BAGLI_HESAPNO` | varchar | 30 | Linked account number |
+| `BASINA_EKLE` | varchar | 6 | Text added at the start |
+| `BASAMAK_SAYISI` | smallint |  | Number of digits |
+| `HESAP_KODUCEK` | varchar | 30 | Cheque account code |
 
 ## BANKA_KREDI_KUL
 
 Bank loans taken
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -446,12 +521,22 @@ Bank loans taken
 | `GM_ENTEGRASYON` | smallint |  | General ledger transfer information |
 | `IPTAL` | smallint |  | Is cancelled? |
 | `OZEL_KODU` | varchar | 20 | Special code |
+| `TUTAR_DOSYAMSRF` | double precision |  | File fee amount |
+| `BLBNHSKODU_KAYNAK` | bigint |  | Number of the linked record (`BANKA_HESAP.BLKODU`) |
+| `BLBNHSKODU_HEDEF` | bigint |  | Number of the linked record (`BANKA_HESAP.BLKODU`) |
+| `HESAP_KODU_DOSYAMSRF` | varchar | 30 | File fee account code |
+| `YAPILANDIRMA` | smallint |  | Restructuring option |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BLBNHSKODU_KAYNAK` | [`BANKA_HESAP`](#banka_hesap) | matches BLKODU * |
+| `BLBNHSKODU_HEDEF` | [`BANKA_HESAP`](#banka_hesap) | matches BLKODU * |
 
 ## BANKA_KREDI_KUL_DETAY
 
 Loan repayment plan
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -474,6 +559,7 @@ Loan repayment plan
 | `ORAN_BMSV` | double precision |  | BSMV (banking tax) rate |
 | `ORAN_KKDF` | double precision |  | KKDF (loan fund levy) rate |
 | `ORAN_BRUT` | double precision |  | Gross rate |
+| `TUTAR_ODENEN_DEVIR` | double precision |  | Paid amount carried forward |
 
 **Related tables**
 
@@ -484,8 +570,6 @@ Loan repayment plan
 ## BANKA_KREDI_KUL_DETAY_ODEME
 
 Loan instalment payments
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -500,6 +584,7 @@ Loan instalment payments
 | `ODEME_TURU` | smallint |  | Payment type |
 | `KASA_ADI` | varchar | 20 | Cash account name |
 | `BLBNHSKODU` | bigint |  | Number of the linked record (`BANKA_HESAP.BLKODU`) |
+| `BLPLANKODU` | bigint |  | Number of the linked record; the target table is not certain |
 
 **Related tables**
 
@@ -546,8 +631,6 @@ Bank holiday dates
 
 Financial orders
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Fields**
 
 | Field | Type | Length | Description |
@@ -555,12 +638,20 @@ Financial orders
 | `DURUM` | smallint |  | Status |
 | `ISLEM_TARIHI` | timestamp |  | Transaction date |
 | `ODEME_ADI` | varchar | 80 | Payment name |
+| `FIN_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `CARIHR_BLKODU` | bigint |  | Number of the linked record (`CARIHR.BLKODU`) |
+| `BANKAHR_BLKODU` | bigint |  | Number of the linked record (`BANKAHR.BLKODU`) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARIHR_BLKODU` | [`CARIHR`](04-cari.md#carihr) | matches BLKODU * |
+| `BANKAHR_BLKODU` | [`BANKAHR`](#bankahr) | matches BLKODU * |
 
 ## FINANSAL_ANALIZ
 
 Financial analysis records
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -581,6 +672,7 @@ Financial analysis records
 | `OZEL_KODU` | varchar | 20 | Special code |
 | `SUBE_KODU` | varchar | 30 | Branch code |
 | `BAG_KODU` | varchar | 30 | Link code |
+| `ISLEM_TAMAM` | smallint |  | Whether the transaction is complete |
 
 **Related tables**
 
@@ -592,8 +684,6 @@ Financial analysis records
 
 Cash counting breakdown
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -603,12 +693,11 @@ Cash counting breakdown
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `TANIM` | varchar | 20 | Definition |
 | `ISLEM_TARIHI` | timestamp |  | Transaction date |
+| `FORM_DATA` | blob |  | Form data |
 
 ## HRK_ACIKLAMA
 
 Movement description definitions
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -621,3 +710,4 @@ Movement description definitions
 | `ACIKLAMA` | varchar | 200 | Description |
 | `DURUM` | smallint |  | Status |
 | `OFFLINE_GUID` | varchar | 40 | Offline synchronisation ID |
+| `BLHRKODU` | bigint |  | Number of the linked transaction line |

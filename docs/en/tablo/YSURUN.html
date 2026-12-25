@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>YSURUN table: Food delivery site items | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table YSURUN: Food delivery site items. Descriptions and types of its 7 fields: BLKODU, TIPI, ADI, ACIKLAMA, SIRA, GUNLER.">
+<meta name="description" content="Akınsoft Wolvox table YSURUN: Food delivery site items. Descriptions and types of its 18 fields: BLKODU, TIPI, ADI, ACIKLAMA, SIRA, GUNLER.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/YSURUN.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/YSURUN.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/YSURUN.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m16">Restaurant</a></nav>
 <h1><code>YSURUN</code> table</h1>
 <p>Food delivery site items. Part of the Restaurant module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -28,6 +27,17 @@
 <tr><td><code>SIRA</code></td><td>Order</td><td>integer</td></tr>
 <tr><td><code>GUNLER</code></td><td>Days</td><td>varchar (50)</td></tr>
 <tr><td><code>FIYATI</code></td><td>Price</td><td>double precision</td></tr>
+<tr><td><code>REMOTEID</code></td><td>Identifier in the remote system</td><td>varchar (50)</td></tr>
+<tr><td><code>BASSAAT</code></td><td>Start time</td><td>varchar (5)</td></tr>
+<tr><td><code>BITSAAT</code></td><td>End time</td><td>varchar (5)</td></tr>
+<tr><td><code>MINMIKTAR</code></td><td>Minimum quantity</td><td>double precision</td></tr>
+<tr><td><code>MAXMIKTAR</code></td><td>Maximum quantity</td><td>double precision</td></tr>
+<tr><td><code>PRODUCTACTIVE</code></td><td>Whether the product is active</td><td>varchar (1)</td></tr>
+<tr><td><code>PRODUCTVARIANT</code></td><td>Whether the product has variants</td><td>varchar (1)</td></tr>
+<tr><td><code>MENUTIPI</code></td><td>Menu type</td><td>smallint</td></tr>
+<tr><td><code>YSGUID</code></td><td>Yemeksepeti identifier</td><td>varchar (40)</td></tr>
+<tr><td><code>YSREFERENCEGUID</code></td><td>Yemeksepeti reference identifier</td><td>varchar (50)</td></tr>
+<tr><td><code>YSREFERENCEGUID2</code></td><td>Second Yemeksepeti reference identifier</td><td>varchar (50)</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="YSURUNDETAY.html"><code>YSURUNDETAY</code></a></p>

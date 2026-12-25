@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_PERSONEL table: Hotel staff | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table OTEL_PERSONEL: Hotel staff. Descriptions and types of its 18 fields: BLKODU, OZEL_KODU, ADI, SOYADI, DOGUM_YERI, DOGUM_TARIHI.">
+<meta name="description" content="Akınsoft Wolvox table OTEL_PERSONEL: Hotel staff. Descriptions and types of its 26 fields: BLKODU, OZEL_KODU, ADI, SOYADI, DOGUM_YERI, DOGUM_TARIHI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_PERSONEL.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_PERSONEL.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_PERSONEL.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m17">Hotel</a></nav>
 <h1><code>OTEL_PERSONEL</code> table</h1>
 <p>Hotel staff. Part of the Hotel module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -39,7 +38,17 @@
 <tr><td><code>BLOK</code></td><td>Block</td><td>varchar (25)</td></tr>
 <tr><td><code>MAKSIMUM_KREDI</code></td><td>Maximum credit</td><td>double precision</td></tr>
 <tr><td><code>AKTIF</code></td><td>Is active? (1 active, 0 inactive)</td><td>smallint</td></tr>
+<tr><td><code>DAHILI</code></td><td>Extension number</td><td>varchar (10)</td></tr>
+<tr><td><code>CALISMA_PAZAR</code></td><td>Works on Sunday option</td><td>smallint</td></tr>
+<tr><td><code>CALISMA_PAZARTESI</code></td><td>Works on Monday option</td><td>smallint</td></tr>
+<tr><td><code>CALISMA_SALI</code></td><td>Works on Tuesday option</td><td>smallint</td></tr>
+<tr><td><code>CALISMA_CARSAMBA</code></td><td>Works on Wednesday option</td><td>smallint</td></tr>
+<tr><td><code>CALISMA_PERSEMBE</code></td><td>Works on Thursday option</td><td>smallint</td></tr>
+<tr><td><code>CALISMA_CUMA</code></td><td>Works on Friday option</td><td>smallint</td></tr>
+<tr><td><code>CALISMA_CUMARTESI</code></td><td>Works on Saturday option</td><td>smallint</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="OTEL_ETKINLIK.html"><code>OTEL_ETKINLIK</code></a>, <a href="OTEL_GOREVLER.html"><code>OTEL_GOREVLER</code></a>, <a href="OTEL_SERVIS.html"><code>OTEL_SERVIS</code></a>, <a href="OTEL_DEPHABER_TANIM.html"><code>OTEL_DEPHABER_TANIM</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/18-otel.md#otel_personel">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

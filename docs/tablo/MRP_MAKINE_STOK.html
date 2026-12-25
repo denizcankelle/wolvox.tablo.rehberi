@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MRP_MAKINE_STOK tablosu: Makinede üretilen stoklar | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox MRP_MAKINE_STOK tablosu: Makinede üretilen stoklar. 9 alanın Türkçe açıklaması ve tipi: BLKODU, BLMASKODU, BLSTKODU, STOK_ADI, BIRIM_SURE.">
+<meta name="description" content="Akınsoft Wolvox MRP_MAKINE_STOK tablosu: Makinede üretilen stoklar. 10 alanın Türkçe açıklaması ve tipi: BLKODU, BLMASKODU, BLSTKODU, STOK_ADI, BIRIM_SURE.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_MAKINE_STOK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_MAKINE_STOK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_MAKINE_STOK.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m11">Üretim (MRP)</a></nav>
 <h1><code>MRP_MAKINE_STOK</code> tablosu</h1>
 <p>Makinede üretilen stoklar. Akınsoft Wolvox veritabanında, Üretim (MRP) modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -29,7 +28,8 @@
 <tr><td><code>PARTI_MIKTARI</code></td><td>Parti miktarı</td><td>double precision</td></tr>
 <tr><td><code>OPERASYON_TANIMI</code></td><td>Operasyon tanımı</td><td>varchar (50)</td></tr>
 <tr><td><code>BIRIMI</code></td><td>Birim</td><td>varchar (15)</td></tr>
-<tr><td><code>STOKKODU</code></td><td>Stok kodu</td><td>varchar</td></tr>
+<tr><td><code>STOKKODU</code></td><td>Stok kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>BLOPERASYONKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

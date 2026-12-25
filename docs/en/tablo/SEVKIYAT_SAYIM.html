@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SEVKIYAT_SAYIM table: Shipment count records | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table SEVKIYAT_SAYIM: Shipment count records. Descriptions and types of its 9 fields: BLKODU, BLMASKODU, BLSTKODU, YUKLENEN_MIKTARI.">
+<meta name="description" content="Akınsoft Wolvox table SEVKIYAT_SAYIM: Shipment count records. Descriptions and types of its 14 fields: BLKODU, BLMASKODU, BLSTKODU, YUKLENEN_MIKTARI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SEVKIYAT_SAYIM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SEVKIYAT_SAYIM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SEVKIYAT_SAYIM.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m7">Delivery Notes and Shipping</a></nav>
 <h1><code>SEVKIYAT_SAYIM</code> table</h1>
 <p>Shipment count records. Part of the Delivery Notes and Shipping module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -30,11 +29,17 @@
 <tr><td><code>SERINO</code></td><td>Serial number</td><td>varchar (100)</td></tr>
 <tr><td><code>KAYNAK_MIKTAR</code></td><td>Source quantity</td><td>double precision</td></tr>
 <tr><td><code>VARYANT_KODU</code></td><td>Variant code</td><td>varchar (50)</td></tr>
+<tr><td><code>BLDTKODU</code></td><td>Number of the linked detail line</td><td>bigint</td></tr>
+<tr><td><code>ALTURUN_KAYNAK</code></td><td>Source of the sub-product</td><td>varchar (10)</td></tr>
+<tr><td><code>ALTURUN_BLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>ALTURUN_BLSTKODU</code></td><td>Number of the linked record (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>YM_MIKTARI</code></td><td>Semi-finished quantity</td><td>double precision</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLMASKODU</code></td><td><a href="SEVKIYAT.html"><code>SEVKIYAT</code></a></td><td>matches BLKODU *</td></tr>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>ALTURUN_BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/08-irsaliye.md#sevkiyat_sayim">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

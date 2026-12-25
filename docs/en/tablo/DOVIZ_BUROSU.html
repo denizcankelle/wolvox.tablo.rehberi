@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DOVIZ_BUROSU table: Exchange office transactions | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table DOVIZ_BUROSU: Exchange office transactions. Descriptions and types of its 14 fields: BLKODU, BLCRKODU, ISLEM_TARIHI, TUTAR_TURU.">
+<meta name="description" content="Akınsoft Wolvox table DOVIZ_BUROSU: Exchange office transactions. Descriptions and types of its 21 fields: BLKODU, BLCRKODU, ISLEM_TARIHI, TUTAR_TURU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/DOVIZ_BUROSU.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/DOVIZ_BUROSU.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/DOVIZ_BUROSU.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m10">Cheques, Notes and Currency</a></nav>
 <h1><code>DOVIZ_BUROSU</code> table</h1>
 <p>Exchange office transactions. Part of the Cheques, Notes and Currency module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -35,6 +34,13 @@
 <tr><td><code>DEGISTIREN</code></td><td>User who last changed the record</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Last change time</td><td>timestamp</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
+<tr><td><code>CIKAN_KASA</code></td><td>Cash box paid out from</td><td>varchar (20)</td></tr>
+<tr><td><code>GIREN_KASA</code></td><td>Cash box paid into</td><td>varchar (20)</td></tr>
+<tr><td><code>ALINACAK_TUTAR</code></td><td>Amount to receive</td><td>double precision</td></tr>
+<tr><td><code>ALINAN_TUTAR</code></td><td>Amount received</td><td>double precision</td></tr>
+<tr><td><code>PARA_USTU</code></td><td>Change given</td><td>double precision</td></tr>
+<tr><td><code>BLKHKODU1</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLKHKODU2</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

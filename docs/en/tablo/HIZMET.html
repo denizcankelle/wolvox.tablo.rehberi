@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>HIZMET table: Service cards | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table HIZMET: Service cards. Descriptions and types of its 20 fields: BLKODU, OZEL_KODU, KPB_FIYATI, DOVIZ_FIYATI, DOVIZ_BIRIMI, ACIKLAMA.">
+<meta name="description" content="Akınsoft Wolvox table HIZMET: Service cards. Descriptions and types of its 25 fields: BLKODU, OZEL_KODU, KPB_FIYATI, DOVIZ_FIYATI, DOVIZ_BIRIMI, ACIKLAMA.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/HIZMET.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/HIZMET.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/HIZMET.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m0">Item Cards</a></nav>
 <h1><code>HIZMET</code> table</h1>
 <p>Service cards. Part of the Item Cards module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -41,9 +40,18 @@
 <tr><td><code>MUH_KODU2</code></td><td>Ledger account code 2</td><td>varchar (30)</td></tr>
 <tr><td><code>MUH_KODU2_ORANI</code></td><td>Ledger account code 2 rate</td><td>double precision</td></tr>
 <tr><td><code>KDV_DEPARTMANI</code></td><td>Cash register VAT department</td><td>smallint</td></tr>
+<tr><td><code>BONUS_BRFYT</code></td><td>Bonus amount per unit</td><td>double precision</td></tr>
+<tr><td><code>ADI_YD</code></td><td>Name in a foreign language</td><td>varchar (250)</td></tr>
+<tr><td><code>ITHALAT_TUMUNE_DAGIT</code></td><td>Option to spread over all products in an import</td><td>smallint</td></tr>
+<tr><td><code>ITHALAT_BLFORMULKODU</code></td><td>Number of the linked record (<code>ENBOY_FORMUL_TANIM.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>MUH_KODU2_KDVUYGULA</code></td><td>Option to apply VAT to the second ledger code</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ITHALAT_BLFORMULKODU</code></td><td><a href="ENBOY_FORMUL_TANIM.html"><code>ENBOY_FORMUL_TANIM</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="FATURAHR.html"><code>FATURAHR</code></a>, <a href="EFATURA_ESLESTIRME.html"><code>EFATURA_ESLESTIRME</code></a>, <a href="EFATURA_ESL_DETAY2.html"><code>EFATURA_ESL_DETAY2</code></a>, <a href="IRSALIYEHR.html"><code>IRSALIYEHR</code></a>, <a href="SIPARISHR.html"><code>SIPARISHR</code></a>, <a href="TEKLIFHR.html"><code>TEKLIFHR</code></a>, <a href="BASIT_URETIMHR.html"><code>BASIT_URETIMHR</code></a>, <a href="SERVISHR.html"><code>SERVISHR</code></a></p>
+<p><a href="FATURAHR.html"><code>FATURAHR</code></a>, <a href="EFATURA_ESLESTIRME.html"><code>EFATURA_ESLESTIRME</code></a>, <a href="EFATURA_ESL_DETAY2.html"><code>EFATURA_ESL_DETAY2</code></a>, <a href="IRSALIYEHR.html"><code>IRSALIYEHR</code></a>, <a href="SIPARISHR.html"><code>SIPARISHR</code></a>, <a href="TEKLIFHR.html"><code>TEKLIFHR</code></a>, <a href="BASIT_URETIMHR.html"><code>BASIT_URETIMHR</code></a>, <a href="SERVISHR.html"><code>SERVISHR</code></a>, <a href="SERVIS_ISLEM.html"><code>SERVIS_ISLEM</code></a>, <a href="SERVIS_FIS_ISLEMLERI.html"><code>SERVIS_FIS_ISLEMLERI</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/01-stok-kart.md#hizmet">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

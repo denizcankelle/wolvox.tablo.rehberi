@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EFATURA_ESLESTIRME tablosu: Gelen e-Fatura eşleştirme tanımları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox EFATURA_ESLESTIRME tablosu: Gelen e-Fatura eşleştirme tanımları. 10 alanın Türkçe açıklaması ve tipi: BLKODU, BLCRKODU, FATURA_TIPI.">
+<meta name="description" content="Akınsoft Wolvox EFATURA_ESLESTIRME tablosu: Gelen e-Fatura eşleştirme tanımları. 12 alanın Türkçe açıklaması ve tipi: BLKODU, BLCRKODU, FATURA_TIPI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/EFATURA_ESLESTIRME.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/EFATURA_ESLESTIRME.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/EFATURA_ESLESTIRME.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m6">e-Belge</a></nav>
 <h1><code>EFATURA_ESLESTIRME</code> tablosu</h1>
 <p>Gelen e-Fatura eşleştirme tanımları. Akınsoft Wolvox veritabanında, e-Belge modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -30,7 +29,9 @@
 <tr><td><code>EARSIV</code></td><td>e-Arşiv</td><td>smallint</td></tr>
 <tr><td><code>BLSTKODU</code></td><td>Bağlı kaydın numarası (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>BLHZMKODU</code></td><td>Bağlı kaydın numarası (<code>HIZMET.BLKODU</code>)</td><td>bigint</td></tr>
-<tr><td><code>TICARI_UNVANI</code></td><td>Ticari unvan</td><td>varchar</td></tr>
+<tr><td><code>TICARI_UNVANI</code></td><td>Ticari unvan</td><td>varchar (250)</td></tr>
+<tr><td><code>HAREKET_ESLESTIRME</code></td><td>Satır eşleştirme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>TEK_SATIRA_BIRLESTIR</code></td><td>Tek satırda birleştirme seçeneği</td><td>smallint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

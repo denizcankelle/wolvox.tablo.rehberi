@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SIPARIS table: Order headers | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table SIPARIS: Order headers. Descriptions and types of its 138 fields: BLKODU, SIPARIS_TURU, BLCRKODU, CARIKODU, TICARI_UNVANI, ADI_SOYADI.">
+<meta name="description" content="Akınsoft Wolvox table SIPARIS: Order headers. Descriptions and types of its 142 fields: BLKODU, SIPARIS_TURU, BLCRKODU, CARIKODU, TICARI_UNVANI, ADI_SOYADI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SIPARIS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SIPARIS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SIPARIS.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m8">Orders and Quotations</a></nav>
 <h1><code>SIPARIS</code> table</h1>
 <p>Order headers. Part of the Orders and Quotations module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -159,6 +158,10 @@
 <tr><td><code>TEVKIFAT_LIMIT_KULLAN</code></td><td>Apply the VAT withholding threshold?</td><td>smallint</td></tr>
 <tr><td><code>HESAPLANAN_KDV_KPB</code></td><td>Calculated VAT (local currency)</td><td>double precision</td></tr>
 <tr><td><code>HESAPLANAN_KDV_DVZ</code></td><td>Calculated VAT (foreign currency)</td><td>double precision</td></tr>
+<tr><td><code>MUH_EVRAK_TARIHI</code></td><td>Ledger document date</td><td>timestamp</td></tr>
+<tr><td><code>ONODEMELI_SATIS</code></td><td>Prepaid sale option</td><td>smallint</td></tr>
+<tr><td><code>SEVK_BLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>VIRMAN_BLCRKODU</code></td><td>Number of the linked record (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -167,9 +170,10 @@
 <tr><td><code>BLSERVISARACKODU</code></td><td><a href="SERVIS_ARAC.html"><code>SERVIS_ARAC</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLKAMPANYAKODU</code></td><td><a href="KAMPANYA.html"><code>KAMPANYA</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLITHALATKODU</code></td><td><a href="ITHALAT.html"><code>ITHALAT</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>VIRMAN_BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="SIPARISHR.html"><code>SIPARISHR</code></a>, <a href="SIPARIS_TESLIM_DETAY.html"><code>SIPARIS_TESLIM_DETAY</code></a>, <a href="SIPARIS_KDV.html"><code>SIPARIS_KDV</code></a>, <a href="SIPARIS_KUR.html"><code>SIPARIS_KUR</code></a>, <a href="SIPARIS_SERINO.html"><code>SIPARIS_SERINO</code></a>, <a href="SIPARISHR_URETIM_DETAY.html"><code>SIPARISHR_URETIM_DETAY</code></a>, <a href="MRP_EMIRLERI.html"><code>MRP_EMIRLERI</code></a>, <a href="MRP_EMIRLERI_SIPARIS_DETAY.html"><code>MRP_EMIRLERI_SIPARIS_DETAY</code></a>, <a href="MRP_EMIRLERI_IS_EMRI_DETAY.html"><code>MRP_EMIRLERI_IS_EMRI_DETAY</code></a></p>
+<p><a href="SIPARISHR.html"><code>SIPARISHR</code></a>, <a href="SIPARIS_TESLIM_DETAY.html"><code>SIPARIS_TESLIM_DETAY</code></a>, <a href="SIPARIS_KDV.html"><code>SIPARIS_KDV</code></a>, <a href="SIPARIS_KUR.html"><code>SIPARIS_KUR</code></a>, <a href="SIPARIS_SERINO.html"><code>SIPARIS_SERINO</code></a>, <a href="SIPARISHR_URETIM_DETAY.html"><code>SIPARISHR_URETIM_DETAY</code></a>, <a href="TEKLIFHR.html"><code>TEKLIFHR</code></a>, <a href="MRP_EMIRLERI.html"><code>MRP_EMIRLERI</code></a>, <a href="MRP_EMIRLERI_SIPARIS_DETAY.html"><code>MRP_EMIRLERI_SIPARIS_DETAY</code></a>, <a href="MRP_EMIRLERI_IS_EMRI_DETAY.html"><code>MRP_EMIRLERI_IS_EMRI_DETAY</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/09-siparis.md#siparis">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KREDILIKART table: Credit (prepaid) cards | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table KREDILIKART: Credit (prepaid) cards. Descriptions and types of its 26 fields: BLKODU, KARTNO, AKTIF, KAYITTARIHI, KARTTIPI, BLCRKODU.">
+<meta name="description" content="Akınsoft Wolvox table KREDILIKART: Credit (prepaid) cards. Descriptions and types of its 49 fields: BLKODU, KARTNO, AKTIF, KAYITTARIHI, KARTTIPI, BLCRKODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/KREDILIKART.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/KREDILIKART.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/KREDILIKART.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m15">Retail and Quick Sales</a></nav>
 <h1><code>KREDILIKART</code> table</h1>
 <p>Credit (prepaid) cards. Part of the Retail and Quick Sales module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -47,13 +46,36 @@
 <tr><td><code>OFFLINE_DURUM</code></td><td>Offline synchronisation status</td><td>smallint</td></tr>
 <tr><td><code>OFFLINE_GUID</code></td><td>Offline synchronisation ID</td><td>varchar (40)</td></tr>
 <tr><td><code>DEPOZITO_UCRETI</code></td><td>Deposit fee</td><td>double precision</td></tr>
+<tr><td><code>SONKULLANIMTARIHI</code></td><td>Expiry date</td><td>timestamp</td></tr>
+<tr><td><code>PESINHARCANAN</code></td><td>Prepaid amount spent</td><td>double precision</td></tr>
+<tr><td><code>GRUPLAR</code></td><td>Groups</td><td>varchar (250)</td></tr>
+<tr><td><code>MALISORUMLUCARIKODU</code></td><td>Account code of the financially responsible party</td><td>varchar (30)</td></tr>
+<tr><td><code>MALISORUMLUUCRET</code></td><td>Fee of the financially responsible party</td><td>double precision</td></tr>
+<tr><td><code>MALISORUMLUPARABIRIMI</code></td><td>Currency of the financially responsible party fee</td><td>varchar (6)</td></tr>
+<tr><td><code>GUNLUKLIMIT</code></td><td>Daily limit</td><td>double precision</td></tr>
+<tr><td><code>OPSIYONLIMIT</code></td><td>Option limit</td><td>double precision</td></tr>
+<tr><td><code>MUAFIYET_1</code></td><td>Exemption 1</td><td>double precision</td></tr>
+<tr><td><code>MUAFIYET_2</code></td><td>Exemption 2</td><td>double precision</td></tr>
+<tr><td><code>MUAFIYET_3</code></td><td>Exemption 3</td><td>double precision</td></tr>
+<tr><td><code>MUAFIYETISLEMTURU_1</code></td><td>Transaction type of exemption 1</td><td>smallint</td></tr>
+<tr><td><code>MUAFIYETISLEMTURU_2</code></td><td>Transaction type of exemption 2</td><td>smallint</td></tr>
+<tr><td><code>MUAFIYETISLEMTURU_3</code></td><td>Transaction type of exemption 3</td><td>smallint</td></tr>
+<tr><td><code>MUAFIYETBASLAMA_1</code></td><td>Start of exemption 1</td><td>timestamp</td></tr>
+<tr><td><code>MUAFIYETBASLAMA_2</code></td><td>Start of exemption 2</td><td>timestamp</td></tr>
+<tr><td><code>MUAFIYETBASLAMA_3</code></td><td>Start of exemption 3</td><td>timestamp</td></tr>
+<tr><td><code>MUAFIYETBITIS_1</code></td><td>End of exemption 1</td><td>timestamp</td></tr>
+<tr><td><code>MUAFIYETBITIS_2</code></td><td>End of exemption 2</td><td>timestamp</td></tr>
+<tr><td><code>MUAFIYETBITIS_3</code></td><td>End of exemption 3</td><td>timestamp</td></tr>
+<tr><td><code>GUNLUKADET</code></td><td>Daily count</td><td>integer</td></tr>
+<tr><td><code>KARTVERILDI</code></td><td>Whether the card was issued</td><td>smallint</td></tr>
+<tr><td><code>KARTVERILIS_TARIHI</code></td><td>Card issue date</td><td>timestamp</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="KREDILIKARTHR.html"><code>KREDILIKARTHR</code></a>, <a href="KREDILIKARTKONTOR.html"><code>KREDILIKARTKONTOR</code></a></p>
+<p><a href="KREDILIKARTHR.html"><code>KREDILIKARTHR</code></a>, <a href="KREDILIKARTKONTOR.html"><code>KREDILIKARTKONTOR</code></a>, <a href="KREDILIKART_ADETLIHR.html"><code>KREDILIKART_ADETLIHR</code></a>, <a href="ADISYONFIS.html"><code>ADISYONFIS</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/16-perakende.md#kredilikart">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

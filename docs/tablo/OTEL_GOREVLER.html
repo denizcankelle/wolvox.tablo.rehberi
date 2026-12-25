@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_GOREVLER tablosu: Görev tanımları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox OTEL_GOREVLER tablosu: Görev tanımları. 4 alanın Türkçe açıklaması ve tipi: BLKODU, DURUM, ACIKLAMA, MAKSIMUM_KREDI.">
+<meta name="description" content="Akınsoft Wolvox OTEL_GOREVLER tablosu: Görev tanımları. 7 alanın Türkçe açıklaması ve tipi: BLKODU, DURUM, ACIKLAMA, MAKSIMUM_KREDI, BLGOREVATAMAKODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_GOREVLER.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_GOREVLER.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_GOREVLER.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m17">Otel</a></nav>
 <h1><code>OTEL_GOREVLER</code> tablosu</h1>
 <p>Görev tanımları. Akınsoft Wolvox veritabanında, Otel modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -25,7 +24,17 @@
 <tr><td><code>DURUM</code></td><td>Durum</td><td>smallint</td></tr>
 <tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (100)</td></tr>
 <tr><td><code>MAKSIMUM_KREDI</code></td><td>En yüksek kredi</td><td>double precision</td></tr>
+<tr><td><code>BLGOREVATAMAKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_GOREV_ATAMA.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLPERSONELKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_PERSONEL.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>GOREVNO</code></td><td>Görev numarası</td><td>integer</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLGOREVATAMAKODU</code></td><td><a href="OTEL_GOREV_ATAMA.html"><code>OTEL_GOREV_ATAMA</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLPERSONELKODU</code></td><td><a href="OTEL_PERSONEL.html"><code>OTEL_PERSONEL</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="OTEL_GOREVHR.html"><code>OTEL_GOREVHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/18-otel.md#otel_gorevler">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

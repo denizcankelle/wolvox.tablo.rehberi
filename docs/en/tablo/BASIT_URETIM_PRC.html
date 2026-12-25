@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BASIT_URETIM_PRC table: Splitting slips in simple production | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table BASIT_URETIM_PRC: Splitting slips in simple production. Descriptions and types of its 18 fields: BLKODU, RECETE_TIPI, URETIM_KODU.">
+<meta name="description" content="Akınsoft Wolvox table BASIT_URETIM_PRC: Splitting slips in simple production. Descriptions and types of its 19 fields: BLKODU, RECETE_TIPI, URETIM_KODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BASIT_URETIM_PRC.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BASIT_URETIM_PRC.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BASIT_URETIM_PRC.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m11">Production (MRP)</a></nav>
 <h1><code>BASIT_URETIM_PRC</code> table</h1>
 <p>Splitting slips in simple production. Part of the Production (MRP) module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -39,6 +38,7 @@
 <tr><td><code>DEGISTIREN</code></td><td>User who last changed the record</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Last change time</td><td>timestamp</td></tr>
 <tr><td><code>DIGER_MALIYETLER</code></td><td>Other costs</td><td>double precision</td></tr>
+<tr><td><code>BLRECETEKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="BASIT_URETIM_PRC_KAYNAK.html"><code>BASIT_URETIM_PRC_KAYNAK</code></a>, <a href="BASIT_URETIM_PRC_HEDEF.html"><code>BASIT_URETIM_PRC_HEDEF</code></a></p>

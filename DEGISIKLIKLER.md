@@ -2,6 +2,12 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.3.0 (2026-12-25)
+
+- 15 yeni tablo: 9 otel tablosu (ayarlar, AKBS bildirimleri, santral, departman mesajları gibi), üretim maliyeti, yazarkasa günlüğü ve sistem tabloları
+- 1.948 yeni alan ve 155 yeni ilişki; `AYAR` ve `OKC_ANDROID_SATIS` dışındaki tabloların alan listesi tamamlandı
+- Boş kalan 12 metin alanının uzunluğu yazıldı
+
 ## 1.2.0 (2026-12-25)
 
 - Adlar bir Wolvox 9 kurulumunun sütun listesiyle karşılaştırıldı: 289 tablo ve 103 alanın `*` işareti kaldırıldı

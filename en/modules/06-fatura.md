@@ -26,8 +26,6 @@
 
 Invoice headers
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -209,6 +207,60 @@ Invoice headers
 | `OTO_GONDERIM_HATA` | varchar | 500 | Automatic sending error |
 | `ENTEGRATOR` | smallint |  | E-document service provider |
 | `EFATURA_SARJ_PLAKA` | varchar | 10 | Plate of the charged vehicle |
+| `OTEL_ENTEGRASYON` | varchar | 30 | Hotel integration data |
+| `YDF_BLBNHSKODU` | bigint |  | Number of the linked record (`BANKA_HESAP.BLKODU`) |
+| `YDF_KPB_EKUC_SIGORTA` | double precision |  | Insurance fee on a foreign invoice, main currency |
+| `YDF_KPB_EKUC_NAVLUN` | double precision |  | Freight fee on a foreign invoice, main currency |
+| `YDF_KPB_EKUC_GUMRUK` | double precision |  | Customs fee on a foreign invoice, main currency |
+| `YDF_DVZ_EKUC_SIGORTA` | double precision |  | Insurance fee on a foreign invoice, foreign currency |
+| `YDF_DVZ_EKUC_NAVLUN` | double precision |  | Freight fee on a foreign invoice, foreign currency |
+| `YDF_DVZ_EKUC_GUMRUK` | double precision |  | Customs fee on a foreign invoice, foreign currency |
+| `YDF_TUTAR_TIPI` | smallint |  | Amount type on a foreign invoice |
+| `YDF_TUTAR_TIPI_ACIKLAMA` | varchar | 25 | Description of the amount type on a foreign invoice |
+| `CARIHRKISLE_DISABLED` | smallint |  | Option to turn off posting to account transactions |
+| `STOKHRKISLE_DISABLED` | smallint |  | Option to turn off posting to stock transactions |
+| `BONUS_ISLE` | smallint |  | Option to post the bonus |
+| `OFFLINE_BLKODU` | bigint |  | Record number in offline work |
+| `GM_GGB_TESCIL_NO` | varchar | 20 | Import customs declaration registration number |
+| `GM_FAT_IND_DONEMI` | varchar | 6 | Deduction period of the invoice |
+| `GM_ARACI_VRTC` | varchar | 11 | Tax or national ID number of the intermediary |
+| `YEVMIYE_BELGETURU` | varchar | 10 | Journal document type |
+| `SEVK_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `EFATURA_SABLONKODU` | varchar | 20 | e-Invoice template code |
+| `EFATURA_MAILGOND` | smallint |  | Status of sending the e-Invoice by email |
+| `EFATURA_MAPCODE` | varchar | 30 | e-Invoice mapping code |
+| `EFATURA_PASAPORT_NO` | varchar | 20 | Passport number on the e-Invoice |
+| `EFATURA_PASAPORT_TARIHI` | timestamp |  | Passport date on the e-Invoice |
+| `EFATURA_UYRUK` | varchar | 5 | Nationality on the e-Invoice |
+| `EFATURA_ARCKRM_VERGINO` | varchar | 15 | Tax number of the intermediary on the e-Invoice |
+| `EFATURA_ARCKRM_UNVANI` | varchar | 250 | Name of the intermediary on the e-Invoice |
+| `FATURA_NO_ERP` | varchar | 30 | Invoice number in the program |
+| `EFATURA_SGK_FATURA_TIPI` | varchar | 20 | Social security invoice type |
+| `EFATURA_SGK_MKL_KODU` | varchar | 40 | Social security payer code |
+| `EFATURA_SGK_MKL_ADI` | varchar | 100 | Social security payer name |
+| `EFATURA_SGK_DOSYA_NO` | varchar | 40 | Social security file number |
+| `EFATURA_SGK_DONEM_BSL` | timestamp |  | Start of the social security period |
+| `EFATURA_SGK_DONEM_BTS` | timestamp |  | End of the social security period |
+| `VIRMAN_BLCRKODU` | bigint |  | Number of the linked record (`CARI.BLKODU`) |
+| `TOPLAM_OTEL_KNKVR_KPB` | double precision |  | Total accommodation tax, main currency |
+| `TOPLAM_OTEL_KNKVR_DVZ` | double precision |  | Total accommodation tax, foreign currency |
+| `BLSAYACKODU` | bigint |  | Number of the linked record (`FATURAFISSAYAC.BLKODU`) |
+| `OTO_EFATURA_GONDERIMI` | smallint |  | Option to send the e-Invoice automatically |
+| `EFATURA_HBIRIMI_VERGINO` | varchar | 20 | Tax number of the spending unit on the e-Invoice |
+| `EBELGE` | smallint |  | e-Document option |
+| `SCR_KNVR_KULLAN` | smallint |  | Meaning not known * |
+| `SOURCE_APP_OTHER` | varchar | 100 | Other data of the source application |
+| `EFATURA_PDF_URL` | varchar | 300 | e-Invoice PDF address |
+| `EFATURA_SARJ_BASTARIHI` | timestamp |  | Start time of the vehicle charging |
+| `EFATURA_SARJ_BITTARIHI` | timestamp |  | End time of the vehicle charging |
+| `EFATURA_SARJ_ESURAPORID` | varchar | 50 | Charging unit report number |
+| `EFATURA_SARJ_ESUTARIHI` | timestamp |  | Charging unit report date |
+| `EFATURA_SARJ_ARACKIMLIKNO` | varchar | 15 | Identification number of the charged vehicle |
+| `OKCANDROID_BELGE_BILGILERI` | blob |  | Android cash register document data |
+| `PAVO_ORDERNO` | varchar | 100 | Pavo order number |
+| `EFATURA_YTB_BELGENO` | varchar | 30 | Investment incentive certificate number |
+| `EFATURA_YTB_BELGE_TARIHI` | timestamp |  | Investment incentive certificate date |
+| `EFATURA_IDIS_SEVKIYATNO` | varchar | 10 | IDIS shipment number |
 
 **Related tables**
 
@@ -218,12 +270,13 @@ Invoice headers
 | `BLFIRSATKODU` | [`FIRSAT`](05-crm.md#firsat) | matches BLKODU |
 | `BLKAMPANYAKODU` | [`KAMPANYA`](03-fiyat.md#kampanya) | matches BLKODU |
 | `BLITHALATKODU` | [`ITHALAT`](14-ithalat.md#ithalat) | matches BLKODU |
+| `YDF_BLBNHSKODU` | [`BANKA_HESAP`](10-kasa-banka.md#banka_hesap) | matches BLKODU * |
+| `VIRMAN_BLCRKODU` | [`CARI`](04-cari.md#cari) | matches BLKODU * |
+| `BLSAYACKODU` | [`FATURAFISSAYAC`](#faturafissayac) | matches BLKODU * |
 
 ## FATURAHR
 
 Invoice lines
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -364,6 +417,25 @@ Invoice lines
 | `VARYANT_KODU` | varchar | 50 | Variant code |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Variant description |
 | `EFATURA_SATIR_KODU` | varchar | 11 | E-invoice line code |
+| `PAZ_URUN_BF` | double precision |  | Salesperson unit price of the product |
+| `BONUS_BRFYT` | double precision |  | Bonus amount per unit |
+| `DEPOZITO_BLSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
+| `DEPOZITO_BLMASTERKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `KAYNAKFH_BLKODU` | varchar | 25 | Number of the linked record; the target table is not certain |
+| `BLPAKETKODU` | bigint |  | Number of the linked record (`STOK_PAKET.BLKODU`) |
+| `BLDMHRKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `SCR_KNVR_ORANI` | double precision |  | Meaning not known * |
+| `SCR_KNVR_TUTARI` | double precision |  | Meaning not known * |
+| `SCR_KNVR_DURUMU` | smallint |  | Meaning not known * |
+| `TIADE_FATURA_MIKTARI` | double precision |  | Meaning not known |
+| `EFATURA_TEKNOLOJIK_CIHAZTURU` | varchar | 20 | Technological device type |
+| `EFATURA_SARJ_UNITESERIAL` | varchar | 15 | Serial number of the charging unit |
+| `EFATURA_SATIR_KODU_SATICI` | varchar | 11 | Seller code on the line |
+| `EFATURA_YTB_HARCAMA_TIPI` | varchar | 5 | Expense type for the investment incentive |
+| `EFATURA_YTB_MAKINE_ID` | varchar | 20 | Machine number for the investment incentive |
+| `EFATURA_YTB_MAKINE_TECSNO` | varchar | 20 | Equipment number of the machine for the investment incentive |
+| `EFATURA_YTB_MAKINEADI` | varchar | 250 | Machine name for the investment incentive |
+| `EFATURA_IDIS_ETIKETNO` | varchar | 9 | IDIS label number |
 
 **Related tables**
 
@@ -373,12 +445,12 @@ Invoice lines
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
 | `BLHZMKODU` | [`HIZMET`](01-stok-kart.md#hizmet) | matches BLKODU |
 | `BLITHALATKODU` | [`ITHALAT`](14-ithalat.md#ithalat) | matches BLKODU |
+| `DEPOZITO_BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU * |
+| `BLPAKETKODU` | [`STOK_PAKET`](01-stok-kart.md#stok_paket) | matches BLKODU * |
 
 ## FATURA_KDV
 
 Invoice totals by VAT rate
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -395,6 +467,7 @@ Invoice totals by VAT rate
 | `SON_KDV` | double precision |  | Last VAT |
 | `TEVKIFAT_ORANI_1` | smallint |  | VAT withholding rate numerator |
 | `TEVKIFAT_ORANI_2` | smallint |  | VAT withholding rate denominator |
+| `KDV85` | smallint |  | 8.5 percent VAT option |
 
 **Related tables**
 
@@ -462,8 +535,6 @@ Serial numbers of an invoice line
 
 Assortment breakdown of an invoice line
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -480,6 +551,7 @@ Assortment breakdown of an invoice line
 | `MIKTARI_TESLIM` | double precision |  | Quantity delivered |
 | `MIKTARI_IPTAL` | double precision |  | Quantity cancelled |
 | `MIKTARI_KALAN` | double precision |  | Quantity remaining |
+| `BLHRKODU` | bigint |  | Number of the linked transaction line |
 
 **Related tables**
 
@@ -492,8 +564,6 @@ Assortment breakdown of an invoice line
 
 IMEI numbers of an invoice line
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -503,6 +573,7 @@ IMEI numbers of an invoice line
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `BLFTKODU` | bigint |  | Number of the linked record (`FATURA.BLKODU`) |
 | `BLFHKODU` | bigint |  | Number of the linked record (`FATURAHR.BLKODU`) |
+| `IMEI` | varchar | 20 | IMEI number |
 
 **Related tables**
 
@@ -514,8 +585,6 @@ IMEI numbers of an invoice line
 ## FATURA_DISMODUL
 
 External module links of an invoice
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -529,6 +598,7 @@ External module links of an invoice
 | `EVRAK_NO` | varchar | 30 | Document number |
 | `BLFTKODU` | bigint |  | Number of the linked record (`FATURA.BLKODU`) |
 | `MODUL_ADI` | varchar | 20 | Module name |
+| `BLDMKODU` | bigint |  | Number of the linked record; the target table is not certain |
 
 **Related tables**
 
@@ -539,8 +609,6 @@ External module links of an invoice
 ## FATURA_KESINTI_TANIM
 
 Invoice deduction definitions
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -555,6 +623,16 @@ Invoice deduction definitions
 | `MUHKODU_ALIS` | varchar | 30 | Purchase ledger account code |
 | `MUHKODU_SATIS` | varchar | 30 | Sales ledger account code |
 | `BLFORMULKODU` | bigint |  | Number of the linked record (`ENBOY_FORMUL_TANIM.BLKODU`) |
+| `KAYNAK_FIYAT_FIELD` | varchar | 30 | Source price field |
+| `KAYNAK_FIYAT_FIELD_DISP` | varchar | 30 | Display name of the source price field |
+| `KAYNAK_FIYAT_FIELD_1` | varchar | 30 | Source price field 1 |
+| `KAYNAK_FIYAT_FIELD_2` | varchar | 30 | Source price field 2 |
+| `KAYNAK_FIYAT_FIELD_3` | varchar | 30 | Source price field 3 |
+| `INT_KESINTI_KODU` | varchar | 15 | Internal deduction code |
+| `UST_SINIR` | double precision |  | Upper limit |
+| `BYN_TURU` | varchar | 15 | Tax return type |
+| `BYN_ALANI` | smallint |  | Tax return field |
+| `BYN_ISLEM_TURU` | varchar | 10 | Tax return transaction type |
 
 **Related tables**
 
@@ -587,8 +665,6 @@ Return records of invoices with VAT withholding
 
 Medical device details of an invoice line
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -601,6 +677,7 @@ Medical device details of an invoice line
 | `PARTI_NO` | varchar | 20 | Batch number |
 | `SERI_NO` | varchar | 20 | Serial number |
 | `MIKTARI` | double precision |  | Quantity |
+| `SKTARIHI` | timestamp |  | Expiry date |
 
 **Related tables**
 
@@ -612,8 +689,6 @@ Medical device details of an invoice line
 ## FATURAFISSAYAC
 
 Invoice and slip number counters
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -629,12 +704,21 @@ Invoice and slip number counters
 | `FATURA_SERI` | varchar | 10 | Invoice series |
 | `BARKOD_TIPI` | smallint |  | Barcode type |
 | `BARKOD_ULKE_KODU` | varchar | 10 | Barcode country code |
+| `SAYACTIPI` | varchar | 20 | Counter type |
+| `BASAMAK_SAYISI` | smallint |  | Number of digits |
+| `BASINA_EKLE` | varchar | 10 | Text added at the start |
+| `SONUNA_EKLE` | varchar | 10 | Text added at the end |
+| `SAYACKODU` | varchar | 20 | Counter code |
+| `BARKOD_CHECKSUM` | smallint |  | Barcode check digit option |
+| `EFATURA_MAPCODE` | varchar | 30 | e-Invoice mapping code |
+| `EIRSALIYE_MAPCODE` | varchar | 30 | e-Dispatch mapping code |
+| `EFATURA_SABLON` | blob |  | e-Invoice template |
+| `EFATURA_XSLT_NAME` | varchar | 30 | e-Invoice XSLT file name |
+| `EADISYON_MAPCODE` | varchar | 30 | e-Adisyon mapping code |
 
 ## BEKLEME_LISTESI
 
 Documents put on hold
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -658,12 +742,16 @@ Documents put on hold
 | `OFFLINE_DURUM` | smallint |  | Offline synchronisation status |
 | `ISLEM_TURU` | smallint |  | Transaction type |
 | `DOVIZ_BIRIMI` | varchar | 4 | Currency |
+| `BEKLEME_ADI` | varchar | 100 | Name of the record on hold |
+| `FIS_NOTU` | varchar | 500 | Slip note |
+| `DATASET` | blob |  | Data of the document on hold |
+| `FAT_TARIHI` | timestamp |  | Invoice date |
+| `DEGISIM_DURUMU` | smallint |  | Exchange status |
+| `ODEME_BLOB` | blob |  | Payment data |
 
 ## BELGE_ONAY_TANIM
 
 Document approval definitions
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -679,12 +767,11 @@ Document approval definitions
 | `KAYIT_TARIHI` | timestamp |  | Creation time |
 | `DEGISTIREN` | varchar | 20 | User who last changed the record |
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
+| `MODULLER` | varchar | 30 | Modules it applies to |
 
 ## BELGE_ONAY_TANIM_DETAY
 
 Steps of a document approval definition
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -704,6 +791,8 @@ Steps of a document approval definition
 | `ONAY_SAYI_1` | integer |  | Approval count 1 |
 | `ONAY_SAYI_2` | integer |  | Approval count 2 |
 | `ONAY_SAYI_3` | integer |  | Approval count 3 |
+| `ONAY_KULLANICI_1_1` | varchar | 500 | Meaning not known |
+| `ONAY_KULLANICI_2_2` | varchar | 500 | Meaning not known |
 
 **Related tables**
 
@@ -714,8 +803,6 @@ Steps of a document approval definition
 ## BELGE_ONAY_HRK
 
 Document approval movements
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -732,12 +819,14 @@ Document approval movements
 | `DURUM_ACIKLAMA` | varchar | 200 | Status description |
 | `SEVIYE` | integer |  | Level |
 | `ISLEMI_YAPAN` | varchar | 20 | Person who did it |
+| `DURUM_DEG_TARIHI` | timestamp |  | Date the status changed |
+| `YETER_SAYISI` | integer |  | Number of approvals needed |
+| `MAIL_GONDERILDI` | smallint |  | Whether the email was sent |
+| `ARSIV` | smallint |  | Archive option |
 
 ## SATINALMA_ENTEGRASYON
 
 Purchasing integration records
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -750,3 +839,5 @@ Purchasing integration records
 | `MODUL_KODU` | varchar | 10 | Module code |
 | `KAYDEDEN` | varchar | 20 | User who created the record |
 | `SILINDI` | smallint |  | Is deleted? Filter with `SILINDI = 0` in reports |
+| `BLSAKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLHRKODU` | bigint |  | Number of the linked transaction line |

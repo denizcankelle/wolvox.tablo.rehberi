@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MRP_EMIRLERI tablosu: Üretim emirleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox MRP_EMIRLERI tablosu: Üretim emirleri. 21 alanın Türkçe açıklaması ve tipi: BLKODU, BLCRKODU, BLSPKODU, URETIM_MIKTARI, BITIS_TARIHI.">
+<meta name="description" content="Akınsoft Wolvox MRP_EMIRLERI tablosu: Üretim emirleri. 37 alanın Türkçe açıklaması ve tipi: BLKODU, BLCRKODU, BLSPKODU, URETIM_MIKTARI, BITIS_TARIHI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_EMIRLERI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_EMIRLERI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_EMIRLERI.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m11">Üretim (MRP)</a></nav>
 <h1><code>MRP_EMIRLERI</code> tablosu</h1>
 <p>Üretim emirleri. Akınsoft Wolvox veritabanında, Üretim (MRP) modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -42,6 +41,22 @@
 <tr><td><code>KAYDEDEN</code></td><td>Kaydı açan kullanıcı</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
 <tr><td><code>DEGISTIREN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (20)</td></tr>
+<tr><td><code>GANTT_ZAMAN_TIPI</code></td><td>Gantt çizelgesinde zaman tipi</td><td>smallint</td></tr>
+<tr><td><code>GANTT_LEVEL_WIDTH</code></td><td>Gantt çizelgesinde düzey genişliği</td><td>smallint</td></tr>
+<tr><td><code>GANTT_LEVEL_STEP</code></td><td>Gantt çizelgesinde düzey adımı</td><td>smallint</td></tr>
+<tr><td><code>GANTT_IS_EMRI</code></td><td>Gantt çizelgesinde iş emri seçeneği</td><td>smallint</td></tr>
+<tr><td><code>ISEMRI_ARALIK</code></td><td>İş emirleri arasındaki süre</td><td>smallint</td></tr>
+<tr><td><code>GANTT_YENILE</code></td><td>Gantt çizelgesini yenileme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>MALIYET_HESAPLANDI</code></td><td>Maliyetin hesaplanma durumu</td><td>smallint</td></tr>
+<tr><td><code>SONUC_MALIYETI_HESAPLANDI</code></td><td>Sonuç maliyetinin hesaplanma durumu</td><td>smallint</td></tr>
+<tr><td><code>AGAC_OPERASYON</code></td><td>Ürün ağacında operasyon seçeneği</td><td>smallint</td></tr>
+<tr><td><code>STOK_ENTEGRASYONU</code></td><td>Stok entegrasyonunun durumu</td><td>smallint</td></tr>
+<tr><td><code>GANTT_TEDARIKCI</code></td><td>Gantt çizelgesinde tedarikçi seçeneği</td><td>smallint</td></tr>
+<tr><td><code>GANTT_MOLAYI_GOSTER</code></td><td>Gantt çizelgesinde molayı gösterme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>ISEMRI_OPERASYON_BAZINDA</code></td><td>İş emrini operasyon bazında açma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>URETIM_ONCELIGI</code></td><td>Üretim önceliği</td><td>double precision</td></tr>
+<tr><td><code>STOK_ENT_TARIHI</code></td><td>Stok entegrasyon tarihi</td><td>timestamp</td></tr>
+<tr><td><code>MLYHES_TARIHI_PLAN</code></td><td>Planlanan maliyetin hesaplandığı tarih</td><td>timestamp</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -50,7 +65,7 @@
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="SIPARISHR.html"><code>SIPARISHR</code></a>, <a href="MRP_EMIRLERI_DETAY.html"><code>MRP_EMIRLERI_DETAY</code></a>, <a href="MRP_EMIRLERI_SIPARIS_DETAY.html"><code>MRP_EMIRLERI_SIPARIS_DETAY</code></a>, <a href="MRP_EMIRLERI_MAKINE.html"><code>MRP_EMIRLERI_MAKINE</code></a>, <a href="MRP_EMIRLERI_EKMALIYET.html"><code>MRP_EMIRLERI_EKMALIYET</code></a>, <a href="MRP_EMIRLERI_HURDA.html"><code>MRP_EMIRLERI_HURDA</code></a>, <a href="MRP_EMIRLERI_VERSIYON.html"><code>MRP_EMIRLERI_VERSIYON</code></a></p>
+<p><a href="SIPARISHR.html"><code>SIPARISHR</code></a>, <a href="MRP_EMIRLERI_DETAY.html"><code>MRP_EMIRLERI_DETAY</code></a>, <a href="MRP_EMIRLERI_DETAY_ESLESTIRME.html"><code>MRP_EMIRLERI_DETAY_ESLESTIRME</code></a>, <a href="MRP_EMIRLERI_SIPARIS_DETAY.html"><code>MRP_EMIRLERI_SIPARIS_DETAY</code></a>, <a href="MRP_EMIRLERI_OPERASYON.html"><code>MRP_EMIRLERI_OPERASYON</code></a>, <a href="MRP_EMIRLERI_MAKINE.html"><code>MRP_EMIRLERI_MAKINE</code></a>, <a href="MRP_EMIRLERI_IS_EMRI.html"><code>MRP_EMIRLERI_IS_EMRI</code></a>, <a href="MRP_EMIRLERI_IS_EMRI_DETAY.html"><code>MRP_EMIRLERI_IS_EMRI_DETAY</code></a>, <a href="MRP_EMIRLERI_EKMALIYET.html"><code>MRP_EMIRLERI_EKMALIYET</code></a>, <a href="MRP_EMIRLERI_FASON.html"><code>MRP_EMIRLERI_FASON</code></a>, <a href="MRP_EMIRLERI_FASON_STOK.html"><code>MRP_EMIRLERI_FASON_STOK</code></a>, <a href="MRP_EMIRLERI_GANTT.html"><code>MRP_EMIRLERI_GANTT</code></a>, <a href="MRP_EMIRLERI_GANTT_DETAY.html"><code>MRP_EMIRLERI_GANTT_DETAY</code></a>, <a href="MRP_EMIRLERI_GANTT_KZAMAN.html"><code>MRP_EMIRLERI_GANTT_KZAMAN</code></a>, <a href="MRP_EMIRLERI_HURDA.html"><code>MRP_EMIRLERI_HURDA</code></a>, <a href="MRP_EMIRLERI_HURDA_SONUC.html"><code>MRP_EMIRLERI_HURDA_SONUC</code></a>, <a href="MRP_EMIRLERI_KALITE.html"><code>MRP_EMIRLERI_KALITE</code></a>, <a href="MRP_EMIRLERI_KALITE_SONUCLAR.html"><code>MRP_EMIRLERI_KALITE_SONUCLAR</code></a>, <a href="MRP_EMIRLERI_VERSIYON.html"><code>MRP_EMIRLERI_VERSIYON</code></a>, <a href="URETIM_SERILOT.html"><code>URETIM_SERILOT</code></a>, <a href="MRP_EMIRLERI_MALIYET_TEMP.html"><code>MRP_EMIRLERI_MALIYET_TEMP</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/12-uretim.md#mrp_emirleri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

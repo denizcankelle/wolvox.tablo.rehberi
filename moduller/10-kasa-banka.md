@@ -5,27 +5,27 @@
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`KASA`](#kasa) | Kasa tanımları | 16 |
-| [`KASAHR`](#kasahr) | Kasa hareketleri | 36 |
-| [`BANKA_ADI`](#banka_adi) | Banka tanımları | 19 |
-| [`BANKA_HESAP`](#banka_hesap) | Banka hesapları | 14 |
-| [`BANKAHR`](#bankahr) | Banka hareketleri | 31 |
+| [`KASAHR`](#kasahr) | Kasa hareketleri | 37 |
+| [`BANKA_ADI`](#banka_adi) | Banka tanımları | 35 |
+| [`BANKA_HESAP`](#banka_hesap) | Banka hesapları | 32 |
+| [`BANKAHR`](#bankahr) | Banka hareketleri | 32 |
 | [`BANKAHR_GMDETAY`](#bankahr_gmdetay) | Banka hareketinin muhasebe ayrıntıları | 4 |
-| [`BANKAHR_IMPORT`](#bankahr_import) | Bankadan aktarılan hesap hareketleri | 9 |
-| [`BANKAHR_IMPORT_ACIK`](#bankahr_import_acik) | Aktarılan banka hareketi açıklama eşleştirmeleri | 15 |
-| [`BANKA_POS_DETAY`](#banka_pos_detay) | POS tanımları ve komisyonları | 9 |
-| [`BANKA_POS_DETAY_VADE`](#banka_pos_detay_vade) | POS taksit ve vade oranları | 4 |
-| [`BANKA_KK_DETAY`](#banka_kk_detay) | Bankanın kredi kartı ayrıntıları | 9 |
-| [`KREDI_KARTI`](#kredi_karti) | Kredi kartı tanımları | 17 |
-| [`BANKA_CEKSENET`](#banka_ceksenet) | Bankaya verilen çek ve senetler | 5 |
-| [`BANKA_KREDI_KUL`](#banka_kredi_kul) | Kullanılan banka kredileri | 21 |
-| [`BANKA_KREDI_KUL_DETAY`](#banka_kredi_kul_detay) | Kredi geri ödeme planı | 15 |
-| [`BANKA_KREDI_KUL_DETAY_ODEME`](#banka_kredi_kul_detay_odeme) | Kredi taksit ödemeleri | 7 |
+| [`BANKAHR_IMPORT`](#bankahr_import) | Bankadan aktarılan hesap hareketleri | 21 |
+| [`BANKAHR_IMPORT_ACIK`](#bankahr_import_acik) | Aktarılan banka hareketi açıklama eşleştirmeleri | 28 |
+| [`BANKA_POS_DETAY`](#banka_pos_detay) | POS tanımları ve komisyonları | 12 |
+| [`BANKA_POS_DETAY_VADE`](#banka_pos_detay_vade) | POS taksit ve vade oranları | 5 |
+| [`BANKA_KK_DETAY`](#banka_kk_detay) | Bankanın kredi kartı ayrıntıları | 14 |
+| [`KREDI_KARTI`](#kredi_karti) | Kredi kartı tanımları | 20 |
+| [`BANKA_CEKSENET`](#banka_ceksenet) | Bankaya verilen çek ve senetler | 10 |
+| [`BANKA_KREDI_KUL`](#banka_kredi_kul) | Kullanılan banka kredileri | 26 |
+| [`BANKA_KREDI_KUL_DETAY`](#banka_kredi_kul_detay) | Kredi geri ödeme planı | 16 |
+| [`BANKA_KREDI_KUL_DETAY_ODEME`](#banka_kredi_kul_detay_odeme) | Kredi taksit ödemeleri | 8 |
 | [`BANKA_TATIL`](#banka_tatil) | Banka tatil tanımları | 2 |
 | [`BANKA_TATIL_DETAY`](#banka_tatil_detay) | Banka tatil günleri | 4 |
-| [`FIN_EMIRLER`](#fin_emirler) | Finans emirleri | 3 |
-| [`FINANSAL_ANALIZ`](#finansal_analiz) | Finansal analiz kayıtları | 13 |
-| [`PARA_SAYMA`](#para_sayma) | Para sayma dökümü | 3 |
-| [`HRK_ACIKLAMA`](#hrk_aciklama) | Hareket açıklama tanımları | 5 |
+| [`FIN_EMIRLER`](#fin_emirler) | Finans emirleri | 6 |
+| [`FINANSAL_ANALIZ`](#finansal_analiz) | Finansal analiz kayıtları | 14 |
+| [`PARA_SAYMA`](#para_sayma) | Para sayma dökümü | 4 |
+| [`HRK_ACIKLAMA`](#hrk_aciklama) | Hareket açıklama tanımları | 6 |
 
 ## KASA
 
@@ -57,8 +57,6 @@ Kasa tanımları
 ## KASAHR
 
 Kasa hareketleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -102,6 +100,7 @@ Kasa hareketleri
 | `EDF_BELGE_TURU` | varchar | 30 | e-Defter belge türü |
 | `EDF_BELGE_TURU_DIG` | varchar | 30 | e-Defter diğer belge türü açıklaması |
 | `OFFLINE_GUID` | varchar | 40 | Çevrimdışı eşitleme kimliği |
+| `BLTRANSFERKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
 
 **İlişkiler**
 
@@ -115,8 +114,6 @@ Kasa hareketleri
 ## BANKA_ADI
 
 Banka tanımları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -143,12 +140,26 @@ Banka tanımları
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
 | `OFFLINE_DURUM` | smallint |  | Çevrimdışı eşitleme durumu |
 | `KAYIT_TARIHI` | timestamp |  | Kayıt zamanı |
+| `POS_KULLAN` | smallint |  | POS kullanma seçeneği |
+| `KK_KULLAN` | smallint |  | Kredi kartı kullanma seçeneği |
+| `MUH_KODUSLIP` | varchar | 30 | Slip muhasebe kodu |
+| `MUH_KODUKREDI` | varchar | 30 | Kredi muhasebe kodu |
+| `MUH_KODUSLIP2` | varchar | 30 | İkinci slip muhasebe kodu |
+| `CEK_KULLAN` | smallint |  | Çek kullanma seçeneği |
+| `MUH_KODUCEK` | varchar | 30 | Çek muhasebe kodu |
+| `RESMI_TATIL_TANIMI` | varchar | 30 | Resmî tatil tanımı |
+| `SANALPOS_KULLAN` | smallint |  | Sanal POS kullanma seçeneği |
+| `SANALPOS_ISLETMEKODU` | varchar | 30 | Sanal POS işletme kodu |
+| `SANALPOS_KULLANICIADI` | varchar | 30 | Sanal POS kullanıcı adı |
+| `SANALPOS_KULLANICISIFRE` | varchar | 30 | Sanal POS kullanıcı şifresi |
+| `SANALPOS_HOST` | varchar | 100 | Sanal POS sunucu adresi |
+| `SANALPOS_DIGERBANKA` | smallint |  | Sanal POS için diğer banka seçeneği |
+| `BANKA_SUBEKODU` | varchar | 10 | Banka şube kodu |
+| `MUHKODU_POSIADEKES` | varchar | 30 | POS iade kesintisi muhasebe kodu |
 
 ## BANKA_HESAP
 
 Banka hesapları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -170,12 +181,34 @@ Banka hesapları
 | `SWIFT` | varchar | 25 | SWIFT kodu |
 | `MUH_KODU_CEK_TEMINAT` | varchar | 30 | Teminat çekleri muhasebe hesap kodu |
 | `NOT_1` | varchar | 150 | Not 1 |
+| `BLBNKODU` | bigint |  | Bağlı kaydın numarası (`BANKA_ADI.BLKODU`) |
+| `ROTATIF_KRLIMITI` | double precision |  | Rotatif kredi limiti |
+| `SUBE_ORTAK_KULLAN` | smallint |  | Şubelerde ortak kullanma seçeneği |
+| `MUH_KODU_CEK_TAKAS` | varchar | 30 | Takastaki çeklerin muhasebe kodu |
+| `MUH_KODU_SENET_TAKAS` | varchar | 30 | Takastaki senetlerin muhasebe kodu |
+| `API_KULLAN` | smallint |  | Banka servisini kullanma seçeneği |
+| `API_KUL_ADI` | varchar | 50 | Banka servisi kullanıcı adı |
+| `API_KUL_PAROLA` | varchar | 50 | Banka servisi parolası |
+| `API_SON_ISLEM_TARIHI` | timestamp |  | Banka servisinden son işlem tarihi |
+| `API_ENTEGRASYON` | smallint |  | Banka servisi entegrasyon tipi |
+| `API_FIRMA_NO` | varchar | 50 | Banka servisi firma numarası |
+| `API_CLIENT_ID` | varchar | 200 | Banka servisi istemci kimliği |
+| `API_CLIENT_SECRET` | varchar | 200 | Banka servisi istemci anahtarı |
+| `API_HOSTNAME` | varchar | 200 | Banka servisi sunucu adı |
+| `API_REMOTEPATH` | varchar | 400 | Banka servisi uzak dizini |
+| `API_PORT` | integer |  | Banka servisi bağlantı noktası |
+| `API_SERVICEID` | varchar | 10 | Banka servisi numarası |
+| `FIN_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `BLBNKODU` | [`BANKA_ADI`](#banka_adi) | BLKODU ile eşleşir * |
 
 ## BANKAHR
 
 Banka hareketleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -214,6 +247,7 @@ Banka hareketleri
 | `DOVIZ_ALIS` | double precision |  | Belge anındaki alış kuru |
 | `DOVIZ_SATIS` | double precision |  | Belge anındaki satış kuru |
 | `SOURCE_APP` | varchar | 20 | Kaydı oluşturan uygulama |
+| `BLTRSKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
 
 **İlişkiler**
 
@@ -247,8 +281,6 @@ Banka hareketinin muhasebe ayrıntıları
 
 Bankadan aktarılan hesap hareketleri
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -264,12 +296,28 @@ Bankadan aktarılan hesap hareketleri
 | `BAG_KODU` | varchar | 30 | Bağlantı kodu |
 | `TUTAR_TURU` | smallint |  | Hareketin yönü (1 giriş, 0 çıkış) |
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
+| `API_SOURCE` | varchar | 30 | Banka servisinin kaynağı |
+| `API_VERSION` | varchar | 20 | Banka servisi sürümü |
+| `API_ID` | varchar | 250 | Banka servisindeki kayıt kimliği |
+| `BORCLU_IBAN` | varchar | 40 | Borçlu IBAN |
+| `ALACAKLI_IBAN` | varchar | 40 | Alacaklı IBAN |
+| `REFERANS_NO` | varchar | 250 | Referans numarası |
+| `ERP_BLBNHSKODU` | bigint |  | Bağlı kaydın numarası (`BANKA_HESAP.BLKODU`) |
+| `ERP_HESAP_TURU` | varchar | 6 | Eşleşen hesabın türü |
+| `ERP_KAYNAK_BANKA_TANIM` | varchar | 250 | Kaynak bankanın tanımı |
+| `ERP_ESLESTIRME_MODUL` | smallint |  | Eşleşen modül |
+| `ERP_ESLESTIRME_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `ERP_ESLESTIRME_TANIM` | varchar | 250 | Eşleşen kaydın tanımı |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `ERP_BLBNHSKODU` | [`BANKA_HESAP`](#banka_hesap) | BLKODU ile eşleşir * |
 
 ## BANKAHR_IMPORT_ACIK
 
 Aktarılan banka hareketi açıklama eşleştirmeleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -292,18 +340,31 @@ Aktarılan banka hareketi açıklama eşleştirmeleri
 | `BANKA_ADI` | varchar | 30 | Banka adı |
 | `BANKA_HESAP_KODU` | varchar | 30 | Banka hesap kodu |
 | `BANKA_IBAN` | varchar | 30 | Banka IBAN |
+| `BLCARIKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
+| `BLBANKAKODU_VIRMAN` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLHRKKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `TRANSFERKODU` | bigint |  | Açıklaması bilinmiyor |
+| `TRANSFER_TARIHI` | timestamp |  | Transfer tarihi |
+| `GELEN_VERGI_NO` | varchar | 20 | Gelen işlemdeki vergi numarası |
+| `GELEN_IBAN` | varchar | 40 | Gelen işlemdeki IBAN |
+| `GIDEN_VERGI_NO` | varchar | 20 | Giden işlemdeki vergi numarası |
+| `GIDEN_IBAN` | varchar | 40 | Giden işlemdeki IBAN |
+| `BANKA_ID` | varchar | 20 | Bankanın kimliği |
+| `KURUM_ID` | varchar | 10 | Kurumun kimliği |
+| `SOURCE_CARI_BLKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
+| `SOURCE_ENT` | smallint |  | Açıklaması bilinmiyor |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLBANKAKODU` | [`BANKA_ADI`](#banka_adi) | BLKODU ile eşleşir |
+| `BLCARIKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir * |
+| `SOURCE_CARI_BLKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir * |
 
 ## BANKA_POS_DETAY
 
 POS tanımları ve komisyonları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -320,12 +381,13 @@ POS tanımları ve komisyonları
 | `SATIS_VADE_ORANI` | double precision |  | Satış vade oranı |
 | `ORTALAMA_VADE_GUNU` | smallint |  | Ortalama vade günü |
 | `AKTIF` | smallint |  | Aktif mi? (1 aktif, 0 pasif) |
+| `BAGLI_HESAPNO` | varchar | 30 | Bağlı hesap numarası |
+| `PRVZ_KESINTI_TIPI` | smallint |  | Provizyon kesinti tipi |
+| `MUH_KODUPOS` | varchar | 30 | POS muhasebe kodu |
 
 ## BANKA_POS_DETAY_VADE
 
 POS taksit ve vade oranları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -337,6 +399,7 @@ POS taksit ve vade oranları
 | `BLMASKODU` | bigint |  | Bağlı olduğu üst kaydın numarası |
 | `BLBNHSKODU` | bigint |  | Bağlı kaydın numarası (`BANKA_HESAP.BLKODU`) |
 | `VADE_GUNU` | smallint |  | Vade günü |
+| `BLBNKODU` | bigint |  | Bağlı kaydın numarası (`BANKA_ADI.BLKODU`) |
 
 **İlişkiler**
 
@@ -344,12 +407,11 @@ POS taksit ve vade oranları
 |---|---|---|
 | `BLMASKODU` | [`BANKA_POS_DETAY`](#banka_pos_detay) | BLKODU ile eşleşir * |
 | `BLBNHSKODU` | [`BANKA_HESAP`](#banka_hesap) | BLKODU ile eşleşir |
+| `BLBNKODU` | [`BANKA_ADI`](#banka_adi) | BLKODU ile eşleşir * |
 
 ## BANKA_KK_DETAY
 
 Bankanın kredi kartı ayrıntıları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -366,12 +428,15 @@ Bankanın kredi kartı ayrıntıları
 | `AKTIF` | smallint |  | Aktif mi? (1 aktif, 0 pasif) |
 | `MIN_ODEME_ORANI` | double precision |  | En az ödeme oranı |
 | `MUH_KODU` | varchar | 30 | Muhasebe hesap kodu |
+| `KK_NO` | varchar | 20 | Kredi kartı numarası |
+| `HESKES_GUNU` | smallint |  | Hesap kesim günü |
+| `SONODM_GUNU` | smallint |  | Son ödeme günü |
+| `KK_SUBE_ORTAK_KULLAN` | smallint |  | Kartı şubelerde ortak kullanma seçeneği |
+| `ASIL_KK_NO` | varchar | 20 | Asıl kartın numarası |
 
 ## KREDI_KARTI
 
 Kredi kartı tanımları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -396,12 +461,19 @@ Kredi kartı tanımları
 | `DEGISTIREN` | varchar | 20 | Son değiştiren kullanıcı |
 | `DEGISTIRME_TARIHI` | timestamp |  | Son değişiklik zamanı |
 | `KAYIT_TARIHI` | timestamp |  | Kayıt zamanı |
+| `BLBNKODU` | bigint |  | Bağlı kaydın numarası (`BANKA_ADI.BLKODU`) |
+| `BLKKKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `SONODEME_TARIHI` | timestamp |  | Son ödeme tarihi |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `BLBNKODU` | [`BANKA_ADI`](#banka_adi) | BLKODU ile eşleşir * |
 
 ## BANKA_CEKSENET
 
 Bankaya verilen çek ve senetler
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Alanlar**
 
@@ -412,12 +484,15 @@ Bankaya verilen çek ve senetler
 | `BASLANGIC_NO` | integer |  | Başlangıç numarası |
 | `BITIS_NO` | integer |  | Bitiş numarası |
 | `BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
+| `HAZIR_NO` | integer |  | Hazır numara |
+| `BAGLI_HESAPNO` | varchar | 30 | Bağlı hesap numarası |
+| `BASINA_EKLE` | varchar | 6 | Başına eklenecek metin |
+| `BASAMAK_SAYISI` | smallint |  | Basamak sayısı |
+| `HESAP_KODUCEK` | varchar | 30 | Çek hesap kodu |
 
 ## BANKA_KREDI_KUL
 
 Kullanılan banka kredileri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -446,12 +521,22 @@ Kullanılan banka kredileri
 | `GM_ENTEGRASYON` | smallint |  | Genel muhasebeye aktarım bilgisi |
 | `IPTAL` | smallint |  | İptal edildi mi? |
 | `OZEL_KODU` | varchar | 20 | Özel kod |
+| `TUTAR_DOSYAMSRF` | double precision |  | Dosya masrafı tutarı |
+| `BLBNHSKODU_KAYNAK` | bigint |  | Bağlı kaydın numarası (`BANKA_HESAP.BLKODU`) |
+| `BLBNHSKODU_HEDEF` | bigint |  | Bağlı kaydın numarası (`BANKA_HESAP.BLKODU`) |
+| `HESAP_KODU_DOSYAMSRF` | varchar | 30 | Dosya masrafı hesap kodu |
+| `YAPILANDIRMA` | smallint |  | Yapılandırma seçeneği |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `BLBNHSKODU_KAYNAK` | [`BANKA_HESAP`](#banka_hesap) | BLKODU ile eşleşir * |
+| `BLBNHSKODU_HEDEF` | [`BANKA_HESAP`](#banka_hesap) | BLKODU ile eşleşir * |
 
 ## BANKA_KREDI_KUL_DETAY
 
 Kredi geri ödeme planı
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -474,6 +559,7 @@ Kredi geri ödeme planı
 | `ORAN_BMSV` | double precision |  | BSMV oranı |
 | `ORAN_KKDF` | double precision |  | KKDF oranı |
 | `ORAN_BRUT` | double precision |  | Brüt oran |
+| `TUTAR_ODENEN_DEVIR` | double precision |  | Devreden ödenmiş tutar |
 
 **İlişkiler**
 
@@ -484,8 +570,6 @@ Kredi geri ödeme planı
 ## BANKA_KREDI_KUL_DETAY_ODEME
 
 Kredi taksit ödemeleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -500,6 +584,7 @@ Kredi taksit ödemeleri
 | `ODEME_TURU` | smallint |  | Ödeme türü |
 | `KASA_ADI` | varchar | 20 | Kasa adı |
 | `BLBNHSKODU` | bigint |  | Bağlı kaydın numarası (`BANKA_HESAP.BLKODU`) |
+| `BLPLANKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
 
 **İlişkiler**
 
@@ -546,8 +631,6 @@ Banka tatil günleri
 
 Finans emirleri
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Alanlar**
 
 | Alan | Tip | Uzunluk | Açıklama |
@@ -555,12 +638,20 @@ Finans emirleri
 | `DURUM` | smallint |  | Durum |
 | `ISLEM_TARIHI` | timestamp |  | İşlem tarihi |
 | `ODEME_ADI` | varchar | 80 | Ödeme adı |
+| `FIN_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `CARIHR_BLKODU` | bigint |  | Bağlı kaydın numarası (`CARIHR.BLKODU`) |
+| `BANKAHR_BLKODU` | bigint |  | Bağlı kaydın numarası (`BANKAHR.BLKODU`) |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `CARIHR_BLKODU` | [`CARIHR`](04-cari.md#carihr) | BLKODU ile eşleşir * |
+| `BANKAHR_BLKODU` | [`BANKAHR`](#bankahr) | BLKODU ile eşleşir * |
 
 ## FINANSAL_ANALIZ
 
 Finansal analiz kayıtları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -581,6 +672,7 @@ Finansal analiz kayıtları
 | `OZEL_KODU` | varchar | 20 | Özel kod |
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
 | `BAG_KODU` | varchar | 30 | Bağlantı kodu |
+| `ISLEM_TAMAM` | smallint |  | İşlemin tamamlanma durumu |
 
 **İlişkiler**
 
@@ -592,8 +684,6 @@ Finansal analiz kayıtları
 
 Para sayma dökümü
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -603,12 +693,11 @@ Para sayma dökümü
 | `BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
 | `TANIM` | varchar | 20 | Tanım |
 | `ISLEM_TARIHI` | timestamp |  | İşlem tarihi |
+| `FORM_DATA` | blob |  | Formun verisi |
 
 ## HRK_ACIKLAMA
 
 Hareket açıklama tanımları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -621,3 +710,4 @@ Hareket açıklama tanımları
 | `ACIKLAMA` | varchar | 200 | Açıklama |
 | `DURUM` | smallint |  | Durum |
 | `OFFLINE_GUID` | varchar | 40 | Çevrimdışı eşitleme kimliği |
+| `BLHRKODU` | bigint |  | Bağlı hareket satırının numarası |

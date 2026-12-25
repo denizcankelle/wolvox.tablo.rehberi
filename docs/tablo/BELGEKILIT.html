@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BELGEKILIT tablosu: Açık belgelerin kilitleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox BELGEKILIT tablosu: Açık belgelerin kilitleri. 3 alanın Türkçe açıklaması ve tipi: BLKODU, KAYIT_TARIHI, BLMASKODU.">
+<meta name="description" content="Akınsoft Wolvox BELGEKILIT tablosu: Açık belgelerin kilitleri. 5 alanın Türkçe açıklaması ve tipi: BLKODU, KAYIT_TARIHI, BLMASKODU, KILITLEYEN, MODULADI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BELGEKILIT.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BELGEKILIT.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BELGEKILIT.html">
@@ -17,13 +17,14 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m18">Sistem ve Ayarlar</a></nav>
 <h1><code>BELGEKILIT</code> tablosu</h1>
 <p>Açık belgelerin kilitleri. Akınsoft Wolvox veritabanında, Sistem ve Ayarlar modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
 <tr><td><code>KAYIT_TARIHI</code></td><td>Kayıt zamanı</td><td>timestamp</td></tr>
 <tr><td><code>BLMASKODU</code></td><td>Bağlı olduğu üst kaydın numarası</td><td>bigint</td></tr>
+<tr><td><code>KILITLEYEN</code></td><td>Kilitleyen kullanıcı</td><td>varchar (100)</td></tr>
+<tr><td><code>MODULADI</code></td><td>Modül adı</td><td>varchar (30)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/19-sistem.md#belgekilit">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

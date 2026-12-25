@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WEBENT_LOG_TABLE table: Web integration change log | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table WEBENT_LOG_TABLE: Web integration change log. Descriptions and types of its 5 fields: BLKODU, MODUL, TARIHI, DURUMU, STOKKODU.">
+<meta name="description" content="Akınsoft Wolvox table WEBENT_LOG_TABLE: Web integration change log. Descriptions and types of its 8 fields: BLKODU, MODUL, TARIHI, DURUMU, STOKKODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/WEBENT_LOG_TABLE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/WEBENT_LOG_TABLE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/WEBENT_LOG_TABLE.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m18">System and Settings</a></nav>
 <h1><code>WEBENT_LOG_TABLE</code> table</h1>
 <p>Web integration change log. Part of the System and Settings module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -26,6 +25,9 @@
 <tr><td><code>TARIHI</code></td><td>Date</td><td>timestamp</td></tr>
 <tr><td><code>DURUMU</code></td><td>Status</td><td>varchar (1)</td></tr>
 <tr><td><code>STOKKODU</code></td><td>Item code</td><td>varchar (30)</td></tr>
+<tr><td><code>BLMODULKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BAGKODU</code></td><td>Link code *</td><td>varchar (64)</td></tr>
+<tr><td><code>CLIENTKODU</code></td><td>Client code</td><td>varchar (32)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/19-sistem.md#webent_log_table">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

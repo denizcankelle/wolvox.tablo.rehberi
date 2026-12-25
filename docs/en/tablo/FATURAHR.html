@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FATURAHR table: Invoice lines | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table FATURAHR: Invoice lines. Descriptions and types of its 133 fields: BLKODU, BLFTKODU, BLSTKODU, STOKKODU, STOK_ADI, BIRIMI.">
+<meta name="description" content="Akınsoft Wolvox table FATURAHR: Invoice lines. Descriptions and types of its 152 fields: BLKODU, BLFTKODU, BLSTKODU, STOKKODU, STOK_ADI, BIRIMI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/FATURAHR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/FATURAHR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/FATURAHR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m5">Invoices</a></nav>
 <h1><code>FATURAHR</code> table</h1>
 <p>Invoice lines. Part of the Invoices module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -154,6 +153,25 @@
 <tr><td><code>VARYANT_KODU</code></td><td>Variant code</td><td>varchar (50)</td></tr>
 <tr><td><code>VARYANT_ACIKLAMA</code></td><td>Variant description</td><td>varchar (200)</td></tr>
 <tr><td><code>EFATURA_SATIR_KODU</code></td><td>E-invoice line code</td><td>varchar (11)</td></tr>
+<tr><td><code>PAZ_URUN_BF</code></td><td>Salesperson unit price of the product</td><td>double precision</td></tr>
+<tr><td><code>BONUS_BRFYT</code></td><td>Bonus amount per unit</td><td>double precision</td></tr>
+<tr><td><code>DEPOZITO_BLSTKODU</code></td><td>Number of the linked record (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>DEPOZITO_BLMASTERKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>KAYNAKFH_BLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>varchar (25)</td></tr>
+<tr><td><code>BLPAKETKODU</code></td><td>Number of the linked record (<code>STOK_PAKET.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLDMHRKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>SCR_KNVR_ORANI</code></td><td>Meaning not known *</td><td>double precision</td></tr>
+<tr><td><code>SCR_KNVR_TUTARI</code></td><td>Meaning not known *</td><td>double precision</td></tr>
+<tr><td><code>SCR_KNVR_DURUMU</code></td><td>Meaning not known *</td><td>smallint</td></tr>
+<tr><td><code>TIADE_FATURA_MIKTARI</code></td><td>Meaning not known</td><td>double precision</td></tr>
+<tr><td><code>EFATURA_TEKNOLOJIK_CIHAZTURU</code></td><td>Technological device type</td><td>varchar (20)</td></tr>
+<tr><td><code>EFATURA_SARJ_UNITESERIAL</code></td><td>Serial number of the charging unit</td><td>varchar (15)</td></tr>
+<tr><td><code>EFATURA_SATIR_KODU_SATICI</code></td><td>Seller code on the line</td><td>varchar (11)</td></tr>
+<tr><td><code>EFATURA_YTB_HARCAMA_TIPI</code></td><td>Expense type for the investment incentive</td><td>varchar (5)</td></tr>
+<tr><td><code>EFATURA_YTB_MAKINE_ID</code></td><td>Machine number for the investment incentive</td><td>varchar (20)</td></tr>
+<tr><td><code>EFATURA_YTB_MAKINE_TECSNO</code></td><td>Equipment number of the machine for the investment incentive</td><td>varchar (20)</td></tr>
+<tr><td><code>EFATURA_YTB_MAKINEADI</code></td><td>Machine name for the investment incentive</td><td>varchar (250)</td></tr>
+<tr><td><code>EFATURA_IDIS_ETIKETNO</code></td><td>IDIS label number</td><td>varchar (9)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -161,6 +179,8 @@
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLHZMKODU</code></td><td><a href="HIZMET.html"><code>HIZMET</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLITHALATKODU</code></td><td><a href="ITHALAT.html"><code>ITHALAT</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>DEPOZITO_BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLPAKETKODU</code></td><td><a href="STOK_PAKET.html"><code>STOK_PAKET</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="STOKHR.html"><code>STOKHR</code></a>, <a href="SERI_NO.html"><code>SERI_NO</code></a>, <a href="FATURA_SERINO.html"><code>FATURA_SERINO</code></a>, <a href="FATURA_IMEI.html"><code>FATURA_IMEI</code></a>, <a href="FATURA_TIBBICIHAZ.html"><code>FATURA_TIBBICIHAZ</code></a>, <a href="CEKI_LISTESI.html"><code>CEKI_LISTESI</code></a>, <a href="ITHALAT_GIRIS_STOK.html"><code>ITHALAT_GIRIS_STOK</code></a>, <a href="ITHALAT_GIRIS_MALIYET.html"><code>ITHALAT_GIRIS_MALIYET</code></a></p>

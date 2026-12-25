@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WEBENT_LOG_TABLE tablosu: Web entegrasyonu değişiklik günlüğü | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox WEBENT_LOG_TABLE tablosu: Web entegrasyonu değişiklik günlüğü. 5 alanın Türkçe açıklaması ve tipi: BLKODU, MODUL, TARIHI, DURUMU, STOKKODU.">
+<meta name="description" content="Akınsoft Wolvox WEBENT_LOG_TABLE tablosu: Web entegrasyonu değişiklik günlüğü. 8 alanın Türkçe açıklaması ve tipi: BLKODU, MODUL, TARIHI, DURUMU, STOKKODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/WEBENT_LOG_TABLE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/WEBENT_LOG_TABLE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/WEBENT_LOG_TABLE.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m18">Sistem ve Ayarlar</a></nav>
 <h1><code>WEBENT_LOG_TABLE</code> tablosu</h1>
 <p>Web entegrasyonu değişiklik günlüğü. Akınsoft Wolvox veritabanında, Sistem ve Ayarlar modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -26,6 +25,9 @@
 <tr><td><code>TARIHI</code></td><td>Tarih</td><td>timestamp</td></tr>
 <tr><td><code>DURUMU</code></td><td>Durum</td><td>varchar (1)</td></tr>
 <tr><td><code>STOKKODU</code></td><td>Stok kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>BLMODULKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BAGKODU</code></td><td>Bağlantı kodu *</td><td>varchar (64)</td></tr>
+<tr><td><code>CLIENTKODU</code></td><td>İstemci kodu</td><td>varchar (32)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/19-sistem.md#webent_log_table">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

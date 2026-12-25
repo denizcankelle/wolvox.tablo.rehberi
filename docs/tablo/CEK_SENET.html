@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CEK_SENET tablosu: Çek ve senetler | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox CEK_SENET tablosu: Çek ve senetler. 55 alanın Türkçe açıklaması ve tipi: BLKODU, EVRAK_TURU, EVRAK_DURUMU, BANKA_DURUMU, TARIHI, VADESI.">
+<meta name="description" content="Akınsoft Wolvox CEK_SENET tablosu: Çek ve senetler. 61 alanın Türkçe açıklaması ve tipi: BLKODU, EVRAK_TURU, EVRAK_DURUMU, BANKA_DURUMU, TARIHI, VADESI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CEK_SENET.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CEK_SENET.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CEK_SENET.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m10">Çek, Senet ve Döviz</a></nav>
 <h1><code>CEK_SENET</code> tablosu</h1>
 <p>Çek ve senetler. Akınsoft Wolvox veritabanında, Çek, Senet ve Döviz modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -76,11 +75,18 @@
 <tr><td><code>SOURCE_APP</code></td><td>Kaydı oluşturan uygulama</td><td>varchar (20)</td></tr>
 <tr><td><code>ODENEN_TUTAR</code></td><td>Ödenen tutar</td><td>double precision</td></tr>
 <tr><td><code>KALAN_TUTAR</code></td><td>Kalan tutar</td><td>double precision</td></tr>
+<tr><td><code>CIROBLCRKODU</code></td><td>Bağlı kaydın numarası (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>HAVUZ_SISTEMI</code></td><td>Havuz sistemi seçeneği</td><td>smallint</td></tr>
+<tr><td><code>TEMINAT_SENET_DEVIR</code></td><td>Devreden teminat senedi tutarı</td><td>double precision</td></tr>
+<tr><td><code>GM_PORTFOY_HSKODU</code></td><td>Portföy muhasebe hesap kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>ODENEN_TUTAR_DEVIR</code></td><td>Devreden ödenmiş tutar</td><td>double precision</td></tr>
+<tr><td><code>PROTESTO_MASRAFI_KPB</code></td><td>Protesto masrafı, ana para birimi</td><td>double precision</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLBNHSKODU</code></td><td><a href="BANKA_HESAP.html"><code>BANKA_HESAP</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>CIROBLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="KASAHR.html"><code>KASAHR</code></a>, <a href="CEK_SENET_DT.html"><code>CEK_SENET_DT</code></a></p>

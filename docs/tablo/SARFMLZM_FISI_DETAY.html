@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SARFMLZM_FISI_DETAY tablosu: Sarf malzeme fişinin satırları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox SARFMLZM_FISI_DETAY tablosu: Sarf malzeme fişinin satırları. 28 alanın Türkçe açıklaması ve tipi: BLKODU, BLSTKODU, STOKKODU, STOK_ADI.">
+<meta name="description" content="Akınsoft Wolvox SARFMLZM_FISI_DETAY tablosu: Sarf malzeme fişinin satırları. 30 alanın Türkçe açıklaması ve tipi: BLKODU, BLSTKODU, STOKKODU, STOK_ADI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SARFMLZM_FISI_DETAY.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SARFMLZM_FISI_DETAY.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SARFMLZM_FISI_DETAY.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m1">Stok Hareketleri ve Depo</a></nav>
 <h1><code>SARFMLZM_FISI_DETAY</code> tablosu</h1>
 <p>Sarf malzeme fişinin satırları. Akınsoft Wolvox veritabanında, Stok Hareketleri ve Depo modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -49,10 +48,13 @@
 <tr><td><code>BARKODU</code></td><td>Barkod</td><td>varchar (100)</td></tr>
 <tr><td><code>SERINO_KULLAN</code></td><td>Seri numarası kullanılıyor mu?</td><td>smallint</td></tr>
 <tr><td><code>MASRAF_MERKEZI</code></td><td>Masraf merkezi</td><td>varchar (30)</td></tr>
+<tr><td><code>BLSMFKODU</code></td><td>Bağlı kaydın numarası (<code>SARFMLZM_FISI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BELGETURU_KODU</code></td><td>Belge türü kodu</td><td>varchar (10)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLSMFKODU</code></td><td><a href="SARFMLZM_FISI.html"><code>SARFMLZM_FISI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/02-stok-hareket.md#sarfmlzm_fisi_detay">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

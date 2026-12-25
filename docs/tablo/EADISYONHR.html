@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EADISYONHR tablosu: e-Adisyon hareketleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox EADISYONHR tablosu: e-Adisyon hareketleri. 10 alanın Türkçe açıklaması ve tipi: BLKODU, BLFISKODU, BLCRKODU, BLFTKODU, ADI, SOYADI.">
+<meta name="description" content="Akınsoft Wolvox EADISYONHR tablosu: e-Adisyon hareketleri. 22 alanın Türkçe açıklaması ve tipi: BLKODU, BLFISKODU, BLCRKODU, BLFTKODU, ADI, SOYADI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/EADISYONHR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/EADISYONHR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/EADISYONHR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m16">Restoran (Adisyon)</a></nav>
 <h1><code>EADISYONHR</code> tablosu</h1>
 <p>e-Adisyon hareketleri. Akınsoft Wolvox veritabanında, Restoran (Adisyon) modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -31,12 +30,25 @@
 <tr><td><code>VERGI_DAIRESI</code></td><td>Vergi dairesi</td><td>varchar (250)</td></tr>
 <tr><td><code>VERGI_NO</code></td><td>Vergi numarası</td><td>varchar (20)</td></tr>
 <tr><td><code>TELEFON</code></td><td>Telefon</td><td>varchar (20)</td></tr>
+<tr><td><code>OKC_SERI_NO</code></td><td>Yazarkasa seri numarası</td><td>varchar (30)</td></tr>
+<tr><td><code>EADISYON_KULLAN</code></td><td>e-Adisyon kullanma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>EADISYON_DURUMU</code></td><td>e-Adisyon durumu</td><td>smallint</td></tr>
+<tr><td><code>EADISYON_GUID</code></td><td>e-Adisyon kimliği</td><td>varchar (60)</td></tr>
+<tr><td><code>EADISYON_ADISYONNO</code></td><td>e-Adisyon numarası</td><td>varchar (30)</td></tr>
+<tr><td><code>EADISYON_ADISYONNO_GIB</code></td><td>e-Adisyonun GİB numarası</td><td>varchar (30)</td></tr>
+<tr><td><code>EADISYON_GOND_TARIHI</code></td><td>e-Adisyonun gönderim zamanı</td><td>timestamp</td></tr>
+<tr><td><code>EADISYON_ACIKLAMA</code></td><td>e-Adisyon açıklaması</td><td>varchar (250)</td></tr>
+<tr><td><code>EADISYON_ENTEGRATOR</code></td><td>e-Adisyon entegratörü</td><td>smallint</td></tr>
+<tr><td><code>EADISYON_BLSAYACKODU</code></td><td>Bağlı kaydın numarası (<code>FATURAFISSAYAC.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>EADISYON_OTO_GONDERIMI</code></td><td>e-Adisyonu otomatik gönderme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>EADISYON_OTO_GONDERIM_HATA</code></td><td>e-Adisyon otomatik gönderim hatası</td><td>varchar (500)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLFISKODU</code></td><td><a href="ADISYONFIS.html"><code>ADISYONFIS</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLFTKODU</code></td><td><a href="FATURA.html"><code>FATURA</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>EADISYON_BLSAYACKODU</code></td><td><a href="FATURAFISSAYAC.html"><code>FATURAFISSAYAC</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/17-restoran.md#eadisyonhr">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

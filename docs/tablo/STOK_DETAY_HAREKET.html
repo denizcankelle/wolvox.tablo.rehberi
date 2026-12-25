@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_DETAY_HAREKET tablosu: Stok ayrıntı hareketleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox STOK_DETAY_HAREKET tablosu: Stok ayrıntı hareketleri. 14 alanın Türkçe açıklaması ve tipi: BLKODU, STOK_TIPI, MODUL, BLMASKODU, BLSTKODU.">
+<meta name="description" content="Akınsoft Wolvox STOK_DETAY_HAREKET tablosu: Stok ayrıntı hareketleri. 20 alanın Türkçe açıklaması ve tipi: BLKODU, STOK_TIPI, MODUL, BLMASKODU, BLSTKODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_DETAY_HAREKET.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_DETAY_HAREKET.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_DETAY_HAREKET.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m1">Stok Hareketleri ve Depo</a></nav>
 <h1><code>STOK_DETAY_HAREKET</code> tablosu</h1>
 <p>Stok ayrıntı hareketleri. Akınsoft Wolvox veritabanında, Stok Hareketleri ve Depo modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -35,6 +34,12 @@
 <tr><td><code>HESAP</code></td><td>Hesap</td><td>varchar (4)</td></tr>
 <tr><td><code>BIRIM_FIYATI</code></td><td>Birim fiyatı</td><td>double precision</td></tr>
 <tr><td><code>MIKTARI</code></td><td>Miktar</td><td>double precision</td></tr>
+<tr><td><code>BLHRKODU</code></td><td>Bağlı hareket satırının numarası</td><td>bigint</td></tr>
+<tr><td><code>BLDETAY_KODU</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
+<tr><td><code>BLDETAY_PARENTKODU</code></td><td>Açıklaması bilinmiyor</td><td>bigint</td></tr>
+<tr><td><code>OZEL_DEGER_BLKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>ZORUNLU_TANIM</code></td><td>Zorunlu tanım seçeneği</td><td>smallint</td></tr>
+<tr><td><code>PARENT_TANIMI</code></td><td>Üst kaydın tanımı</td><td>varchar (50)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

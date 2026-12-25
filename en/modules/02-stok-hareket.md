@@ -25,8 +25,6 @@
 
 Stock movements (in and out)
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -87,6 +85,16 @@ Stock movements (in and out)
 | `KAYIT_TARIHI` | timestamp |  | Creation time |
 | `VARYANT_KODU` | varchar | 50 | Variant code |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Variant description |
+| `BLDEPOTRS_KODU` | bigint |  | Meaning not known |
+| `BLSAYIMKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `KPB_GMIK_M` | double precision |  | Quantity in, in the main currency calculation |
+| `KPB_GFYT_M` | double precision |  | Inbound price in the main currency |
+| `KPB_CMIK_M` | double precision |  | Quantity out, in the main currency calculation |
+| `KPB_CFYT_M` | double precision |  | Outbound price in the main currency |
+| `DVZ_GMIK_M` | double precision |  | Quantity in, in the foreign currency calculation |
+| `DVZ_GFYT_M` | double precision |  | Inbound price in foreign currency |
+| `DVZ_CMIK_M` | double precision |  | Quantity out, in the foreign currency calculation |
+| `DVZ_CFYT_M` | double precision |  | Outbound price in foreign currency |
 
 **Related tables**
 
@@ -98,8 +106,6 @@ Stock movements (in and out)
 ## STOKHR_MALIYET
 
 Costs of stock movements
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -115,6 +121,7 @@ Costs of stock movements
 | `KPB_FIYATI` | double precision |  | Price (local currency) |
 | `DVZ_FIYATI` | double precision |  | Price (foreign currency) |
 | `SILINDI` | smallint |  | Is deleted? Filter with `SILINDI = 0` in reports |
+| `BLHRKODU` | bigint |  | Number of the linked transaction line |
 
 **Related tables**
 
@@ -125,8 +132,6 @@ Costs of stock movements
 ## STOK_DETAY_HAREKET
 
 Detailed stock movements
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -148,6 +153,12 @@ Detailed stock movements
 | `HESAP` | varchar | 4 | Account |
 | `BIRIM_FIYATI` | double precision |  | Unit price |
 | `MIKTARI` | double precision |  | Quantity |
+| `BLHRKODU` | bigint |  | Number of the linked transaction line |
+| `BLDETAY_KODU` | smallint |  | Meaning not known |
+| `BLDETAY_PARENTKODU` | bigint |  | Meaning not known |
+| `OZEL_DEGER_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `ZORUNLU_TANIM` | smallint |  | Mandatory definition option |
+| `PARENT_TANIMI` | varchar | 50 | Definition of the parent record |
 
 **Related tables**
 
@@ -214,8 +225,6 @@ Location and minimum, maximum quantities of an item in a warehouse
 
 Locations (shelf, bin) inside a warehouse
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -229,6 +238,8 @@ Locations (shelf, bin) inside a warehouse
 | `SIRALAMA` | smallint |  | Sort order |
 | `UST_KODU` | varchar | 30 | Code of the parent record |
 | `DEPO_ADI` | varchar | 30 | Warehouse name |
+| `KONUM_X` | integer |  | Horizontal position |
+| `KONUM_Y` | integer |  | Vertical position |
 
 **Related tables**
 
@@ -357,8 +368,6 @@ Lines of a stock count slip
 
 Warehouse count records
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -376,6 +385,7 @@ Warehouse count records
 | `ACIKLAMA` | varchar | 50 | Description |
 | `SERINO` | varchar | 40 | Serial number |
 | `SOURCE_APP` | varchar | 20 | Application that created the record |
+| `BLSAYIMKODU` | bigint |  | Number of the linked record; the target table is not certain |
 
 **Related tables**
 
@@ -386,8 +396,6 @@ Warehouse count records
 ## SERI_NO
 
 Serial numbers
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -423,6 +431,19 @@ Serial numbers
 | `SON_KULLANMA_TARIHI` | timestamp |  | Expiry date |
 | `KAYIT_TARIHI` | timestamp |  | Creation time |
 | `URETIM_TARIHI` | timestamp |  | Production date |
+| `GARANTIDE` | smallint |  | Whether it is at warranty service |
+| `GARANTIYE_GIDIS` | timestamp |  | Date sent to warranty service |
+| `GARANTIDEN_DONUS` | timestamp |  | Date returned from warranty service |
+| `GARANTIDEN_DEGISTI` | smallint |  | Whether it was replaced under warranty |
+| `GARANTI_BLCRKODU` | bigint |  | Number of the linked record (`CARI.BLKODU`) |
+| `IZLEME_TIPI` | smallint |  | Tracking type |
+| `MLY_KPB_FIYATI` | double precision |  | Cost price in the main currency |
+| `MLY_KPB_EK_MALIYET` | double precision |  | Additional cost in the main currency |
+| `MLY_DOVIZ_FIYATI` | double precision |  | Cost price in foreign currency |
+| `MLY_DOVIZ_BIRIMI` | varchar | 6 | Currency of the cost |
+| `MLY_DOVIZ_KULLAN` | smallint |  | Option to use foreign currency for the cost |
+| `MLY_DOVIZ_HES_ISLE` | smallint |  | Option to post the cost to the foreign currency account |
+| `MLY_DOVIZ_EK_MALIYET` | double precision |  | Additional cost in foreign currency |
 
 **Related tables**
 
@@ -431,6 +452,7 @@ Serial numbers
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
 | `BLFHKODU` | [`FATURAHR`](06-fatura.md#faturahr) | matches BLKODU |
 | `BLSHKODU` | [`STOKHR`](#stokhr) | matches BLKODU |
+| `GARANTI_BLCRKODU` | [`CARI`](04-cari.md#cari) | matches BLKODU * |
 
 ## SERILOT_NUMARA_TANIM
 
@@ -449,8 +471,6 @@ Serial and lot numbering definitions
 ## SARFMLZM_FISI
 
 Consumable slips
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -474,12 +494,16 @@ Consumable slips
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
 | `EDF_BELGE_TURU` | varchar | 30 | E-ledger document type |
 | `EDF_BELGE_TURU_DIG` | varchar | 30 | E-ledger other document type note |
+| `SMFISI_TANIMI` | varchar | 150 | Consumables slip definition |
+| `TOP_MIKTARI` | double precision |  | Total quantity |
+| `TOP_MIKTARI_2` | double precision |  | Second total quantity |
+| `TOP_KPB_TUTARI` | double precision |  | Total amount in the main currency |
+| `TOP_DVZ_TUTARI` | double precision |  | Total amount in foreign currency |
+| `YEVMIYE_BELGETURU` | varchar | 10 | Journal document type |
 
 ## SARFMLZM_FISI_DETAY
 
 Lines of a consumable slip
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -515,18 +539,19 @@ Lines of a consumable slip
 | `BARKODU` | varchar | 100 | Barcode |
 | `SERINO_KULLAN` | smallint |  | Uses serial numbers? |
 | `MASRAF_MERKEZI` | varchar | 30 | Cost centre |
+| `BLSMFKODU` | bigint |  | Number of the linked record (`SARFMLZM_FISI.BLKODU`) |
+| `BELGETURU_KODU` | varchar | 10 | Document type code |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
+| `BLSMFKODU` | [`SARFMLZM_FISI`](#sarfmlzm_fisi) | matches BLKODU * |
 
 ## STOK_SIPARIS_LISTESI
 
 List of items to be ordered
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -551,6 +576,10 @@ List of items to be ordered
 | `OZEL_KODU` | varchar | 20 | Special code |
 | `BIRIMI` | varchar | 15 | Unit |
 | `VARYANT_KODU` | varchar | 50 | Variant code |
+| `BLTEDKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `TLP_DEPO_ADI` | varchar | 30 | Name of the requesting warehouse |
+| `HDF_SUBE_KODU` | varchar | 30 | Target branch code |
+| `HDF_DEPO_ADI` | varchar | 30 | Target warehouse name |
 
 **Related tables**
 

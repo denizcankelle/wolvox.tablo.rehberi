@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MRP_MAKINE tablosu: Makineler | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox MRP_MAKINE tablosu: Makineler. 7 alanın Türkçe açıklaması ve tipi: BLKODU, MAKINE_ADI, ALIS_TARIHI, SERI_NO, PERSONEL_MALIYETI, MOLA_KULLAN.">
+<meta name="description" content="Akınsoft Wolvox MRP_MAKINE tablosu: Makineler. 11 alanın Türkçe açıklaması ve tipi: BLKODU, MAKINE_ADI, ALIS_TARIHI, SERI_NO, PERSONEL_MALIYETI, MOLA_KULLAN.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_MAKINE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_MAKINE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_MAKINE.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m11">Üretim (MRP)</a></nav>
 <h1><code>MRP_MAKINE</code> tablosu</h1>
 <p>Makineler. Akınsoft Wolvox veritabanında, Üretim (MRP) modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -28,6 +27,10 @@
 <tr><td><code>PERSONEL_MALIYETI</code></td><td>Personel maliyeti</td><td>double precision</td></tr>
 <tr><td><code>MOLA_KULLAN</code></td><td>Mola kullanılıyor mu?</td><td>smallint</td></tr>
 <tr><td><code>YETKILI_PERSONELLER</code></td><td>Yetkili personel</td><td>blob</td></tr>
+<tr><td><code>ELEKTRIK_TUKETIMI</code></td><td>Elektrik tüketimi</td><td>double precision</td></tr>
+<tr><td><code>DOGALGAZ_TUKETIMI</code></td><td>Doğal gaz tüketimi</td><td>double precision</td></tr>
+<tr><td><code>IM_BLKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>MESAI_GRUBU</code></td><td>Mesai grubu</td><td>varchar (300)</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="MRP_EMIRLERI_MAKINE.html"><code>MRP_EMIRLERI_MAKINE</code></a>, <a href="MRP_EMIRLERI_IS_EMRI_DETAY.html"><code>MRP_EMIRLERI_IS_EMRI_DETAY</code></a>, <a href="MRP_EMIRLERI_GANTT.html"><code>MRP_EMIRLERI_GANTT</code></a>, <a href="MRP_EMIRLERI_GANTT_DETAY.html"><code>MRP_EMIRLERI_GANTT_DETAY</code></a>, <a href="MRP_EMIRLERI_GANTT_KZAMAN.html"><code>MRP_EMIRLERI_GANTT_KZAMAN</code></a>, <a href="MRP_MAKINE_PERSONEL.html"><code>MRP_MAKINE_PERSONEL</code></a>, <a href="MRP_MAKINE_STOK.html"><code>MRP_MAKINE_STOK</code></a>, <a href="MRP_MAKINE_BAKIM_TANIM.html"><code>MRP_MAKINE_BAKIM_TANIM</code></a>, <a href="MRP_MAKINE_BAKIM_HRK.html"><code>MRP_MAKINE_BAKIM_HRK</code></a></p>

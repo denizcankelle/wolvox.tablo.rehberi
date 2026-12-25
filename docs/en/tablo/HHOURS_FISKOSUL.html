@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>HHOURS_FISKOSUL table: Bill conditions of a happy hour | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table HHOURS_FISKOSUL: Bill conditions of a happy hour. Descriptions and types of its 6 fields: BLKODU, BLMASKODU, SART_TURU, DEGER1, DEGER2.">
+<meta name="description" content="Akınsoft Wolvox table HHOURS_FISKOSUL: Bill conditions of a happy hour. Descriptions and types of its 13 fields: BLKODU, BLMASKODU, SART_TURU, DEGER1, DEGER2.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/HHOURS_FISKOSUL.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/HHOURS_FISKOSUL.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/HHOURS_FISKOSUL.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m16">Restaurant</a></nav>
 <h1><code>HHOURS_FISKOSUL</code> table</h1>
 <p>Bill conditions of a happy hour. Part of the Restaurant module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -27,6 +26,17 @@
 <tr><td><code>DEGER1</code></td><td>Value 1</td><td>double precision</td></tr>
 <tr><td><code>DEGER2</code></td><td>Value 2</td><td>double precision</td></tr>
 <tr><td><code>OFFLINE_GUID</code></td><td>Offline synchronisation ID</td><td>varchar (40)</td></tr>
+<tr><td><code>K_SUBE_KODU</code></td><td>Branch code in the condition</td><td>varchar (30)</td></tr>
+<tr><td><code>K_ADISYON_GRUBU</code></td><td>Check group in the condition</td><td>varchar (35)</td></tr>
+<tr><td><code>K_ADISYON_GRUBU_ARA</code></td><td>Check middle group in the condition</td><td>varchar (35)</td></tr>
+<tr><td><code>K_ADISYON_GRUBU_ALT</code></td><td>Check subgroup in the condition</td><td>varchar (35)</td></tr>
+<tr><td><code>K_BLSTKODU</code></td><td>Number of the linked record (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>K_BIRIMI</code></td><td>Unit in the condition</td><td>varchar (15)</td></tr>
+<tr><td><code>ZAMAN_ARALIK</code></td><td>Time interval</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>K_BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/17-restoran.md#hhours_fiskosul">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

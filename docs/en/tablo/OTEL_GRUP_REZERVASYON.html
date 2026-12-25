@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_GRUP_REZERVASYON table: Group reservations | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table OTEL_GRUP_REZERVASYON: Group reservations. Descriptions and types of its 15 fields: BLKODU, BLACENTAKODU, GIRISTARIHI, CIKISTARIHI.">
+<meta name="description" content="Akınsoft Wolvox table OTEL_GRUP_REZERVASYON: Group reservations. Descriptions and types of its 26 fields: BLKODU, BLACENTAKODU, GIRISTARIHI, CIKISTARIHI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_GRUP_REZERVASYON.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_GRUP_REZERVASYON.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_GRUP_REZERVASYON.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m17">Hotel</a></nav>
 <h1><code>OTEL_GRUP_REZERVASYON</code> table</h1>
 <p>Group reservations. Part of the Hotel module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -36,6 +35,17 @@
 <tr><td><code>OZELKODU2</code></td><td>Special code 2</td><td>varchar (30)</td></tr>
 <tr><td><code>OZELKODU3</code></td><td>Special code 3</td><td>varchar (30)</td></tr>
 <tr><td><code>RENK</code></td><td>Colour</td><td>integer</td></tr>
+<tr><td><code>GRUPADI</code></td><td>Group name</td><td>varchar (50)</td></tr>
+<tr><td><code>STDUYRUK</code></td><td>Default nationality</td><td>varchar (20)</td></tr>
+<tr><td><code>STDPANSIYON</code></td><td>Default board type</td><td>smallint</td></tr>
+<tr><td><code>BLACENTAFATURAKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>CHECKINMESAJI</code></td><td>Check-in message</td><td>varchar (250)</td></tr>
+<tr><td><code>CHECKOUTMESAJI</code></td><td>Check-out message</td><td>varchar (250)</td></tr>
+<tr><td><code>BLULKEKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLPAZARKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLKAYNAKKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLKNKSEKLI</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLMALISORUMLUKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

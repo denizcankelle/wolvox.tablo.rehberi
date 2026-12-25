@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MM_ILKMADDE table: Raw material slips | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table MM_ILKMADDE: Raw material slips. Descriptions and types of its 11 fields: BLKODU, KAYIT_TARIHI, EVRAK_NO, OZEL_KODU, DEPO_ADI.">
+<meta name="description" content="Akınsoft Wolvox table MM_ILKMADDE: Raw material slips. Descriptions and types of its 14 fields: BLKODU, KAYIT_TARIHI, EVRAK_NO, OZEL_KODU, DEPO_ADI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MM_ILKMADDE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MM_ILKMADDE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MM_ILKMADDE.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m12">Cost Accounting</a></nav>
 <h1><code>MM_ILKMADDE</code> table</h1>
 <p>Raw material slips. Part of the Cost Accounting module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -32,6 +31,9 @@
 <tr><td><code>KAYDEDEN</code></td><td>User who created the record</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIREN</code></td><td>User who last changed the record</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Last change time</td><td>timestamp</td></tr>
+<tr><td><code>ILKMADDE_KODU</code></td><td>Raw material code</td><td>varchar (30)</td></tr>
+<tr><td><code>ILKMADDE_TANIMI</code></td><td>Raw material name</td><td>varchar (150)</td></tr>
+<tr><td><code>TOP_MIKTARI</code></td><td>Total quantity</td><td>double precision</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/13-maliyet.md#mm_ilkmadde">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

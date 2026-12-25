@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ADISYON_FISTIPI table: Restaurant bill types | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table ADISYON_FISTIPI: Restaurant bill types. Descriptions and types of its 12 fields: BLKODU, TANIMI, BLCRKODU, RENK, FONT_RENK, INDIRIM.">
+<meta name="description" content="Akınsoft Wolvox table ADISYON_FISTIPI: Restaurant bill types. Descriptions and types of its 14 fields: BLKODU, TANIMI, BLCRKODU, RENK, FONT_RENK, INDIRIM.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ADISYON_FISTIPI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYON_FISTIPI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ADISYON_FISTIPI.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m16">Restaurant</a></nav>
 <h1><code>ADISYON_FISTIPI</code> table</h1>
 <p>Restaurant bill types. Part of the Restaurant module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -33,11 +32,15 @@
 <tr><td><code>MASATIPI</code></td><td>Table type</td><td>smallint</td></tr>
 <tr><td><code>TUTAR_YUZDE</code></td><td>Amount percentage</td><td>smallint</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
+<tr><td><code>SERVIS_BEDELI_KULLAN</code></td><td>Option to use a service charge</td><td>smallint</td></tr>
+<tr><td><code>KISIBASI_GENEL</code></td><td>Meaning not known</td><td>smallint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="ADISYONFIS.html"><code>ADISYONFIS</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/17-restoran.md#adisyon_fistipi">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

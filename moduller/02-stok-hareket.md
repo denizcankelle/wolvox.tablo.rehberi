@@ -4,28 +4,26 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`STOKHR`](#stokhr) | Stok hareketleri (giriş ve çıkış) | 54 |
-| [`STOKHR_MALIYET`](#stokhr_maliyet) | Stok hareketlerinin maliyetleri | 8 |
-| [`STOK_DETAY_HAREKET`](#stok_detay_hareket) | Stok ayrıntı hareketleri | 14 |
+| [`STOKHR`](#stokhr) | Stok hareketleri (giriş ve çıkış) | 64 |
+| [`STOKHR_MALIYET`](#stokhr_maliyet) | Stok hareketlerinin maliyetleri | 9 |
+| [`STOK_DETAY_HAREKET`](#stok_detay_hareket) | Stok ayrıntı hareketleri | 20 |
 | [`DEPO`](#depo) | Depo tanımları | 14 |
 | [`STOK_DEPO`](#stok_depo) | Stokun depodaki yeri ve en az, en çok miktarları | 12 |
-| [`DEPO_LOKASYON_TANIM`](#depo_lokasyon_tanim) | Depo içi lokasyon (raf, göz) tanımları | 7 |
+| [`DEPO_LOKASYON_TANIM`](#depo_lokasyon_tanim) | Depo içi lokasyon (raf, göz) tanımları | 9 |
 | [`DEPO_LOKASYONHR`](#depo_lokasyonhr) | Depo lokasyon hareketleri | 12 |
 | [`STOK_BLOKE`](#stok_bloke) | Bloke edilen (ayrılan) stok miktarları | 16 |
 | [`STOK_SAYIM_SONUC`](#stok_sayim_sonuc) | Stok sayım fişleri | 15 |
 | [`STOK_SAYIM_SONUC_DT`](#stok_sayim_sonuc_dt) | Stok sayım fişinin satırları | 9 |
-| [`STOKDEPO_SAYIM`](#stokdepo_sayim) | Depo sayım kayıtları | 11 |
-| [`SERI_NO`](#seri_no) | Seri numaraları | 28 |
+| [`STOKDEPO_SAYIM`](#stokdepo_sayim) | Depo sayım kayıtları | 12 |
+| [`SERI_NO`](#seri_no) | Seri numaraları | 41 |
 | [`SERILOT_NUMARA_TANIM`](#serilot_numara_tanim) | Seri ve lot numarası üretme tanımları | 3 |
-| [`SARFMLZM_FISI`](#sarfmlzm_fisi) | Sarf malzeme fişleri | 16 |
-| [`SARFMLZM_FISI_DETAY`](#sarfmlzm_fisi_detay) | Sarf malzeme fişinin satırları | 28 |
-| [`STOK_SIPARIS_LISTESI`](#stok_siparis_listesi) | Sipariş edilecek stokların listesi | 17 |
+| [`SARFMLZM_FISI`](#sarfmlzm_fisi) | Sarf malzeme fişleri | 22 |
+| [`SARFMLZM_FISI_DETAY`](#sarfmlzm_fisi_detay) | Sarf malzeme fişinin satırları | 30 |
+| [`STOK_SIPARIS_LISTESI`](#stok_siparis_listesi) | Sipariş edilecek stokların listesi | 21 |
 
 ## STOKHR
 
 Stok hareketleri (giriş ve çıkış)
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -87,6 +85,16 @@ Stok hareketleri (giriş ve çıkış)
 | `KAYIT_TARIHI` | timestamp |  | Kayıt zamanı |
 | `VARYANT_KODU` | varchar | 50 | Varyant kodu |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Varyant açıklaması |
+| `BLDEPOTRS_KODU` | bigint |  | Açıklaması bilinmiyor |
+| `BLSAYIMKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `KPB_GMIK_M` | double precision |  | Ana para birimi hesabında giren miktar |
+| `KPB_GFYT_M` | double precision |  | Ana para biriminde giriş fiyatı |
+| `KPB_CMIK_M` | double precision |  | Ana para birimi hesabında çıkan miktar |
+| `KPB_CFYT_M` | double precision |  | Ana para biriminde çıkış fiyatı |
+| `DVZ_GMIK_M` | double precision |  | Döviz hesabında giren miktar |
+| `DVZ_GFYT_M` | double precision |  | Döviz olarak giriş fiyatı |
+| `DVZ_CMIK_M` | double precision |  | Döviz hesabında çıkan miktar |
+| `DVZ_CFYT_M` | double precision |  | Döviz olarak çıkış fiyatı |
 
 **İlişkiler**
 
@@ -98,8 +106,6 @@ Stok hareketleri (giriş ve çıkış)
 ## STOKHR_MALIYET
 
 Stok hareketlerinin maliyetleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -115,6 +121,7 @@ Stok hareketlerinin maliyetleri
 | `KPB_FIYATI` | double precision |  | Fiyat (yerel para) |
 | `DVZ_FIYATI` | double precision |  | Fiyat (döviz) |
 | `SILINDI` | smallint |  | Silindi mi? Raporda `SILINDI = 0` süzün |
+| `BLHRKODU` | bigint |  | Bağlı hareket satırının numarası |
 
 **İlişkiler**
 
@@ -125,8 +132,6 @@ Stok hareketlerinin maliyetleri
 ## STOK_DETAY_HAREKET
 
 Stok ayrıntı hareketleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -148,6 +153,12 @@ Stok ayrıntı hareketleri
 | `HESAP` | varchar | 4 | Hesap |
 | `BIRIM_FIYATI` | double precision |  | Birim fiyatı |
 | `MIKTARI` | double precision |  | Miktar |
+| `BLHRKODU` | bigint |  | Bağlı hareket satırının numarası |
+| `BLDETAY_KODU` | smallint |  | Açıklaması bilinmiyor |
+| `BLDETAY_PARENTKODU` | bigint |  | Açıklaması bilinmiyor |
+| `OZEL_DEGER_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `ZORUNLU_TANIM` | smallint |  | Zorunlu tanım seçeneği |
+| `PARENT_TANIMI` | varchar | 50 | Üst kaydın tanımı |
 
 **İlişkiler**
 
@@ -214,8 +225,6 @@ Stokun depodaki yeri ve en az, en çok miktarları
 
 Depo içi lokasyon (raf, göz) tanımları
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -229,6 +238,8 @@ Depo içi lokasyon (raf, göz) tanımları
 | `SIRALAMA` | smallint |  | Sıralama |
 | `UST_KODU` | varchar | 30 | Üst kaydın kodu |
 | `DEPO_ADI` | varchar | 30 | Depo adı |
+| `KONUM_X` | integer |  | Yatay konum |
+| `KONUM_Y` | integer |  | Dikey konum |
 
 **İlişkiler**
 
@@ -357,8 +368,6 @@ Stok sayım fişinin satırları
 
 Depo sayım kayıtları
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -376,6 +385,7 @@ Depo sayım kayıtları
 | `ACIKLAMA` | varchar | 50 | Açıklama |
 | `SERINO` | varchar | 40 | Seri numarası |
 | `SOURCE_APP` | varchar | 20 | Kaydı oluşturan uygulama |
+| `BLSAYIMKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
 
 **İlişkiler**
 
@@ -386,8 +396,6 @@ Depo sayım kayıtları
 ## SERI_NO
 
 Seri numaraları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -423,6 +431,19 @@ Seri numaraları
 | `SON_KULLANMA_TARIHI` | timestamp |  | Son kullanma tarihi |
 | `KAYIT_TARIHI` | timestamp |  | Kayıt zamanı |
 | `URETIM_TARIHI` | timestamp |  | Üretim tarihi |
+| `GARANTIDE` | smallint |  | Garantide olma durumu |
+| `GARANTIYE_GIDIS` | timestamp |  | Garantiye gidiş tarihi |
+| `GARANTIDEN_DONUS` | timestamp |  | Garantiden dönüş tarihi |
+| `GARANTIDEN_DEGISTI` | smallint |  | Garantiden değişim durumu |
+| `GARANTI_BLCRKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
+| `IZLEME_TIPI` | smallint |  | İzleme tipi |
+| `MLY_KPB_FIYATI` | double precision |  | Ana para biriminde maliyet fiyatı |
+| `MLY_KPB_EK_MALIYET` | double precision |  | Ana para biriminde ek maliyet |
+| `MLY_DOVIZ_FIYATI` | double precision |  | Döviz olarak maliyet fiyatı |
+| `MLY_DOVIZ_BIRIMI` | varchar | 6 | Maliyetin döviz birimi |
+| `MLY_DOVIZ_KULLAN` | smallint |  | Maliyette döviz kullanma seçeneği |
+| `MLY_DOVIZ_HES_ISLE` | smallint |  | Maliyeti döviz hesabına işleme seçeneği |
+| `MLY_DOVIZ_EK_MALIYET` | double precision |  | Döviz olarak ek maliyet |
 
 **İlişkiler**
 
@@ -431,6 +452,7 @@ Seri numaraları
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
 | `BLFHKODU` | [`FATURAHR`](06-fatura.md#faturahr) | BLKODU ile eşleşir |
 | `BLSHKODU` | [`STOKHR`](#stokhr) | BLKODU ile eşleşir |
+| `GARANTI_BLCRKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir * |
 
 ## SERILOT_NUMARA_TANIM
 
@@ -449,8 +471,6 @@ Seri ve lot numarası üretme tanımları
 ## SARFMLZM_FISI
 
 Sarf malzeme fişleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -474,12 +494,16 @@ Sarf malzeme fişleri
 | `DEGISTIRME_TARIHI` | timestamp |  | Son değişiklik zamanı |
 | `EDF_BELGE_TURU` | varchar | 30 | e-Defter belge türü |
 | `EDF_BELGE_TURU_DIG` | varchar | 30 | e-Defter diğer belge türü açıklaması |
+| `SMFISI_TANIMI` | varchar | 150 | Sarf malzeme fişinin tanımı |
+| `TOP_MIKTARI` | double precision |  | Toplam miktar |
+| `TOP_MIKTARI_2` | double precision |  | İkinci toplam miktar |
+| `TOP_KPB_TUTARI` | double precision |  | Ana para biriminde toplam tutar |
+| `TOP_DVZ_TUTARI` | double precision |  | Döviz olarak toplam tutar |
+| `YEVMIYE_BELGETURU` | varchar | 10 | Yevmiye belge türü |
 
 ## SARFMLZM_FISI_DETAY
 
 Sarf malzeme fişinin satırları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -515,18 +539,19 @@ Sarf malzeme fişinin satırları
 | `BARKODU` | varchar | 100 | Barkod |
 | `SERINO_KULLAN` | smallint |  | Seri numarası kullanılıyor mu? |
 | `MASRAF_MERKEZI` | varchar | 30 | Masraf merkezi |
+| `BLSMFKODU` | bigint |  | Bağlı kaydın numarası (`SARFMLZM_FISI.BLKODU`) |
+| `BELGETURU_KODU` | varchar | 10 | Belge türü kodu |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
+| `BLSMFKODU` | [`SARFMLZM_FISI`](#sarfmlzm_fisi) | BLKODU ile eşleşir * |
 
 ## STOK_SIPARIS_LISTESI
 
 Sipariş edilecek stokların listesi
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -551,6 +576,10 @@ Sipariş edilecek stokların listesi
 | `OZEL_KODU` | varchar | 20 | Özel kod |
 | `BIRIMI` | varchar | 15 | Birim |
 | `VARYANT_KODU` | varchar | 50 | Varyant kodu |
+| `BLTEDKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `TLP_DEPO_ADI` | varchar | 30 | Talep eden deponun adı |
+| `HDF_SUBE_KODU` | varchar | 30 | Hedef şube kodu |
+| `HDF_DEPO_ADI` | varchar | 30 | Hedef deponun adı |
 
 **İlişkiler**
 

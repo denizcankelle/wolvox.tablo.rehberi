@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ITHALAT tablosu: İthalat dosyaları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox ITHALAT tablosu: İthalat dosyaları. 25 alanın Türkçe açıklaması ve tipi: BLKODU, KODU, ACIKLAMA, DURUMU, ACILIS_TARIHI, KAPANIS_TARIHI.">
+<meta name="description" content="Akınsoft Wolvox ITHALAT tablosu: İthalat dosyaları. 29 alanın Türkçe açıklaması ve tipi: BLKODU, KODU, ACIKLAMA, DURUMU, ACILIS_TARIHI, KAPANIS_TARIHI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ITHALAT.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ITHALAT.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ITHALAT.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m13">İthalat</a></nav>
 <h1><code>ITHALAT</code> tablosu</h1>
 <p>İthalat dosyaları. Akınsoft Wolvox veritabanında, İthalat modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -46,13 +45,19 @@
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>STOK_HESAP_KODU</code></td><td>Stok hesap kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>GUMRUK_BYN_TARIHI</code></td><td>Gümrük beyanname tarihi</td><td>timestamp</td></tr>
+<tr><td><code>GUMRUK_BYN_NO</code></td><td>Gümrük beyanname numarası</td><td>varchar (30)</td></tr>
+<tr><td><code>TASIYICI_BLCRKODU</code></td><td>Bağlı kaydın numarası (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>GUMRUK_MUSAVIR_BLCRKODU</code></td><td>Bağlı kaydın numarası (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>TASIYICI_BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>GUMRUK_MUSAVIR_BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="CARIHR.html"><code>CARIHR</code></a>, <a href="FATURA.html"><code>FATURA</code></a>, <a href="FATURAHR.html"><code>FATURAHR</code></a>, <a href="SIPARIS.html"><code>SIPARIS</code></a>, <a href="SIPARISHR.html"><code>SIPARISHR</code></a></p>
+<p><a href="CARIHR.html"><code>CARIHR</code></a>, <a href="FATURA.html"><code>FATURA</code></a>, <a href="FATURAHR.html"><code>FATURAHR</code></a>, <a href="SIPARIS.html"><code>SIPARIS</code></a>, <a href="SIPARISHR.html"><code>SIPARISHR</code></a>, <a href="ITHALAT_GIRIS.html"><code>ITHALAT_GIRIS</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/14-ithalat.md#ithalat">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

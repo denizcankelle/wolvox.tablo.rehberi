@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TUPSU tablosu: Tüp ve su satış siparişleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox TUPSU tablosu: Tüp ve su satış siparişleri. 15 alanın Türkçe açıklaması ve tipi: BLKODU, BLCRKODU, FIS_NO, TARIHI, ACIKLAMA, MUHASEBELENDI.">
+<meta name="description" content="Akınsoft Wolvox TUPSU tablosu: Tüp ve su satış siparişleri. 18 alanın Türkçe açıklaması ve tipi: BLKODU, BLCRKODU, FIS_NO, TARIHI, ACIKLAMA, MUHASEBELENDI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/TUPSU.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/TUPSU.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/TUPSU.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m15">Perakende ve Hızlı Satış</a></nav>
 <h1><code>TUPSU</code> tablosu</h1>
 <p>Tüp ve su satış siparişleri. Akınsoft Wolvox veritabanında, Perakende ve Hızlı Satış modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -36,6 +35,9 @@
 <tr><td><code>TESLIM_EDEN</code></td><td>Teslim eden</td><td>varchar (50)</td></tr>
 <tr><td><code>TESLIM_TARIHI</code></td><td>Teslim tarihi</td><td>timestamp</td></tr>
 <tr><td><code>DEPO_ADI</code></td><td>Depo adı</td><td>varchar (30)</td></tr>
+<tr><td><code>TESLIM_EDILDI</code></td><td>Teslim edilme durumu</td><td>smallint</td></tr>
+<tr><td><code>TOPLAM_TUTAR_HAR</code></td><td>Hareketlerin toplam tutarı</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_TUTAR_DEG</code></td><td>Değişimlerin toplam tutarı</td><td>double precision</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

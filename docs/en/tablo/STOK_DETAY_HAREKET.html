@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_DETAY_HAREKET table: Detailed stock movements | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table STOK_DETAY_HAREKET: Detailed stock movements. Descriptions and types of its 14 fields: BLKODU, STOK_TIPI, MODUL, BLMASKODU, BLSTKODU.">
+<meta name="description" content="Akınsoft Wolvox table STOK_DETAY_HAREKET: Detailed stock movements. Descriptions and types of its 20 fields: BLKODU, STOK_TIPI, MODUL, BLMASKODU, BLSTKODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_DETAY_HAREKET.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_DETAY_HAREKET.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_DETAY_HAREKET.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m1">Stock Movements and Warehouses</a></nav>
 <h1><code>STOK_DETAY_HAREKET</code> table</h1>
 <p>Detailed stock movements. Part of the Stock Movements and Warehouses module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -35,6 +34,12 @@
 <tr><td><code>HESAP</code></td><td>Account</td><td>varchar (4)</td></tr>
 <tr><td><code>BIRIM_FIYATI</code></td><td>Unit price</td><td>double precision</td></tr>
 <tr><td><code>MIKTARI</code></td><td>Quantity</td><td>double precision</td></tr>
+<tr><td><code>BLHRKODU</code></td><td>Number of the linked transaction line</td><td>bigint</td></tr>
+<tr><td><code>BLDETAY_KODU</code></td><td>Meaning not known</td><td>smallint</td></tr>
+<tr><td><code>BLDETAY_PARENTKODU</code></td><td>Meaning not known</td><td>bigint</td></tr>
+<tr><td><code>OZEL_DEGER_BLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>ZORUNLU_TANIM</code></td><td>Mandatory definition option</td><td>smallint</td></tr>
+<tr><td><code>PARENT_TANIMI</code></td><td>Definition of the parent record</td><td>varchar (50)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

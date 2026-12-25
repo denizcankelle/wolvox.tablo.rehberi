@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MAIL_SMS_SABLON tablosu: E-posta ve SMS şablonları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox MAIL_SMS_SABLON tablosu: E-posta ve SMS şablonları. 8 alanın Türkçe açıklaması ve tipi: BLKODU, MODUL, DURUMU, ESKI_DURUM, YENI_DURUM.">
+<meta name="description" content="Akınsoft Wolvox MAIL_SMS_SABLON tablosu: E-posta ve SMS şablonları. 15 alanın Türkçe açıklaması ve tipi: BLKODU, MODUL, DURUMU, ESKI_DURUM, YENI_DURUM.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MAIL_SMS_SABLON.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MAIL_SMS_SABLON.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MAIL_SMS_SABLON.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m4">CRM ve Takip</a></nav>
 <h1><code>MAIL_SMS_SABLON</code> tablosu</h1>
 <p>E-posta ve SMS şablonları. Akınsoft Wolvox veritabanında, CRM ve Takip modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -29,6 +28,13 @@
 <tr><td><code>MAIL_KONUSU</code></td><td>E-postanın konusu</td><td>varchar (100)</td></tr>
 <tr><td><code>ONAY_DURUMU</code></td><td>Onay durumu</td><td>smallint</td></tr>
 <tr><td><code>MAIL_CARI_MAIL</code></td><td>Carinin e-posta adresi</td><td>smallint</td></tr>
+<tr><td><code>MAIL_SABLON</code></td><td>E-posta şablonu</td><td>blob</td></tr>
+<tr><td><code>SMS_SABLON</code></td><td>SMS şablonu</td><td>blob</td></tr>
+<tr><td><code>ISLEM_C</code></td><td>Açıklaması bilinmiyor</td><td>varchar (105)</td></tr>
+<tr><td><code>MAIL_CARI_YETKDEP</code></td><td>E-posta gidecek yetkilinin bölümü</td><td>varchar (30)</td></tr>
+<tr><td><code>SMS_CARI_TEL</code></td><td>SMS için kullanılacak cari telefonu</td><td>smallint</td></tr>
+<tr><td><code>SMS_CARI_YETKDEP</code></td><td>SMS gidecek yetkilinin bölümü</td><td>varchar (30)</td></tr>
+<tr><td><code>CRM_AKTIVITE_EKLE</code></td><td>CRM aktivitesi ekleme seçeneği</td><td>smallint</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/05-crm.md#mail_sms_sablon">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

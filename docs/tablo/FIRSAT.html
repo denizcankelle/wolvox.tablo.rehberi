@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FIRSAT tablosu: Satış fırsatları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox FIRSAT tablosu: Satış fırsatları. 13 alanın Türkçe açıklaması ve tipi: BLKODU, BLCRKODU, BLKAMPANYAKODU, DURUMU, OZEL_KODU1, OZEL_KODU2.">
+<meta name="description" content="Akınsoft Wolvox FIRSAT tablosu: Satış fırsatları. 23 alanın Türkçe açıklaması ve tipi: BLKODU, BLCRKODU, BLKAMPANYAKODU, DURUMU, OZEL_KODU1, OZEL_KODU2.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/FIRSAT.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/FIRSAT.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/FIRSAT.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m4">CRM ve Takip</a></nav>
 <h1><code>FIRSAT</code> tablosu</h1>
 <p>Satış fırsatları. Akınsoft Wolvox veritabanında, CRM ve Takip modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -34,6 +33,16 @@
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>BLCARIYETKILIKODU</code></td><td>Bağlı kaydın numarası (<code>CARI_YETKILI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>FIRSATADI</code></td><td>Fırsatın adı</td><td>varchar (50)</td></tr>
+<tr><td><code>FIRSATKODU</code></td><td>Fırsat kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>TAHMINISATISTUTARI</code></td><td>Tahmini satış tutarı</td><td>double precision</td></tr>
+<tr><td><code>TAHMINITAMAMLANMATARIHI</code></td><td>Tahmini tamamlanma tarihi</td><td>timestamp</td></tr>
+<tr><td><code>TAHMINITESLIMATTARIHI</code></td><td>Tahmini teslimat tarihi</td><td>timestamp</td></tr>
+<tr><td><code>OLASILIK</code></td><td>Gerçekleşme olasılığı</td><td>smallint</td></tr>
+<tr><td><code>SONRAKIADIM</code></td><td>Sonraki adım</td><td>varchar (50)</td></tr>
+<tr><td><code>SATISKANALI</code></td><td>Satış kanalı</td><td>smallint</td></tr>
+<tr><td><code>BAYIBLKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>SORUMLULAR</code></td><td>Sorumlular</td><td>varchar (500)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

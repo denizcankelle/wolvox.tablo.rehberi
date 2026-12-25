@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EVENTS table: Calendar events | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table EVENTS: Calendar events. Descriptions and types of its 17 fields: DESCRIPTION, NOTES, BLCRKODU, TIPI, DURUMU, BLKAMPANYAKODU.">
+<meta name="description" content="Akınsoft Wolvox table EVENTS: Calendar events. Descriptions and types of its 35 fields: DESCRIPTION, NOTES, BLCRKODU, TIPI, DURUMU, BLKAMPANYAKODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/EVENTS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/EVENTS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/EVENTS.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m18">System and Settings</a></nav>
 <h1><code>EVENTS</code> table</h1>
 <p>Calendar events. Part of the System and Settings module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>DESCRIPTION</code></td><td>Description</td><td>varchar (255)</td></tr>
@@ -37,6 +36,24 @@
 <tr><td><code>OZEL_KODU3</code></td><td>Special code 3</td><td>varchar (30)</td></tr>
 <tr><td><code>BLCARIYETKILIKODU</code></td><td>Number of the linked record (<code>CARI_YETKILI.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>KAYIT_TARIHI</code></td><td>Creation time</td><td>timestamp</td></tr>
+<tr><td><code>RECORDID</code></td><td>Record number</td><td>integer</td></tr>
+<tr><td><code>STARTTIME</code></td><td>Start time</td><td>timestamp</td></tr>
+<tr><td><code>ENDTIME</code></td><td>End time</td><td>timestamp</td></tr>
+<tr><td><code>RESOURCEID</code></td><td>Resource number</td><td>varchar (20)</td></tr>
+<tr><td><code>CATEGORY</code></td><td>Category</td><td>integer</td></tr>
+<tr><td><code>ALLDAYEVENT</code></td><td>All-day event option</td><td>varchar (1)</td></tr>
+<tr><td><code>DINGPATH</code></td><td>Path of the alert sound</td><td>varchar (255)</td></tr>
+<tr><td><code>ALARMSET</code></td><td>Alarm set option</td><td>varchar (1)</td></tr>
+<tr><td><code>ALARMADVANCE</code></td><td>How far ahead the alarm sounds</td><td>integer</td></tr>
+<tr><td><code>ALARMADVANCETYPE</code></td><td>Unit of the alarm lead time</td><td>double precision</td></tr>
+<tr><td><code>SNOOZETIME</code></td><td>Snooze time</td><td>timestamp</td></tr>
+<tr><td><code>REPEATCODE</code></td><td>Repeat code</td><td>double precision</td></tr>
+<tr><td><code>CUSTOMINTERVAL</code></td><td>Custom repeat interval</td><td>integer</td></tr>
+<tr><td><code>REPEATRANGEEND</code></td><td>End date of the repeat</td><td>timestamp</td></tr>
+<tr><td><code>ORGANIZERDEGOSTER</code></td><td>Option to show in the organizer</td><td>varchar (1)</td></tr>
+<tr><td><code>BLTEKNIKDESTEKKODU</code></td><td>Number of the linked record (<code>TEKNIKDESTEK.BLKODU</code>)</td><td>varchar (10)</td></tr>
+<tr><td><code>ONAYLAYANLAR</code></td><td>Approvers</td><td>varchar (500)</td></tr>
+<tr><td><code>BLCIKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -44,6 +61,7 @@
 <tr><td><code>BLKAMPANYAKODU</code></td><td><a href="KAMPANYA.html"><code>KAMPANYA</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLFIRSATKODU</code></td><td><a href="FIRSAT.html"><code>FIRSAT</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLCARIYETKILIKODU</code></td><td><a href="CARI_YETKILI.html"><code>CARI_YETKILI</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLTEKNIKDESTEKKODU</code></td><td><a href="TEKNIKDESTEK.html"><code>TEKNIKDESTEK</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/19-sistem.md#events">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

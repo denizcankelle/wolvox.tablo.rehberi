@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ITHALAT_GIRIS tablosu: İthalat girişleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox ITHALAT_GIRIS tablosu: İthalat girişleri. 10 alanın Türkçe açıklaması ve tipi: BLKODU, KODU, ACIKLAMA, TARIHI, KAYDEDEN, DEGISTIREN.">
+<meta name="description" content="Akınsoft Wolvox ITHALAT_GIRIS tablosu: İthalat girişleri. 11 alanın Türkçe açıklaması ve tipi: BLKODU, KODU, ACIKLAMA, TARIHI, KAYDEDEN, DEGISTIREN.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ITHALAT_GIRIS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ITHALAT_GIRIS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ITHALAT_GIRIS.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m13">İthalat</a></nav>
 <h1><code>ITHALAT_GIRIS</code> tablosu</h1>
 <p>İthalat girişleri. Akınsoft Wolvox veritabanında, İthalat modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -31,6 +30,11 @@
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>DEPO_ADI</code></td><td>Depo adı</td><td>varchar (30)</td></tr>
+<tr><td><code>ITHALAT_BLKODU</code></td><td>Bağlı kaydın numarası (<code>ITHALAT.BLKODU</code>)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ITHALAT_BLKODU</code></td><td><a href="ITHALAT.html"><code>ITHALAT</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="ITHALAT_GIRIS_STOK.html"><code>ITHALAT_GIRIS_STOK</code></a>, <a href="ITHALAT_GIRIS_MALIYET.html"><code>ITHALAT_GIRIS_MALIYET</code></a></p>

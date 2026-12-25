@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TUPSU_DEGISIM tablosu: Tüp değişim kayıtları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox TUPSU_DEGISIM tablosu: Tüp değişim kayıtları. 7 alanın Türkçe açıklaması ve tipi: BLKODU, BLMASKODU, MIKTARI, FIYATI, TUTARI, ACIKLAMA.">
+<meta name="description" content="Akınsoft Wolvox TUPSU_DEGISIM tablosu: Tüp değişim kayıtları. 11 alanın Türkçe açıklaması ve tipi: BLKODU, BLMASKODU, MIKTARI, FIYATI, TUTARI, ACIKLAMA.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/TUPSU_DEGISIM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/TUPSU_DEGISIM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/TUPSU_DEGISIM.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m15">Perakende ve Hızlı Satış</a></nav>
 <h1><code>TUPSU_DEGISIM</code> tablosu</h1>
 <p>Tüp değişim kayıtları. Akınsoft Wolvox veritabanında, Perakende ve Hızlı Satış modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -28,10 +27,16 @@
 <tr><td><code>TUTARI</code></td><td>Tutar</td><td>double precision</td></tr>
 <tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (150)</td></tr>
 <tr><td><code>MUHASEBELENDI</code></td><td>Muhasebeleşti mi?</td><td>smallint</td></tr>
+<tr><td><code>BLDOLUSTKODU</code></td><td>Bağlı kaydın numarası (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLBOSSTKODU</code></td><td>Bağlı kaydın numarası (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BOS_STOKKODU</code></td><td>Boş tüpün stok kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>BOS_STOKADI</code></td><td>Boş tüpün stok adı</td><td>varchar (70)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLMASKODU</code></td><td><a href="TUPSU.html"><code>TUPSU</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLDOLUSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLBOSSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/16-perakende.md#tupsu_degisim">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

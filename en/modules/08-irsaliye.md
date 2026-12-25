@@ -19,8 +19,6 @@
 
 Delivery note headers
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -190,6 +188,20 @@ Delivery note headers
 | `HESAPLANAN_KDV_KPB` | double precision |  | Calculated VAT (local currency) |
 | `HESAPLANAN_KDV_DVZ` | double precision |  | Calculated VAT (foreign currency) |
 | `ENTEGRATOR` | smallint |  | E-document service provider |
+| `TRS_KAYNAK_PERSONEL` | varchar | 40 | Employee handing over the transfer |
+| `TRS_HEDEF_PERSONEL` | varchar | 40 | Employee receiving the transfer |
+| `SEVK_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `IRSALIYE_NO_ERP` | varchar | 30 | Dispatch note number in the program |
+| `EIRSALIYE_MAPCODE` | varchar | 30 | e-Dispatch mapping code |
+| `EIRSALIYE_SABLONKODU` | varchar | 20 | e-Dispatch template code |
+| `EIRSALIYE_TFIRMA_VKN` | varchar | 11 | Tax number of the carrier |
+| `EIRSALIYE_TFIRMA_TICARI_UNVANI` | varchar | 250 | Trade name of the carrier |
+| `EIRSALIYE_MAILGOND` | smallint |  | Status of sending the e-Dispatch by email |
+| `VIRMAN_BLCRKODU` | bigint |  | Number of the linked record (`CARI.BLKODU`) |
+| `BLSAYACKODU` | bigint |  | Number of the linked record (`FATURAFISSAYAC.BLKODU`) |
+| `OZELALANTANIM_10` | varchar | 200 | Custom field 10 * |
+| `OTO_EIRSALIYE_GONDERIMI` | smallint |  | Option to send the e-Dispatch automatically |
+| `EIRSALIYE_IDIS_SEVKIYATNO` | varchar | 10 | IDIS shipment number on the e-Dispatch |
 
 **Related tables**
 
@@ -197,12 +209,12 @@ Delivery note headers
 |---|---|---|
 | `BLCRKODU` | [`CARI`](04-cari.md#cari) | matches BLKODU |
 | `BLFIRSATKODU` | [`FIRSAT`](05-crm.md#firsat) | matches BLKODU |
+| `VIRMAN_BLCRKODU` | [`CARI`](04-cari.md#cari) | matches BLKODU * |
+| `BLSAYACKODU` | [`FATURAFISSAYAC`](06-fatura.md#faturafissayac) | matches BLKODU * |
 
 ## IRSALIYEHR
 
 Delivery note lines
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -309,6 +321,12 @@ Delivery note lines
 | `TEVKIFAT_KODU` | varchar | 4 | VAT withholding code |
 | `VARYANT_KODU` | varchar | 50 | Variant code |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Variant description |
+| `PAZ_URUN_BF` | double precision |  | Salesperson unit price of the product |
+| `DEPOZITO_BLSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
+| `DEPOZITO_BLMASTERKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLPAKETKODU` | bigint |  | Number of the linked record (`STOK_PAKET.BLKODU`) |
+| `BLTRSTLPKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `EIRSALIYE_IDIS_ETIKETNO` | varchar | 9 | IDIS label number on the e-Dispatch |
 
 **Related tables**
 
@@ -317,6 +335,8 @@ Delivery note lines
 | `BLIRKODU` | [`IRSALIYE`](#irsaliye) | matches BLKODU |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
 | `BLHZMKODU` | [`HIZMET`](01-stok-kart.md#hizmet) | matches BLKODU |
+| `DEPOZITO_BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU * |
+| `BLPAKETKODU` | [`STOK_PAKET`](01-stok-kart.md#stok_paket) | matches BLKODU * |
 
 ## IRSALIYE_KDV
 
@@ -372,8 +392,6 @@ Exchange rates used on a delivery note
 
 Serial numbers of a delivery note line
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -395,6 +413,7 @@ Serial numbers of a delivery note line
 | `SON_KULLANMA_TARIHI` | timestamp |  | Expiry date |
 | `OFFLINE_GUID` | varchar | 40 | Offline synchronisation ID |
 | `URETIM_TARIHI` | timestamp |  | Production date |
+| `BLIHKODU` | bigint |  | Number of the linked record (`IRSALIYEHR.BLKODU`) |
 
 **Related tables**
 
@@ -402,12 +421,11 @@ Serial numbers of a delivery note line
 |---|---|---|
 | `BLIRKODU` | [`IRSALIYE`](#irsaliye) | matches BLKODU |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
+| `BLIHKODU` | [`IRSALIYEHR`](#irsaliyehr) | matches BLKODU * |
 
 ## IRSALIYE_DISMODUL
 
 External module links of a delivery note
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -421,6 +439,7 @@ External module links of a delivery note
 | `EVRAK_NO` | varchar | 30 | Document number |
 | `BLIRKODU` | bigint |  | Number of the linked record (`IRSALIYE.BLKODU`) |
 | `MODUL_ADI` | varchar | 20 | Module name |
+| `BLDMKODU` | bigint |  | Number of the linked record; the target table is not certain |
 
 **Related tables**
 
@@ -431,8 +450,6 @@ External module links of a delivery note
 ## SEVKIYAT
 
 Shipments
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -458,12 +475,12 @@ Shipments
 | `YUKLENEN_HACIM` | double precision |  | Loaded volume |
 | `ARAC_SOFOR_TEL` | varchar | 20 | Driver's phone |
 | `MODUL` | varchar | 30 | Module |
+| `ARAC_TONAJ` | double precision |  | Vehicle tonnage |
+| `YUKLENEN_TONAJ` | double precision |  | Loaded tonnage |
 
 ## SEVKIYAT_DETAY
 
 Lines of a shipment
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -486,6 +503,9 @@ Lines of a shipment
 | `BIRIMI` | varchar | 15 | Unit |
 | `VARYANT_KODU` | varchar | 50 | Variant code |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Variant description |
+| `BLMODULKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLMODULHRKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `YM_MIKTARI` | double precision |  | Semi-finished quantity |
 
 **Related tables**
 
@@ -499,8 +519,6 @@ Lines of a shipment
 ## SEVKIYAT_SAYIM
 
 Shipment count records
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -517,6 +535,11 @@ Shipment count records
 | `SERINO` | varchar | 100 | Serial number |
 | `KAYNAK_MIKTAR` | double precision |  | Source quantity |
 | `VARYANT_KODU` | varchar | 50 | Variant code |
+| `BLDTKODU` | bigint |  | Number of the linked detail line |
+| `ALTURUN_KAYNAK` | varchar | 10 | Source of the sub-product |
+| `ALTURUN_BLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `ALTURUN_BLSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
+| `YM_MIKTARI` | double precision |  | Semi-finished quantity |
 
 **Related tables**
 
@@ -524,12 +547,11 @@ Shipment count records
 |---|---|---|
 | `BLMASKODU` | [`SEVKIYAT`](#sevkiyat) | matches BLKODU * |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
+| `ALTURUN_BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU * |
 
 ## CEKI_LISTESI
 
 Packing list (parcels and weights)
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -554,6 +576,7 @@ Packing list (parcels and weights)
 | `BIRIM_AGIRLIK_BRUT` | double precision |  | Gross unit weight |
 | `HACIM_TOPLAMI` | double precision |  | Volume total |
 | `STOK_ADI_YD` | varchar | 250 | Item name in a foreign language |
+| `KUTU_TOPLAMI` | integer |  | Total number of boxes |
 
 **Related tables**
 

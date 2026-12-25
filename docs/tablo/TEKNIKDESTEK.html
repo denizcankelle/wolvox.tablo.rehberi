@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TEKNIKDESTEK tablosu: Teknik destek kayıtları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox TEKNIKDESTEK tablosu: Teknik destek kayıtları. 30 alanın Türkçe açıklaması ve tipi: BLKODU, BLCRKODU, BLSTKODU, ADI, SOYADI, TICARI_UNVANI.">
+<meta name="description" content="Akınsoft Wolvox TEKNIKDESTEK tablosu: Teknik destek kayıtları. 33 alanın Türkçe açıklaması ve tipi: BLKODU, BLCRKODU, BLSTKODU, ADI, SOYADI, TICARI_UNVANI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/TEKNIKDESTEK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/TEKNIKDESTEK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/TEKNIKDESTEK.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m14">Teknik Servis</a></nav>
 <h1><code>TEKNIKDESTEK</code> tablosu</h1>
 <p>Teknik destek kayıtları. Akınsoft Wolvox veritabanında, Teknik Servis modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -51,12 +50,17 @@
 <tr><td><code>KODU</code></td><td>Kod</td><td>varchar (30)</td></tr>
 <tr><td><code>ENTEGRASYON</code></td><td>Hareketi oluşturan modülün bağlantı bilgisi</td><td>varchar (30)</td></tr>
 <tr><td><code>ADRESI</code></td><td>Adres</td><td>varchar (250)</td></tr>
+<tr><td><code>BILDIRIMSEKLI</code></td><td>Bildirim şekli</td><td>smallint</td></tr>
+<tr><td><code>BLCRSRKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>DESTEK_SURESI</code></td><td>Destek süresi</td><td>smallint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="EVENTS.html"><code>EVENTS</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/15-servis.md#teknikdestek">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

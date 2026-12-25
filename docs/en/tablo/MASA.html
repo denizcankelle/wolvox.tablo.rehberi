@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MASA table: Tables in the restaurant | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table MASA: Tables in the restaurant. Descriptions and types of its 9 fields: BLKODU, MASAADI, ACIKLAMA, DURUMU, SOL, UST.">
+<meta name="description" content="Akınsoft Wolvox table MASA: Tables in the restaurant. Descriptions and types of its 18 fields: BLKODU, MASAADI, ACIKLAMA, DURUMU, SOL, UST.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MASA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MASA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MASA.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m16">Restaurant</a></nav>
 <h1><code>MASA</code> table</h1>
 <p>Tables in the restaurant. Part of the Restaurant module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -30,10 +29,20 @@
 <tr><td><code>BLRZVKODU</code></td><td>Number of the linked record (<code>ADISYON_REZERVASYON.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
 <tr><td><code>OFFLINE_ID</code></td><td>Offline synchronisation ID</td><td>varchar (32)</td></tr>
+<tr><td><code>MASAGRUBU</code></td><td>Table group</td><td>varchar (20)</td></tr>
+<tr><td><code>KACKISILIK</code></td><td>Seating capacity</td><td>integer</td></tr>
+<tr><td><code>VARSAYILANTARIFE</code></td><td>Default tariff</td><td>varchar (30)</td></tr>
+<tr><td><code>GIZLI</code></td><td>Hidden option</td><td>smallint</td></tr>
+<tr><td><code>GARSONCAGRIDURUM</code></td><td>Waiter call status</td><td>integer</td></tr>
+<tr><td><code>GARSONCAGRIID</code></td><td>Waiter call identifier</td><td>varchar (50)</td></tr>
+<tr><td><code>VIP</code></td><td>VIP option</td><td>smallint</td></tr>
+<tr><td><code>MASAACILIS</code></td><td>Time the table was opened</td><td>timestamp</td></tr>
+<tr><td><code>KUVERBLSTKODU</code></td><td>Number of the linked record (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLRZVKODU</code></td><td><a href="ADISYON_REZERVASYON.html"><code>ADISYON_REZERVASYON</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>KUVERBLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/17-restoran.md#masa">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

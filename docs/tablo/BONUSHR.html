@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BONUSHR tablosu: Bonus kazanma ve harcama hareketleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox BONUSHR tablosu: Bonus kazanma ve harcama hareketleri. 17 alanın Türkçe açıklaması ve tipi: BLKODU, BLCRKODU, BLCHKODU, TARIHI, BORC_TUTARI.">
+<meta name="description" content="Akınsoft Wolvox BONUSHR tablosu: Bonus kazanma ve harcama hareketleri. 18 alanın Türkçe açıklaması ve tipi: BLKODU, BLCRKODU, BLCHKODU, TARIHI, BORC_TUTARI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BONUSHR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BONUSHR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BONUSHR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m2">Fiyat, İskonto ve Kampanya</a></nav>
 <h1><code>BONUSHR</code> tablosu</h1>
 <p>Bonus kazanma ve harcama hareketleri. Akınsoft Wolvox veritabanında, Fiyat, İskonto ve Kampanya modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -38,11 +37,13 @@
 <tr><td><code>OFFLINE_DURUM</code></td><td>Çevrimdışı eşitleme durumu</td><td>smallint</td></tr>
 <tr><td><code>KAYIT_TARIHI</code></td><td>Kayıt zamanı</td><td>timestamp</td></tr>
 <tr><td><code>OFFLINE_GUID</code></td><td>Çevrimdışı eşitleme kimliği</td><td>varchar (40)</td></tr>
+<tr><td><code>BLBNSTNKODU</code></td><td>Bağlı kaydın numarası (<code>BONUS_TANIM.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLCHKODU</code></td><td><a href="CARIHR.html"><code>CARIHR</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLBNSTNKODU</code></td><td><a href="BONUS_TANIM.html"><code>BONUS_TANIM</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/03-fiyat.md#bonushr">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

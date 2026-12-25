@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EVENTS tablosu: Takvim etkinlikleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox EVENTS tablosu: Takvim etkinlikleri. 17 alanın Türkçe açıklaması ve tipi: DESCRIPTION, NOTES, BLCRKODU, TIPI, DURUMU, BLKAMPANYAKODU.">
+<meta name="description" content="Akınsoft Wolvox EVENTS tablosu: Takvim etkinlikleri. 35 alanın Türkçe açıklaması ve tipi: DESCRIPTION, NOTES, BLCRKODU, TIPI, DURUMU, BLKAMPANYAKODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/EVENTS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/EVENTS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/EVENTS.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m18">Sistem ve Ayarlar</a></nav>
 <h1><code>EVENTS</code> tablosu</h1>
 <p>Takvim etkinlikleri. Akınsoft Wolvox veritabanında, Sistem ve Ayarlar modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>varchar (255)</td></tr>
@@ -37,6 +36,24 @@
 <tr><td><code>OZEL_KODU3</code></td><td>Özel kod 3</td><td>varchar (30)</td></tr>
 <tr><td><code>BLCARIYETKILIKODU</code></td><td>Bağlı kaydın numarası (<code>CARI_YETKILI.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>KAYIT_TARIHI</code></td><td>Kayıt zamanı</td><td>timestamp</td></tr>
+<tr><td><code>RECORDID</code></td><td>Kaydın numarası</td><td>integer</td></tr>
+<tr><td><code>STARTTIME</code></td><td>Başlangıç zamanı</td><td>timestamp</td></tr>
+<tr><td><code>ENDTIME</code></td><td>Bitiş zamanı</td><td>timestamp</td></tr>
+<tr><td><code>RESOURCEID</code></td><td>Kaynağın numarası</td><td>varchar (20)</td></tr>
+<tr><td><code>CATEGORY</code></td><td>Kategori</td><td>integer</td></tr>
+<tr><td><code>ALLDAYEVENT</code></td><td>Tüm gün süren etkinlik seçeneği</td><td>varchar (1)</td></tr>
+<tr><td><code>DINGPATH</code></td><td>Uyarı sesinin dosya yolu</td><td>varchar (255)</td></tr>
+<tr><td><code>ALARMSET</code></td><td>Alarm kurulu seçeneği</td><td>varchar (1)</td></tr>
+<tr><td><code>ALARMADVANCE</code></td><td>Alarmın önceden verileceği süre</td><td>integer</td></tr>
+<tr><td><code>ALARMADVANCETYPE</code></td><td>Alarm süresinin birimi</td><td>double precision</td></tr>
+<tr><td><code>SNOOZETIME</code></td><td>Erteleme zamanı</td><td>timestamp</td></tr>
+<tr><td><code>REPEATCODE</code></td><td>Tekrar kodu</td><td>double precision</td></tr>
+<tr><td><code>CUSTOMINTERVAL</code></td><td>Özel tekrar aralığı</td><td>integer</td></tr>
+<tr><td><code>REPEATRANGEEND</code></td><td>Tekrarın biteceği tarih</td><td>timestamp</td></tr>
+<tr><td><code>ORGANIZERDEGOSTER</code></td><td>Ajandada gösterme seçeneği</td><td>varchar (1)</td></tr>
+<tr><td><code>BLTEKNIKDESTEKKODU</code></td><td>Bağlı kaydın numarası (<code>TEKNIKDESTEK.BLKODU</code>)</td><td>varchar (10)</td></tr>
+<tr><td><code>ONAYLAYANLAR</code></td><td>Onaylayanlar</td><td>varchar (500)</td></tr>
+<tr><td><code>BLCIKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -44,6 +61,7 @@
 <tr><td><code>BLKAMPANYAKODU</code></td><td><a href="KAMPANYA.html"><code>KAMPANYA</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLFIRSATKODU</code></td><td><a href="FIRSAT.html"><code>FIRSAT</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLCARIYETKILIKODU</code></td><td><a href="CARI_YETKILI.html"><code>CARI_YETKILI</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLTEKNIKDESTEKKODU</code></td><td><a href="TEKNIKDESTEK.html"><code>TEKNIKDESTEK</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/19-sistem.md#events">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

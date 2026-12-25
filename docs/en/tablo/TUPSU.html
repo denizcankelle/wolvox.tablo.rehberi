@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TUPSU table: Gas cylinder and water orders | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table TUPSU: Gas cylinder and water orders. Descriptions and types of its 15 fields: BLKODU, BLCRKODU, FIS_NO, TARIHI, ACIKLAMA.">
+<meta name="description" content="Akınsoft Wolvox table TUPSU: Gas cylinder and water orders. Descriptions and types of its 18 fields: BLKODU, BLCRKODU, FIS_NO, TARIHI, ACIKLAMA.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/TUPSU.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/TUPSU.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/TUPSU.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m15">Retail and Quick Sales</a></nav>
 <h1><code>TUPSU</code> table</h1>
 <p>Gas cylinder and water orders. Part of the Retail and Quick Sales module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -36,6 +35,9 @@
 <tr><td><code>TESLIM_EDEN</code></td><td>Person delivering</td><td>varchar (50)</td></tr>
 <tr><td><code>TESLIM_TARIHI</code></td><td>Delivery date</td><td>timestamp</td></tr>
 <tr><td><code>DEPO_ADI</code></td><td>Warehouse name</td><td>varchar (30)</td></tr>
+<tr><td><code>TESLIM_EDILDI</code></td><td>Whether it was delivered</td><td>smallint</td></tr>
+<tr><td><code>TOPLAM_TUTAR_HAR</code></td><td>Total amount of the transactions</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_TUTAR_DEG</code></td><td>Total amount of the exchanges</td><td>double precision</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

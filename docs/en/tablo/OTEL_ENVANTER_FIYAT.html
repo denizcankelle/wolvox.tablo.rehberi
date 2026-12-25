@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_ENVANTER_FIYAT table: Inventory prices | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table OTEL_ENVANTER_FIYAT: Inventory prices. Descriptions and types of its 8 fields: BLKODU, BLENVANTERKODU, BASLANGIC_TARIHI, BITIS_TARIHI.">
+<meta name="description" content="Akınsoft Wolvox table OTEL_ENVANTER_FIYAT: Inventory prices. Descriptions and types of its 9 fields: BLKODU, BLENVANTERKODU, BASLANGIC_TARIHI, BITIS_TARIHI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_ENVANTER_FIYAT.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_ENVANTER_FIYAT.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_ENVANTER_FIYAT.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m17">Hotel</a></nav>
 <h1><code>OTEL_ENVANTER_FIYAT</code> table</h1>
 <p>Inventory prices. Part of the Hotel module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -29,6 +28,7 @@
 <tr><td><code>SAATLIK_CALISTIR</code></td><td>Run hourly?</td><td>smallint</td></tr>
 <tr><td><code>AKTIF</code></td><td>Is active? (1 active, 0 inactive)</td><td>smallint</td></tr>
 <tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (500)</td></tr>
+<tr><td><code>BLFIYATGRUPKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

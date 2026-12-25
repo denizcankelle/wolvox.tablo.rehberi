@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CARIHR tablosu: Cari hareketler (borç ve alacak) | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox CARIHR tablosu: Cari hareketler (borç ve alacak). 54 alanın Türkçe açıklaması ve tipi: BLKODU, BLCRKODU, OZEL_KODU, EVRAK_NO, TARIHI, VADESI.">
+<meta name="description" content="Akınsoft Wolvox CARIHR tablosu: Cari hareketler (borç ve alacak). 61 alanın Türkçe açıklaması ve tipi: BLKODU, BLCRKODU, OZEL_KODU, EVRAK_NO, TARIHI, VADESI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CARIHR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CARIHR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CARIHR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m3">Cari Hesaplar</a></nav>
 <h1><code>CARIHR</code> tablosu</h1>
 <p>Cari hareketler (borç ve alacak). Akınsoft Wolvox veritabanında, Cari Hesaplar modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -75,6 +74,13 @@
 <tr><td><code>EDF_BELGE_TURU_DIG</code></td><td>e-Defter diğer belge türü açıklaması</td><td>varchar (30)</td></tr>
 <tr><td><code>OFFLINE_GUID</code></td><td>Çevrimdışı eşitleme kimliği</td><td>varchar (40)</td></tr>
 <tr><td><code>BLITHALATKODU</code></td><td>Bağlı kaydın numarası (<code>ITHALAT.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLTRANSFERKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>TEMINAT_BLKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>KK_VADE_ERTELEME</code></td><td>Kredi kartı vade erteleme</td><td>smallint</td></tr>
+<tr><td><code>ENT_GRUBU</code></td><td>Entegrasyon grubu</td><td>varchar (35)</td></tr>
+<tr><td><code>ENT_ARA_GRUBU</code></td><td>Entegrasyon ara grubu</td><td>varchar (35)</td></tr>
+<tr><td><code>ENT_ALT_GRUBU</code></td><td>Entegrasyon alt grubu</td><td>varchar (35)</td></tr>
+<tr><td><code>FIN_TRANSEFER_BLKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -83,7 +89,7 @@
 <tr><td><code>BLITHALATKODU</code></td><td><a href="ITHALAT.html"><code>ITHALAT</code></a></td><td>BLKODU ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="BONUSHR.html"><code>BONUSHR</code></a>, <a href="KASAHR.html"><code>KASAHR</code></a>, <a href="KREDILIKARTHR.html"><code>KREDILIKARTHR</code></a>, <a href="OTEL_FOLIOHR.html"><code>OTEL_FOLIOHR</code></a></p>
+<p><a href="BONUSHR.html"><code>BONUSHR</code></a>, <a href="CARI_MANUEL_YASLANDIRMA.html"><code>CARI_MANUEL_YASLANDIRMA</code></a>, <a href="TAKSITHR.html"><code>TAKSITHR</code></a>, <a href="KASAHR.html"><code>KASAHR</code></a>, <a href="FIN_EMIRLER.html"><code>FIN_EMIRLER</code></a>, <a href="KREDILIKARTHR.html"><code>KREDILIKARTHR</code></a>, <a href="OTEL_FOLIOHR.html"><code>OTEL_FOLIOHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/04-cari.md#carihr">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

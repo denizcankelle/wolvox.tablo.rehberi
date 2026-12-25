@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_SALON tablosu: Salonlar | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox OTEL_SALON tablosu: Salonlar. 15 alanın Türkçe açıklaması ve tipi: BLKODU, MIN_KAPASITE, MAX_KAPASITE, SALON_MAX_YUKSEKLIK.">
+<meta name="description" content="Akınsoft Wolvox OTEL_SALON tablosu: Salonlar. 27 alanın Türkçe açıklaması ve tipi: BLKODU, MIN_KAPASITE, MAX_KAPASITE, SALON_MAX_YUKSEKLIK.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_SALON.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_SALON.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_SALON.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m17">Otel</a></nav>
 <h1><code>OTEL_SALON</code> tablosu</h1>
 <p>Salonlar. Akınsoft Wolvox veritabanında, Otel modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -36,6 +35,18 @@
 <tr><td><code>KAYDEDEN</code></td><td>Kaydı açan kullanıcı</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIREN</code></td><td>Son değiştiren kullanıcı</td><td>varchar (20)</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>BLHESAPKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLKULLANIMKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLKAPASITEKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BOLUNEBILIR_SALON</code></td><td>Bölünebilen salonlar</td><td>blob</td></tr>
+<tr><td><code>BLANASALONKODU</code></td><td>Aynı tablodaki bağlı kaydın numarası</td><td>bigint</td></tr>
+<tr><td><code>PAYLASILABILIR</code></td><td>Paylaşılabilir olma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>SALON_TOPLAM_BUYUKLUK</code></td><td>Salonun toplam büyüklüğü</td><td>integer</td></tr>
+<tr><td><code>KAPI_SAYISI</code></td><td>Kapı sayısı</td><td>integer</td></tr>
+<tr><td><code>KAPI_MAX_YUKSEKLIK</code></td><td>En yüksek kapının yüksekliği</td><td>integer</td></tr>
+<tr><td><code>KAPI_MIN_YUKSEKLIK</code></td><td>En alçak kapının yüksekliği</td><td>integer</td></tr>
+<tr><td><code>KAPI_MAX_GENISLIK</code></td><td>En geniş kapının genişliği</td><td>integer</td></tr>
+<tr><td><code>KAPI_MIN_GENISLIK</code></td><td>En dar kapının genişliği</td><td>integer</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="OTEL_SALONHR.html"><code>OTEL_SALONHR</code></a>, <a href="OTEL_SALON_BAKIM.html"><code>OTEL_SALON_BAKIM</code></a>, <a href="OTEL_SALON_DUZEN.html"><code>OTEL_SALON_DUZEN</code></a>, <a href="OTEL_SALON_FIYAT.html"><code>OTEL_SALON_FIYAT</code></a>, <a href="OTEL_SALON_ILETISIM.html"><code>OTEL_SALON_ILETISIM</code></a></p>

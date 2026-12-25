@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BONUS_TANIM table: Bonus (points) definitions | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table BONUS_TANIM: Bonus (points) definitions. Descriptions and types of its 11 fields: BLKODU, TANIMI, ALT_LIMIT, UST_LIMIT, ODEME_LIMIT.">
+<meta name="description" content="Akınsoft Wolvox table BONUS_TANIM: Bonus (points) definitions. Descriptions and types of its 14 fields: BLKODU, TANIMI, ALT_LIMIT, UST_LIMIT, ODEME_LIMIT.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BONUS_TANIM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BONUS_TANIM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BONUS_TANIM.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m2">Prices, Discounts and Campaigns</a></nav>
 <h1><code>BONUS_TANIM</code> table</h1>
 <p>Bonus (points) definitions. Part of the Prices, Discounts and Campaigns module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -32,9 +31,12 @@
 <tr><td><code>BONUS_YUZDE</code></td><td>Bonus percentage</td><td>double precision</td></tr>
 <tr><td><code>BASLANGIC_TARIHI</code></td><td>Start date</td><td>timestamp</td></tr>
 <tr><td><code>BITIS_TARIHI</code></td><td>End date</td><td>timestamp</td></tr>
+<tr><td><code>KPB_KARSILIGI</code></td><td>Equivalent in the main currency</td><td>double precision</td></tr>
+<tr><td><code>DURUMU_C</code></td><td>Meaning not known</td><td>integer</td></tr>
+<tr><td><code>KUSURATLI_BONUS_MIKTARI</code></td><td>Bonus quantity with decimals</td><td>double precision</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="BONUS_TANIM_KADEME.html"><code>BONUS_TANIM_KADEME</code></a></p>
+<p><a href="BONUS_TANIM_KADEME.html"><code>BONUS_TANIM_KADEME</code></a>, <a href="BONUSHR.html"><code>BONUSHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/03-fiyat.md#bonus_tanim">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

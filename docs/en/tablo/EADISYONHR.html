@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EADISYONHR table: E-bill movements | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table EADISYONHR: E-bill movements. Descriptions and types of its 10 fields: BLKODU, BLFISKODU, BLCRKODU, BLFTKODU, ADI, SOYADI.">
+<meta name="description" content="Akınsoft Wolvox table EADISYONHR: E-bill movements. Descriptions and types of its 22 fields: BLKODU, BLFISKODU, BLCRKODU, BLFTKODU, ADI, SOYADI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/EADISYONHR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/EADISYONHR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/EADISYONHR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m16">Restaurant</a></nav>
 <h1><code>EADISYONHR</code> table</h1>
 <p>E-bill movements. Part of the Restaurant module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -31,12 +30,25 @@
 <tr><td><code>VERGI_DAIRESI</code></td><td>Tax office</td><td>varchar (250)</td></tr>
 <tr><td><code>VERGI_NO</code></td><td>Tax number</td><td>varchar (20)</td></tr>
 <tr><td><code>TELEFON</code></td><td>Phone</td><td>varchar (20)</td></tr>
+<tr><td><code>OKC_SERI_NO</code></td><td>Cash register serial number</td><td>varchar (30)</td></tr>
+<tr><td><code>EADISYON_KULLAN</code></td><td>Option to use e-Adisyon</td><td>smallint</td></tr>
+<tr><td><code>EADISYON_DURUMU</code></td><td>e-Adisyon status</td><td>smallint</td></tr>
+<tr><td><code>EADISYON_GUID</code></td><td>e-Adisyon identifier</td><td>varchar (60)</td></tr>
+<tr><td><code>EADISYON_ADISYONNO</code></td><td>e-Adisyon number</td><td>varchar (30)</td></tr>
+<tr><td><code>EADISYON_ADISYONNO_GIB</code></td><td>Revenue administration number of the e-Adisyon</td><td>varchar (30)</td></tr>
+<tr><td><code>EADISYON_GOND_TARIHI</code></td><td>Time the e-Adisyon was sent</td><td>timestamp</td></tr>
+<tr><td><code>EADISYON_ACIKLAMA</code></td><td>e-Adisyon note</td><td>varchar (250)</td></tr>
+<tr><td><code>EADISYON_ENTEGRATOR</code></td><td>e-Adisyon integrator</td><td>smallint</td></tr>
+<tr><td><code>EADISYON_BLSAYACKODU</code></td><td>Number of the linked record (<code>FATURAFISSAYAC.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>EADISYON_OTO_GONDERIMI</code></td><td>Option to send the e-Adisyon automatically</td><td>smallint</td></tr>
+<tr><td><code>EADISYON_OTO_GONDERIM_HATA</code></td><td>Automatic sending error of the e-Adisyon</td><td>varchar (500)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLFISKODU</code></td><td><a href="ADISYONFIS.html"><code>ADISYONFIS</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLFTKODU</code></td><td><a href="FATURA.html"><code>FATURA</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>EADISYON_BLSAYACKODU</code></td><td><a href="FATURAFISSAYAC.html"><code>FATURAFISSAYAC</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/17-restoran.md#eadisyonhr">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

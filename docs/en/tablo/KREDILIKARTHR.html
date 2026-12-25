@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KREDILIKARTHR table: Credit card (prepaid) movements | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table KREDILIKARTHR: Credit card (prepaid) movements. Descriptions and types of its 10 fields: BLKODU, BLMASKODU, BLCHKODU, BORC, ALACAK.">
+<meta name="description" content="Akınsoft Wolvox table KREDILIKARTHR: Credit card (prepaid) movements. Descriptions and types of its 12 fields: BLKODU, BLMASKODU, BLCHKODU, BORC, ALACAK.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/KREDILIKARTHR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/KREDILIKARTHR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/KREDILIKARTHR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m15">Retail and Quick Sales</a></nav>
 <h1><code>KREDILIKARTHR</code> table</h1>
 <p>Credit card (prepaid) movements. Part of the Retail and Quick Sales module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -31,6 +30,8 @@
 <tr><td><code>OFFLINE_DURUM</code></td><td>Offline synchronisation status</td><td>smallint</td></tr>
 <tr><td><code>OFFLINE_GUID</code></td><td>Offline synchronisation ID</td><td>varchar (40)</td></tr>
 <tr><td><code>BLFISKODU</code></td><td>Number of the linked record (<code>ADISYONFIS.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>SILINDI_DRM</code></td><td>Deletion status</td><td>smallint</td></tr>
+<tr><td><code>PESINTUTAR_OZELKOD</code></td><td>Special code of the prepaid amount</td><td>varchar (30)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

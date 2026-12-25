@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SERI_NO tablosu: Seri numaraları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox SERI_NO tablosu: Seri numaraları. 28 alanın Türkçe açıklaması ve tipi: BLKODU, BLSTKODU, BLFHKODU, ISLEM_TURU, SERINO, ANA_SERINO.">
+<meta name="description" content="Akınsoft Wolvox SERI_NO tablosu: Seri numaraları. 41 alanın Türkçe açıklaması ve tipi: BLKODU, BLSTKODU, BLFHKODU, ISLEM_TURU, SERINO, ANA_SERINO.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SERI_NO.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SERI_NO.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SERI_NO.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m1">Stok Hareketleri ve Depo</a></nav>
 <h1><code>SERI_NO</code> tablosu</h1>
 <p>Seri numaraları. Akınsoft Wolvox veritabanında, Stok Hareketleri ve Depo modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -49,12 +48,26 @@
 <tr><td><code>SON_KULLANMA_TARIHI</code></td><td>Son kullanma tarihi</td><td>timestamp</td></tr>
 <tr><td><code>KAYIT_TARIHI</code></td><td>Kayıt zamanı</td><td>timestamp</td></tr>
 <tr><td><code>URETIM_TARIHI</code></td><td>Üretim tarihi</td><td>timestamp</td></tr>
+<tr><td><code>GARANTIDE</code></td><td>Garantide olma durumu</td><td>smallint</td></tr>
+<tr><td><code>GARANTIYE_GIDIS</code></td><td>Garantiye gidiş tarihi</td><td>timestamp</td></tr>
+<tr><td><code>GARANTIDEN_DONUS</code></td><td>Garantiden dönüş tarihi</td><td>timestamp</td></tr>
+<tr><td><code>GARANTIDEN_DEGISTI</code></td><td>Garantiden değişim durumu</td><td>smallint</td></tr>
+<tr><td><code>GARANTI_BLCRKODU</code></td><td>Bağlı kaydın numarası (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>IZLEME_TIPI</code></td><td>İzleme tipi</td><td>smallint</td></tr>
+<tr><td><code>MLY_KPB_FIYATI</code></td><td>Ana para biriminde maliyet fiyatı</td><td>double precision</td></tr>
+<tr><td><code>MLY_KPB_EK_MALIYET</code></td><td>Ana para biriminde ek maliyet</td><td>double precision</td></tr>
+<tr><td><code>MLY_DOVIZ_FIYATI</code></td><td>Döviz olarak maliyet fiyatı</td><td>double precision</td></tr>
+<tr><td><code>MLY_DOVIZ_BIRIMI</code></td><td>Maliyetin döviz birimi</td><td>varchar (6)</td></tr>
+<tr><td><code>MLY_DOVIZ_KULLAN</code></td><td>Maliyette döviz kullanma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>MLY_DOVIZ_HES_ISLE</code></td><td>Maliyeti döviz hesabına işleme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>MLY_DOVIZ_EK_MALIYET</code></td><td>Döviz olarak ek maliyet</td><td>double precision</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLFHKODU</code></td><td><a href="FATURAHR.html"><code>FATURAHR</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLSHKODU</code></td><td><a href="STOKHR.html"><code>STOKHR</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>GARANTI_BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/02-stok-hareket.md#seri_no">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

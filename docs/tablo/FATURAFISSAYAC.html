@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FATURAFISSAYAC tablosu: Fatura ve fiş numara sayaçları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox FATURAFISSAYAC tablosu: Fatura ve fiş numara sayaçları. 8 alanın Türkçe açıklaması ve tipi: BLKODU, ACIKLAMA, TERMINALLER, KULLANICILAR.">
+<meta name="description" content="Akınsoft Wolvox FATURAFISSAYAC tablosu: Fatura ve fiş numara sayaçları. 19 alanın Türkçe açıklaması ve tipi: BLKODU, ACIKLAMA, TERMINALLER, KULLANICILAR.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/FATURAFISSAYAC.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/FATURAFISSAYAC.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/FATURAFISSAYAC.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m5">Fatura</a></nav>
 <h1><code>FATURAFISSAYAC</code> tablosu</h1>
 <p>Fatura ve fiş numara sayaçları. Akınsoft Wolvox veritabanında, Fatura modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -29,7 +28,20 @@
 <tr><td><code>FATURA_SERI</code></td><td>Fatura seri numarası</td><td>varchar (10)</td></tr>
 <tr><td><code>BARKOD_TIPI</code></td><td>Barkod tipi</td><td>smallint</td></tr>
 <tr><td><code>BARKOD_ULKE_KODU</code></td><td>Barkod ülke kodu</td><td>varchar (10)</td></tr>
+<tr><td><code>SAYACTIPI</code></td><td>Sayaç tipi</td><td>varchar (20)</td></tr>
+<tr><td><code>BASAMAK_SAYISI</code></td><td>Basamak sayısı</td><td>smallint</td></tr>
+<tr><td><code>BASINA_EKLE</code></td><td>Başına eklenecek metin</td><td>varchar (10)</td></tr>
+<tr><td><code>SONUNA_EKLE</code></td><td>Sonuna eklenecek metin</td><td>varchar (10)</td></tr>
+<tr><td><code>SAYACKODU</code></td><td>Sayaç kodu</td><td>varchar (20)</td></tr>
+<tr><td><code>BARKOD_CHECKSUM</code></td><td>Barkod denetim basamağı seçeneği</td><td>smallint</td></tr>
+<tr><td><code>EFATURA_MAPCODE</code></td><td>e-Fatura eşleme kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>EIRSALIYE_MAPCODE</code></td><td>e-İrsaliye eşleme kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>EFATURA_SABLON</code></td><td>e-Fatura şablonu</td><td>blob</td></tr>
+<tr><td><code>EFATURA_XSLT_NAME</code></td><td>e-Fatura XSLT dosyasının adı</td><td>varchar (30)</td></tr>
+<tr><td><code>EADISYON_MAPCODE</code></td><td>e-Adisyon eşleme kodu</td><td>varchar (30)</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="FATURA.html"><code>FATURA</code></a>, <a href="IRSALIYE.html"><code>IRSALIYE</code></a>, <a href="EADISYONHR.html"><code>EADISYONHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/06-fatura.md#faturafissayac">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

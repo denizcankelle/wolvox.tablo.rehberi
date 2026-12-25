@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MRP_EMIRLERI_OPERASYON table: Operations of a production order | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table MRP_EMIRLERI_OPERASYON: Operations of a production order. Descriptions and types of its 10 fields: BLKODU, KODU, TANIMI, TEDARIKCI.">
+<meta name="description" content="Akınsoft Wolvox table MRP_EMIRLERI_OPERASYON: Operations of a production order. Descriptions and types of its 16 fields: BLKODU, KODU, TANIMI, TEDARIKCI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_EMIRLERI_OPERASYON.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_EMIRLERI_OPERASYON.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_EMIRLERI_OPERASYON.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m11">Production (MRP)</a></nav>
 <h1><code>MRP_EMIRLERI_OPERASYON</code> table</h1>
 <p>Operations of a production order. Part of the Production (MRP) module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -31,7 +30,19 @@
 <tr><td><code>ACIKLAMA_2</code></td><td>Description 2</td><td>varchar (100)</td></tr>
 <tr><td><code>SIRA_NO</code></td><td>Line number</td><td>integer</td></tr>
 <tr><td><code>KALITE_KONTROL</code></td><td>Quality check</td><td>smallint</td></tr>
+<tr><td><code>BLOPERASYONKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLURKODU</code></td><td>Number of the linked record (<code>MRP_EMIRLERI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLHRKODU</code></td><td>Number of the linked transaction line</td><td>bigint</td></tr>
+<tr><td><code>FIRE_ALTURUN</code></td><td>Waste on the sub-product</td><td>double precision</td></tr>
+<tr><td><code>MIKTARI_URETILEBILIR</code></td><td>Quantity that can be produced</td><td>double precision</td></tr>
+<tr><td><code>HAMMADDE_BLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>blob</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLURKODU</code></td><td><a href="MRP_EMIRLERI.html"><code>MRP_EMIRLERI</code></a></td><td>matches BLKODU *</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="MRP_EMIRLERI_IS_EMRI_DETAY.html"><code>MRP_EMIRLERI_IS_EMRI_DETAY</code></a>, <a href="MRP_EMIRLERI_GANTT.html"><code>MRP_EMIRLERI_GANTT</code></a>, <a href="MRP_EMIRLERI_HURDA.html"><code>MRP_EMIRLERI_HURDA</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/12-uretim.md#mrp_emirleri_operasyon">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MRP_EMIRLERI_FASON table: Subcontracting records | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table MRP_EMIRLERI_FASON: Subcontracting records. Descriptions and types of its 14 fields: BLKODU, EVRAK_NO, BLSTKODU, MIKTARI, FASON_TIPI.">
+<meta name="description" content="Akınsoft Wolvox table MRP_EMIRLERI_FASON: Subcontracting records. Descriptions and types of its 35 fields: BLKODU, EVRAK_NO, BLSTKODU, MIKTARI, FASON_TIPI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_EMIRLERI_FASON.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_EMIRLERI_FASON.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_EMIRLERI_FASON.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m11">Production (MRP)</a></nav>
 <h1><code>MRP_EMIRLERI_FASON</code> table</h1>
 <p>Subcontracting records. Part of the Production (MRP) module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -35,14 +34,37 @@
 <tr><td><code>FASON_MALIYET_TIPI</code></td><td>Subcontracting cost type</td><td>smallint</td></tr>
 <tr><td><code>NAKLIYE_MALIYET_TIPI</code></td><td>Freight cost type</td><td>smallint</td></tr>
 <tr><td><code>OZEL_KODU</code></td><td>Special code</td><td>varchar (20)</td></tr>
+<tr><td><code>BLURKODU</code></td><td>Number of the linked record (<code>MRP_EMIRLERI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLURHRKODU</code></td><td>Number of the linked record (<code>MRP_EMIRLERI_DETAY.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>DIGER_MALIYET_TIPI</code></td><td>Type of the other cost</td><td>smallint</td></tr>
+<tr><td><code>PLN_MALIYET_YM</code></td><td>Planned semi-finished cost</td><td>double precision</td></tr>
+<tr><td><code>PLN_MALIYET_FIRE</code></td><td>Planned waste cost</td><td>double precision</td></tr>
+<tr><td><code>PLN_MALIYET_FASON</code></td><td>Planned subcontracting cost</td><td>double precision</td></tr>
+<tr><td><code>PLN_MALIYET_NAKLIYE</code></td><td>Planned transport cost</td><td>double precision</td></tr>
+<tr><td><code>PLN_MALIYET_DIGER</code></td><td>Planned other cost</td><td>double precision</td></tr>
+<tr><td><code>PLN_MALIYET_TOPLAM</code></td><td>Planned total cost</td><td>double precision</td></tr>
+<tr><td><code>SNC_MALIYET_YM</code></td><td>Actual semi-finished cost</td><td>double precision</td></tr>
+<tr><td><code>SNC_MALIYET_FIRE</code></td><td>Actual waste cost</td><td>double precision</td></tr>
+<tr><td><code>SNC_MALIYET_FASON</code></td><td>Actual subcontracting cost</td><td>double precision</td></tr>
+<tr><td><code>SNC_MALIYET_NAKLIYE</code></td><td>Actual transport cost</td><td>double precision</td></tr>
+<tr><td><code>SNC_MALIYET_DIGER</code></td><td>Actual other cost</td><td>double precision</td></tr>
+<tr><td><code>SNC_MALIYET_TOPLAM</code></td><td>Actual total cost</td><td>double precision</td></tr>
+<tr><td><code>PLN_MALIYET_BIRIM</code></td><td>Planned unit cost</td><td>double precision</td></tr>
+<tr><td><code>SNC_MALIYET_BIRIM</code></td><td>Actual unit cost</td><td>double precision</td></tr>
+<tr><td><code>PLN_MALIYET_HESAPLANDI</code></td><td>Whether the planned cost was calculated</td><td>smallint</td></tr>
+<tr><td><code>SNC_MALIYET_HESAPLANDI</code></td><td>Whether the actual cost was calculated</td><td>smallint</td></tr>
+<tr><td><code>STOK_ENTEGRASYONU</code></td><td>Stock integration status</td><td>smallint</td></tr>
+<tr><td><code>URETIM_EMIR_KODU</code></td><td>Production order code</td><td>varchar (20)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLURKODU</code></td><td><a href="MRP_EMIRLERI.html"><code>MRP_EMIRLERI</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLURHRKODU</code></td><td><a href="MRP_EMIRLERI_DETAY.html"><code>MRP_EMIRLERI_DETAY</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="MRP_EMIRLERI_FASON_GIDEN.html"><code>MRP_EMIRLERI_FASON_GIDEN</code></a>, <a href="MRP_EMIRLERI_FASON_GELEN.html"><code>MRP_EMIRLERI_FASON_GELEN</code></a>, <a href="MRP_EMIRLERI_FASON_STOK.html"><code>MRP_EMIRLERI_FASON_STOK</code></a></p>
+<p><a href="MRP_EMIRLERI_DETAY.html"><code>MRP_EMIRLERI_DETAY</code></a>, <a href="MRP_EMIRLERI_FASON_GIDEN.html"><code>MRP_EMIRLERI_FASON_GIDEN</code></a>, <a href="MRP_EMIRLERI_FASON_GELEN.html"><code>MRP_EMIRLERI_FASON_GELEN</code></a>, <a href="MRP_EMIRLERI_FASON_STOK.html"><code>MRP_EMIRLERI_FASON_STOK</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/12-uretim.md#mrp_emirleri_fason">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

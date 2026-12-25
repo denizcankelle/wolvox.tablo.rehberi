@@ -4,29 +4,27 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`FATURA`](#fatura) | Fatura başlıkları | 175 |
-| [`FATURAHR`](#faturahr) | Fatura satırları | 133 |
-| [`FATURA_KDV`](#fatura_kdv) | Faturanın KDV oranına göre toplamları | 9 |
+| [`FATURA`](#fatura) | Fatura başlıkları | 229 |
+| [`FATURAHR`](#faturahr) | Fatura satırları | 152 |
+| [`FATURA_KDV`](#fatura_kdv) | Faturanın KDV oranına göre toplamları | 10 |
 | [`FATURA_KUR`](#fatura_kur) | Faturada kullanılan kurlar | 5 |
 | [`FATURA_SERINO`](#fatura_serino) | Fatura satırının seri numaraları | 15 |
-| [`FATURA_ASORTI`](#fatura_asorti) | Fatura satırının asorti dağılımı | 10 |
-| [`FATURA_IMEI`](#fatura_imei) | Fatura satırının IMEI numaraları | 3 |
-| [`FATURA_DISMODUL`](#fatura_dismodul) | Faturanın dış modül bağlantıları | 6 |
-| [`FATURA_KESINTI_TANIM`](#fatura_kesinti_tanim) | Fatura kesinti tanımları | 7 |
+| [`FATURA_ASORTI`](#fatura_asorti) | Fatura satırının asorti dağılımı | 11 |
+| [`FATURA_IMEI`](#fatura_imei) | Fatura satırının IMEI numaraları | 4 |
+| [`FATURA_DISMODUL`](#fatura_dismodul) | Faturanın dış modül bağlantıları | 7 |
+| [`FATURA_KESINTI_TANIM`](#fatura_kesinti_tanim) | Fatura kesinti tanımları | 17 |
 | [`FATURA_TEVKIFAT_IADE`](#fatura_tevkifat_iade) | Tevkifatlı fatura iade kayıtları | 4 |
-| [`FATURA_TIBBICIHAZ`](#fatura_tibbicihaz) | Fatura satırının tıbbi cihaz bilgileri | 6 |
-| [`FATURAFISSAYAC`](#faturafissayac) | Fatura ve fiş numara sayaçları | 8 |
-| [`BEKLEME_LISTESI`](#bekleme_listesi) | Beklemeye alınan belgeler | 16 |
-| [`BELGE_ONAY_TANIM`](#belge_onay_tanim) | Belge onay tanımları | 8 |
-| [`BELGE_ONAY_TANIM_DETAY`](#belge_onay_tanim_detay) | Belge onay tanımının adımları | 12 |
-| [`BELGE_ONAY_HRK`](#belge_onay_hrk) | Belge onay hareketleri | 9 |
-| [`SATINALMA_ENTEGRASYON`](#satinalma_entegrasyon) | Satınalma aktarım kayıtları | 5 |
+| [`FATURA_TIBBICIHAZ`](#fatura_tibbicihaz) | Fatura satırının tıbbi cihaz bilgileri | 7 |
+| [`FATURAFISSAYAC`](#faturafissayac) | Fatura ve fiş numara sayaçları | 19 |
+| [`BEKLEME_LISTESI`](#bekleme_listesi) | Beklemeye alınan belgeler | 22 |
+| [`BELGE_ONAY_TANIM`](#belge_onay_tanim) | Belge onay tanımları | 9 |
+| [`BELGE_ONAY_TANIM_DETAY`](#belge_onay_tanim_detay) | Belge onay tanımının adımları | 14 |
+| [`BELGE_ONAY_HRK`](#belge_onay_hrk) | Belge onay hareketleri | 13 |
+| [`SATINALMA_ENTEGRASYON`](#satinalma_entegrasyon) | Satınalma aktarım kayıtları | 7 |
 
 ## FATURA
 
 Fatura başlıkları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -209,6 +207,60 @@ Fatura başlıkları
 | `OTO_GONDERIM_HATA` | varchar | 500 | Otomatik gönderim hatası |
 | `ENTEGRATOR` | smallint |  | e-Belge entegratörü |
 | `EFATURA_SARJ_PLAKA` | varchar | 10 | Şarj edilen aracın plakası |
+| `OTEL_ENTEGRASYON` | varchar | 30 | Otel entegrasyon bilgisi |
+| `YDF_BLBNHSKODU` | bigint |  | Bağlı kaydın numarası (`BANKA_HESAP.BLKODU`) |
+| `YDF_KPB_EKUC_SIGORTA` | double precision |  | Yurt dışı faturada sigorta ücreti, ana para birimi |
+| `YDF_KPB_EKUC_NAVLUN` | double precision |  | Yurt dışı faturada navlun ücreti, ana para birimi |
+| `YDF_KPB_EKUC_GUMRUK` | double precision |  | Yurt dışı faturada gümrük ücreti, ana para birimi |
+| `YDF_DVZ_EKUC_SIGORTA` | double precision |  | Yurt dışı faturada sigorta ücreti, döviz |
+| `YDF_DVZ_EKUC_NAVLUN` | double precision |  | Yurt dışı faturada navlun ücreti, döviz |
+| `YDF_DVZ_EKUC_GUMRUK` | double precision |  | Yurt dışı faturada gümrük ücreti, döviz |
+| `YDF_TUTAR_TIPI` | smallint |  | Yurt dışı faturada tutar tipi |
+| `YDF_TUTAR_TIPI_ACIKLAMA` | varchar | 25 | Yurt dışı faturada tutar tipinin açıklaması |
+| `CARIHRKISLE_DISABLED` | smallint |  | Cari hareket işlemeyi kapatma seçeneği |
+| `STOKHRKISLE_DISABLED` | smallint |  | Stok hareketi işlemeyi kapatma seçeneği |
+| `BONUS_ISLE` | smallint |  | Bonus işleme seçeneği |
+| `OFFLINE_BLKODU` | bigint |  | Çevrim dışı çalışmadaki kayıt numarası |
+| `GM_GGB_TESCIL_NO` | varchar | 20 | Gümrük giriş beyannamesi tescil numarası |
+| `GM_FAT_IND_DONEMI` | varchar | 6 | Faturanın indirim dönemi |
+| `GM_ARACI_VRTC` | varchar | 11 | Aracının vergi veya T.C. numarası |
+| `YEVMIYE_BELGETURU` | varchar | 10 | Yevmiye belge türü |
+| `SEVK_BLKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `EFATURA_SABLONKODU` | varchar | 20 | e-Fatura şablon kodu |
+| `EFATURA_MAILGOND` | smallint |  | e-Faturayı e-posta ile gönderme durumu |
+| `EFATURA_MAPCODE` | varchar | 30 | e-Fatura eşleme kodu |
+| `EFATURA_PASAPORT_NO` | varchar | 20 | e-Faturada pasaport numarası |
+| `EFATURA_PASAPORT_TARIHI` | timestamp |  | e-Faturada pasaport tarihi |
+| `EFATURA_UYRUK` | varchar | 5 | e-Faturada uyruk |
+| `EFATURA_ARCKRM_VERGINO` | varchar | 15 | e-Faturada aracı kurumun vergi numarası |
+| `EFATURA_ARCKRM_UNVANI` | varchar | 250 | e-Faturada aracı kurumun unvanı |
+| `FATURA_NO_ERP` | varchar | 30 | Programdaki fatura numarası |
+| `EFATURA_SGK_FATURA_TIPI` | varchar | 20 | SGK faturasının tipi |
+| `EFATURA_SGK_MKL_KODU` | varchar | 40 | SGK mükellef kodu |
+| `EFATURA_SGK_MKL_ADI` | varchar | 100 | SGK mükellef adı |
+| `EFATURA_SGK_DOSYA_NO` | varchar | 40 | SGK dosya numarası |
+| `EFATURA_SGK_DONEM_BSL` | timestamp |  | SGK döneminin başlangıcı |
+| `EFATURA_SGK_DONEM_BTS` | timestamp |  | SGK döneminin bitişi |
+| `VIRMAN_BLCRKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
+| `TOPLAM_OTEL_KNKVR_KPB` | double precision |  | Toplam konaklama vergisi, ana para birimi |
+| `TOPLAM_OTEL_KNKVR_DVZ` | double precision |  | Toplam konaklama vergisi, döviz |
+| `BLSAYACKODU` | bigint |  | Bağlı kaydın numarası (`FATURAFISSAYAC.BLKODU`) |
+| `OTO_EFATURA_GONDERIMI` | smallint |  | e-Faturayı otomatik gönderme seçeneği |
+| `EFATURA_HBIRIMI_VERGINO` | varchar | 20 | e-Faturada harcama biriminin vergi numarası |
+| `EBELGE` | smallint |  | e-Belge seçeneği |
+| `SCR_KNVR_KULLAN` | smallint |  | Açıklaması bilinmiyor * |
+| `SOURCE_APP_OTHER` | varchar | 100 | Kaynak uygulamanın diğer bilgisi |
+| `EFATURA_PDF_URL` | varchar | 300 | e-Fatura PDF adresi |
+| `EFATURA_SARJ_BASTARIHI` | timestamp |  | Araç şarjının başlangıç zamanı |
+| `EFATURA_SARJ_BITTARIHI` | timestamp |  | Araç şarjının bitiş zamanı |
+| `EFATURA_SARJ_ESURAPORID` | varchar | 50 | Araç şarjında ESÜ rapor numarası |
+| `EFATURA_SARJ_ESUTARIHI` | timestamp |  | Araç şarjında ESÜ rapor tarihi |
+| `EFATURA_SARJ_ARACKIMLIKNO` | varchar | 15 | Şarj edilen aracın kimlik numarası |
+| `OKCANDROID_BELGE_BILGILERI` | blob |  | Android yazarkasa belge bilgileri |
+| `PAVO_ORDERNO` | varchar | 100 | Pavo sipariş numarası |
+| `EFATURA_YTB_BELGENO` | varchar | 30 | Yatırım teşvik belgesi numarası |
+| `EFATURA_YTB_BELGE_TARIHI` | timestamp |  | Yatırım teşvik belgesi tarihi |
+| `EFATURA_IDIS_SEVKIYATNO` | varchar | 10 | İDİS sevkiyat numarası |
 
 **İlişkiler**
 
@@ -218,12 +270,13 @@ Fatura başlıkları
 | `BLFIRSATKODU` | [`FIRSAT`](05-crm.md#firsat) | BLKODU ile eşleşir |
 | `BLKAMPANYAKODU` | [`KAMPANYA`](03-fiyat.md#kampanya) | BLKODU ile eşleşir |
 | `BLITHALATKODU` | [`ITHALAT`](14-ithalat.md#ithalat) | BLKODU ile eşleşir |
+| `YDF_BLBNHSKODU` | [`BANKA_HESAP`](10-kasa-banka.md#banka_hesap) | BLKODU ile eşleşir * |
+| `VIRMAN_BLCRKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir * |
+| `BLSAYACKODU` | [`FATURAFISSAYAC`](#faturafissayac) | BLKODU ile eşleşir * |
 
 ## FATURAHR
 
 Fatura satırları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -364,6 +417,25 @@ Fatura satırları
 | `VARYANT_KODU` | varchar | 50 | Varyant kodu |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Varyant açıklaması |
 | `EFATURA_SATIR_KODU` | varchar | 11 | e-Fatura satır kodu |
+| `PAZ_URUN_BF` | double precision |  | Pazarlamacının ürün birim fiyatı |
+| `BONUS_BRFYT` | double precision |  | Birim başına bonus tutarı |
+| `DEPOZITO_BLSTKODU` | bigint |  | Bağlı kaydın numarası (`STOK.BLKODU`) |
+| `DEPOZITO_BLMASTERKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `KAYNAKFH_BLKODU` | varchar | 25 | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLPAKETKODU` | bigint |  | Bağlı kaydın numarası (`STOK_PAKET.BLKODU`) |
+| `BLDMHRKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `SCR_KNVR_ORANI` | double precision |  | Açıklaması bilinmiyor * |
+| `SCR_KNVR_TUTARI` | double precision |  | Açıklaması bilinmiyor * |
+| `SCR_KNVR_DURUMU` | smallint |  | Açıklaması bilinmiyor * |
+| `TIADE_FATURA_MIKTARI` | double precision |  | Açıklaması bilinmiyor |
+| `EFATURA_TEKNOLOJIK_CIHAZTURU` | varchar | 20 | Teknolojik cihaz türü |
+| `EFATURA_SARJ_UNITESERIAL` | varchar | 15 | Şarj ünitesinin seri numarası |
+| `EFATURA_SATIR_KODU_SATICI` | varchar | 11 | Satırdaki satıcı kodu |
+| `EFATURA_YTB_HARCAMA_TIPI` | varchar | 5 | Yatırım teşvikte harcama tipi |
+| `EFATURA_YTB_MAKINE_ID` | varchar | 20 | Yatırım teşvikte makine numarası |
+| `EFATURA_YTB_MAKINE_TECSNO` | varchar | 20 | Yatırım teşvikte makinenin teçhizat numarası |
+| `EFATURA_YTB_MAKINEADI` | varchar | 250 | Yatırım teşvikte makine adı |
+| `EFATURA_IDIS_ETIKETNO` | varchar | 9 | İDİS etiket numarası |
 
 **İlişkiler**
 
@@ -373,12 +445,12 @@ Fatura satırları
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
 | `BLHZMKODU` | [`HIZMET`](01-stok-kart.md#hizmet) | BLKODU ile eşleşir |
 | `BLITHALATKODU` | [`ITHALAT`](14-ithalat.md#ithalat) | BLKODU ile eşleşir |
+| `DEPOZITO_BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir * |
+| `BLPAKETKODU` | [`STOK_PAKET`](01-stok-kart.md#stok_paket) | BLKODU ile eşleşir * |
 
 ## FATURA_KDV
 
 Faturanın KDV oranına göre toplamları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -395,6 +467,7 @@ Faturanın KDV oranına göre toplamları
 | `SON_KDV` | double precision |  | Son KDV |
 | `TEVKIFAT_ORANI_1` | smallint |  | Tevkifat oranının payı |
 | `TEVKIFAT_ORANI_2` | smallint |  | Tevkifat oranının paydası |
+| `KDV85` | smallint |  | Yüzde 8,5 KDV seçeneği |
 
 **İlişkiler**
 
@@ -462,8 +535,6 @@ Fatura satırının seri numaraları
 
 Fatura satırının asorti dağılımı
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -480,6 +551,7 @@ Fatura satırının asorti dağılımı
 | `MIKTARI_TESLIM` | double precision |  | Teslim edilen miktar |
 | `MIKTARI_IPTAL` | double precision |  | İptal edilen miktar |
 | `MIKTARI_KALAN` | double precision |  | Kalan miktar |
+| `BLHRKODU` | bigint |  | Bağlı hareket satırının numarası |
 
 **İlişkiler**
 
@@ -492,8 +564,6 @@ Fatura satırının asorti dağılımı
 
 Fatura satırının IMEI numaraları
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -503,6 +573,7 @@ Fatura satırının IMEI numaraları
 | `BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
 | `BLFTKODU` | bigint |  | Bağlı kaydın numarası (`FATURA.BLKODU`) |
 | `BLFHKODU` | bigint |  | Bağlı kaydın numarası (`FATURAHR.BLKODU`) |
+| `IMEI` | varchar | 20 | IMEI numarası |
 
 **İlişkiler**
 
@@ -514,8 +585,6 @@ Fatura satırının IMEI numaraları
 ## FATURA_DISMODUL
 
 Faturanın dış modül bağlantıları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -529,6 +598,7 @@ Faturanın dış modül bağlantıları
 | `EVRAK_NO` | varchar | 30 | Evrak numarası |
 | `BLFTKODU` | bigint |  | Bağlı kaydın numarası (`FATURA.BLKODU`) |
 | `MODUL_ADI` | varchar | 20 | Modül adı |
+| `BLDMKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
 
 **İlişkiler**
 
@@ -539,8 +609,6 @@ Faturanın dış modül bağlantıları
 ## FATURA_KESINTI_TANIM
 
 Fatura kesinti tanımları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -555,6 +623,16 @@ Fatura kesinti tanımları
 | `MUHKODU_ALIS` | varchar | 30 | Alış muhasebe hesap kodu |
 | `MUHKODU_SATIS` | varchar | 30 | Satış muhasebe hesap kodu |
 | `BLFORMULKODU` | bigint |  | Bağlı kaydın numarası (`ENBOY_FORMUL_TANIM.BLKODU`) |
+| `KAYNAK_FIYAT_FIELD` | varchar | 30 | Kaynak fiyat alanı |
+| `KAYNAK_FIYAT_FIELD_DISP` | varchar | 30 | Kaynak fiyat alanının görünen adı |
+| `KAYNAK_FIYAT_FIELD_1` | varchar | 30 | 1. kaynak fiyat alanı |
+| `KAYNAK_FIYAT_FIELD_2` | varchar | 30 | 2. kaynak fiyat alanı |
+| `KAYNAK_FIYAT_FIELD_3` | varchar | 30 | 3. kaynak fiyat alanı |
+| `INT_KESINTI_KODU` | varchar | 15 | Kesintinin iç kodu |
+| `UST_SINIR` | double precision |  | Üst sınır |
+| `BYN_TURU` | varchar | 15 | Beyanname türü |
+| `BYN_ALANI` | smallint |  | Beyanname alanı |
+| `BYN_ISLEM_TURU` | varchar | 10 | Beyanname işlem türü |
 
 **İlişkiler**
 
@@ -587,8 +665,6 @@ Tevkifatlı fatura iade kayıtları
 
 Fatura satırının tıbbi cihaz bilgileri
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -601,6 +677,7 @@ Fatura satırının tıbbi cihaz bilgileri
 | `PARTI_NO` | varchar | 20 | Parti numarası |
 | `SERI_NO` | varchar | 20 | Seri numarası |
 | `MIKTARI` | double precision |  | Miktar |
+| `SKTARIHI` | timestamp |  | Son kullanma tarihi |
 
 **İlişkiler**
 
@@ -612,8 +689,6 @@ Fatura satırının tıbbi cihaz bilgileri
 ## FATURAFISSAYAC
 
 Fatura ve fiş numara sayaçları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -629,12 +704,21 @@ Fatura ve fiş numara sayaçları
 | `FATURA_SERI` | varchar | 10 | Fatura seri numarası |
 | `BARKOD_TIPI` | smallint |  | Barkod tipi |
 | `BARKOD_ULKE_KODU` | varchar | 10 | Barkod ülke kodu |
+| `SAYACTIPI` | varchar | 20 | Sayaç tipi |
+| `BASAMAK_SAYISI` | smallint |  | Basamak sayısı |
+| `BASINA_EKLE` | varchar | 10 | Başına eklenecek metin |
+| `SONUNA_EKLE` | varchar | 10 | Sonuna eklenecek metin |
+| `SAYACKODU` | varchar | 20 | Sayaç kodu |
+| `BARKOD_CHECKSUM` | smallint |  | Barkod denetim basamağı seçeneği |
+| `EFATURA_MAPCODE` | varchar | 30 | e-Fatura eşleme kodu |
+| `EIRSALIYE_MAPCODE` | varchar | 30 | e-İrsaliye eşleme kodu |
+| `EFATURA_SABLON` | blob |  | e-Fatura şablonu |
+| `EFATURA_XSLT_NAME` | varchar | 30 | e-Fatura XSLT dosyasının adı |
+| `EADISYON_MAPCODE` | varchar | 30 | e-Adisyon eşleme kodu |
 
 ## BEKLEME_LISTESI
 
 Beklemeye alınan belgeler
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -658,12 +742,16 @@ Beklemeye alınan belgeler
 | `OFFLINE_DURUM` | smallint |  | Çevrimdışı eşitleme durumu |
 | `ISLEM_TURU` | smallint |  | İşlem türü |
 | `DOVIZ_BIRIMI` | varchar | 4 | Döviz birimi |
+| `BEKLEME_ADI` | varchar | 100 | Bekleyen kaydın adı |
+| `FIS_NOTU` | varchar | 500 | Fişin notu |
+| `DATASET` | blob |  | Bekleyen belgenin verisi |
+| `FAT_TARIHI` | timestamp |  | Fatura tarihi |
+| `DEGISIM_DURUMU` | smallint |  | Değişim durumu |
+| `ODEME_BLOB` | blob |  | Ödeme verisi |
 
 ## BELGE_ONAY_TANIM
 
 Belge onay tanımları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -679,12 +767,11 @@ Belge onay tanımları
 | `KAYIT_TARIHI` | timestamp |  | Kayıt zamanı |
 | `DEGISTIREN` | varchar | 20 | Son değiştiren kullanıcı |
 | `DEGISTIRME_TARIHI` | timestamp |  | Son değişiklik zamanı |
+| `MODULLER` | varchar | 30 | Geçerli olduğu modüller |
 
 ## BELGE_ONAY_TANIM_DETAY
 
 Belge onay tanımının adımları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -704,6 +791,8 @@ Belge onay tanımının adımları
 | `ONAY_SAYI_1` | integer |  | Onay sayısı 1 |
 | `ONAY_SAYI_2` | integer |  | Onay sayısı 2 |
 | `ONAY_SAYI_3` | integer |  | Onay sayısı 3 |
+| `ONAY_KULLANICI_1_1` | varchar | 500 | Açıklaması bilinmiyor |
+| `ONAY_KULLANICI_2_2` | varchar | 500 | Açıklaması bilinmiyor |
 
 **İlişkiler**
 
@@ -714,8 +803,6 @@ Belge onay tanımının adımları
 ## BELGE_ONAY_HRK
 
 Belge onay hareketleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -732,12 +819,14 @@ Belge onay hareketleri
 | `DURUM_ACIKLAMA` | varchar | 200 | Durum açıklaması |
 | `SEVIYE` | integer |  | Seviye |
 | `ISLEMI_YAPAN` | varchar | 20 | İşlemi yapan |
+| `DURUM_DEG_TARIHI` | timestamp |  | Durumun değiştiği tarih |
+| `YETER_SAYISI` | integer |  | Yeterli onay sayısı |
+| `MAIL_GONDERILDI` | smallint |  | E-postanın gönderilme durumu |
+| `ARSIV` | smallint |  | Arşiv seçeneği |
 
 ## SATINALMA_ENTEGRASYON
 
 Satınalma aktarım kayıtları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -750,3 +839,5 @@ Satınalma aktarım kayıtları
 | `MODUL_KODU` | varchar | 10 | Modül kodu |
 | `KAYDEDEN` | varchar | 20 | Kaydı açan kullanıcı |
 | `SILINDI` | smallint |  | Silindi mi? Raporda `SILINDI = 0` süzün |
+| `BLSAKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLHRKODU` | bigint |  | Bağlı hareket satırının numarası |

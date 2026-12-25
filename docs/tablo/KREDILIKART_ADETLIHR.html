@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KREDILIKART_ADETLIHR tablosu: Adetli kredili kart hareketleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox KREDILIKART_ADETLIHR tablosu: Adetli kredili kart hareketleri. 4 alanın Türkçe açıklaması ve tipi: BLKODU, TARIH, KARTNO, ISLEM_DETAY.">
+<meta name="description" content="Akınsoft Wolvox KREDILIKART_ADETLIHR tablosu: Adetli kredili kart hareketleri. 8 alanın Türkçe açıklaması ve tipi: BLKODU, TARIH, KARTNO, ISLEM_DETAY.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/KREDILIKART_ADETLIHR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/KREDILIKART_ADETLIHR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/KREDILIKART_ADETLIHR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m15">Perakende ve Hızlı Satış</a></nav>
 <h1><code>KREDILIKART_ADETLIHR</code> tablosu</h1>
 <p>Adetli kredili kart hareketleri. Akınsoft Wolvox veritabanında, Perakende ve Hızlı Satış modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -25,6 +24,14 @@
 <tr><td><code>TARIH</code></td><td>Tarih</td><td>timestamp</td></tr>
 <tr><td><code>KARTNO</code></td><td>Kart numarası</td><td>varchar (32)</td></tr>
 <tr><td><code>ISLEM_DETAY</code></td><td>İşlem ayrıntısı</td><td>varchar (100)</td></tr>
+<tr><td><code>BLKARTKODU</code></td><td>Bağlı kaydın numarası (<code>KREDILIKART.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>KKART_ISLEMTIPI</code></td><td>Kart işlem tipi</td><td>smallint</td></tr>
+<tr><td><code>DUSULEN_KONTOR</code></td><td>Düşülen kontör</td><td>bigint</td></tr>
+<tr><td><code>CIHAZSTOK_KODU</code></td><td>Cihazın stok kodu</td><td>varchar (100)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BLKARTKODU</code></td><td><a href="KREDILIKART.html"><code>KREDILIKART</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/16-perakende.md#kredilikart_adetlihr">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

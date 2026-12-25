@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SERVIS_FIS_ISLEMLERI tablosu: Servis fişinde yapılan işlemler | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox SERVIS_FIS_ISLEMLERI tablosu: Servis fişinde yapılan işlemler. 11 alanın Türkçe açıklaması ve tipi: BLKODU, BLMASKODU, ISLEM_KODU.">
+<meta name="description" content="Akınsoft Wolvox SERVIS_FIS_ISLEMLERI tablosu: Servis fişinde yapılan işlemler. 12 alanın Türkçe açıklaması ve tipi: BLKODU, BLMASKODU, ISLEM_KODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SERVIS_FIS_ISLEMLERI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SERVIS_FIS_ISLEMLERI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SERVIS_FIS_ISLEMLERI.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m14">Teknik Servis</a></nav>
 <h1><code>SERVIS_FIS_ISLEMLERI</code> tablosu</h1>
 <p>Servis fişinde yapılan işlemler. Akınsoft Wolvox veritabanında, Teknik Servis modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -32,10 +31,12 @@
 <tr><td><code>BTS_TARIHI</code></td><td>Bitiş tarihi</td><td>timestamp</td></tr>
 <tr><td><code>ISLEM_SAATI</code></td><td>İşlem saati</td><td>double precision</td></tr>
 <tr><td><code>SAATI_UCRETI</code></td><td>Saat ücreti</td><td>double precision</td></tr>
+<tr><td><code>BLHIZMETKODU</code></td><td>Bağlı kaydın numarası (<code>HIZMET.BLKODU</code>)</td><td>integer</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLMASKODU</code></td><td><a href="SERVIS.html"><code>SERVIS</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLHIZMETKODU</code></td><td><a href="HIZMET.html"><code>HIZMET</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/15-servis.md#servis_fis_islemleri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

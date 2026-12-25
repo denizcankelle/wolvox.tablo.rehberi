@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ADISYONSTOKDETAY table: Details of restaurant items | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table ADISYONSTOKDETAY: Details of restaurant items. Descriptions and types of its 12 fields: BLKODU, BLSTKODU, CINSI, FIYATI, MIKTAR.">
+<meta name="description" content="Akınsoft Wolvox table ADISYONSTOKDETAY: Details of restaurant items. Descriptions and types of its 23 fields: BLKODU, BLSTKODU, CINSI, FIYATI, MIKTAR.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ADISYONSTOKDETAY.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYONSTOKDETAY.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ADISYONSTOKDETAY.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m16">Restaurant</a></nav>
 <h1><code>ADISYONSTOKDETAY</code> table</h1>
 <p>Details of restaurant items. Part of the Restaurant module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -33,10 +32,23 @@
 <tr><td><code>URUN_BIRIMI</code></td><td>Product unit</td><td>varchar (15)</td></tr>
 <tr><td><code>GRUP_MIKTARI</code></td><td>Group quantity</td><td>double precision</td></tr>
 <tr><td><code>OFFLINE_GUID</code></td><td>Offline synchronisation ID</td><td>varchar (40)</td></tr>
+<tr><td><code>BLSTKODU2</code></td><td>Number of the linked record (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>OTOMATIK</code></td><td>Automatic option</td><td>smallint</td></tr>
+<tr><td><code>DONUSUM</code></td><td>Conversion</td><td>smallint</td></tr>
+<tr><td><code>DUSULECEKMIKTAR</code></td><td>Quantity to deduct</td><td>double precision</td></tr>
+<tr><td><code>DUSULECEKBIRIM</code></td><td>Unit to deduct</td><td>varchar (15)</td></tr>
+<tr><td><code>EKLERKENSOR</code></td><td>Option to ask when adding</td><td>smallint</td></tr>
+<tr><td><code>MENUBLSTKODU</code></td><td>Number of the linked record (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>AYNIDEPOYUKULLAN</code></td><td>Option to use the same warehouse</td><td>smallint</td></tr>
+<tr><td><code>MIKTARGIRISIPASIF</code></td><td>Option to turn off quantity entry</td><td>smallint</td></tr>
+<tr><td><code>TABLETMENUDEGOSTERME</code></td><td>Option to hide it on the tablet menu</td><td>smallint</td></tr>
+<tr><td><code>GRUPLAMA</code></td><td>Grouping</td><td>varchar (50)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLSTKODU2</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>MENUBLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/17-restoran.md#adisyonstokdetay">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

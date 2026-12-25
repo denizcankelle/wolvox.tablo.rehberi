@@ -25,8 +25,6 @@
 
 Service slips
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -142,6 +140,24 @@ Service slips
 | `ADRES_TANIMI` | varchar | 30 | Address definition |
 | `MUSTERI_ARIZA_NOTU` | blob |  | Fault reported by the customer note |
 | `ACIKLAMA_2` | blob |  | Description 2 |
+| `TOPLAM_PARCA_KPB` | double precision |  | Parts total, main currency |
+| `TOPLAM_PARCA_DVZ` | double precision |  | Parts total, foreign currency |
+| `MUHASEBE_FISTARIHI` | timestamp |  | Ledger slip date |
+| `EK_PARCALAR` | blob |  | Additional parts |
+| `TOPLAM_YPLISLEM_KPB` | double precision |  | Total of the work done, main currency |
+| `RANDEVU_DURUMU` | smallint |  | Appointment status |
+| `DIS_BLCRKODU` | bigint |  | Number of the linked record (`CARI.BLKODU`) |
+| `DIS_CARIKODU` | varchar | 30 | Account code of the external service |
+| `DIS_TICARI_UNVANI` | varchar | 250 | Trade name of the external service |
+| `DIS_ADI_SOYADI` | varchar | 40 | Name of the person at the external service |
+| `DIS_GIDIS_TARIHI` | timestamp |  | Date sent to the external service |
+| `DIS_DONUS_TARIHI` | timestamp |  | Date returned from the external service |
+| `DIS_ACIKLAMA` | varchar | 500 | External service note |
+| `BLSOZKODU` | bigint |  | Number of the linked record (`SERVIS_SOZLESME.BLKODU`) |
+| `TOPLAM_DISSRV_1_KPB` | double precision |  | External service total 1, main currency |
+| `TOPLAM_DISSRV_2_KPB` | double precision |  | External service total 2, main currency |
+| `TOPLAM_DISSRV_FARK_KPB` | double precision |  | External service total difference, main currency |
+| `OZELALANTANIM_2` | varchar | 30 | Custom field 2 * |
 
 **Related tables**
 
@@ -151,12 +167,12 @@ Service slips
 | `BLSERVISARACKODU` | [`SERVIS_ARAC`](#servis_arac) | matches BLKODU |
 | `BLFIRSATKODU` | [`FIRSAT`](05-crm.md#firsat) | matches BLKODU |
 | `BLKAMPANYAKODU` | [`KAMPANYA`](03-fiyat.md#kampanya) | matches BLKODU |
+| `DIS_BLCRKODU` | [`CARI`](04-cari.md#cari) | matches BLKODU * |
+| `BLSOZKODU` | [`SERVIS_SOZLESME`](#servis_sozlesme) | matches BLKODU * |
 
 ## SERVISHR
 
 Lines of a service slip
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -246,6 +262,7 @@ Lines of a service slip
 | `STOK_ADI_YD` | varchar | 250 | Item name in a foreign language |
 | `VARYANT_KODU` | varchar | 50 | Variant code |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Variant description |
+| `BLPAKETKODU` | bigint |  | Number of the linked record (`STOK_PAKET.BLKODU`) |
 
 **Related tables**
 
@@ -254,12 +271,11 @@ Lines of a service slip
 | `BLMASKODU` | [`SERVIS`](#servis) | matches BLKODU * |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
 | `BLHZMKODU` | [`HIZMET`](01-stok-kart.md#hizmet) | matches BLKODU |
+| `BLPAKETKODU` | [`STOK_PAKET`](01-stok-kart.md#stok_paket) | matches BLKODU * |
 
 ## SERVIS_ISLEM
 
 Service operation definitions
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -271,12 +287,17 @@ Service operation definitions
 | `ISLEM_KODU` | varchar | 20 | Transaction code |
 | `ISLEM_TANIMI` | varchar | 150 | Transaction definition |
 | `UCRETI` | double precision |  | Fee |
+| `BLHIZMETKODU` | integer |  | Number of the linked record (`HIZMET.BLKODU`) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BLHIZMETKODU` | [`HIZMET`](01-stok-kart.md#hizmet) | matches BLKODU * |
 
 ## SERVIS_FIS_ISLEMLERI
 
 Operations done on a service slip
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -295,18 +316,18 @@ Operations done on a service slip
 | `BTS_TARIHI` | timestamp |  | End date |
 | `ISLEM_SAATI` | double precision |  | Transaction time |
 | `SAATI_UCRETI` | double precision |  | Time fee |
+| `BLHIZMETKODU` | integer |  | Number of the linked record (`HIZMET.BLKODU`) |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLMASKODU` | [`SERVIS`](#servis) | matches BLKODU * |
+| `BLHIZMETKODU` | [`HIZMET`](01-stok-kart.md#hizmet) | matches BLKODU * |
 
 ## SERVIS_FIS_PERSONEL
 
 Staff on a service slip
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -319,6 +340,7 @@ Staff on a service slip
 | `BLCRKODU` | bigint |  | Number of the linked record (`CARI.BLKODU`) |
 | `ADI_SOYADI` | varchar | 101 | Full name |
 | `MODUL` | varchar | 20 | Module |
+| `BLSRKODU` | bigint |  | Number of the linked record (`SERVIS.BLKODU`) |
 
 **Related tables**
 
@@ -326,12 +348,11 @@ Staff on a service slip
 |---|---|---|
 | `BLMASKODU` | [`SERVIS`](#servis) | matches BLKODU * |
 | `BLCRKODU` | [`CARI`](04-cari.md#cari) | matches BLKODU |
+| `BLSRKODU` | [`SERVIS`](#servis) | matches BLKODU * |
 
 ## SERVIS_FISDURUMU
 
 Service slip status definitions
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -347,12 +368,12 @@ Service slip status definitions
 | `RENK` | integer |  | Colour |
 | `SIRA_NO` | smallint |  | Line number |
 | `YETKI_KULLANIM` | blob |  | Usage permission |
+| `ISYUKU` | smallint |  | Workload |
+| `FIS_EDITONAY_KNT` | smallint |  | Approval check when editing the slip |
 
 ## SERVIS_ARAC
 
 Service vehicles
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -379,6 +400,7 @@ Service vehicles
 | `DORSE_PLAKA` | varchar | 10 | Trailer plate |
 | `OFFLINE_GUID` | varchar | 40 | Offline synchronisation ID |
 | `OFFLINE_DURUM` | smallint |  | Offline synchronisation status |
+| `KAPASITE_TONAJ` | double precision |  | Tonnage capacity |
 
 ## SERVIS_URUN
 
@@ -397,8 +419,6 @@ Products in service
 ## SERVIS_SOZLESME
 
 Service contracts
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -425,6 +445,9 @@ Service contracts
 | `OZEL_KODU` | varchar | 20 | Special code |
 | `DOVIZ_BIRIMI` | varchar | 4 | Currency |
 | `ISLEM_KODU` | varchar | 20 | Transaction code |
+| `TEKNIK_PERSONEL` | varchar | 50 | Technician |
+| `PERIYODIK_RAKAM` | smallint |  | Period number |
+| `GELECEK_BAKIM_TARIHI` | timestamp |  | Next maintenance date |
 
 **Related tables**
 
@@ -436,8 +459,6 @@ Service contracts
 
 Products in a service contract
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -446,6 +467,7 @@ Products in a service contract
 |---|---|---|---|
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `BLMASKODU` | bigint |  | Number of the parent record |
+| `BLCARISERVISKODU` | bigint |  | Number of the linked record; the target table is not certain |
 
 **Related tables**
 
@@ -494,8 +516,6 @@ Items sent to external service
 
 External module links of a service slip
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -507,6 +527,14 @@ External module links of a service slip
 | `TARIHI` | timestamp |  | Date |
 | `EVRAK_NO` | varchar | 30 | Document number |
 | `MODUL_ADI` | varchar | 20 | Module name |
+| `BLSRVKODU` | bigint |  | Number of the linked record (`SERVIS.BLKODU`) |
+| `BLDMKODU` | bigint |  | Number of the linked record; the target table is not certain |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BLSRVKODU` | [`SERVIS`](#servis) | matches BLKODU * |
 
 ## SERVIS_KDV
 
@@ -556,8 +584,6 @@ Exchange rates used on a service slip
 
 Serial numbers of a service line
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -575,6 +601,7 @@ Serial numbers of a service line
 | `ACIKLAMA` | varchar | 60 | Description |
 | `GARANTI_TARIHI` | timestamp |  | Warranty date |
 | `MIKTARI` | double precision |  | Quantity |
+| `BLSRKODU` | bigint |  | Number of the linked record (`SERVIS.BLKODU`) |
 
 **Related tables**
 
@@ -582,12 +609,11 @@ Serial numbers of a service line
 |---|---|---|
 | `BLMASKODU` | [`SERVIS`](#servis) | matches BLKODU * |
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | matches BLKODU |
+| `BLSRKODU` | [`SERVIS`](#servis) | matches BLKODU * |
 
 ## TEKNIKDESTEK
 
 Technical support records
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -625,6 +651,9 @@ Technical support records
 | `KODU` | varchar | 30 | Code |
 | `ENTEGRASYON` | varchar | 30 | Link to the module that created the movement |
 | `ADRESI` | varchar | 250 | Address |
+| `BILDIRIMSEKLI` | smallint |  | How it was reported |
+| `BLCRSRKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `DESTEK_SURESI` | smallint |  | Support duration |
 
 **Related tables**
 

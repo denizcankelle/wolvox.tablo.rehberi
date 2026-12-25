@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MASA tablosu: Masa tanımları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox MASA tablosu: Masa tanımları. 9 alanın Türkçe açıklaması ve tipi: BLKODU, MASAADI, ACIKLAMA, DURUMU, SOL, UST.">
+<meta name="description" content="Akınsoft Wolvox MASA tablosu: Masa tanımları. 18 alanın Türkçe açıklaması ve tipi: BLKODU, MASAADI, ACIKLAMA, DURUMU, SOL, UST.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MASA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MASA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MASA.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m16">Restoran (Adisyon)</a></nav>
 <h1><code>MASA</code> tablosu</h1>
 <p>Masa tanımları. Akınsoft Wolvox veritabanında, Restoran (Adisyon) modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -30,10 +29,20 @@
 <tr><td><code>BLRZVKODU</code></td><td>Bağlı kaydın numarası (<code>ADISYON_REZERVASYON.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
 <tr><td><code>OFFLINE_ID</code></td><td>Çevrimdışı eşitleme kimliği</td><td>varchar (32)</td></tr>
+<tr><td><code>MASAGRUBU</code></td><td>Masa grubu</td><td>varchar (20)</td></tr>
+<tr><td><code>KACKISILIK</code></td><td>Kaç kişilik olduğu</td><td>integer</td></tr>
+<tr><td><code>VARSAYILANTARIFE</code></td><td>Varsayılan tarife</td><td>varchar (30)</td></tr>
+<tr><td><code>GIZLI</code></td><td>Gizli seçeneği</td><td>smallint</td></tr>
+<tr><td><code>GARSONCAGRIDURUM</code></td><td>Garson çağrısının durumu</td><td>integer</td></tr>
+<tr><td><code>GARSONCAGRIID</code></td><td>Garson çağrısının kimliği</td><td>varchar (50)</td></tr>
+<tr><td><code>VIP</code></td><td>VIP seçeneği</td><td>smallint</td></tr>
+<tr><td><code>MASAACILIS</code></td><td>Masanın açılış zamanı</td><td>timestamp</td></tr>
+<tr><td><code>KUVERBLSTKODU</code></td><td>Bağlı kaydın numarası (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLRZVKODU</code></td><td><a href="ADISYON_REZERVASYON.html"><code>ADISYON_REZERVASYON</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>KUVERBLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/17-restoran.md#masa">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CARIHR_VALOR table: Value dates of account movements | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table CARIHR_VALOR: Value dates of account movements. Descriptions and types of its 4 fields: BLKODU, BLCRKODU, KPBDVZ, DOVIZ_BIRIMI.">
+<meta name="description" content="Akınsoft Wolvox table CARIHR_VALOR: Value dates of account movements. Descriptions and types of its 10 fields: BLKODU, BLCRKODU, KPBDVZ, DOVIZ_BIRIMI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CARIHR_VALOR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CARIHR_VALOR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CARIHR_VALOR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m3">Customers and Vendors</a></nav>
 <h1><code>CARIHR_VALOR</code> table</h1>
 <p>Value dates of account movements. Part of the Customers and Vendors module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -25,6 +24,12 @@
 <tr><td><code>BLCRKODU</code></td><td>Number of the linked record (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>KPBDVZ</code></td><td>Whether the document is in local or foreign currency</td><td>smallint</td></tr>
 <tr><td><code>DOVIZ_BIRIMI</code></td><td>Currency</td><td>varchar (4)</td></tr>
+<tr><td><code>BRC_TUTARI</code></td><td>Debit amount</td><td>double precision</td></tr>
+<tr><td><code>ALC_TUTARI</code></td><td>Credit amount</td><td>double precision</td></tr>
+<tr><td><code>BRC_ISLEM_TARIHI</code></td><td>Transaction date of the debit</td><td>timestamp</td></tr>
+<tr><td><code>BRC_VADE_TARIHI</code></td><td>Due date of the debit</td><td>timestamp</td></tr>
+<tr><td><code>ALC_ISLEM_TARIHI</code></td><td>Transaction date of the credit</td><td>timestamp</td></tr>
+<tr><td><code>ALC_VADE_TARIHI</code></td><td>Due date of the credit</td><td>timestamp</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

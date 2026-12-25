@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ITHALAT_GIRIS_MALIYET table: Additional costs of an import receipt | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table ITHALAT_GIRIS_MALIYET: Additional costs of an import receipt. Descriptions and types of its 6 fields: BLKODU, BLMASKODU, BLFHKODU.">
+<meta name="description" content="Akınsoft Wolvox table ITHALAT_GIRIS_MALIYET: Additional costs of an import receipt. Descriptions and types of its 9 fields: BLKODU, BLMASKODU, BLFHKODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ITHALAT_GIRIS_MALIYET.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ITHALAT_GIRIS_MALIYET.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ITHALAT_GIRIS_MALIYET.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m13">Imports</a></nav>
 <h1><code>ITHALAT_GIRIS_MALIYET</code> table</h1>
 <p>Additional costs of an import receipt. Part of the Imports module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -27,6 +26,9 @@
 <tr><td><code>DAGITIM_SEKLI</code></td><td>Allocation method</td><td>smallint</td></tr>
 <tr><td><code>DAGITIM_TUTARI</code></td><td>Allocation amount</td><td>double precision</td></tr>
 <tr><td><code>BLFORMULKODU</code></td><td>Number of the linked record (<code>ENBOY_FORMUL_TANIM.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>TUM_URUNLERE_YANSIT</code></td><td>Option to spread over all products</td><td>smallint</td></tr>
+<tr><td><code>DAGITILAN_TUTAR</code></td><td>Amount distributed</td><td>double precision</td></tr>
+<tr><td><code>DAGITIM_BLFHKODLARI</code></td><td>Invoice lines the amount was spread over</td><td>varchar (500)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

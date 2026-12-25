@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_GOREV_ATAMA tablosu: Personele görev atamaları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox OTEL_GOREV_ATAMA tablosu: Personele görev atamaları. 4 alanın Türkçe açıklaması ve tipi: BLKODU, TARIHI, KAYDEDEN, KAYITTARIHI.">
+<meta name="description" content="Akınsoft Wolvox OTEL_GOREV_ATAMA tablosu: Personele görev atamaları. 5 alanın Türkçe açıklaması ve tipi: BLKODU, TARIHI, KAYDEDEN, KAYITTARIHI, OTOGOREV.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_GOREV_ATAMA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_GOREV_ATAMA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_GOREV_ATAMA.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m17">Otel</a></nav>
 <h1><code>OTEL_GOREV_ATAMA</code> tablosu</h1>
 <p>Personele görev atamaları. Akınsoft Wolvox veritabanında, Otel modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -25,7 +24,10 @@
 <tr><td><code>TARIHI</code></td><td>Tarih</td><td>timestamp</td></tr>
 <tr><td><code>KAYDEDEN</code></td><td>Kaydı açan kullanıcı</td><td>varchar (20)</td></tr>
 <tr><td><code>KAYITTARIHI</code></td><td>Kayıt zamanı</td><td>timestamp</td></tr>
+<tr><td><code>OTOGOREV</code></td><td>Otomatik görev seçeneği</td><td>smallint</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="OTEL_GOREVLER.html"><code>OTEL_GOREVLER</code></a>, <a href="OTEL_GOREVHR.html"><code>OTEL_GOREVHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/18-otel.md#otel_gorev_atama">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

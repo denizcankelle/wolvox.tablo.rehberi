@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_KAYIP_ESYA table: Lost property records | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table OTEL_KAYIP_ESYA: Lost property records. Descriptions and types of its 6 fields: BLKODU, TARIHI, BILDIREN, ACIKLAMA, TESLIMEDILDI.">
+<meta name="description" content="Akınsoft Wolvox table OTEL_KAYIP_ESYA: Lost property records. Descriptions and types of its 11 fields: BLKODU, TARIHI, BILDIREN, ACIKLAMA, TESLIMEDILDI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_KAYIP_ESYA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_KAYIP_ESYA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_KAYIP_ESYA.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m17">Hotel</a></nav>
 <h1><code>OTEL_KAYIP_ESYA</code> table</h1>
 <p>Lost property records. Part of the Hotel module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -27,6 +26,11 @@
 <tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (200)</td></tr>
 <tr><td><code>TESLIMEDILDI</code></td><td>Has it been delivered?</td><td>smallint</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
+<tr><td><code>KAYIP_BULUNAN</code></td><td>Whether it was lost or found</td><td>smallint</td></tr>
+<tr><td><code>ESYA</code></td><td>Item</td><td>varchar (50)</td></tr>
+<tr><td><code>MEKAN</code></td><td>Place</td><td>varchar (200)</td></tr>
+<tr><td><code>TESLIMALAN</code></td><td>Who received it</td><td>varchar (50)</td></tr>
+<tr><td><code>TESLIMTARIHI</code></td><td>Delivery date</td><td>timestamp</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/18-otel.md#otel_kayip_esya">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

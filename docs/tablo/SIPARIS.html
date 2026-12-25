@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SIPARIS tablosu: Sipariş başlıkları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox SIPARIS tablosu: Sipariş başlıkları. 138 alanın Türkçe açıklaması ve tipi: BLKODU, SIPARIS_TURU, BLCRKODU, CARIKODU, TICARI_UNVANI.">
+<meta name="description" content="Akınsoft Wolvox SIPARIS tablosu: Sipariş başlıkları. 142 alanın Türkçe açıklaması ve tipi: BLKODU, SIPARIS_TURU, BLCRKODU, CARIKODU, TICARI_UNVANI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SIPARIS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SIPARIS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SIPARIS.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m8">Sipariş ve Teklif</a></nav>
 <h1><code>SIPARIS</code> tablosu</h1>
 <p>Sipariş başlıkları. Akınsoft Wolvox veritabanında, Sipariş ve Teklif modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -159,6 +158,10 @@
 <tr><td><code>TEVKIFAT_LIMIT_KULLAN</code></td><td>Tevkifat alt sınırı uygulansın mı?</td><td>smallint</td></tr>
 <tr><td><code>HESAPLANAN_KDV_KPB</code></td><td>Hesaplanan KDV (yerel para)</td><td>double precision</td></tr>
 <tr><td><code>HESAPLANAN_KDV_DVZ</code></td><td>Hesaplanan KDV (döviz)</td><td>double precision</td></tr>
+<tr><td><code>MUH_EVRAK_TARIHI</code></td><td>Muhasebe evrak tarihi</td><td>timestamp</td></tr>
+<tr><td><code>ONODEMELI_SATIS</code></td><td>Ön ödemeli satış seçeneği</td><td>smallint</td></tr>
+<tr><td><code>SEVK_BLKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>VIRMAN_BLCRKODU</code></td><td>Bağlı kaydın numarası (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -167,9 +170,10 @@
 <tr><td><code>BLSERVISARACKODU</code></td><td><a href="SERVIS_ARAC.html"><code>SERVIS_ARAC</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLKAMPANYAKODU</code></td><td><a href="KAMPANYA.html"><code>KAMPANYA</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLITHALATKODU</code></td><td><a href="ITHALAT.html"><code>ITHALAT</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>VIRMAN_BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="SIPARISHR.html"><code>SIPARISHR</code></a>, <a href="SIPARIS_TESLIM_DETAY.html"><code>SIPARIS_TESLIM_DETAY</code></a>, <a href="SIPARIS_KDV.html"><code>SIPARIS_KDV</code></a>, <a href="SIPARIS_KUR.html"><code>SIPARIS_KUR</code></a>, <a href="SIPARIS_SERINO.html"><code>SIPARIS_SERINO</code></a>, <a href="SIPARISHR_URETIM_DETAY.html"><code>SIPARISHR_URETIM_DETAY</code></a>, <a href="MRP_EMIRLERI.html"><code>MRP_EMIRLERI</code></a>, <a href="MRP_EMIRLERI_SIPARIS_DETAY.html"><code>MRP_EMIRLERI_SIPARIS_DETAY</code></a>, <a href="MRP_EMIRLERI_IS_EMRI_DETAY.html"><code>MRP_EMIRLERI_IS_EMRI_DETAY</code></a></p>
+<p><a href="SIPARISHR.html"><code>SIPARISHR</code></a>, <a href="SIPARIS_TESLIM_DETAY.html"><code>SIPARIS_TESLIM_DETAY</code></a>, <a href="SIPARIS_KDV.html"><code>SIPARIS_KDV</code></a>, <a href="SIPARIS_KUR.html"><code>SIPARIS_KUR</code></a>, <a href="SIPARIS_SERINO.html"><code>SIPARIS_SERINO</code></a>, <a href="SIPARISHR_URETIM_DETAY.html"><code>SIPARISHR_URETIM_DETAY</code></a>, <a href="TEKLIFHR.html"><code>TEKLIFHR</code></a>, <a href="MRP_EMIRLERI.html"><code>MRP_EMIRLERI</code></a>, <a href="MRP_EMIRLERI_SIPARIS_DETAY.html"><code>MRP_EMIRLERI_SIPARIS_DETAY</code></a>, <a href="MRP_EMIRLERI_IS_EMRI_DETAY.html"><code>MRP_EMIRLERI_IS_EMRI_DETAY</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/09-siparis.md#siparis">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

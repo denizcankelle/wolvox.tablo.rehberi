@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FATURA_KESINTI_TANIM table: Invoice deduction definitions | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table FATURA_KESINTI_TANIM: Invoice deduction definitions. Descriptions and types of its 7 fields: BLKODU, TANIMI, KESINTI_ORANI.">
+<meta name="description" content="Akınsoft Wolvox table FATURA_KESINTI_TANIM: Invoice deduction definitions. Descriptions and types of its 17 fields: BLKODU, TANIMI, KESINTI_ORANI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/FATURA_KESINTI_TANIM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/FATURA_KESINTI_TANIM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/FATURA_KESINTI_TANIM.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m5">Invoices</a></nav>
 <h1><code>FATURA_KESINTI_TANIM</code> table</h1>
 <p>Invoice deduction definitions. Part of the Invoices module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -28,6 +27,16 @@
 <tr><td><code>MUHKODU_ALIS</code></td><td>Purchase ledger account code</td><td>varchar (30)</td></tr>
 <tr><td><code>MUHKODU_SATIS</code></td><td>Sales ledger account code</td><td>varchar (30)</td></tr>
 <tr><td><code>BLFORMULKODU</code></td><td>Number of the linked record (<code>ENBOY_FORMUL_TANIM.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>KAYNAK_FIYAT_FIELD</code></td><td>Source price field</td><td>varchar (30)</td></tr>
+<tr><td><code>KAYNAK_FIYAT_FIELD_DISP</code></td><td>Display name of the source price field</td><td>varchar (30)</td></tr>
+<tr><td><code>KAYNAK_FIYAT_FIELD_1</code></td><td>Source price field 1</td><td>varchar (30)</td></tr>
+<tr><td><code>KAYNAK_FIYAT_FIELD_2</code></td><td>Source price field 2</td><td>varchar (30)</td></tr>
+<tr><td><code>KAYNAK_FIYAT_FIELD_3</code></td><td>Source price field 3</td><td>varchar (30)</td></tr>
+<tr><td><code>INT_KESINTI_KODU</code></td><td>Internal deduction code</td><td>varchar (15)</td></tr>
+<tr><td><code>UST_SINIR</code></td><td>Upper limit</td><td>double precision</td></tr>
+<tr><td><code>BYN_TURU</code></td><td>Tax return type</td><td>varchar (15)</td></tr>
+<tr><td><code>BYN_ALANI</code></td><td>Tax return field</td><td>smallint</td></tr>
+<tr><td><code>BYN_ISLEM_TURU</code></td><td>Tax return transaction type</td><td>varchar (10)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

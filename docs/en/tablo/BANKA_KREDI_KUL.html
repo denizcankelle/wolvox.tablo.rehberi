@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BANKA_KREDI_KUL table: Bank loans taken | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table BANKA_KREDI_KUL: Bank loans taken. Descriptions and types of its 21 fields: BLKODU, TAKSIT_SAYISI, ORAN_FAIZ, ORAN_BMSV, ORAN_KKDF.">
+<meta name="description" content="Akınsoft Wolvox table BANKA_KREDI_KUL: Bank loans taken. Descriptions and types of its 26 fields: BLKODU, TAKSIT_SAYISI, ORAN_FAIZ, ORAN_BMSV, ORAN_KKDF.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BANKA_KREDI_KUL.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BANKA_KREDI_KUL.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BANKA_KREDI_KUL.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m9">Cash and Bank</a></nav>
 <h1><code>BANKA_KREDI_KUL</code> table</h1>
 <p>Bank loans taken. Part of the Cash and Bank module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -42,6 +41,16 @@
 <tr><td><code>GM_ENTEGRASYON</code></td><td>General ledger transfer information</td><td>smallint</td></tr>
 <tr><td><code>IPTAL</code></td><td>Is cancelled?</td><td>smallint</td></tr>
 <tr><td><code>OZEL_KODU</code></td><td>Special code</td><td>varchar (20)</td></tr>
+<tr><td><code>TUTAR_DOSYAMSRF</code></td><td>File fee amount</td><td>double precision</td></tr>
+<tr><td><code>BLBNHSKODU_KAYNAK</code></td><td>Number of the linked record (<code>BANKA_HESAP.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLBNHSKODU_HEDEF</code></td><td>Number of the linked record (<code>BANKA_HESAP.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>HESAP_KODU_DOSYAMSRF</code></td><td>File fee account code</td><td>varchar (30)</td></tr>
+<tr><td><code>YAPILANDIRMA</code></td><td>Restructuring option</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLBNHSKODU_KAYNAK</code></td><td><a href="BANKA_HESAP.html"><code>BANKA_HESAP</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLBNHSKODU_HEDEF</code></td><td><a href="BANKA_HESAP.html"><code>BANKA_HESAP</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="BANKA_KREDI_KUL_DETAY.html"><code>BANKA_KREDI_KUL_DETAY</code></a></p>

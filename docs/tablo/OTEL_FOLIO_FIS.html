@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_FOLIO_FIS tablosu: Folyo fişleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox OTEL_FOLIO_FIS tablosu: Folyo fişleri. 3 alanın Türkçe açıklaması ve tipi: BLKODU, BLREZERVASYONKODU, KODU.">
+<meta name="description" content="Akınsoft Wolvox OTEL_FOLIO_FIS tablosu: Folyo fişleri. 5 alanın Türkçe açıklaması ve tipi: BLKODU, BLREZERVASYONKODU, KODU, BLFOLIOHRFISKODU, BLFOLIOHRKODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_FOLIO_FIS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_FOLIO_FIS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_FOLIO_FIS.html">
@@ -17,17 +17,19 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m17">Otel</a></nav>
 <h1><code>OTEL_FOLIO_FIS</code> tablosu</h1>
 <p>Folyo fişleri. Akınsoft Wolvox veritabanında, Otel modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>BLKODU</code></td><td>Kaydın numarası (birincil anahtar)</td><td>bigint</td></tr>
 <tr><td><code>BLREZERVASYONKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_REZERVASYON.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>KODU</code></td><td>Kod</td><td>integer</td></tr>
+<tr><td><code>BLFOLIOHRFISKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>smallint</td></tr>
+<tr><td><code>BLFOLIOHRKODU</code></td><td>Bağlı kaydın numarası (<code>OTEL_FOLIOHR.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLREZERVASYONKODU</code></td><td><a href="OTEL_REZERVASYON.html"><code>OTEL_REZERVASYON</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLFOLIOHRKODU</code></td><td><a href="OTEL_FOLIOHR.html"><code>OTEL_FOLIOHR</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/18-otel.md#otel_folio_fis">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

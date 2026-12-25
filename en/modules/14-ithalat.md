@@ -14,8 +14,6 @@
 
 Import files
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -47,18 +45,22 @@ Import files
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
 | `SUBE_KODU` | varchar | 30 | Branch code |
 | `STOK_HESAP_KODU` | varchar | 30 | Item account code |
+| `GUMRUK_BYN_TARIHI` | timestamp |  | Customs declaration date |
+| `GUMRUK_BYN_NO` | varchar | 30 | Customs declaration number |
+| `TASIYICI_BLCRKODU` | bigint |  | Number of the linked record (`CARI.BLKODU`) |
+| `GUMRUK_MUSAVIR_BLCRKODU` | bigint |  | Number of the linked record (`CARI.BLKODU`) |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLCRKODU` | [`CARI`](04-cari.md#cari) | matches BLKODU |
+| `TASIYICI_BLCRKODU` | [`CARI`](04-cari.md#cari) | matches BLKODU * |
+| `GUMRUK_MUSAVIR_BLCRKODU` | [`CARI`](04-cari.md#cari) | matches BLKODU * |
 
 ## ITHALAT_GIRIS
 
 Import receipts
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -76,12 +78,17 @@ Import receipts
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
 | `SUBE_KODU` | varchar | 30 | Branch code |
 | `DEPO_ADI` | varchar | 30 | Warehouse name |
+| `ITHALAT_BLKODU` | bigint |  | Number of the linked record (`ITHALAT.BLKODU`) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITHALAT_BLKODU` | [`ITHALAT`](#ithalat) | matches BLKODU * |
 
 ## ITHALAT_GIRIS_STOK
 
 Items of an import receipt
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -103,6 +110,10 @@ Items of an import receipt
 | `DVZ_TUTARI_SON` | double precision |  | Last amount (foreign currency) |
 | `DOVIZ_ALIS` | double precision |  | Buying rate at document time |
 | `DOVIZ_SATIS` | double precision |  | Selling rate at document time |
+| `KPB_EKMLY_FIYATI` | double precision |  | Additional cost price, main currency |
+| `KPB_EKMLY_TUTARI` | double precision |  | Additional cost amount, main currency |
+| `DVZ_EKMLY_FIYATI` | double precision |  | Additional cost price, foreign currency |
+| `DVZ_EKMLY_TUTARI` | double precision |  | Additional cost amount, foreign currency |
 
 **Related tables**
 
@@ -114,8 +125,6 @@ Items of an import receipt
 ## ITHALAT_GIRIS_MALIYET
 
 Additional costs of an import receipt
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -129,6 +138,9 @@ Additional costs of an import receipt
 | `DAGITIM_SEKLI` | smallint |  | Allocation method |
 | `DAGITIM_TUTARI` | double precision |  | Allocation amount |
 | `BLFORMULKODU` | bigint |  | Number of the linked record (`ENBOY_FORMUL_TANIM.BLKODU`) |
+| `TUM_URUNLERE_YANSIT` | smallint |  | Option to spread over all products |
+| `DAGITILAN_TUTAR` | double precision |  | Amount distributed |
+| `DAGITIM_BLFHKODLARI` | varchar | 500 | Invoice lines the amount was spread over |
 
 **Related tables**
 
@@ -141,8 +153,6 @@ Additional costs of an import receipt
 ## ITHALAT_GIRIS_SERINO
 
 Serial numbers of an import receipt
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -163,6 +173,8 @@ Serial numbers of an import receipt
 | `MIKTARI` | double precision |  | Quantity |
 | `SON_KULLANMA_TARIHI` | timestamp |  | Expiry date |
 | `URETIM_TARIHI` | timestamp |  | Production date |
+| `BLIHKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLIGKODU` | bigint |  | Number of the linked record; the target table is not certain |
 
 **Related tables**
 

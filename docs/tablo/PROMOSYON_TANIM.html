@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PROMOSYON_TANIM tablosu: Promosyon tanımları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox PROMOSYON_TANIM tablosu: Promosyon tanımları. 42 alanın Türkçe açıklaması ve tipi: BLKODU, TANIMI, DURUMU, BASLAMA_TARIHI, BITIS_TARIHI.">
+<meta name="description" content="Akınsoft Wolvox PROMOSYON_TANIM tablosu: Promosyon tanımları. 45 alanın Türkçe açıklaması ve tipi: BLKODU, TANIMI, DURUMU, BASLAMA_TARIHI, BITIS_TARIHI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/PROMOSYON_TANIM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/PROMOSYON_TANIM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/PROMOSYON_TANIM.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m2">Fiyat, İskonto ve Kampanya</a></nav>
 <h1><code>PROMOSYON_TANIM</code> tablosu</h1>
 <p>Promosyon tanımları. Akınsoft Wolvox veritabanında, Fiyat, İskonto ve Kampanya modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -63,9 +62,16 @@
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Son değişiklik zamanı</td><td>timestamp</td></tr>
 <tr><td><code>SIRA_NO</code></td><td>Sıra numarası</td><td>integer</td></tr>
 <tr><td><code>PROMOSYON_MAX_MIKTAR_2</code></td><td>İkinci birimle en çok promosyon miktarı</td><td>double precision</td></tr>
+<tr><td><code>CARI_BLKODU</code></td><td>Bağlı kaydın numarası (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>FARKLI_PROMOSYONLA_KULLANMA</code></td><td>Başka promosyonla birlikte kullanma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>IND_STOK_TIPI</code></td><td>İndirimdeki stok tipi</td><td>integer</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CARI_BLKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="PROMOSYON_TANIM_URUN.html"><code>PROMOSYON_TANIM_URUN</code></a>, <a href="PROMOSYON_TANIM_SATIS_SART.html"><code>PROMOSYON_TANIM_SATIS_SART</code></a></p>
+<p><a href="PROMOSYON_TANIM_URUN.html"><code>PROMOSYON_TANIM_URUN</code></a>, <a href="PROMOSYON_TANIM_SATIS_SART.html"><code>PROMOSYON_TANIM_SATIS_SART</code></a>, <a href="PROMOSYON_SATIS.html"><code>PROMOSYON_SATIS</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/03-fiyat.md#promosyon_tanim">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

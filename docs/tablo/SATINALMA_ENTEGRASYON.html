@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SATINALMA_ENTEGRASYON tablosu: Satınalma aktarım kayıtları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox SATINALMA_ENTEGRASYON tablosu: Satınalma aktarım kayıtları. 5 alanın Türkçe açıklaması ve tipi: BLKODU, BLMASKODU, MODUL_KODU, KAYDEDEN.">
+<meta name="description" content="Akınsoft Wolvox SATINALMA_ENTEGRASYON tablosu: Satınalma aktarım kayıtları. 7 alanın Türkçe açıklaması ve tipi: BLKODU, BLMASKODU, MODUL_KODU, KAYDEDEN.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SATINALMA_ENTEGRASYON.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SATINALMA_ENTEGRASYON.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SATINALMA_ENTEGRASYON.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m5">Fatura</a></nav>
 <h1><code>SATINALMA_ENTEGRASYON</code> tablosu</h1>
 <p>Satınalma aktarım kayıtları. Akınsoft Wolvox veritabanında, Fatura modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -26,6 +25,8 @@
 <tr><td><code>MODUL_KODU</code></td><td>Modül kodu</td><td>varchar (10)</td></tr>
 <tr><td><code>KAYDEDEN</code></td><td>Kaydı açan kullanıcı</td><td>varchar (20)</td></tr>
 <tr><td><code>SILINDI</code></td><td>Silindi mi? Raporda <code>SILINDI = 0</code> süzün</td><td>smallint</td></tr>
+<tr><td><code>BLSAKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLHRKODU</code></td><td>Bağlı hareket satırının numarası</td><td>bigint</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/06-fatura.md#satinalma_entegrasyon">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

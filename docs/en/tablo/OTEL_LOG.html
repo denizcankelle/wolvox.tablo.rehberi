@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_LOG table: Hotel transaction log | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table OTEL_LOG: Hotel transaction log. Descriptions and types of its 9 fields: BLKODU, KAYIT_TARIHI, ISLEM_YAPAN_KULLANICI, ISLEM_TURU, BILGI.">
+<meta name="description" content="Akınsoft Wolvox table OTEL_LOG: Hotel transaction log. Descriptions and types of its 13 fields: BLKODU, KAYIT_TARIHI, ISLEM_YAPAN_KULLANICI, ISLEM_TURU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_LOG.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_LOG.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_LOG.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m17">Hotel</a></nav>
 <h1><code>OTEL_LOG</code> table</h1>
 <p>Hotel transaction log. Part of the Hotel module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -30,6 +29,14 @@
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
 <tr><td><code>ODA_ADI</code></td><td>Room name</td><td>varchar (25)</td></tr>
 <tr><td><code>ESKI_ODA_ADI</code></td><td>Old room name *</td><td>varchar (25)</td></tr>
+<tr><td><code>PRIMARYKEY_VALUE</code></td><td>Primary key value of the record</td><td>bigint</td></tr>
+<tr><td><code>BLREZKODU</code></td><td>Number of the linked record (<code>OTEL_REZERVASYON.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>LOGTURU</code></td><td>Log type</td><td>smallint</td></tr>
+<tr><td><code>TRS_ACIKLAMASI</code></td><td>Transfer note</td><td>varchar (250)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLREZKODU</code></td><td><a href="OTEL_REZERVASYON.html"><code>OTEL_REZERVASYON</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/18-otel.md#otel_log">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

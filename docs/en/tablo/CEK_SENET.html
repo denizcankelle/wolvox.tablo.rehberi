@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CEK_SENET table: Cheques and promissory notes | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table CEK_SENET: Cheques and promissory notes. Descriptions and types of its 55 fields: BLKODU, EVRAK_TURU, EVRAK_DURUMU, BANKA_DURUMU.">
+<meta name="description" content="Akınsoft Wolvox table CEK_SENET: Cheques and promissory notes. Descriptions and types of its 61 fields: BLKODU, EVRAK_TURU, EVRAK_DURUMU, BANKA_DURUMU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CEK_SENET.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CEK_SENET.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CEK_SENET.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m10">Cheques, Notes and Currency</a></nav>
 <h1><code>CEK_SENET</code> table</h1>
 <p>Cheques and promissory notes. Part of the Cheques, Notes and Currency module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -76,11 +75,18 @@
 <tr><td><code>SOURCE_APP</code></td><td>Application that created the record</td><td>varchar (20)</td></tr>
 <tr><td><code>ODENEN_TUTAR</code></td><td>Paid amount</td><td>double precision</td></tr>
 <tr><td><code>KALAN_TUTAR</code></td><td>Remaining amount</td><td>double precision</td></tr>
+<tr><td><code>CIROBLCRKODU</code></td><td>Number of the linked record (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>HAVUZ_SISTEMI</code></td><td>Pool system option</td><td>smallint</td></tr>
+<tr><td><code>TEMINAT_SENET_DEVIR</code></td><td>Collateral note amount carried forward</td><td>double precision</td></tr>
+<tr><td><code>GM_PORTFOY_HSKODU</code></td><td>Portfolio ledger account code</td><td>varchar (30)</td></tr>
+<tr><td><code>ODENEN_TUTAR_DEVIR</code></td><td>Paid amount carried forward</td><td>double precision</td></tr>
+<tr><td><code>PROTESTO_MASRAFI_KPB</code></td><td>Protest fee, main currency</td><td>double precision</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLBNHSKODU</code></td><td><a href="BANKA_HESAP.html"><code>BANKA_HESAP</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>CIROBLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="KASAHR.html"><code>KASAHR</code></a>, <a href="CEK_SENET_DT.html"><code>CEK_SENET_DT</code></a></p>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ADISYON_MUTFAK_MESAJ table: Messages sent to the kitchen | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table ADISYON_MUTFAK_MESAJ: Messages sent to the kitchen. Descriptions and types of its 4 fields: BLKODU, BLFISKODU, TESLIMEDILDI, ZAMAN.">
+<meta name="description" content="Akınsoft Wolvox table ADISYON_MUTFAK_MESAJ: Messages sent to the kitchen. Descriptions and types of its 8 fields: BLKODU, BLFISKODU, TESLIMEDILDI, ZAMAN.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ADISYON_MUTFAK_MESAJ.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYON_MUTFAK_MESAJ.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ADISYON_MUTFAK_MESAJ.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m16">Restaurant</a></nav>
 <h1><code>ADISYON_MUTFAK_MESAJ</code> table</h1>
 <p>Messages sent to the kitchen. Part of the Restaurant module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -25,6 +24,10 @@
 <tr><td><code>BLFISKODU</code></td><td>Number of the linked record (<code>ADISYONFIS.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>TESLIMEDILDI</code></td><td>Has it been delivered?</td><td>smallint</td></tr>
 <tr><td><code>ZAMAN</code></td><td>Time</td><td>timestamp</td></tr>
+<tr><td><code>MUTFAKNO</code></td><td>Kitchen number</td><td>smallint</td></tr>
+<tr><td><code>KIME</code></td><td>Message recipient</td><td>varchar (50)</td></tr>
+<tr><td><code>BLFISHRKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLORJFISHRKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

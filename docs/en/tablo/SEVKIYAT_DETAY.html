@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SEVKIYAT_DETAY table: Lines of a shipment | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table SEVKIYAT_DETAY: Lines of a shipment. Descriptions and types of its 15 fields: BLKODU, BLMASKODU, BLCRKODU, TICARI_UNVANI, BLSTKODU.">
+<meta name="description" content="Akınsoft Wolvox table SEVKIYAT_DETAY: Lines of a shipment. Descriptions and types of its 18 fields: BLKODU, BLMASKODU, BLCRKODU, TICARI_UNVANI, BLSTKODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SEVKIYAT_DETAY.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SEVKIYAT_DETAY.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SEVKIYAT_DETAY.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m7">Delivery Notes and Shipping</a></nav>
 <h1><code>SEVKIYAT_DETAY</code> table</h1>
 <p>Lines of a shipment. Part of the Delivery Notes and Shipping module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -36,6 +35,9 @@
 <tr><td><code>BIRIMI</code></td><td>Unit</td><td>varchar (15)</td></tr>
 <tr><td><code>VARYANT_KODU</code></td><td>Variant code</td><td>varchar (50)</td></tr>
 <tr><td><code>VARYANT_ACIKLAMA</code></td><td>Variant description</td><td>varchar (200)</td></tr>
+<tr><td><code>BLMODULKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLMODULHRKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>YM_MIKTARI</code></td><td>Semi-finished quantity</td><td>double precision</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>IRSALIYE table: Delivery note headers | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table IRSALIYE: Delivery note headers. Descriptions and types of its 163 fields: BLKODU, IRSALIYE_DURUMU, BLCRKODU, CARIKODU, TICARI_UNVANI.">
+<meta name="description" content="Akınsoft Wolvox table IRSALIYE: Delivery note headers. Descriptions and types of its 177 fields: BLKODU, IRSALIYE_DURUMU, BLCRKODU, CARIKODU, TICARI_UNVANI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/IRSALIYE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/IRSALIYE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/IRSALIYE.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m7">Delivery Notes and Shipping</a></nav>
 <h1><code>IRSALIYE</code> table</h1>
 <p>Delivery note headers. Part of the Delivery Notes and Shipping module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -184,11 +183,27 @@
 <tr><td><code>HESAPLANAN_KDV_KPB</code></td><td>Calculated VAT (local currency)</td><td>double precision</td></tr>
 <tr><td><code>HESAPLANAN_KDV_DVZ</code></td><td>Calculated VAT (foreign currency)</td><td>double precision</td></tr>
 <tr><td><code>ENTEGRATOR</code></td><td>E-document service provider</td><td>smallint</td></tr>
+<tr><td><code>TRS_KAYNAK_PERSONEL</code></td><td>Employee handing over the transfer</td><td>varchar (40)</td></tr>
+<tr><td><code>TRS_HEDEF_PERSONEL</code></td><td>Employee receiving the transfer</td><td>varchar (40)</td></tr>
+<tr><td><code>SEVK_BLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>IRSALIYE_NO_ERP</code></td><td>Dispatch note number in the program</td><td>varchar (30)</td></tr>
+<tr><td><code>EIRSALIYE_MAPCODE</code></td><td>e-Dispatch mapping code</td><td>varchar (30)</td></tr>
+<tr><td><code>EIRSALIYE_SABLONKODU</code></td><td>e-Dispatch template code</td><td>varchar (20)</td></tr>
+<tr><td><code>EIRSALIYE_TFIRMA_VKN</code></td><td>Tax number of the carrier</td><td>varchar (11)</td></tr>
+<tr><td><code>EIRSALIYE_TFIRMA_TICARI_UNVANI</code></td><td>Trade name of the carrier</td><td>varchar (250)</td></tr>
+<tr><td><code>EIRSALIYE_MAILGOND</code></td><td>Status of sending the e-Dispatch by email</td><td>smallint</td></tr>
+<tr><td><code>VIRMAN_BLCRKODU</code></td><td>Number of the linked record (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLSAYACKODU</code></td><td>Number of the linked record (<code>FATURAFISSAYAC.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>OZELALANTANIM_10</code></td><td>Custom field 10 *</td><td>varchar (200)</td></tr>
+<tr><td><code>OTO_EIRSALIYE_GONDERIMI</code></td><td>Option to send the e-Dispatch automatically</td><td>smallint</td></tr>
+<tr><td><code>EIRSALIYE_IDIS_SEVKIYATNO</code></td><td>IDIS shipment number on the e-Dispatch</td><td>varchar (10)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLFIRSATKODU</code></td><td><a href="FIRSAT.html"><code>FIRSAT</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>VIRMAN_BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLSAYACKODU</code></td><td><a href="FATURAFISSAYAC.html"><code>FATURAFISSAYAC</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="IRSALIYEHR.html"><code>IRSALIYEHR</code></a>, <a href="IRSALIYE_KDV.html"><code>IRSALIYE_KDV</code></a>, <a href="IRSALIYE_KUR.html"><code>IRSALIYE_KUR</code></a>, <a href="IRSALIYE_SERINO.html"><code>IRSALIYE_SERINO</code></a>, <a href="IRSALIYE_DISMODUL.html"><code>IRSALIYE_DISMODUL</code></a>, <a href="SEVKIYAT_DETAY.html"><code>SEVKIYAT_DETAY</code></a>, <a href="MRP_EMIRLERI_FASON_GIDEN.html"><code>MRP_EMIRLERI_FASON_GIDEN</code></a></p>

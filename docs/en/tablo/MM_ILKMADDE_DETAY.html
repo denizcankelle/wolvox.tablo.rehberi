@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MM_ILKMADDE_DETAY table: Lines of a raw material slip | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table MM_ILKMADDE_DETAY: Lines of a raw material slip. Descriptions and types of its 21 fields: BLKODU, BLSTKODU, STOKKODU, STOK_ADI.">
+<meta name="description" content="Akınsoft Wolvox table MM_ILKMADDE_DETAY: Lines of a raw material slip. Descriptions and types of its 26 fields: BLKODU, BLSTKODU, STOKKODU, STOK_ADI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MM_ILKMADDE_DETAY.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MM_ILKMADDE_DETAY.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MM_ILKMADDE_DETAY.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m12">Cost Accounting</a></nav>
 <h1><code>MM_ILKMADDE_DETAY</code> table</h1>
 <p>Lines of a raw material slip. Part of the Cost Accounting module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -42,6 +41,11 @@
 <tr><td><code>MALIYET_TIPI</code></td><td>Cost type</td><td>smallint</td></tr>
 <tr><td><code>MALIYET_EK</code></td><td>Additional cost</td><td>smallint</td></tr>
 <tr><td><code>MALIYET_TUTARI</code></td><td>Cost amount</td><td>double precision</td></tr>
+<tr><td><code>BLIMKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLURTKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLURTDTKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLPARENTKODU</code></td><td>Number of the parent record</td><td>bigint</td></tr>
+<tr><td><code>SERILOT_MALIYET_ESLESTIR</code></td><td>Option to match cost by serial or lot</td><td>smallint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

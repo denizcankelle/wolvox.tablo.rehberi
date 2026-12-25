@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ADISYONHAREKET table: Item lines of a restaurant bill | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table ADISYONHAREKET: Item lines of a restaurant bill. Descriptions and types of its 31 fields: BLKODU, BLFISKODU, BLSTKODU, STOKKODU.">
+<meta name="description" content="Akınsoft Wolvox table ADISYONHAREKET: Item lines of a restaurant bill. Descriptions and types of its 61 fields: BLKODU, BLFISKODU, BLSTKODU, STOKKODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ADISYONHAREKET.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYONHAREKET.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ADISYONHAREKET.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m16">Restaurant</a></nav>
 <h1><code>ADISYONHAREKET</code> table</h1>
 <p>Item lines of a restaurant bill. Part of the Restaurant module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -52,12 +51,44 @@
 <tr><td><code>GRUP_ADI_ALT</code></td><td>Lower group name</td><td>varchar (35)</td></tr>
 <tr><td><code>SURE_MIKTARI</code></td><td>Duration quantity</td><td>integer</td></tr>
 <tr><td><code>SURE_ACILIS_TOPLAM</code></td><td>Duration opening total</td><td>double precision</td></tr>
+<tr><td><code>ACIKLAMAHRKODU</code></td><td>Meaning not known</td><td>bigint</td></tr>
+<tr><td><code>TEMELFIYAT</code></td><td>Base price</td><td>double precision</td></tr>
+<tr><td><code>ACIKLAMABLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>YAZDIRILAN_MIKTAR</code></td><td>Printed quantity</td><td>double precision</td></tr>
+<tr><td><code>SUREBASLAMATARIHI</code></td><td>Start time of the duration</td><td>timestamp</td></tr>
+<tr><td><code>SUREBITISTARIHI</code></td><td>End time of the duration</td><td>timestamp</td></tr>
+<tr><td><code>BLONODEMEKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLMUTFAKPRINTKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>IKRAMDURUM</code></td><td>Complimentary status</td><td>smallint</td></tr>
+<tr><td><code>IKRAMFIYAT</code></td><td>Complimentary price</td><td>double precision</td></tr>
+<tr><td><code>IPTALEDEN</code></td><td>Who cancelled it</td><td>varchar (101)</td></tr>
+<tr><td><code>IPTALZAMAN</code></td><td>Cancellation time</td><td>timestamp</td></tr>
+<tr><td><code>TESLIMZAMAN</code></td><td>Delivery time</td><td>timestamp</td></tr>
+<tr><td><code>SERVISSURESI</code></td><td>Service time</td><td>integer</td></tr>
+<tr><td><code>TESLIMGECENSURE</code></td><td>Time until delivery</td><td>integer</td></tr>
+<tr><td><code>ACIKLAMAHRKODU2</code></td><td>Meaning not known</td><td>bigint</td></tr>
+<tr><td><code>BLGARSONKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLPRINTHRKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>URUNADI_YD</code></td><td>Product name in a foreign language</td><td>varchar (250)</td></tr>
+<tr><td><code>MARSZAMAN</code></td><td>Time the kitchen was told to start</td><td>timestamp</td></tr>
+<tr><td><code>PRINTSESSIONID</code></td><td>Meaning not known</td><td>bigint</td></tr>
+<tr><td><code>HRTIPI</code></td><td>Movement type</td><td>smallint</td></tr>
+<tr><td><code>MIKTARGIRISIPASIF</code></td><td>Option to turn off quantity entry</td><td>smallint</td></tr>
+<tr><td><code>KDV_ISTISNA_KODU</code></td><td>VAT exemption code</td><td>varchar (6)</td></tr>
+<tr><td><code>EKSTRAMI</code></td><td>Extra option</td><td>smallint</td></tr>
+<tr><td><code>INDIRIMACIKLAMA</code></td><td>Discount note</td><td>varchar (400)</td></tr>
+<tr><td><code>MASAAKTARIM</code></td><td>Table transfer status</td><td>smallint</td></tr>
+<tr><td><code>IKRAMTARIHI</code></td><td>Time it was made complimentary</td><td>timestamp</td></tr>
+<tr><td><code>SRVROBOT_MIKTARI</code></td><td>Quantity given to the service robot</td><td>double precision</td></tr>
+<tr><td><code>HH_INDIRIMORANI</code></td><td>Happy hour discount rate</td><td>double precision</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLFISKODU</code></td><td><a href="ADISYONFIS.html"><code>ADISYONFIS</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="ADISYONODEMEHR.html"><code>ADISYONODEMEHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/17-restoran.md#adisyonhareket">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

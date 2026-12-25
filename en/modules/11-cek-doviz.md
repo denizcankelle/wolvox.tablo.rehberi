@@ -16,8 +16,6 @@
 
 Cheques and promissory notes
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -79,6 +77,12 @@ Cheques and promissory notes
 | `SOURCE_APP` | varchar | 20 | Application that created the record |
 | `ODENEN_TUTAR` | double precision |  | Paid amount |
 | `KALAN_TUTAR` | double precision |  | Remaining amount |
+| `CIROBLCRKODU` | bigint |  | Number of the linked record (`CARI.BLKODU`) |
+| `HAVUZ_SISTEMI` | smallint |  | Pool system option |
+| `TEMINAT_SENET_DEVIR` | double precision |  | Collateral note amount carried forward |
+| `GM_PORTFOY_HSKODU` | varchar | 30 | Portfolio ledger account code |
+| `ODENEN_TUTAR_DEVIR` | double precision |  | Paid amount carried forward |
+| `PROTESTO_MASRAFI_KPB` | double precision |  | Protest fee, main currency |
 
 **Related tables**
 
@@ -86,12 +90,11 @@ Cheques and promissory notes
 |---|---|---|
 | `BLBNHSKODU` | [`BANKA_HESAP`](10-kasa-banka.md#banka_hesap) | matches BLKODU |
 | `BLCRKODU` | [`CARI`](04-cari.md#cari) | matches BLKODU |
+| `CIROBLCRKODU` | [`CARI`](04-cari.md#cari) | matches BLKODU * |
 
 ## CEK_SENET_DT
 
 Movements of cheques and notes
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -120,6 +123,7 @@ Movements of cheques and notes
 | `ODEME_TUTARI` | double precision |  | Payment amount |
 | `ODEME_KAYNAK` | varchar | 50 | Source of the payment |
 | `BAG_NO2` | varchar | 30 | Link number (ties records of the same transaction) 2 |
+| `ODEME_KPB_KARSILIGI` | double precision |  | Payment equivalent in the main currency |
 
 **Related tables**
 
@@ -162,8 +166,6 @@ Cheque and note payrolls
 
 General ledger links of cheques and notes
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -172,12 +174,20 @@ General ledger links of cheques and notes
 |---|---|---|---|
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `SUBE_KODU` | varchar | 30 | Branch code |
+| `MC_PORTFOY` | varchar | 30 | Account for customer cheques in portfolio |
+| `MS_PORTFOY` | varchar | 30 | Account for customer notes in portfolio |
+| `MC_TAKAS` | varchar | 30 | Account for customer cheques in clearing |
+| `MS_TAKAS` | varchar | 30 | Account for customer notes in clearing |
+| `MC_TEMINAT` | varchar | 30 | Account for customer cheques given as collateral |
+| `MS_TEMINAT` | varchar | 30 | Account for customer notes given as collateral |
+| `KS_ODENMEDI` | varchar | 30 | Account for own unpaid notes |
+| `KS_TEMINAT` | varchar | 30 | Account for own notes given as collateral |
+| `KC_ODENMEDI` | varchar | 30 | Account for own unpaid cheques |
+| `MC_BANKAKREDI` | varchar | 30 | Account for customer cheques in a bank loan |
 
 ## DOVIZ
 
 Currencies and rates
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -198,6 +208,10 @@ Currencies and rates
 | `KAYDEDEN` | varchar | 20 | User who created the record |
 | `DEGISTIREN` | varchar | 20 | User who last changed the record |
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
+| `GUNLUK_KUR_UYARISI` | smallint |  | Daily exchange rate alert option |
+| `KUR_HASSASIYETI` | integer |  | Decimal precision of the rate |
+| `KUCUK_BIRIMI` | varchar | 25 | Minor currency unit |
+| `KUCUK_SIMGESI` | varchar | 4 | Symbol of the minor currency unit |
 
 ## DOVIZ_HAREKET
 
@@ -226,8 +240,6 @@ Currency movements
 
 Exchange office transactions
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -248,6 +260,13 @@ Exchange office transactions
 | `DEGISTIREN` | varchar | 20 | User who last changed the record |
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
 | `SUBE_KODU` | varchar | 30 | Branch code |
+| `CIKAN_KASA` | varchar | 20 | Cash box paid out from |
+| `GIREN_KASA` | varchar | 20 | Cash box paid into |
+| `ALINACAK_TUTAR` | double precision |  | Amount to receive |
+| `ALINAN_TUTAR` | double precision |  | Amount received |
+| `PARA_USTU` | double precision |  | Change given |
+| `BLKHKODU1` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLKHKODU2` | bigint |  | Number of the linked record; the target table is not certain |
 
 **Related tables**
 

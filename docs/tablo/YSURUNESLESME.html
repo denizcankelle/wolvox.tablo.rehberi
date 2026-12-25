@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>YSURUNESLESME tablosu: Yemek sitesi ürün eşleştirmeleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox YSURUNESLESME tablosu: Yemek sitesi ürün eşleştirmeleri. 6 alanın Türkçe açıklaması ve tipi: BLKODU, MENU, BLSTKODU, STOK_BIRIMI2.">
+<meta name="description" content="Akınsoft Wolvox YSURUNESLESME tablosu: Yemek sitesi ürün eşleştirmeleri. 13 alanın Türkçe açıklaması ve tipi: BLKODU, MENU, BLSTKODU, STOK_BIRIMI2.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/YSURUNESLESME.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/YSURUNESLESME.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/YSURUNESLESME.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m16">Restoran (Adisyon)</a></nav>
 <h1><code>YSURUNESLESME</code> tablosu</h1>
 <p>Yemek sitesi ürün eşleştirmeleri. Akınsoft Wolvox veritabanında, Restoran (Adisyon) modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -27,6 +26,13 @@
 <tr><td><code>STOK_BIRIMI2</code></td><td>Stok ikinci birim</td><td>varchar (15)</td></tr>
 <tr><td><code>BIRIM_ISLEM</code></td><td>Birim işlemi</td><td>smallint</td></tr>
 <tr><td><code>BIRIM_KATSAYI</code></td><td>Birim katsayısı</td><td>double precision</td></tr>
+<tr><td><code>REMOTEID</code></td><td>Uzak sistemdeki kimlik</td><td>varchar (50)</td></tr>
+<tr><td><code>YSGUID</code></td><td>Yemeksepeti kimliği</td><td>varchar (40)</td></tr>
+<tr><td><code>YSGUID2</code></td><td>İkinci Yemeksepeti kimliği</td><td>varchar (40)</td></tr>
+<tr><td><code>YSGUID3</code></td><td>Üçüncü Yemeksepeti kimliği</td><td>varchar (40)</td></tr>
+<tr><td><code>URUN_ERPTIPI</code></td><td>Ürünün programdaki tipi</td><td>smallint</td></tr>
+<tr><td><code>DETAY_BLKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>DETAY_ACKBLKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

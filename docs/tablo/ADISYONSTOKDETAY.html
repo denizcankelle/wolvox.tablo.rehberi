@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ADISYONSTOKDETAY tablosu: Restoran ürünlerinin ayrıntıları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox ADISYONSTOKDETAY tablosu: Restoran ürünlerinin ayrıntıları. 12 alanın Türkçe açıklaması ve tipi: BLKODU, BLSTKODU, CINSI, FIYATI, MIKTAR.">
+<meta name="description" content="Akınsoft Wolvox ADISYONSTOKDETAY tablosu: Restoran ürünlerinin ayrıntıları. 23 alanın Türkçe açıklaması ve tipi: BLKODU, BLSTKODU, CINSI, FIYATI, MIKTAR.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYONSTOKDETAY.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYONSTOKDETAY.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ADISYONSTOKDETAY.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m16">Restoran (Adisyon)</a></nav>
 <h1><code>ADISYONSTOKDETAY</code> tablosu</h1>
 <p>Restoran ürünlerinin ayrıntıları. Akınsoft Wolvox veritabanında, Restoran (Adisyon) modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -33,10 +32,23 @@
 <tr><td><code>URUN_BIRIMI</code></td><td>Ürün birimi</td><td>varchar (15)</td></tr>
 <tr><td><code>GRUP_MIKTARI</code></td><td>Grup miktarı</td><td>double precision</td></tr>
 <tr><td><code>OFFLINE_GUID</code></td><td>Çevrimdışı eşitleme kimliği</td><td>varchar (40)</td></tr>
+<tr><td><code>BLSTKODU2</code></td><td>Bağlı kaydın numarası (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>OTOMATIK</code></td><td>Otomatik seçeneği</td><td>smallint</td></tr>
+<tr><td><code>DONUSUM</code></td><td>Dönüşüm</td><td>smallint</td></tr>
+<tr><td><code>DUSULECEKMIKTAR</code></td><td>Düşülecek miktar</td><td>double precision</td></tr>
+<tr><td><code>DUSULECEKBIRIM</code></td><td>Düşülecek birim</td><td>varchar (15)</td></tr>
+<tr><td><code>EKLERKENSOR</code></td><td>Eklerken sorma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>MENUBLSTKODU</code></td><td>Bağlı kaydın numarası (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>AYNIDEPOYUKULLAN</code></td><td>Aynı depoyu kullanma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>MIKTARGIRISIPASIF</code></td><td>Miktar girişini kapatma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>TABLETMENUDEGOSTERME</code></td><td>Tablet menüde göstermeme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>GRUPLAMA</code></td><td>Gruplama</td><td>varchar (50)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLSTKODU2</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>MENUBLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/17-restoran.md#adisyonstokdetay">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

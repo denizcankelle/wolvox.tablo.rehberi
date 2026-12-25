@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>GUNSONUHR table: Lines of an end-of-day closing | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table GUNSONUHR: Lines of an end-of-day closing. Descriptions and types of its 8 fields: BLKODU, BASLANGIC, BITIS, OFFLINE_DURUM.">
+<meta name="description" content="Akınsoft Wolvox table GUNSONUHR: Lines of an end-of-day closing. Descriptions and types of its 11 fields: BLKODU, BASLANGIC, BITIS, OFFLINE_DURUM.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/GUNSONUHR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/GUNSONUHR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/GUNSONUHR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m15">Retail and Quick Sales</a></nav>
 <h1><code>GUNSONUHR</code> table</h1>
 <p>Lines of an end-of-day closing. Part of the Retail and Quick Sales module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -29,6 +28,9 @@
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
 <tr><td><code>KAYDEDEN</code></td><td>User who created the record</td><td>varchar (20)</td></tr>
 <tr><td><code>NET_TOPLAM</code></td><td>Net total</td><td>double precision</td></tr>
+<tr><td><code>HESAPZAMANI</code></td><td>Account time</td><td>timestamp</td></tr>
+<tr><td><code>GUNSONUTIPI</code></td><td>End of day type</td><td>smallint</td></tr>
+<tr><td><code>BLGRKODU</code></td><td>Number of the linked group record</td><td>bigint</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/16-perakende.md#gunsonuhr">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

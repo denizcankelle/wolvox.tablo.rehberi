@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SERVIS tablosu: Servis fişleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox SERVIS tablosu: Servis fişleri. 109 alanın Türkçe açıklaması ve tipi: BLKODU, SERVIS_DURUMU, BLCRKODU, CARIKODU, TICARI_UNVANI, ADI_SOYADI.">
+<meta name="description" content="Akınsoft Wolvox SERVIS tablosu: Servis fişleri. 127 alanın Türkçe açıklaması ve tipi: BLKODU, SERVIS_DURUMU, BLCRKODU, CARIKODU, TICARI_UNVANI, ADI_SOYADI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SERVIS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SERVIS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SERVIS.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m14">Teknik Servis</a></nav>
 <h1><code>SERVIS</code> tablosu</h1>
 <p>Servis fişleri. Akınsoft Wolvox veritabanında, Teknik Servis modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -130,6 +129,24 @@
 <tr><td><code>ADRES_TANIMI</code></td><td>Adres tanımı</td><td>varchar (30)</td></tr>
 <tr><td><code>MUSTERI_ARIZA_NOTU</code></td><td>Müşterinin bildirdiği arıza notu</td><td>blob</td></tr>
 <tr><td><code>ACIKLAMA_2</code></td><td>Açıklama 2</td><td>blob</td></tr>
+<tr><td><code>TOPLAM_PARCA_KPB</code></td><td>Parça toplamı, ana para birimi</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_PARCA_DVZ</code></td><td>Parça toplamı, döviz</td><td>double precision</td></tr>
+<tr><td><code>MUHASEBE_FISTARIHI</code></td><td>Muhasebe fişinin tarihi</td><td>timestamp</td></tr>
+<tr><td><code>EK_PARCALAR</code></td><td>Ek parçalar</td><td>blob</td></tr>
+<tr><td><code>TOPLAM_YPLISLEM_KPB</code></td><td>Yapılan işlemlerin toplamı, ana para birimi</td><td>double precision</td></tr>
+<tr><td><code>RANDEVU_DURUMU</code></td><td>Randevu durumu</td><td>smallint</td></tr>
+<tr><td><code>DIS_BLCRKODU</code></td><td>Bağlı kaydın numarası (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>DIS_CARIKODU</code></td><td>Dış servisin cari kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>DIS_TICARI_UNVANI</code></td><td>Dış servisin ticari unvanı</td><td>varchar (250)</td></tr>
+<tr><td><code>DIS_ADI_SOYADI</code></td><td>Dış servisteki kişinin adı soyadı</td><td>varchar (40)</td></tr>
+<tr><td><code>DIS_GIDIS_TARIHI</code></td><td>Dış servise gidiş tarihi</td><td>timestamp</td></tr>
+<tr><td><code>DIS_DONUS_TARIHI</code></td><td>Dış servisten dönüş tarihi</td><td>timestamp</td></tr>
+<tr><td><code>DIS_ACIKLAMA</code></td><td>Dış servis açıklaması</td><td>varchar (500)</td></tr>
+<tr><td><code>BLSOZKODU</code></td><td>Bağlı kaydın numarası (<code>SERVIS_SOZLESME.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>TOPLAM_DISSRV_1_KPB</code></td><td>1. dış servis toplamı, ana para birimi</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_DISSRV_2_KPB</code></td><td>2. dış servis toplamı, ana para birimi</td><td>double precision</td></tr>
+<tr><td><code>TOPLAM_DISSRV_FARK_KPB</code></td><td>Dış servis toplam farkı, ana para birimi</td><td>double precision</td></tr>
+<tr><td><code>OZELALANTANIM_2</code></td><td>2. özel alan *</td><td>varchar (30)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
@@ -137,9 +154,11 @@
 <tr><td><code>BLSERVISARACKODU</code></td><td><a href="SERVIS_ARAC.html"><code>SERVIS_ARAC</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLFIRSATKODU</code></td><td><a href="FIRSAT.html"><code>FIRSAT</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLKAMPANYAKODU</code></td><td><a href="KAMPANYA.html"><code>KAMPANYA</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>DIS_BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLSOZKODU</code></td><td><a href="SERVIS_SOZLESME.html"><code>SERVIS_SOZLESME</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="SERVISHR.html"><code>SERVISHR</code></a>, <a href="SERVIS_FIS_ISLEMLERI.html"><code>SERVIS_FIS_ISLEMLERI</code></a>, <a href="SERVIS_FIS_PERSONEL.html"><code>SERVIS_FIS_PERSONEL</code></a>, <a href="SERVIS_DISSRV.html"><code>SERVIS_DISSRV</code></a>, <a href="SERVIS_KDV.html"><code>SERVIS_KDV</code></a>, <a href="SERVIS_KUR.html"><code>SERVIS_KUR</code></a>, <a href="SERVIS_SERINO.html"><code>SERVIS_SERINO</code></a></p>
+<p><a href="SERVISHR.html"><code>SERVISHR</code></a>, <a href="SERVIS_FIS_ISLEMLERI.html"><code>SERVIS_FIS_ISLEMLERI</code></a>, <a href="SERVIS_FIS_PERSONEL.html"><code>SERVIS_FIS_PERSONEL</code></a>, <a href="SERVIS_DISSRV.html"><code>SERVIS_DISSRV</code></a>, <a href="SERVIS_DISMODUL.html"><code>SERVIS_DISMODUL</code></a>, <a href="SERVIS_KDV.html"><code>SERVIS_KDV</code></a>, <a href="SERVIS_KUR.html"><code>SERVIS_KUR</code></a>, <a href="SERVIS_SERINO.html"><code>SERVIS_SERINO</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/15-servis.md#servis">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

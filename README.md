@@ -2,7 +2,7 @@
 
 # Akınsoft Wolvox Tablo Rehberi
 
-Akınsoft Wolvox ERP 8 ve 9 veritabanı (Firebird veya SQL Server) için modüllere ayrılmış Türkçe başvuru kaynağı. 374 tablo ve 5.218 alan; tipleri, açıklamaları, kodları ve ilişkileriyle burada.
+Akınsoft Wolvox ERP 8 ve 9 veritabanı (Firebird veya SQL Server) için modüllere ayrılmış Türkçe başvuru kaynağı. 389 tablo ve 7.166 alan; tipleri, açıklamaları, kodları ve ilişkileriyle burada.
 
 > **Not:** Açıklamalar yapay zekâ yardımıyla hazırlanmıştır. Bu proje resmî doküman değildir ve hata içerebilir. Alan açıklamalarının çoğu alan adından çıkarıldı. Kullanmadan önce kendi veritabanınızda kontrol edin.
 
@@ -23,14 +23,14 @@ Akınsoft Wolvox ERP 8 ve 9 veritabanı (Firebird veya SQL Server) için modüll
 | [Sipariş ve Teklif](moduller/09-siparis.md) | 15 |
 | [Kasa ve Banka](moduller/10-kasa-banka.md) | 22 |
 | [Çek, Senet ve Döviz](moduller/11-cek-doviz.md) | 7 |
-| [Üretim (MRP)](moduller/12-uretim.md) | 40 |
+| [Üretim (MRP)](moduller/12-uretim.md) | 41 |
 | [Maliyet Muhasebesi](moduller/13-maliyet.md) | 14 |
 | [İthalat](moduller/14-ithalat.md) | 5 |
 | [Teknik Servis](moduller/15-servis.md) | 16 |
 | [Perakende ve Hızlı Satış](moduller/16-perakende.md) | 17 |
-| [Restoran (Adisyon)](moduller/17-restoran.md) | 29 |
-| [Otel](moduller/18-otel.md) | 57 |
-| [Sistem ve Ayarlar](moduller/19-sistem.md) | 17 |
+| [Restoran (Adisyon)](moduller/17-restoran.md) | 30 |
+| [Otel](moduller/18-otel.md) | 66 |
+| [Sistem ve Ayarlar](moduller/19-sistem.md) | 21 |
 
 ## Diğer dosyalar
 
@@ -48,14 +48,14 @@ Claude gibi yapay zekâ araçları tablo ve alan adlarını doğrudan bu rehberd
 
 ## Okuma notları
 
-- **İşaretler:** `*` tek kaynakta görülen tablo veya alandır; kendi kurulumunuzda kontrol edin. İşaretsiz tablolar en az iki ayrı kaynakta geçer. İlişkilerde `*`, bağın tablo adından çıkarıldığını gösterir.
+- **İşaretler:** `*` tek kaynakta görülen tablo veya alandır; kendi kurulumunuzda kontrol edin. İşaretsiz tablolar en az iki ayrı kaynakta geçer. İlişkilerde `*`, bağın tablo veya alan adından çıkarıldığını gösterir. "Açıklaması bilinmiyor" yazan alanların adı kaynaklarda geçer, anlamı belirsizdir.
 - **Tipler** Firebird tipleridir. SQL Server kurulumunda karşılıkları kullanılır (`timestamp` yerine `datetime` gibi).
 - **Alınmayanlar:** geçici tablolar (`PTMP_` ile başlayanlar), otel ayar tabloları ve anlamı adından anlaşılmayan alanlar.
 - Örnek sorgular yalnızca okuma yapar.
 
 ## Nasıl hazırlandı?
 
-Tablo, alan ve tip adları bir demo veritabanının herkese açık alan listesinden okundu, ayrı bir Wolvox kurulumunu anlatan MIT lisanslı iki depoyla karşılaştırıldı. Adlar ayrıca bir Wolvox 9 kurulumunun sütun listesiyle karşılaştırıldı. 373 tablo en az iki kaynakta geçiyor. Açıklamalar bu rehber için yazıldı. Hazır raporlar gerçek bir Wolvox veritabanında değil, uydurma veriyle DuckDB üzerinde çalıştırıldı ve sonuçlar elle hesaplanan değerlerle karşılaştırıldı.
+Tablo, alan ve tip adları bir demo veritabanının herkese açık alan listesinden okundu, ayrı bir Wolvox kurulumunu anlatan MIT lisanslı iki depoyla karşılaştırıldı. Adlar ayrıca bir Wolvox 9 kurulumunun sütun listesiyle karşılaştırıldı. 386 tablo en az iki kaynakta geçiyor. Açıklamalar bu rehber için yazıldı. Hazır raporlar gerçek bir Wolvox veritabanında değil, uydurma veriyle DuckDB üzerinde çalıştırıldı ve sonuçlar elle hesaplanan değerlerle karşılaştırıldı.
 
 ## Kaynaklar
 
@@ -63,7 +63,7 @@ Tablo, alan ve tip adları bir demo veritabanının herkese açık alan listesin
 - [Ozcelik-Anil/akinsofterp](https://github.com/Ozcelik-Anil/akinsofterp), MIT: ana tablolar, ad kuralları ve kodlar
 - [Birikim Teknoloji: fiyat listesine göre satış raporu](http://www.birikimteknoloji.com/index.php/kurumsal/ak%C4%B1nsoft-wolvox-efaturadestek-ear%C5%9Fiv-destek-eirsaliye-destek/110-wolvox-erp-program%C4%B1-fiyat-listesine-g%C3%B6re-sat%C4%B1%C5%9F-raporu.html): fiyat listesi tablolarının adları
 
-Lisansı belirtilmemiş, herkese açık bir demo veritabanı incelemesinden yalnızca tablo, alan ve tip adları alındı. Lisansı belirtilmemiş, herkese açık bir Wolvox 9 fatura entegrasyonu projesinde ise yalnızca adların varlığına bakıldı; veri veya kod alınmadı. Akınsoft'un belgelerinden metin kopyalanmadı.
+Lisansı belirtilmemiş, herkese açık bir demo veritabanı incelemesinden yalnızca tablo, alan ve tip adları alındı. Lisansı belirtilmemiş, herkese açık bir Wolvox 9 fatura entegrasyonu projesinde ise yalnızca tablo, alan ve tip adlarına bakıldı; veri veya kod alınmadı. Akınsoft'un belgelerinden metin kopyalanmadı.
 
 ## Katkı
 

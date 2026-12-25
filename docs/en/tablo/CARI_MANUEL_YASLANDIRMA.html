@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CARI_MANUEL_YASLANDIRMA table: Manual matching of debits and credits | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table CARI_MANUEL_YASLANDIRMA: Manual matching of debits and credits. Descriptions and types of its 4 fields: BLKODU, BLCRKODU, TUTAR.">
+<meta name="description" content="Akınsoft Wolvox table CARI_MANUEL_YASLANDIRMA: Manual matching of debits and credits. Descriptions and types of its 7 fields: BLKODU, BLCRKODU, TUTAR.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CARI_MANUEL_YASLANDIRMA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CARI_MANUEL_YASLANDIRMA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CARI_MANUEL_YASLANDIRMA.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m3">Customers and Vendors</a></nav>
 <h1><code>CARI_MANUEL_YASLANDIRMA</code> table</h1>
 <p>Manual matching of debits and credits. Part of the Customers and Vendors module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -25,10 +24,15 @@
 <tr><td><code>BLCRKODU</code></td><td>Number of the linked record (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>TUTAR</code></td><td>Amount</td><td>double precision</td></tr>
 <tr><td><code>KAYDEDEN</code></td><td>User who created the record</td><td>varchar (20)</td></tr>
+<tr><td><code>BLBRCKODU</code></td><td>Number of the linked record (<code>CARIHR.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLALCKODU</code></td><td>Number of the linked record (<code>CARIHR.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>KAPATMA_TARIHI</code></td><td>Closing date</td><td>timestamp</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLBRCKODU</code></td><td><a href="CARIHR.html"><code>CARIHR</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLALCKODU</code></td><td><a href="CARIHR.html"><code>CARIHR</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/04-cari.md#cari_manuel_yaslandirma">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

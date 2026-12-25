@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MRP_HAMMADDE_GIRIS tablosu: Üretime ham madde girişleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox MRP_HAMMADDE_GIRIS tablosu: Üretime ham madde girişleri. 9 alanın Türkçe açıklaması ve tipi: BLKODU, KONTROL_TARIHI, KONTROL_NO, BLSTKODU.">
+<meta name="description" content="Akınsoft Wolvox MRP_HAMMADDE_GIRIS tablosu: Üretime ham madde girişleri. 16 alanın Türkçe açıklaması ve tipi: BLKODU, KONTROL_TARIHI, KONTROL_NO, BLSTKODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_HAMMADDE_GIRIS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_HAMMADDE_GIRIS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_HAMMADDE_GIRIS.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m11">Üretim (MRP)</a></nav>
 <h1><code>MRP_HAMMADDE_GIRIS</code> tablosu</h1>
 <p>Üretime ham madde girişleri. Akınsoft Wolvox veritabanında, Üretim (MRP) modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -30,10 +29,18 @@
 <tr><td><code>MIKTAR_SIPARIS</code></td><td>Sipariş miktarı</td><td>double precision</td></tr>
 <tr><td><code>ONAY_DURUMU</code></td><td>Onay durumu</td><td>smallint</td></tr>
 <tr><td><code>ACIKLAMA</code></td><td>Açıklama</td><td>varchar (200)</td></tr>
+<tr><td><code>KONTROL_EDEN_PERS</code></td><td>Kontrol eden personel</td><td>varchar (30)</td></tr>
+<tr><td><code>TED_BLCRKODU</code></td><td>Bağlı kaydın numarası (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>MIKTAR_GELEN</code></td><td>Gelen miktar</td><td>double precision</td></tr>
+<tr><td><code>MIKTAR_OLCUM</code></td><td>Ölçülen miktar</td><td>double precision</td></tr>
+<tr><td><code>MIKTAR_MAXRED</code></td><td>En fazla ret miktarı</td><td>double precision</td></tr>
+<tr><td><code>MIKTAR_ONAYLANMAYAN</code></td><td>Onaylanmayan miktar</td><td>double precision</td></tr>
+<tr><td><code>MIKTAR_ONAYLANAN</code></td><td>Onaylanan miktar</td><td>double precision</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>TED_BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/12-uretim.md#mrp_hammadde_giris">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

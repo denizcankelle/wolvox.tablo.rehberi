@@ -4,19 +4,17 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`CEK_SENET`](#cek_senet) | Çek ve senetler | 55 |
-| [`CEK_SENET_DT`](#cek_senet_dt) | Çek ve senet hareketleri | 21 |
+| [`CEK_SENET`](#cek_senet) | Çek ve senetler | 61 |
+| [`CEK_SENET_DT`](#cek_senet_dt) | Çek ve senet hareketleri | 22 |
 | [`CEK_SENET_BORDRO`](#cek_senet_bordro) | Çek ve senet bordroları | 13 |
-| [`GM_CEKSENET`](#gm_ceksenet) | Çek ve senet muhasebe bağlantıları | 2 |
-| [`DOVIZ`](#doviz) | Döviz tanımları ve kurlar | 13 |
+| [`GM_CEKSENET`](#gm_ceksenet) | Çek ve senet muhasebe bağlantıları | 12 |
+| [`DOVIZ`](#doviz) | Döviz tanımları ve kurlar | 17 |
 | [`DOVIZ_HAREKET`](#doviz_hareket) | Döviz hareketleri | 12 |
-| [`DOVIZ_BUROSU`](#doviz_burosu) | Döviz bürosu işlemleri | 14 |
+| [`DOVIZ_BUROSU`](#doviz_burosu) | Döviz bürosu işlemleri | 21 |
 
 ## CEK_SENET
 
 Çek ve senetler
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -79,6 +77,12 @@
 | `SOURCE_APP` | varchar | 20 | Kaydı oluşturan uygulama |
 | `ODENEN_TUTAR` | double precision |  | Ödenen tutar |
 | `KALAN_TUTAR` | double precision |  | Kalan tutar |
+| `CIROBLCRKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
+| `HAVUZ_SISTEMI` | smallint |  | Havuz sistemi seçeneği |
+| `TEMINAT_SENET_DEVIR` | double precision |  | Devreden teminat senedi tutarı |
+| `GM_PORTFOY_HSKODU` | varchar | 30 | Portföy muhasebe hesap kodu |
+| `ODENEN_TUTAR_DEVIR` | double precision |  | Devreden ödenmiş tutar |
+| `PROTESTO_MASRAFI_KPB` | double precision |  | Protesto masrafı, ana para birimi |
 
 **İlişkiler**
 
@@ -86,12 +90,11 @@
 |---|---|---|
 | `BLBNHSKODU` | [`BANKA_HESAP`](10-kasa-banka.md#banka_hesap) | BLKODU ile eşleşir |
 | `BLCRKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir |
+| `CIROBLCRKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir * |
 
 ## CEK_SENET_DT
 
 Çek ve senet hareketleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -120,6 +123,7 @@
 | `ODEME_TUTARI` | double precision |  | Ödeme tutarı |
 | `ODEME_KAYNAK` | varchar | 50 | Ödemenin kaynağı |
 | `BAG_NO2` | varchar | 30 | Bağlantı numarası (aynı işlemin kayıtlarını eşler) 2 |
+| `ODEME_KPB_KARSILIGI` | double precision |  | Ödemenin ana para birimi karşılığı |
 
 **İlişkiler**
 
@@ -162,8 +166,6 @@
 
 Çek ve senet muhasebe bağlantıları
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -172,12 +174,20 @@
 |---|---|---|---|
 | `BLKODU` | bigint |  | Kaydın numarası (birincil anahtar) |
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
+| `MC_PORTFOY` | varchar | 30 | Portföydeki müşteri çeki hesabı |
+| `MS_PORTFOY` | varchar | 30 | Portföydeki müşteri senedi hesabı |
+| `MC_TAKAS` | varchar | 30 | Takastaki müşteri çeki hesabı |
+| `MS_TAKAS` | varchar | 30 | Takastaki müşteri senedi hesabı |
+| `MC_TEMINAT` | varchar | 30 | Teminattaki müşteri çeki hesabı |
+| `MS_TEMINAT` | varchar | 30 | Teminattaki müşteri senedi hesabı |
+| `KS_ODENMEDI` | varchar | 30 | Ödenmeyen kendi senedimiz hesabı |
+| `KS_TEMINAT` | varchar | 30 | Teminattaki kendi senedimiz hesabı |
+| `KC_ODENMEDI` | varchar | 30 | Ödenmeyen kendi çekimiz hesabı |
+| `MC_BANKAKREDI` | varchar | 30 | Banka kredisindeki müşteri çeki hesabı |
 
 ## DOVIZ
 
 Döviz tanımları ve kurlar
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -198,6 +208,10 @@ Döviz tanımları ve kurlar
 | `KAYDEDEN` | varchar | 20 | Kaydı açan kullanıcı |
 | `DEGISTIREN` | varchar | 20 | Son değiştiren kullanıcı |
 | `DEGISTIRME_TARIHI` | timestamp |  | Son değişiklik zamanı |
+| `GUNLUK_KUR_UYARISI` | smallint |  | Günlük kur uyarısı seçeneği |
+| `KUR_HASSASIYETI` | integer |  | Kurun ondalık hassasiyeti |
+| `KUCUK_BIRIMI` | varchar | 25 | Alt para birimi |
+| `KUCUK_SIMGESI` | varchar | 4 | Alt para biriminin simgesi |
 
 ## DOVIZ_HAREKET
 
@@ -226,8 +240,6 @@ Döviz hareketleri
 
 Döviz bürosu işlemleri
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -248,6 +260,13 @@ Döviz bürosu işlemleri
 | `DEGISTIREN` | varchar | 20 | Son değiştiren kullanıcı |
 | `DEGISTIRME_TARIHI` | timestamp |  | Son değişiklik zamanı |
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
+| `CIKAN_KASA` | varchar | 20 | Çıkış yapılan kasa |
+| `GIREN_KASA` | varchar | 20 | Giriş yapılan kasa |
+| `ALINACAK_TUTAR` | double precision |  | Alınacak tutar |
+| `ALINAN_TUTAR` | double precision |  | Alınan tutar |
+| `PARA_USTU` | double precision |  | Para üstü |
+| `BLKHKODU1` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLKHKODU2` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
 
 **İlişkiler**
 

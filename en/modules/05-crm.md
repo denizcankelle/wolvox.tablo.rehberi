@@ -27,8 +27,6 @@
 
 Sales opportunities
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -48,6 +46,16 @@ Sales opportunities
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
 | `SUBE_KODU` | varchar | 30 | Branch code |
 | `BLCARIYETKILIKODU` | bigint |  | Number of the linked record (`CARI_YETKILI.BLKODU`) |
+| `FIRSATADI` | varchar | 50 | Opportunity name |
+| `FIRSATKODU` | varchar | 30 | Opportunity code |
+| `TAHMINISATISTUTARI` | double precision |  | Estimated sales amount |
+| `TAHMINITAMAMLANMATARIHI` | timestamp |  | Estimated completion date |
+| `TAHMINITESLIMATTARIHI` | timestamp |  | Estimated delivery date |
+| `OLASILIK` | smallint |  | Probability |
+| `SONRAKIADIM` | varchar | 50 | Next step |
+| `SATISKANALI` | smallint |  | Sales channel |
+| `BAYIBLKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `SORUMLULAR` | varchar | 500 | People responsible |
 
 **Related tables**
 
@@ -61,8 +69,6 @@ Sales opportunities
 
 CRM account lists
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -72,6 +78,7 @@ CRM account lists
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `ACIKLAMA` | varchar | 200 | Description |
 | `AKTIF` | smallint |  | Is active? (1 active, 0 inactive) |
+| `LISTEADI` | varchar | 100 | List name |
 
 ## CRM_CARI_LISTE_DETAY
 
@@ -166,8 +173,6 @@ Survey questions
 
 Answer options of a survey question
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -180,12 +185,11 @@ Answer options of a survey question
 | `KAYDEDEN` | varchar | 20 | User who created the record |
 | `DEGISTIREN` | varchar | 20 | User who last changed the record |
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
+| `BLDTKODU` | bigint |  | Number of the linked detail line |
 
 ## ANKET_SONUC
 
 Survey results
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -203,18 +207,22 @@ Survey results
 | `TARIH` | timestamp |  | Date |
 | `BLCARIYETKILIKODU` | bigint |  | Number of the linked record (`CARI_YETKILI.BLKODU`) |
 | `SUBE_KODU` | varchar | 30 | Branch code |
+| `BLANKODU` | bigint |  | Number of the linked record (`ANKET.BLKODU`) |
+| `BLDTKODU` | bigint |  | Number of the linked detail line |
+| `BLKISIKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `BLCVPKODU` | bigint |  | Number of the linked record; the target table is not certain |
+| `CEVAPACIKLAMA` | varchar | 500 | Note on the answer |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `BLCARIYETKILIKODU` | [`CARI_YETKILI`](04-cari.md#cari_yetkili) | matches BLKODU |
+| `BLANKODU` | [`ANKET`](#anket) | matches BLKODU * |
 
 ## MMERKEZI_HR
 
 Customer centre call records
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -227,12 +235,13 @@ Customer centre call records
 | `BLMASKODU` | bigint |  | Number of the parent record |
 | `ORAN` | double precision |  | Rate |
 | `TUTAR` | double precision |  | Amount |
+| `BLHRKODU` | bigint |  | Number of the linked transaction line |
+| `MM_KODU` | varchar | 30 | Cost centre code |
+| `MM_TANIMI` | varchar | 50 | Cost centre name |
 
 ## CALLERID_LISTE
 
 Caller ID records
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -249,12 +258,16 @@ Caller ID records
 | `SUBE_KODU` | varchar | 30 | Branch code |
 | `SURE` | integer |  | Duration |
 | `DAHILI_NO` | varchar | 100 | Extension number |
+| `CAGRI_TURU` | varchar | 15 | Call type |
+| `CAGRI_ID` | double precision |  | Call number |
+| `SESKAYITDURUMU` | smallint |  | Voice recording status |
+| `SESKAYITID` | varchar | 200 | Voice recording identifier |
+| `CAGRI_IDKODU` | varchar | 50 | Call identifier |
+| `SANTRAL_TURU` | varchar | 20 | Switchboard type |
 
 ## ROTA_PLANLAMA
 
 Visit route plans
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -277,12 +290,11 @@ Visit route plans
 | `ACIKLAMA` | varchar | 500 | Description |
 | `MODUL` | varchar | 20 | Module |
 | `GUNLER` | varchar | 20 | Days |
+| `BLPAZKODU` | bigint |  | Number of the linked record; the target table is not certain |
 
 ## ROTA_HAREKET
 
 Visit route movements
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -296,8 +308,12 @@ Visit route movements
 | `GIRIS_TARIHI` | timestamp |  | Entry date |
 | `CIKIS_TARIHI` | timestamp |  | Exit date |
 | `ACIKLAMA` | varchar | 100 | Description |
-| `CARI_KODU` | varchar |  | Account code |
-| `TICARI_UNVANI` | varchar |  | Company name |
+| `CARI_KODU` | varchar | 30 | Account code |
+| `TICARI_UNVANI` | varchar | 250 | Company name |
+| `ZIYARET_EDILDI` | smallint |  | Whether the visit was made |
+| `SONRAKI_ZIYARET_TARIHI` | timestamp |  | Next visit date |
+| `ROTA_DISI` | smallint |  | Off-route visit option |
+| `ADRESE_UZAKLIK` | integer |  | Distance to the address |
 
 **Related tables**
 
@@ -309,8 +325,6 @@ Visit route movements
 
 Alerts and reminders
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -320,12 +334,15 @@ Alerts and reminders
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `MODUL` | varchar | 30 | Module |
 | `KONTROL_ET` | smallint |  | Check it? |
+| `UYARI_ONCESI_SURE` | smallint |  | Lead time before the alert |
+| `UYARI_EK_ALAN1` | double precision |  | Extra field of the alert |
+| `PERSONELLER` | blob |  | Related employees |
+| `UYARI_RENGI_NORMAL` | bigint |  | Normal alert colour |
+| `UYARI_RENGI_GECIKEN` | bigint |  | Overdue alert colour |
 
 ## MAIL_SMS_SABLON
 
 E-mail and SMS templates
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -341,12 +358,17 @@ E-mail and SMS templates
 | `MAIL_KONUSU` | varchar | 100 | Subject of the e-mail |
 | `ONAY_DURUMU` | smallint |  | Approval status |
 | `MAIL_CARI_MAIL` | smallint |  | E-mail address of the account |
+| `MAIL_SABLON` | blob |  | Email template |
+| `SMS_SABLON` | blob |  | SMS template |
+| `ISLEM_C` | varchar | 105 | Meaning not known |
+| `MAIL_CARI_YETKDEP` | varchar | 30 | Department of the contact who gets the email |
+| `SMS_CARI_TEL` | smallint |  | Account phone to use for SMS |
+| `SMS_CARI_YETKDEP` | varchar | 30 | Department of the contact who gets the SMS |
+| `CRM_AKTIVITE_EKLE` | smallint |  | Option to add a CRM activity |
 
 ## MAIL_SMS_LOG
 
 Log of e-mails and SMS messages sent
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -363,6 +385,8 @@ Log of e-mails and SMS messages sent
 | `TARIHI` | timestamp |  | Date |
 | `KAYDEDEN` | varchar | 20 | User who created the record |
 | `MODUL2` | varchar | 20 | Module 2 |
+| `ALICI_ADRES` | varchar | 75 | Recipient address |
+| `BLMASKODU2` | bigint |  | Number of the second parent record |
 
 ## KEYWORDS_TANIM
 
@@ -382,8 +406,6 @@ Keyword definitions
 
 Keywords given to records
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -393,6 +415,7 @@ Keywords given to records
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `BLMASKODU` | bigint |  | Number of the parent record |
 | `MODUL` | varchar | 20 | Module |
+| `BLTANIMKODU` | bigint |  | Number of the linked record; the target table is not certain |
 
 ## NOT_TANIMLARI
 

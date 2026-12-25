@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_EK_DETAY table: Extra details of an item card | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table STOK_EK_DETAY: Extra details of an item card. Descriptions and types of its 9 fields: BLKODU, SEVIYE, TANIMI, ACIKLAMA, STOK_TIPI.">
+<meta name="description" content="Akınsoft Wolvox table STOK_EK_DETAY: Extra details of an item card. Descriptions and types of its 16 fields: BLKODU, SEVIYE, TANIMI, ACIKLAMA, STOK_TIPI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_EK_DETAY.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_EK_DETAY.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_EK_DETAY.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m0">Item Cards</a></nav>
 <h1><code>STOK_EK_DETAY</code> table</h1>
 <p>Extra details of an item card. Part of the Item Cards module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -30,6 +29,17 @@
 <tr><td><code>FARK_TUTARI</code></td><td>Difference amount</td><td>double precision</td></tr>
 <tr><td><code>HESAP</code></td><td>Account</td><td>varchar (4)</td></tr>
 <tr><td><code>STOK_FIYAT_NO</code></td><td>Item price number</td><td>varchar (4)</td></tr>
+<tr><td><code>BLPARENTKODU</code></td><td>Number of the parent record</td><td>bigint</td></tr>
+<tr><td><code>VARS_BLSTKODU</code></td><td>Number of the linked record (<code>STOK.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>STOK_FILTRE</code></td><td>Stock filter</td><td>blob</td></tr>
+<tr><td><code>BLFIRST_PARENTKODU</code></td><td>Meaning not known</td><td>bigint</td></tr>
+<tr><td><code>VARS_STOKKODU</code></td><td>Default stock code</td><td>varchar (30)</td></tr>
+<tr><td><code>ZORUNLU_TANIM</code></td><td>Mandatory definition option</td><td>smallint</td></tr>
+<tr><td><code>MRP_MIKTAR_GUNCELLENSIN</code></td><td>Option to update the quantity in production</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>VARS_BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/01-stok-kart.md#stok_ek_detay">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

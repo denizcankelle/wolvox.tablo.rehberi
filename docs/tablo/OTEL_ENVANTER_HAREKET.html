@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_ENVANTER_HAREKET tablosu: Envanter hareketleri | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox OTEL_ENVANTER_HAREKET tablosu: Envanter hareketleri. 14 alanın Türkçe açıklaması ve tipi: BLKODU, BLENVANTERKODU, ADET, BASLAMA_TARIHI.">
+<meta name="description" content="Akınsoft Wolvox OTEL_ENVANTER_HAREKET tablosu: Envanter hareketleri. 15 alanın Türkçe açıklaması ve tipi: BLKODU, BLENVANTERKODU, ADET, BASLAMA_TARIHI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_ENVANTER_HAREKET.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_ENVANTER_HAREKET.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_ENVANTER_HAREKET.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m17">Otel</a></nav>
 <h1><code>OTEL_ENVANTER_HAREKET</code> tablosu</h1>
 <p>Envanter hareketleri. Akınsoft Wolvox veritabanında, Otel modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -35,11 +34,14 @@
 <tr><td><code>TOPLAM_TUTAR</code></td><td>Toplam tutar</td><td>double precision</td></tr>
 <tr><td><code>ISK_ORANI</code></td><td>İskonto oranı</td><td>double precision</td></tr>
 <tr><td><code>ISK_TUTARI</code></td><td>İskonto tutarı</td><td>double precision</td></tr>
+<tr><td><code>BLHESAPKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLENVANTERKODU</code></td><td><a href="OTEL_ENVANTER.html"><code>OTEL_ENVANTER</code></a></td><td>BLKODU ile eşleşir</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="OTEL_FOLIOHR.html"><code>OTEL_FOLIOHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/18-otel.md#otel_envanter_hareket">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

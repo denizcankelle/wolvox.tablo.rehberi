@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CARIHR table: Customer and vendor movements (debit and credit) | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table CARIHR: Customer and vendor movements (debit and credit). Descriptions and types of its 54 fields: BLKODU, BLCRKODU, OZEL_KODU.">
+<meta name="description" content="Akınsoft Wolvox table CARIHR: Customer and vendor movements (debit and credit). Descriptions and types of its 61 fields: BLKODU, BLCRKODU, OZEL_KODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CARIHR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CARIHR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CARIHR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m3">Customers and Vendors</a></nav>
 <h1><code>CARIHR</code> table</h1>
 <p>Customer and vendor movements (debit and credit). Part of the Customers and Vendors module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -75,6 +74,13 @@
 <tr><td><code>EDF_BELGE_TURU_DIG</code></td><td>E-ledger other document type note</td><td>varchar (30)</td></tr>
 <tr><td><code>OFFLINE_GUID</code></td><td>Offline synchronisation ID</td><td>varchar (40)</td></tr>
 <tr><td><code>BLITHALATKODU</code></td><td>Number of the linked record (<code>ITHALAT.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLTRANSFERKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>TEMINAT_BLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>KK_VADE_ERTELEME</code></td><td>Credit card payment deferral</td><td>smallint</td></tr>
+<tr><td><code>ENT_GRUBU</code></td><td>Integration group</td><td>varchar (35)</td></tr>
+<tr><td><code>ENT_ARA_GRUBU</code></td><td>Integration middle group</td><td>varchar (35)</td></tr>
+<tr><td><code>ENT_ALT_GRUBU</code></td><td>Integration subgroup</td><td>varchar (35)</td></tr>
+<tr><td><code>FIN_TRANSEFER_BLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
@@ -83,7 +89,7 @@
 <tr><td><code>BLITHALATKODU</code></td><td><a href="ITHALAT.html"><code>ITHALAT</code></a></td><td>matches BLKODU</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="BONUSHR.html"><code>BONUSHR</code></a>, <a href="KASAHR.html"><code>KASAHR</code></a>, <a href="KREDILIKARTHR.html"><code>KREDILIKARTHR</code></a>, <a href="OTEL_FOLIOHR.html"><code>OTEL_FOLIOHR</code></a></p>
+<p><a href="BONUSHR.html"><code>BONUSHR</code></a>, <a href="CARI_MANUEL_YASLANDIRMA.html"><code>CARI_MANUEL_YASLANDIRMA</code></a>, <a href="TAKSITHR.html"><code>TAKSITHR</code></a>, <a href="KASAHR.html"><code>KASAHR</code></a>, <a href="FIN_EMIRLER.html"><code>FIN_EMIRLER</code></a>, <a href="KREDILIKARTHR.html"><code>KREDILIKARTHR</code></a>, <a href="OTEL_FOLIOHR.html"><code>OTEL_FOLIOHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/04-cari.md#carihr">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

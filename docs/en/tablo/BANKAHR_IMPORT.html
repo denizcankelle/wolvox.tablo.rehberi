@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BANKAHR_IMPORT table: Account movements imported from the bank | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table BANKAHR_IMPORT: Account movements imported from the bank. Descriptions and types of its 9 fields: BLKODU, ISLEM_TARIHI, ISLEM_TUTARI.">
+<meta name="description" content="Akınsoft Wolvox table BANKAHR_IMPORT: Account movements imported from the bank. Descriptions and types of its 21 fields: BLKODU, ISLEM_TARIHI, ISLEM_TUTARI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BANKAHR_IMPORT.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BANKAHR_IMPORT.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BANKAHR_IMPORT.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m9">Cash and Bank</a></nav>
 <h1><code>BANKAHR_IMPORT</code> table</h1>
 <p>Account movements imported from the bank. Part of the Cash and Bank module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -30,6 +29,22 @@
 <tr><td><code>BAG_KODU</code></td><td>Link code</td><td>varchar (30)</td></tr>
 <tr><td><code>TUTAR_TURU</code></td><td>Direction of the movement (1 in, 0 out)</td><td>smallint</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
+<tr><td><code>API_SOURCE</code></td><td>Source of the bank service</td><td>varchar (30)</td></tr>
+<tr><td><code>API_VERSION</code></td><td>Bank service version</td><td>varchar (20)</td></tr>
+<tr><td><code>API_ID</code></td><td>Record identifier in the bank service</td><td>varchar (250)</td></tr>
+<tr><td><code>BORCLU_IBAN</code></td><td>Debtor IBAN</td><td>varchar (40)</td></tr>
+<tr><td><code>ALACAKLI_IBAN</code></td><td>Creditor IBAN</td><td>varchar (40)</td></tr>
+<tr><td><code>REFERANS_NO</code></td><td>Reference number</td><td>varchar (250)</td></tr>
+<tr><td><code>ERP_BLBNHSKODU</code></td><td>Number of the linked record (<code>BANKA_HESAP.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>ERP_HESAP_TURU</code></td><td>Type of the matched account</td><td>varchar (6)</td></tr>
+<tr><td><code>ERP_KAYNAK_BANKA_TANIM</code></td><td>Name of the source bank</td><td>varchar (250)</td></tr>
+<tr><td><code>ERP_ESLESTIRME_MODUL</code></td><td>Matched module</td><td>smallint</td></tr>
+<tr><td><code>ERP_ESLESTIRME_BLKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>ERP_ESLESTIRME_TANIM</code></td><td>Name of the matched record</td><td>varchar (250)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ERP_BLBNHSKODU</code></td><td><a href="BANKA_HESAP.html"><code>BANKA_HESAP</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/10-kasa-banka.md#bankahr_import">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

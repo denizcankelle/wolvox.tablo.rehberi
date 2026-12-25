@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MRP_EMIRLERI_FASON_STOK tablosu: Fasondaki stoklar | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox MRP_EMIRLERI_FASON_STOK tablosu: Fasondaki stoklar. 12 alanın Türkçe açıklaması ve tipi: BLKODU, BLSTKODU, MIKTARI, MALIYET_YUZDESI.">
+<meta name="description" content="Akınsoft Wolvox MRP_EMIRLERI_FASON_STOK tablosu: Fasondaki stoklar. 23 alanın Türkçe açıklaması ve tipi: BLKODU, BLSTKODU, MIKTARI, MALIYET_YUZDESI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_EMIRLERI_FASON_STOK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_EMIRLERI_FASON_STOK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_EMIRLERI_FASON_STOK.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m11">Üretim (MRP)</a></nav>
 <h1><code>MRP_EMIRLERI_FASON_STOK</code> tablosu</h1>
 <p>Fasondaki stoklar. Akınsoft Wolvox veritabanında, Üretim (MRP) modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -33,11 +32,24 @@
 <tr><td><code>BIRIMI</code></td><td>Birim</td><td>varchar (15)</td></tr>
 <tr><td><code>BIRIM_KATSAYI</code></td><td>Birim katsayısı</td><td>double precision</td></tr>
 <tr><td><code>STOK_TIPI</code></td><td>Stok tipi</td><td>smallint</td></tr>
+<tr><td><code>BLURKODU</code></td><td>Bağlı kaydın numarası (<code>MRP_EMIRLERI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLURHRKODU</code></td><td>Bağlı kaydın numarası (<code>MRP_EMIRLERI_DETAY.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>PLN_MALIYET_YM</code></td><td>Planlanan yarı mamul maliyeti</td><td>double precision</td></tr>
+<tr><td><code>PLN_MALIYET_ARATOP</code></td><td>Planlanan maliyetin ara toplamı</td><td>double precision</td></tr>
+<tr><td><code>PLN_MALIYET_FIRE</code></td><td>Planlanan fire maliyeti</td><td>double precision</td></tr>
+<tr><td><code>PLN_MALIYET_GENTOP</code></td><td>Planlanan maliyetin genel toplamı</td><td>double precision</td></tr>
+<tr><td><code>SNC_MALIYET_YM</code></td><td>Gerçekleşen yarı mamul maliyeti</td><td>double precision</td></tr>
+<tr><td><code>SNC_MALIYET_ARATOP</code></td><td>Gerçekleşen maliyetin ara toplamı</td><td>double precision</td></tr>
+<tr><td><code>SNC_MALIYET_FIRE</code></td><td>Gerçekleşen fire maliyeti</td><td>double precision</td></tr>
+<tr><td><code>SNC_MALIYET_GENTOP</code></td><td>Gerçekleşen maliyetin genel toplamı</td><td>double precision</td></tr>
+<tr><td><code>MIKTARI_YM</code></td><td>Yarı mamul miktarı</td><td>double precision</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
 <tr><td><code>BLMASKODU</code></td><td><a href="MRP_EMIRLERI_FASON.html"><code>MRP_EMIRLERI_FASON</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLURKODU</code></td><td><a href="MRP_EMIRLERI.html"><code>MRP_EMIRLERI</code></a></td><td>BLKODU ile eşleşir *</td></tr>
+<tr><td><code>BLURHRKODU</code></td><td><a href="MRP_EMIRLERI_DETAY.html"><code>MRP_EMIRLERI_DETAY</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/12-uretim.md#mrp_emirleri_fason_stok">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

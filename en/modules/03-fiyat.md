@@ -31,8 +31,6 @@
 
 Item prices (purchase and sales)
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -55,6 +53,7 @@ Item prices (purchase and sales)
 | `ALIS_FIYATI_DEGISTI` | smallint |  | Has the purchase price changed? |
 | `OFFLINE_GUID` | varchar | 40 | Offline synchronisation ID |
 | `FIYAT_DEG_TARIHI` | timestamp |  | Date the price changed |
+| `SF_ETIKET_BASILACAK` | smallint |  | Option marking that a label will be printed |
 
 **Related tables**
 
@@ -80,8 +79,6 @@ Price definitions (price 1, price 2 and so on)
 ## STOK_FIYAT_LISTE
 
 Dated price lists
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -136,12 +133,19 @@ Dated price lists
 | `ALIS_FIYAT_NO` | smallint |  | Purchase price number |
 | `CARI_ADRES_TANIMI` | varchar | 30 | Account address definition |
 | `OFFLINE_GUID` | varchar | 40 | Offline synchronisation ID |
+| `CARI_BLKODU` | bigint |  | Number of the linked record (`CARI.BLKODU`) |
+| `PUANI` | integer |  | Points |
+| `GUNLUK_LISTE` | smallint |  | Daily list option |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_BLKODU` | [`CARI`](04-cari.md#cari) | matches BLKODU * |
 
 ## STOK_FIYAT_LISTE_DT
 
 Item lines of a price list
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -164,8 +168,9 @@ Item lines of a price list
 | `OFFLINE_GUID` | varchar | 40 | Offline synchronisation ID |
 | `VARYANT_KODU` | varchar | 50 | Variant code |
 | `VARYANT_ACIKLAMA` | varchar | 200 | Variant description |
-| `STOK_KODU` | varchar |  | Item code |
-| `STOK_ADI` | varchar |  | Item name |
+| `STOK_KODU` | varchar | 30 | Item code |
+| `STOK_ADI` | varchar | 250 | Item name |
+| `KAR_ORANI` | double precision |  | Profit rate |
 
 **Related tables**
 
@@ -178,8 +183,6 @@ Item lines of a price list
 
 Default price list choices
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -190,12 +193,24 @@ Default price list choices
 | `SUBE_KODU` | varchar | 30 | Branch code |
 | `HESAP` | varchar | 4 | Account |
 | `OFFLINE_GUID` | varchar | 40 | Offline synchronisation ID |
+| `LISTE_INDEX` | smallint |  | List index |
+| `LISTE1_BLKODU` | bigint |  | Number of the linked record (`STOK_FIYAT_LISTE.BLKODU`) |
+| `LISTE2_BLKODU` | bigint |  | Number of the linked record (`STOK_FIYAT_LISTE.BLKODU`) |
+| `LISTE3_BLKODU` | bigint |  | Number of the linked record (`STOK_FIYAT_LISTE.BLKODU`) |
+| `LISTE4_BLKODU` | bigint |  | Number of the linked record (`STOK_FIYAT_LISTE.BLKODU`) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LISTE1_BLKODU` | [`STOK_FIYAT_LISTE`](#stok_fiyat_liste) | matches BLKODU * |
+| `LISTE2_BLKODU` | [`STOK_FIYAT_LISTE`](#stok_fiyat_liste) | matches BLKODU * |
+| `LISTE3_BLKODU` | [`STOK_FIYAT_LISTE`](#stok_fiyat_liste) | matches BLKODU * |
+| `LISTE4_BLKODU` | [`STOK_FIYAT_LISTE`](#stok_fiyat_liste) | matches BLKODU * |
 
 ## STOK_FIYAT_DEGISIM_LOG
 
 Price change history
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -211,6 +226,7 @@ Price change history
 | `ALIS_SATIS` | smallint |  | Purchase or sales? (1 purchase, 2 sales) |
 | `KAYDEDEN` | varchar | 20 | User who created the record |
 | `KAYIT_TARIHI` | timestamp |  | Creation time |
+| `BLGFDTKODU` | bigint |  | Number of the linked record; the target table is not certain |
 
 **Related tables**
 
@@ -221,8 +237,6 @@ Price change history
 ## STOK_ISKONTO
 
 Discount definitions
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -246,6 +260,13 @@ Discount definitions
 | `ACIKLAMA` | varchar | 100 | Description |
 | `BASLAMA_TARIHI` | timestamp |  | Start date |
 | `BITIS_TARIHI` | timestamp |  | End date |
+| `CARI_BLKODU` | bigint |  | Number of the linked record (`CARI.BLKODU`) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_BLKODU` | [`CARI`](04-cari.md#cari) | matches BLKODU * |
 
 ## STOK_ISKONTO_DETAY
 
@@ -284,8 +305,6 @@ Lines of a discount definition
 
 Discount restrictions
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -307,6 +326,15 @@ Discount restrictions
 | `AKTIF` | smallint |  | Is active? (1 active, 0 inactive) |
 | `ISKONTO_ORANI` | double precision |  | Discount rate |
 | `ACIKLAMA` | varchar | 100 | Description |
+| `BLPERSKODU` | bigint |  | Number of the employee record |
+| `CARI_BLKODU` | bigint |  | Number of the linked record (`CARI.BLKODU`) |
+| `ISKONTO_YONTEMI` | smallint |  | Discount method |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_BLKODU` | [`CARI`](04-cari.md#cari) | matches BLKODU * |
 
 ## STOK_ISK_KIST_DETAY
 
@@ -340,8 +368,6 @@ Lines of a discount restriction
 
 Campaigns
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -359,12 +385,20 @@ Campaigns
 | `DEGISTIREN` | varchar | 20 | User who last changed the record |
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
 | `SUBE_KODU` | varchar | 30 | Branch code |
+| `KAMPANYAKODU` | varchar | 30 | Campaign code |
+| `KAMPANYAADI` | varchar | 50 | Campaign name |
+| `TAHMINIBUTCE` | double precision |  | Estimated budget |
+| `TAHMINIDONUS_ADET` | integer |  | Estimated number of responses |
+| `TAHMINIDONUS_YUZDE` | integer |  | Estimated response percentage |
+| `TAHMINIGELIR` | double precision |  | Estimated revenue |
+| `GERCEKBUTCE` | double precision |  | Actual budget |
+| `GERCEKDONUS_ADET` | integer |  | Actual number of responses |
+| `GERCEKDONUS_YUZDE` | integer |  | Actual response percentage |
+| `GERCEKGELIR` | double precision |  | Actual revenue |
 
 ## KAMPANYA_MUSTERI
 
 Customers covered by a campaign
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -375,6 +409,7 @@ Customers covered by a campaign
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `BLKAMPANYAKODU` | bigint |  | Number of the linked record (`KAMPANYA.BLKODU`) |
 | `BLCRKODU` | bigint |  | Number of the linked record (`CARI.BLKODU`) |
+| `ULASILDI` | smallint |  | Whether the customer was reached |
 
 **Related tables**
 
@@ -386,8 +421,6 @@ Customers covered by a campaign
 ## PROMOSYON_TANIM
 
 Promotions
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -437,6 +470,15 @@ Promotions
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
 | `SIRA_NO` | integer |  | Line number |
 | `PROMOSYON_MAX_MIKTAR_2` | double precision |  | Maximum promotion quantity in the second unit |
+| `CARI_BLKODU` | bigint |  | Number of the linked record (`CARI.BLKODU`) |
+| `FARKLI_PROMOSYONLA_KULLANMA` | smallint |  | Option about use together with another promotion |
+| `IND_STOK_TIPI` | integer |  | Stock type of the discount |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CARI_BLKODU` | [`CARI`](04-cari.md#cari) | matches BLKODU * |
 
 ## PROMOSYON_TANIM_URUN
 
@@ -501,8 +543,6 @@ Sales conditions of a promotion
 
 Sales where a promotion was applied
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -514,12 +554,18 @@ Sales where a promotion was applied
 | `HARCANAN_ADET` | integer |  | Spent quantity |
 | `KALAN_ADET` | integer |  | Remaining quantity |
 | `INDIRIM_TUTARI` | double precision |  | Discount amount |
+| `BLPRMKODU` | bigint |  | Number of the linked record (`PROMOSYON_TANIM.BLKODU`) |
+| `KAZANILAN_ADET` | integer |  | Quantity earned |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BLPRMKODU` | [`PROMOSYON_TANIM`](#promosyon_tanim) | matches BLKODU * |
 
 ## PROMOSYON_SATIS_DT
 
 Lines of a sale with a promotion
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -531,6 +577,7 @@ Lines of a sale with a promotion
 | `BLMASKODU` | bigint |  | Number of the parent record |
 | `BLSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
 | `INDIRIM_TUTARI` | double precision |  | Discount amount |
+| `BLHRKODU` | bigint |  | Number of the linked transaction line |
 
 **Related tables**
 
@@ -542,8 +589,6 @@ Lines of a sale with a promotion
 ## BONUS_TANIM
 
 Bonus (points) definitions
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -562,6 +607,9 @@ Bonus (points) definitions
 | `BONUS_YUZDE` | double precision |  | Bonus percentage |
 | `BASLANGIC_TARIHI` | timestamp |  | Start date |
 | `BITIS_TARIHI` | timestamp |  | End date |
+| `KPB_KARSILIGI` | double precision |  | Equivalent in the main currency |
+| `DURUMU_C` | integer |  | Meaning not known |
+| `KUSURATLI_BONUS_MIKTARI` | double precision |  | Bonus quantity with decimals |
 
 ## BONUS_TANIM_KADEME
 
@@ -589,8 +637,6 @@ Tiers of a bonus definition
 
 Bonus earning and spending movements
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -614,6 +660,7 @@ Bonus earning and spending movements
 | `OFFLINE_DURUM` | smallint |  | Offline synchronisation status |
 | `KAYIT_TARIHI` | timestamp |  | Creation time |
 | `OFFLINE_GUID` | varchar | 40 | Offline synchronisation ID |
+| `BLBNSTNKODU` | bigint |  | Number of the linked record (`BONUS_TANIM.BLKODU`) |
 
 **Related tables**
 
@@ -621,12 +668,11 @@ Bonus earning and spending movements
 |---|---|---|
 | `BLCRKODU` | [`CARI`](04-cari.md#cari) | matches BLKODU |
 | `BLCHKODU` | [`CARIHR`](04-cari.md#carihr) | matches BLKODU |
+| `BLBNSTNKODU` | [`BONUS_TANIM`](#bonus_tanim) | matches BLKODU * |
 
 ## HEDIYE_KART
 
 Gift cards
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -647,6 +693,7 @@ Gift cards
 | `KAYIT_TARIHI` | timestamp |  | Creation time |
 | `DEGISTIREN` | varchar | 20 | User who last changed the record |
 | `DEGISTIRME_TARIHI` | timestamp |  | Last change time |
+| `TEK_KULLANIMLIK` | smallint |  | Single use option |
 
 **Related tables**
 
@@ -658,8 +705,6 @@ Gift cards
 
 Term difference rates
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -670,3 +715,5 @@ Term difference rates
 | `BASLAMATARIHI` | timestamp |  | Start date |
 | `BITISTARIHI` | timestamp |  | End date |
 | `KPBDVZ` | smallint |  | Whether the document is in local or foreign currency |
+| `VADEORANI` | double precision |  | Term rate |
+| `DOVIZBIRIMI` | varchar | 4 | Currency |

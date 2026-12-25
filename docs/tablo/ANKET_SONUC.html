@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ANKET_SONUC tablosu: Anket sonuçları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox ANKET_SONUC tablosu: Anket sonuçları. 10 alanın Türkçe açıklaması ve tipi: BLKODU, ENTEGRASYON, ADISOYADI, CEVAP, KAYDEDEN, DEGISTIREN.">
+<meta name="description" content="Akınsoft Wolvox ANKET_SONUC tablosu: Anket sonuçları. 15 alanın Türkçe açıklaması ve tipi: BLKODU, ENTEGRASYON, ADISOYADI, CEVAP, KAYDEDEN, DEGISTIREN.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ANKET_SONUC.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ANKET_SONUC.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ANKET_SONUC.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m4">CRM ve Takip</a></nav>
 <h1><code>ANKET_SONUC</code> tablosu</h1>
 <p>Anket sonuçları. Akınsoft Wolvox veritabanında, CRM ve Takip modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -31,10 +30,16 @@
 <tr><td><code>TARIH</code></td><td>Tarih</td><td>timestamp</td></tr>
 <tr><td><code>BLCARIYETKILIKODU</code></td><td>Bağlı kaydın numarası (<code>CARI_YETKILI.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Şube kodu</td><td>varchar (30)</td></tr>
+<tr><td><code>BLANKODU</code></td><td>Bağlı kaydın numarası (<code>ANKET.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLDTKODU</code></td><td>Bağlı detay satırının numarası</td><td>bigint</td></tr>
+<tr><td><code>BLKISIKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>BLCVPKODU</code></td><td>Bağlı kaydın numarası, hedef tablosu kesin değil</td><td>bigint</td></tr>
+<tr><td><code>CEVAPACIKLAMA</code></td><td>Cevabın açıklaması</td><td>varchar (500)</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLCARIYETKILIKODU</code></td><td><a href="CARI_YETKILI.html"><code>CARI_YETKILI</code></a></td><td>BLKODU ile eşleşir</td></tr>
+<tr><td><code>BLANKODU</code></td><td><a href="ANKET.html"><code>ANKET</code></a></td><td>BLKODU ile eşleşir *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/05-crm.md#anket_sonuc">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

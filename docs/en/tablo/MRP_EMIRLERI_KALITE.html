@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MRP_EMIRLERI_KALITE table: Quality checks of a production order | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table MRP_EMIRLERI_KALITE: Quality checks of a production order. Descriptions and types of its 9 fields: BLKODU, BLISEMRIKODU, GRUBU, TARIHI.">
+<meta name="description" content="Akınsoft Wolvox table MRP_EMIRLERI_KALITE: Quality checks of a production order. Descriptions and types of its 16 fields: BLKODU, BLISEMRIKODU, GRUBU, TARIHI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_EMIRLERI_KALITE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_EMIRLERI_KALITE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_EMIRLERI_KALITE.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m11">Production (MRP)</a></nav>
 <h1><code>MRP_EMIRLERI_KALITE</code> table</h1>
 <p>Quality checks of a production order. Part of the Production (MRP) module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -30,10 +29,19 @@
 <tr><td><code>ONAYLANMAYAN_MIKTAR</code></td><td>Rejected quantity</td><td>double precision</td></tr>
 <tr><td><code>ONAY_DURUMU</code></td><td>Approval status</td><td>smallint</td></tr>
 <tr><td><code>BAG_KODU</code></td><td>Link code</td><td>varchar (40)</td></tr>
+<tr><td><code>BLISDTKODU</code></td><td>Number of the linked record (<code>MRP_EMIRLERI_IS_EMRI_DETAY.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>DUZENLEYEN</code></td><td>Prepared by</td><td>varchar (40)</td></tr>
+<tr><td><code>OLCULEN_MIKTAR</code></td><td>Measured quantity</td><td>double precision</td></tr>
+<tr><td><code>BLURKODU</code></td><td>Number of the linked record (<code>MRP_EMIRLERI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>MAX_RED_MIKTARI</code></td><td>Maximum rejected quantity</td><td>double precision</td></tr>
+<tr><td><code>BLSTKKKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>BLRESIMKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLISEMRIKODU</code></td><td><a href="MRP_EMIRLERI_IS_EMRI.html"><code>MRP_EMIRLERI_IS_EMRI</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLISDTKODU</code></td><td><a href="MRP_EMIRLERI_IS_EMRI_DETAY.html"><code>MRP_EMIRLERI_IS_EMRI_DETAY</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLURKODU</code></td><td><a href="MRP_EMIRLERI.html"><code>MRP_EMIRLERI</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="MRP_EMIRLERI_KALITE_SONUCLAR.html"><code>MRP_EMIRLERI_KALITE_SONUCLAR</code></a></p>

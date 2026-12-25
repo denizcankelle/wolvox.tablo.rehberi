@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BANKA_KK_DETAY table: Credit card details of a bank | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table BANKA_KK_DETAY: Credit card details of a bank. Descriptions and types of its 9 fields: BLKODU, BLMASKODU, TANIMI, HESAP_TURU, EK_BILGI.">
+<meta name="description" content="Akınsoft Wolvox table BANKA_KK_DETAY: Credit card details of a bank. Descriptions and types of its 14 fields: BLKODU, BLMASKODU, TANIMI, HESAP_TURU, EK_BILGI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BANKA_KK_DETAY.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BANKA_KK_DETAY.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BANKA_KK_DETAY.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m9">Cash and Bank</a></nav>
 <h1><code>BANKA_KK_DETAY</code> table</h1>
 <p>Credit card details of a bank. Part of the Cash and Bank module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -30,6 +29,11 @@
 <tr><td><code>AKTIF</code></td><td>Is active? (1 active, 0 inactive)</td><td>smallint</td></tr>
 <tr><td><code>MIN_ODEME_ORANI</code></td><td>Minimum payment rate</td><td>double precision</td></tr>
 <tr><td><code>MUH_KODU</code></td><td>Ledger account code</td><td>varchar (30)</td></tr>
+<tr><td><code>KK_NO</code></td><td>Credit card number</td><td>varchar (20)</td></tr>
+<tr><td><code>HESKES_GUNU</code></td><td>Statement day</td><td>smallint</td></tr>
+<tr><td><code>SONODM_GUNU</code></td><td>Payment due day</td><td>smallint</td></tr>
+<tr><td><code>KK_SUBE_ORTAK_KULLAN</code></td><td>Option to share the card between branches</td><td>smallint</td></tr>
+<tr><td><code>ASIL_KK_NO</code></td><td>Number of the main card</td><td>varchar (20)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/10-kasa-banka.md#banka_kk_detay">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

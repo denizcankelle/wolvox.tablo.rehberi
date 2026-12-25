@@ -2,6 +2,12 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.3.0 (2026-12-25)
+
+- 15 new tables: 9 hotel tables (settings, AKBS notifications, switchboard, department messages and others), production cost, cash register log and system tables
+- 1,948 new fields and 155 new relationships; the field lists of all tables except `AYAR` and `OKC_ANDROID_SATIS` are now complete
+- The length of 12 text fields that were empty was filled in
+
 ## 1.2.0 (2026-12-25)
 
 - Names were compared with the column list of a Wolvox 9 installation: the `*` mark was removed from 289 tables and 103 fields

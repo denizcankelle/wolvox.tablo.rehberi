@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KAMPANYA table: Campaigns | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table KAMPANYA: Campaigns. Descriptions and types of its 11 fields: BLKODU, TIPI, DURUMU, KAYITTARIHI, BASLAMATARIHI, BITISTARIHI.">
+<meta name="description" content="Akınsoft Wolvox table KAMPANYA: Campaigns. Descriptions and types of its 21 fields: BLKODU, TIPI, DURUMU, KAYITTARIHI, BASLAMATARIHI, BITISTARIHI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/KAMPANYA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/KAMPANYA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/KAMPANYA.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m2">Prices, Discounts and Campaigns</a></nav>
 <h1><code>KAMPANYA</code> table</h1>
 <p>Campaigns. Part of the Prices, Discounts and Campaigns module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -32,6 +31,16 @@
 <tr><td><code>DEGISTIREN</code></td><td>User who last changed the record</td><td>varchar (20)</td></tr>
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Last change time</td><td>timestamp</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
+<tr><td><code>KAMPANYAKODU</code></td><td>Campaign code</td><td>varchar (30)</td></tr>
+<tr><td><code>KAMPANYAADI</code></td><td>Campaign name</td><td>varchar (50)</td></tr>
+<tr><td><code>TAHMINIBUTCE</code></td><td>Estimated budget</td><td>double precision</td></tr>
+<tr><td><code>TAHMINIDONUS_ADET</code></td><td>Estimated number of responses</td><td>integer</td></tr>
+<tr><td><code>TAHMINIDONUS_YUZDE</code></td><td>Estimated response percentage</td><td>integer</td></tr>
+<tr><td><code>TAHMINIGELIR</code></td><td>Estimated revenue</td><td>double precision</td></tr>
+<tr><td><code>GERCEKBUTCE</code></td><td>Actual budget</td><td>double precision</td></tr>
+<tr><td><code>GERCEKDONUS_ADET</code></td><td>Actual number of responses</td><td>integer</td></tr>
+<tr><td><code>GERCEKDONUS_YUZDE</code></td><td>Actual response percentage</td><td>integer</td></tr>
+<tr><td><code>GERCEKGELIR</code></td><td>Actual revenue</td><td>double precision</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="KAMPANYA_MUSTERI.html"><code>KAMPANYA_MUSTERI</code></a>, <a href="CARI.html"><code>CARI</code></a>, <a href="FIRSAT.html"><code>FIRSAT</code></a>, <a href="FATURA.html"><code>FATURA</code></a>, <a href="SIPARIS.html"><code>SIPARIS</code></a>, <a href="SERVIS.html"><code>SERVIS</code></a>, <a href="EVENTS.html"><code>EVENTS</code></a></p>

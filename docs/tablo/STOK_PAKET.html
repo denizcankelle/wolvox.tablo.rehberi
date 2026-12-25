@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_PAKET tablosu: Paket (set) ürün tanımları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox STOK_PAKET tablosu: Paket (set) ürün tanımları. 22 alanın Türkçe açıklaması ve tipi: BLKODU, PAKET_KODU, PAKET_ADI, KAYDEDEN, DEGISTIREN.">
+<meta name="description" content="Akınsoft Wolvox STOK_PAKET tablosu: Paket (set) ürün tanımları. 23 alanın Türkçe açıklaması ve tipi: BLKODU, PAKET_KODU, PAKET_ADI, KAYDEDEN, DEGISTIREN.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_PAKET.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_PAKET.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_PAKET.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m0">Stok Kartları</a></nav>
 <h1><code>STOK_PAKET</code> tablosu</h1>
 <p>Paket (set) ürün tanımları. Akınsoft Wolvox veritabanında, Stok Kartları modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -43,13 +42,14 @@
 <tr><td><code>GRUBU</code></td><td>Ana grup</td><td>varchar (35)</td></tr>
 <tr><td><code>ARA_GRUBU</code></td><td>Ara grup</td><td>varchar (35)</td></tr>
 <tr><td><code>ALT_GRUBU</code></td><td>Alt grup</td><td>varchar (35)</td></tr>
+<tr><td><code>ASORTI</code></td><td>Asorti seçeneği</td><td>smallint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>BLKODU ile eşleşir</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="STOK_PAKET_DT.html"><code>STOK_PAKET_DT</code></a></p>
+<p><a href="STOK_PAKET_DT.html"><code>STOK_PAKET_DT</code></a>, <a href="FATURAHR.html"><code>FATURAHR</code></a>, <a href="IRSALIYEHR.html"><code>IRSALIYEHR</code></a>, <a href="SIPARISHR.html"><code>SIPARISHR</code></a>, <a href="TEKLIFHR.html"><code>TEKLIFHR</code></a>, <a href="SERVISHR.html"><code>SERVISHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/01-stok-kart.md#stok_paket">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Wolvox 8 ve 9 için herkese açık kaynaklardan derlendi. * tek kaynakta görülen tablo veya alandır. Açıklamaların çoğu alan adından çıkarıldı. Akınsoft'un resmî dokümanı değildir. Akınsoft ve Wolvox, Akınsoft'un markalarıdır.</p>

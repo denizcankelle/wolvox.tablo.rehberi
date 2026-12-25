@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ADISYON_REZERVASYON table: Table reservations | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table ADISYON_REZERVASYON: Table reservations. Descriptions and types of its 14 fields: BLKODU, ADI, SOYADI, TICARI_UNVANI, TEL_1, TEL_2.">
+<meta name="description" content="Akınsoft Wolvox table ADISYON_REZERVASYON: Table reservations. Descriptions and types of its 24 fields: BLKODU, ADI, SOYADI, TICARI_UNVANI, TEL_1, TEL_2.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ADISYON_REZERVASYON.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYON_REZERVASYON.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ADISYON_REZERVASYON.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m16">Restaurant</a></nav>
 <h1><code>ADISYON_REZERVASYON</code> table</h1>
 <p>Table reservations. Part of the Restaurant module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -35,6 +34,16 @@
 <tr><td><code>DURUMU</code></td><td>Status</td><td>varchar (19)</td></tr>
 <tr><td><code>BLCRKODU</code></td><td>Number of the linked record (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
+<tr><td><code>RZVTANIMI</code></td><td>Reservation description</td><td>varchar (50)</td></tr>
+<tr><td><code>RZVKAYITTARIHI</code></td><td>Time the reservation was recorded</td><td>timestamp</td></tr>
+<tr><td><code>RZVTARIHI</code></td><td>Reservation date</td><td>timestamp</td></tr>
+<tr><td><code>RZVSURESI</code></td><td>Reservation duration</td><td>integer</td></tr>
+<tr><td><code>BLOKESURE</code></td><td>Blocking duration</td><td>integer</td></tr>
+<tr><td><code>KACKISI</code></td><td>Number of people</td><td>integer</td></tr>
+<tr><td><code>BARKULUPGIRISTIPI</code></td><td>Bar or club entry type</td><td>varchar (30)</td></tr>
+<tr><td><code>TAHMINIHASILAT</code></td><td>Estimated takings</td><td>double precision</td></tr>
+<tr><td><code>ALARM_TARIH</code></td><td>Alarm time</td><td>timestamp</td></tr>
+<tr><td><code>SMS_TARIH</code></td><td>SMS time</td><td>timestamp</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

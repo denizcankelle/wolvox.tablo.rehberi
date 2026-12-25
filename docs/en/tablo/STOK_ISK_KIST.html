@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_ISK_KIST table: Discount restrictions | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table STOK_ISK_KIST: Discount restrictions. Descriptions and types of its 15 fields: BLKODU, PERSONEL, CARI_GRUBU, CARI_ARA_GRUBU.">
+<meta name="description" content="Akınsoft Wolvox table STOK_ISK_KIST: Discount restrictions. Descriptions and types of its 18 fields: BLKODU, PERSONEL, CARI_GRUBU, CARI_ARA_GRUBU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_ISK_KIST.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_ISK_KIST.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_ISK_KIST.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m2">Prices, Discounts and Campaigns</a></nav>
 <h1><code>STOK_ISK_KIST</code> table</h1>
 <p>Discount restrictions. Part of the Prices, Discounts and Campaigns module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -36,6 +35,13 @@
 <tr><td><code>AKTIF</code></td><td>Is active? (1 active, 0 inactive)</td><td>smallint</td></tr>
 <tr><td><code>ISKONTO_ORANI</code></td><td>Discount rate</td><td>double precision</td></tr>
 <tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (100)</td></tr>
+<tr><td><code>BLPERSKODU</code></td><td>Number of the employee record</td><td>bigint</td></tr>
+<tr><td><code>CARI_BLKODU</code></td><td>Number of the linked record (<code>CARI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>ISKONTO_YONTEMI</code></td><td>Discount method</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CARI_BLKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="STOK_ISK_KIST_DETAY.html"><code>STOK_ISK_KIST_DETAY</code></a></p>

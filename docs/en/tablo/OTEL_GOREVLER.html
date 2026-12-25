@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OTEL_GOREVLER table: Task definitions | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table OTEL_GOREVLER: Task definitions. Descriptions and types of its 4 fields: BLKODU, DURUM, ACIKLAMA, MAKSIMUM_KREDI.">
+<meta name="description" content="Akınsoft Wolvox table OTEL_GOREVLER: Task definitions. Descriptions and types of its 7 fields: BLKODU, DURUM, ACIKLAMA, MAKSIMUM_KREDI, BLGOREVATAMAKODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_GOREVLER.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_GOREVLER.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_GOREVLER.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m17">Hotel</a></nav>
 <h1><code>OTEL_GOREVLER</code> table</h1>
 <p>Task definitions. Part of the Hotel module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -25,7 +24,17 @@
 <tr><td><code>DURUM</code></td><td>Status</td><td>smallint</td></tr>
 <tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (100)</td></tr>
 <tr><td><code>MAKSIMUM_KREDI</code></td><td>Maximum credit</td><td>double precision</td></tr>
+<tr><td><code>BLGOREVATAMAKODU</code></td><td>Number of the linked record (<code>OTEL_GOREV_ATAMA.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLPERSONELKODU</code></td><td>Number of the linked record (<code>OTEL_PERSONEL.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>GOREVNO</code></td><td>Task number</td><td>integer</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BLGOREVATAMAKODU</code></td><td><a href="OTEL_GOREV_ATAMA.html"><code>OTEL_GOREV_ATAMA</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLPERSONELKODU</code></td><td><a href="OTEL_PERSONEL.html"><code>OTEL_PERSONEL</code></a></td><td>matches BLKODU *</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="OTEL_GOREVHR.html"><code>OTEL_GOREVHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/18-otel.md#otel_gorevler">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

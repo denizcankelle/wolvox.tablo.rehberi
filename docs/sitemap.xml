@@ -221,6 +221,7 @@
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_MOLA.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/STOK_MRP_KK.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/URETIM_SERILOT.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_EMIRLERI_MALIYET_TEMP.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MLYMUH_DONEM.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MLYMUH_DAGITIM.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MLYMUH_DAGITIM_DETAY.html</loc></url>
@@ -302,6 +303,7 @@
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/YSURUN.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/YSURUNDETAY.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/YSURUNESLESME.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/TSMLOG.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_REZERVASYON.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_REZERVASYON_ODA.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_REZERVASYON_MUSTERI.html</loc></url>
@@ -359,6 +361,15 @@
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_UYANDIRMA.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_YEMEK_HIZMET.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_LOG.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_AYAR.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_VARSAYILAN.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_GENEL.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_AKBS.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_ADISYONHR.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_DEPHABER_HR.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_DEPHABER_TANIM.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_KONUMLANDIRICI.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/OTEL_SANTRAL_AYAR.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/AYAR.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SUBE_AYAR.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ZORUNLU_ALANLAR.html</loc></url>
@@ -376,6 +387,10 @@
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/DOKUMAN_KAYIT.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/EVENTS.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/RESOURCES.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/GENELKAPSAM.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/GEN_IDT.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SCRIPT.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/CUSTOMER_LOG.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablolar.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK.html</loc></url>
@@ -597,6 +612,7 @@
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_MOLA.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/STOK_MRP_KK.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/URETIM_SERILOT.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_EMIRLERI_MALIYET_TEMP.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MLYMUH_DONEM.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MLYMUH_DAGITIM.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MLYMUH_DAGITIM_DETAY.html</loc></url>
@@ -678,6 +694,7 @@
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/YSURUN.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/YSURUNDETAY.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/YSURUNESLESME.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/TSMLOG.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_REZERVASYON.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_REZERVASYON_ODA.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_REZERVASYON_MUSTERI.html</loc></url>
@@ -735,6 +752,15 @@
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_UYANDIRMA.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_YEMEK_HIZMET.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_LOG.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_AYAR.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_VARSAYILAN.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_GENEL.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_AKBS.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_ADISYONHR.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_DEPHABER_HR.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_DEPHABER_TANIM.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_KONUMLANDIRICI.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/OTEL_SANTRAL_AYAR.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/AYAR.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SUBE_AYAR.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ZORUNLU_ALANLAR.html</loc></url>
@@ -752,4 +778,8 @@
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/DOKUMAN_KAYIT.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/EVENTS.html</loc></url>
 <url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/RESOURCES.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/GENELKAPSAM.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/GEN_IDT.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SCRIPT.html</loc></url>
+<url><loc>https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/CUSTOMER_LOG.html</loc></url>
 </urlset>

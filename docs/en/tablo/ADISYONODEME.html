@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ADISYONODEME table: Restaurant bill payments | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table ADISYONODEME: Restaurant bill payments. Descriptions and types of its 13 fields: BLKODU, BLFISKODU, ISLEM_TURU, BANKA_ADI, BLBNHSKODU.">
+<meta name="description" content="Akınsoft Wolvox table ADISYONODEME: Restaurant bill payments. Descriptions and types of its 14 fields: BLKODU, BLFISKODU, ISLEM_TURU, BANKA_ADI, BLBNHSKODU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ADISYONODEME.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ADISYONODEME.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ADISYONODEME.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m16">Restaurant</a></nav>
 <h1><code>ADISYONODEME</code> table</h1>
 <p>Restaurant bill payments. Part of the Restaurant module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -34,12 +33,15 @@
 <tr><td><code>PARAUSTUSIMGE</code></td><td>Currency of the change</td><td>varchar (5)</td></tr>
 <tr><td><code>PARAUSTUTUTAR_KPB</code></td><td>Change amount (local currency)</td><td>double precision</td></tr>
 <tr><td><code>TUTAR_KPB</code></td><td>Amount (local currency)</td><td>double precision</td></tr>
+<tr><td><code>SIMGE</code></td><td>Symbol</td><td>varchar (4)</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLFISKODU</code></td><td><a href="ADISYONFIS.html"><code>ADISYONFIS</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLBNHSKODU</code></td><td><a href="BANKA_HESAP.html"><code>BANKA_HESAP</code></a></td><td>matches BLKODU</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="ADISYONODEMEHR.html"><code>ADISYONODEMEHR</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/17-restoran.md#adisyonodeme">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

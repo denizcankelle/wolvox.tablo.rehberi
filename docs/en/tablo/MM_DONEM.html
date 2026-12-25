@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MM_DONEM table: Cost centre periods | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table MM_DONEM: Cost centre periods. Descriptions and types of its 5 fields: BLKODU, BASLANGIC_TARIHI, BITIS_TARIHI, DONEM_TANIMI, ACIKLAMA.">
+<meta name="description" content="Akınsoft Wolvox table MM_DONEM: Cost centre periods. Descriptions and types of its 10 fields: BLKODU, BASLANGIC_TARIHI, BITIS_TARIHI, DONEM_TANIMI, ACIKLAMA.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MM_DONEM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MM_DONEM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MM_DONEM.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m12">Cost Accounting</a></nav>
 <h1><code>MM_DONEM</code> table</h1>
 <p>Cost centre periods. Part of the Cost Accounting module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -26,7 +25,14 @@
 <tr><td><code>BITIS_TARIHI</code></td><td>End date</td><td>timestamp</td></tr>
 <tr><td><code>DONEM_TANIMI</code></td><td>Period definition</td><td>varchar (100)</td></tr>
 <tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (100)</td></tr>
+<tr><td><code>TOP_URETILEN_MIKTAR</code></td><td>Total quantity produced</td><td>double precision</td></tr>
+<tr><td><code>TOP_GENEL_GIDER</code></td><td>Total overhead</td><td>double precision</td></tr>
+<tr><td><code>TOP_CKGIDERI</code></td><td>Total idle capacity expense</td><td>double precision</td></tr>
+<tr><td><code>TOP_ILKMADDE</code></td><td>Total raw material</td><td>double precision</td></tr>
+<tr><td><code>CKISIM_GIDER_ORANI</code></td><td>Idle capacity expense rate</td><td>double precision</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="MM_GIDER_DETAY.html"><code>MM_GIDER_DETAY</code></a>, <a href="MM_DAGITIM_GIDER.html"><code>MM_DAGITIM_GIDER</code></a>, <a href="MM_DAGITIM_URETIM.html"><code>MM_DAGITIM_URETIM</code></a>, <a href="MM_DAGITIM_YEVMIYE.html"><code>MM_DAGITIM_YEVMIYE</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/13-maliyet.md#mm_donem">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

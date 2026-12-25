@@ -5,19 +5,19 @@
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`MLYMUH_DONEM`](#mlymuh_donem) | Maliyet muhasebesi dönemleri | 4 |
-| [`MLYMUH_DAGITIM`](#mlymuh_dagitim) | Gider dağıtım tanımları | 5 |
-| [`MLYMUH_DAGITIM_DETAY`](#mlymuh_dagitim_detay) | Gider dağıtımının satırları | 4 |
+| [`MLYMUH_DAGITIM`](#mlymuh_dagitim) | Gider dağıtım tanımları | 7 |
+| [`MLYMUH_DAGITIM_DETAY`](#mlymuh_dagitim_detay) | Gider dağıtımının satırları | 6 |
 | [`MLYMUH_GENEL_GIDER`](#mlymuh_genel_gider) | Genel üretim giderleri | 9 |
 | [`MLYMUH_GENEL_GIDER_HESKODU`](#mlymuh_genel_gider_heskodu) | Genel giderin muhasebe hesapları | 5 |
-| [`MM_DONEM`](#mm_donem) | Maliyet merkezi dönemleri | 5 |
+| [`MM_DONEM`](#mm_donem) | Maliyet merkezi dönemleri | 10 |
 | [`MM_GIDER`](#mm_gider) | Maliyet merkezi giderleri | 5 |
-| [`MM_GIDER_DETAY`](#mm_gider_detay) | Maliyet merkezi giderinin satırları | 4 |
-| [`MM_DAGITIM_GIDER`](#mm_dagitim_gider) | Dağıtılan giderler | 11 |
-| [`MM_DAGITIM_URETIM`](#mm_dagitim_uretim) | Giderin üretimlere dağılımı | 17 |
-| [`MM_DAGITIM_YEVMIYE`](#mm_dagitim_yevmiye) | Gider dağıtımının yevmiye kayıtları | 7 |
-| [`MM_ILKMADDE`](#mm_ilkmadde) | İlk madde fişleri | 11 |
-| [`MM_ILKMADDE_DETAY`](#mm_ilkmadde_detay) | İlk madde fişinin satırları | 21 |
-| [`MM_ILKMADDE_SERINO`](#mm_ilkmadde_serino) | İlk madde satırının seri numaraları | 10 |
+| [`MM_GIDER_DETAY`](#mm_gider_detay) | Maliyet merkezi giderinin satırları | 8 |
+| [`MM_DAGITIM_GIDER`](#mm_dagitim_gider) | Dağıtılan giderler | 18 |
+| [`MM_DAGITIM_URETIM`](#mm_dagitim_uretim) | Giderin üretimlere dağılımı | 25 |
+| [`MM_DAGITIM_YEVMIYE`](#mm_dagitim_yevmiye) | Gider dağıtımının yevmiye kayıtları | 10 |
+| [`MM_ILKMADDE`](#mm_ilkmadde) | İlk madde fişleri | 14 |
+| [`MM_ILKMADDE_DETAY`](#mm_ilkmadde_detay) | İlk madde fişinin satırları | 26 |
+| [`MM_ILKMADDE_SERINO`](#mm_ilkmadde_serino) | İlk madde satırının seri numaraları | 12 |
 
 ## MLYMUH_DONEM
 
@@ -38,8 +38,6 @@ Maliyet muhasebesi dönemleri
 
 Gider dağıtım tanımları
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -51,12 +49,12 @@ Gider dağıtım tanımları
 | `TOPLAM` | double precision |  | Toplam |
 | `DAGITIM_TIPI` | smallint |  | Dağıtım tipi |
 | `DAGITIM_BIRIMI` | varchar | 25 | Dağıtım birimi |
+| `BLDNMKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLSRCKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
 
 ## MLYMUH_DAGITIM_DETAY
 
 Gider dağıtımının satırları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -68,6 +66,8 @@ Gider dağıtımının satırları
 | `BLMASKODU` | bigint |  | Bağlı olduğu üst kaydın numarası |
 | `MODUL_KODU` | varchar | 15 | Modül kodu |
 | `TUTAR` | double precision |  | Tutar |
+| `BLDSTKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLDNMKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
 
 **İlişkiler**
 
@@ -121,8 +121,6 @@ Genel giderin muhasebe hesapları
 
 Maliyet merkezi dönemleri
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -134,6 +132,11 @@ Maliyet merkezi dönemleri
 | `BITIS_TARIHI` | timestamp |  | Bitiş tarihi |
 | `DONEM_TANIMI` | varchar | 100 | Dönem tanımı |
 | `ACIKLAMA` | varchar | 100 | Açıklama |
+| `TOP_URETILEN_MIKTAR` | double precision |  | Toplam üretilen miktar |
+| `TOP_GENEL_GIDER` | double precision |  | Toplam genel gider |
+| `TOP_CKGIDERI` | double precision |  | Toplam çalışmayan kısım gideri |
+| `TOP_ILKMADDE` | double precision |  | Toplam ilk madde |
+| `CKISIM_GIDER_ORANI` | double precision |  | Çalışmayan kısım gider oranı |
 
 ## MM_GIDER
 
@@ -155,8 +158,6 @@ Maliyet merkezi giderleri
 
 Maliyet merkezi giderinin satırları
 
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
-
 **Birincil anahtar:** `BLKODU`
 
 **Alanlar**
@@ -167,12 +168,20 @@ Maliyet merkezi giderinin satırları
 | `HESAP_KODU` | varchar | 30 | Hesap kodu |
 | `HESAP_ADI` | varchar | 250 | Hesap adı |
 | `GIDER_YANSIMA_HESKODU` | varchar | 30 | Gider yansıtma hesap kodu |
+| `BLGDKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLDNMKODU` | bigint |  | Bağlı kaydın numarası (`MM_DONEM.BLKODU`) |
+| `CKISIM_GIDER_YANSIMA` | varchar | 30 | Çalışmayan kısım gider yansıtma hesabı |
+| `MRP_MALIYET_ESLESME` | smallint |  | Üretim maliyeti eşleştirmesi |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `BLDNMKODU` | [`MM_DONEM`](#mm_donem) | BLKODU ile eşleşir * |
 
 ## MM_DAGITIM_GIDER
 
 Dağıtılan giderler
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -191,18 +200,24 @@ Dağıtılan giderler
 | `GIDER_TUTARI` | double precision |  | Gider tutarı |
 | `SIRALAMA` | integer |  | Sıralama |
 | `SEVIYE` | integer |  | Seviye |
+| `BLDNMKODU` | bigint |  | Bağlı kaydın numarası (`MM_DONEM.BLKODU`) |
+| `BLURTKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLURTDTKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLPARENTKODU` | bigint |  | Üst kaydın numarası |
+| `BLGIDERKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `GIDER_TUTARI_ORJ` | double precision |  | Özgün gider tutarı |
+| `CKGIDER_TUTARI` | double precision |  | Çalışmayan kısım gider tutarı |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
+| `BLDNMKODU` | [`MM_DONEM`](#mm_donem) | BLKODU ile eşleşir * |
 
 ## MM_DAGITIM_URETIM
 
 Giderin üretimlere dağılımı
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -227,18 +242,25 @@ Giderin üretimlere dağılımı
 | `KAYDEDEN` | varchar | 20 | Kaydı açan kullanıcı |
 | `DEGISTIREN` | varchar | 20 | Son değiştiren kullanıcı |
 | `DEGISTIRME_TARIHI` | timestamp |  | Son değişiklik zamanı |
+| `BLDNMKODU` | bigint |  | Bağlı kaydın numarası (`MM_DONEM.BLKODU`) |
+| `BLURTKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLURTDTKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLPARENTKODU` | bigint |  | Üst kaydın numarası |
+| `ILKMADDE_MIKTAR` | double precision |  | İlk madde miktarı |
+| `ILKMADDE_TUTARI` | double precision |  | İlk madde tutarı |
+| `GIDER_TUTARI_ORJ` | double precision |  | Özgün gider tutarı |
+| `CKGIDER_TUTARI` | double precision |  | Çalışmayan kısım gider tutarı |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLSTKODU` | [`STOK`](01-stok-kart.md#stok) | BLKODU ile eşleşir |
+| `BLDNMKODU` | [`MM_DONEM`](#mm_donem) | BLKODU ile eşleşir * |
 
 ## MM_DAGITIM_YEVMIYE
 
 Gider dağıtımının yevmiye kayıtları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -253,12 +275,19 @@ Gider dağıtımının yevmiye kayıtları
 | `GIDER_TUTARI` | double precision |  | Gider tutarı |
 | `KALAN_TUTAR` | double precision |  | Kalan tutar |
 | `GIDER_YANSIMA_HESKODU` | varchar | 30 | Gider yansıtma hesap kodu |
+| `BLDNMKODU` | bigint |  | Bağlı kaydın numarası (`MM_DONEM.BLKODU`) |
+| `CKISIM_GIDER_TUTARI` | double precision |  | Çalışmayan kısım gider tutarı |
+| `CKISIM_GIDER_YANSIMA` | varchar | 30 | Çalışmayan kısım gider yansıtma hesabı |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `BLDNMKODU` | [`MM_DONEM`](#mm_donem) | BLKODU ile eşleşir * |
 
 ## MM_ILKMADDE
 
 İlk madde fişleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -277,12 +306,13 @@ Gider dağıtımının yevmiye kayıtları
 | `KAYDEDEN` | varchar | 20 | Kaydı açan kullanıcı |
 | `DEGISTIREN` | varchar | 20 | Son değiştiren kullanıcı |
 | `DEGISTIRME_TARIHI` | timestamp |  | Son değişiklik zamanı |
+| `ILKMADDE_KODU` | varchar | 30 | İlk madde kodu |
+| `ILKMADDE_TANIMI` | varchar | 150 | İlk madde tanımı |
+| `TOP_MIKTARI` | double precision |  | Toplam miktar |
 
 ## MM_ILKMADDE_DETAY
 
 İlk madde fişinin satırları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -311,6 +341,11 @@ Gider dağıtımının yevmiye kayıtları
 | `MALIYET_TIPI` | smallint |  | Maliyet tipi |
 | `MALIYET_EK` | smallint |  | Ek maliyet |
 | `MALIYET_TUTARI` | double precision |  | Maliyet tutarı |
+| `BLIMKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLURTKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLURTDTKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLPARENTKODU` | bigint |  | Üst kaydın numarası |
+| `SERILOT_MALIYET_ESLESTIR` | smallint |  | Maliyeti seri veya lot ile eşleştirme seçeneği |
 
 **İlişkiler**
 
@@ -321,8 +356,6 @@ Gider dağıtımının yevmiye kayıtları
 ## MM_ILKMADDE_SERINO
 
 İlk madde satırının seri numaraları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -340,6 +373,8 @@ Gider dağıtımının yevmiye kayıtları
 | `MIKTARI` | double precision |  | Miktar |
 | `SON_KULLANMA_TARIHI` | timestamp |  | Son kullanma tarihi |
 | `URETIM_TARIHI` | timestamp |  | Üretim tarihi |
+| `BLMSKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLHRKODU` | bigint |  | Bağlı hareket satırının numarası |
 
 **İlişkiler**
 

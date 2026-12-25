@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TEKNIKDESTEK table: Technical support records | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table TEKNIKDESTEK: Technical support records. Descriptions and types of its 30 fields: BLKODU, BLCRKODU, BLSTKODU, ADI, SOYADI.">
+<meta name="description" content="Akınsoft Wolvox table TEKNIKDESTEK: Technical support records. Descriptions and types of its 33 fields: BLKODU, BLCRKODU, BLSTKODU, ADI, SOYADI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/TEKNIKDESTEK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/TEKNIKDESTEK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/TEKNIKDESTEK.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m14">Technical Service</a></nav>
 <h1><code>TEKNIKDESTEK</code> table</h1>
 <p>Technical support records. Part of the Technical Service module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -51,12 +50,17 @@
 <tr><td><code>KODU</code></td><td>Code</td><td>varchar (30)</td></tr>
 <tr><td><code>ENTEGRASYON</code></td><td>Link to the module that created the movement</td><td>varchar (30)</td></tr>
 <tr><td><code>ADRESI</code></td><td>Address</td><td>varchar (250)</td></tr>
+<tr><td><code>BILDIRIMSEKLI</code></td><td>How it was reported</td><td>smallint</td></tr>
+<tr><td><code>BLCRSRKODU</code></td><td>Number of the linked record; the target table is not certain</td><td>bigint</td></tr>
+<tr><td><code>DESTEK_SURESI</code></td><td>Support duration</td><td>smallint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLCRKODU</code></td><td><a href="CARI.html"><code>CARI</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="EVENTS.html"><code>EVENTS</code></a></p>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/15-servis.md#teknikdestek">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Collected from public sources for Wolvox 8 and 9. * means the table or field was seen in only one source. Most descriptions were worked out from the field names. Not official Akınsoft documentation. Akınsoft and Wolvox are trademarks of Akınsoft.</p>

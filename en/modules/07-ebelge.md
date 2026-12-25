@@ -16,8 +16,6 @@
 
 E-document settings (e-invoice, e-archive, e-delivery note)
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -31,6 +29,71 @@ E-document settings (e-invoice, e-archive, e-delivery note)
 | `CARI_SENARYO` | smallint |  | Scenario of the account |
 | `CARI_HESAP` | smallint |  | Customer or vendor account |
 | `ENTEGRATOR` | smallint |  | E-document service provider |
+| `VERGIKODU_OTV` | varchar | 5 | Special consumption tax code |
+| `GUNCELLEME_TARIHI` | timestamp |  | Update date |
+| `PORTAL_USER` | varchar | 50 | Portal user name |
+| `PORTAL_PWD` | varchar | 25 | Portal password |
+| `WS_USER` | varchar | 50 | Web service user name |
+| `WS_PWD` | varchar | 25 | Web service password |
+| `EKLE_ACIKLAMA_2` | smallint |  | Option to add the second description |
+| `EKLE_SAHISFRM_UNVAN` | smallint |  | Option to add the sole trader name |
+| `EKLE_ACIK_ADRES` | smallint |  | Option to add the full address |
+| `FATURA_NO_GUNCELLE` | smallint |  | Option to update the invoice number |
+| `MAIL_SABLON` | blob |  | Email template |
+| `MAIL_CARI_YETKDEP` | varchar | 30 | Department of the contact who gets the email |
+| `CARI_GOND_TIPI` | smallint |  | How it is sent to the account |
+| `DOSYA_OLARAK_EKLE` | smallint |  | Option to attach as a file |
+| `OTMGONDER_EFATURA` | smallint |  | Option to send the e-Invoice automatically |
+| `OTMGONDER_EARSIV` | smallint |  | Option to send the e-Archive invoice automatically |
+| `CARIKYT_MAILKNT` | smallint |  | Option to check the email on the account record |
+| `CARIKYT_VERGINOKNT` | smallint |  | Option to check the tax number on the account record |
+| `OPS_YAZI_ILE` | smallint |  | Option to add the amount in words |
+| `HRK_SERINO` | smallint |  | Serial number on the line option |
+| `HRK_ACIKLAMA` | smallint |  | Description on the line option |
+| `DISMODUL_BILG_GONDER` | smallint |  | Option to send external module data |
+| `EKLE_CARI_BAKIYE` | smallint |  | Option to add the account balance |
+| `VADE_EKLE` | smallint |  | Option to add the due date |
+| `IMPORT_ORJ_STOK_ADI` | smallint |  | Option to use the original stock name on import |
+| `TASLAK_DURUMU` | smallint |  | Draft status |
+| `GUNCELLEME_TARIHI_IRS` | timestamp |  | Dispatch note update date |
+| `TEDARIKCI_STKKODU_EKLE` | smallint |  | Option to add the supplier stock code |
+| `FATURADAN_BILGI_AL` | smallint |  | Option to take data from the invoice |
+| `KAPALI_FATURA_BILGILERI` | smallint |  | Closed invoice data option |
+| `GONDERICI_POSTA_KUTUSU` | varchar | 250 | Sender mailbox |
+| `EMAIL_GONDERILSIN` | smallint |  | Option to send an email |
+| `DOVIZ_KUR_AKTAR` | smallint |  | Option to transfer the exchange rate |
+| `IRS_EKLE_ACIKLAMA_2` | smallint |  | Option to add the second description on dispatch notes |
+| `IRS_DISMODUL_BILG_GONDER` | smallint |  | Option to send external module data on dispatch notes |
+| `IRS_VADE_EKLE` | smallint |  | Option to add the due date on dispatch notes |
+| `IRS_OPS_YAZI_ILE` | smallint |  | Option to add the amount in words on dispatch notes |
+| `IRS_EKLE_CARI_BAKIYE` | smallint |  | Option to add the account balance on dispatch notes |
+| `IRS_TEDARIKCI_STKKODU_EKLE` | smallint |  | Option to add the supplier stock code on dispatch notes |
+| `IRS_HRK_ACIKLAMA` | smallint |  | Description on the dispatch note line option |
+| `IRS_HRK_SERINO` | smallint |  | Serial number on the dispatch note line option |
+| `IRS_DOSYA_OLARAK_EKLE` | smallint |  | Option to attach the dispatch note as a file |
+| `IRS_FATURA_NO_GUNCELLE` | smallint |  | Option to update the document number on dispatch notes |
+| `IRS_TASLAK_DURUMU` | smallint |  | Draft status of the dispatch note |
+| `IRS_OPS_SEVK_TARIHI` | smallint |  | Shipping date option on dispatch notes |
+| `FATURA_HAREKET_FIYAT_YUVARLA` | smallint |  | Option to round the invoice line price |
+| `HRK_SERINO_GTARIHI` | smallint |  | Warranty date of the serial number on the line option |
+| `AUTO_GIB_MUKELLEF_SORGULAMA` | smallint |  | Option to query taxpayer status automatically |
+| `FATURAHRSORT` | varchar | 40 | Sort field of the invoice lines |
+| `FATURAHRSORT_DESC` | smallint |  | Descending sort option for invoice lines |
+| `IRSALIYEHRSORT` | varchar | 40 | Sort field of the dispatch note lines |
+| `IRSALIYEHRSORT_DESC` | smallint |  | Descending sort option for dispatch note lines |
+| `IRSALIYEDEN_BILGI_AL` | smallint |  | Option to take data from the dispatch note |
+| `DISMODUL_IRS_DESPATCH` | smallint |  | Meaning not known |
+| `IRSALIYE_FIYAT_SIFIR` | smallint |  | Option to send the dispatch note price as zero |
+| `ADIS_DOSYA_OLARAK_EKLE` | smallint |  | Option to attach the check as a file |
+| `ADIS_OPS_YAZI_ILE` | smallint |  | Option to add the amount in words on the check |
+| `ADIS_HRK_ACIKLAMA` | smallint |  | Description on the check line option |
+| `ADISYON_NO_GUNCELLE` | smallint |  | Option to update the check number |
+| `EMUH_GVSTOPAJ_BOS` | smallint |  | Meaning not known |
+| `ADIS_ODEME_ACIKLAMA` | smallint |  | Payment description on the check option |
+| `EARS_TEKNOLOJIK_SERI` | smallint |  | Technological device serial option for e-Archive |
+| `EFAT_TIBBICIHAZ_SERI` | smallint |  | Medical device serial option for e-Invoice |
+| `IRS_MAIL_BOS` | smallint |  | Meaning not known |
+| `EKLE_MUSTAHSIL_ADVEUNVAN` | smallint |  | Option to add name and title on producer receipts |
 
 ## EFATURA_FIRMA
 
@@ -68,8 +131,6 @@ List of registered e-delivery note users
 
 Matching definitions for incoming e-invoices
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -85,7 +146,9 @@ Matching definitions for incoming e-invoices
 | `EARSIV` | smallint |  | E-archive invoice |
 | `BLSTKODU` | bigint |  | Number of the linked record (`STOK.BLKODU`) |
 | `BLHZMKODU` | bigint |  | Number of the linked record (`HIZMET.BLKODU`) |
-| `TICARI_UNVANI` | varchar |  | Company name |
+| `TICARI_UNVANI` | varchar | 250 | Company name |
+| `HAREKET_ESLESTIRME` | smallint |  | Line matching option |
+| `TEK_SATIRA_BIRLESTIR` | smallint |  | Option to merge into one line |
 
 **Related tables**
 
@@ -99,8 +162,6 @@ Matching definitions for incoming e-invoices
 
 First-level details of an e-invoice matching
 
-> The field list is not complete; only fields with a clear meaning are listed.
-
 **Primary key:** `BLKODU`
 
 **Fields**
@@ -109,12 +170,13 @@ First-level details of an e-invoice matching
 |---|---|---|---|
 | `BLKODU` | bigint |  | Record number (primary key) |
 | `BLMASKODU` | bigint |  | Number of the parent record |
+| `ADRES_KARSILASTIRMA` | varchar | 200 | Address comparison data |
+| `XML_NODE` | varchar | 200 | XML node |
+| `XML_KARSILASTIRMA` | varchar | 200 | XML comparison value |
 
 ## EFATURA_ESL_DETAY2
 
 Second-level details of an e-invoice matching
-
-> The field list is not complete; only fields with a clear meaning are listed.
 
 **Primary key:** `BLKODU`
 
@@ -128,7 +190,8 @@ Second-level details of an e-invoice matching
 | `BLHZMKODU` | bigint |  | Number of the linked record (`HIZMET.BLKODU`) |
 | `MODUL_KODU` | smallint |  | Module code |
 | `VERGI_KODU` | varchar | 10 | Tax code |
-| `HIZMET_ADI` | varchar |  | Service name |
+| `HIZMET_ADI` | varchar | 250 | Service name |
+| `BLESLKODU` | bigint |  | Number of the linked record; the target table is not certain |
 
 **Related tables**
 

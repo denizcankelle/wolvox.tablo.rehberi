@@ -4,17 +4,15 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`ITHALAT`](#ithalat) | İthalat dosyaları | 25 |
-| [`ITHALAT_GIRIS`](#ithalat_giris) | İthalat girişleri | 10 |
-| [`ITHALAT_GIRIS_STOK`](#ithalat_giris_stok) | İthalat girişindeki stoklar | 14 |
-| [`ITHALAT_GIRIS_MALIYET`](#ithalat_giris_maliyet) | İthalat girişinin ek maliyetleri | 6 |
-| [`ITHALAT_GIRIS_SERINO`](#ithalat_giris_serino) | İthalat girişinin seri numaraları | 13 |
+| [`ITHALAT`](#ithalat) | İthalat dosyaları | 29 |
+| [`ITHALAT_GIRIS`](#ithalat_giris) | İthalat girişleri | 11 |
+| [`ITHALAT_GIRIS_STOK`](#ithalat_giris_stok) | İthalat girişindeki stoklar | 18 |
+| [`ITHALAT_GIRIS_MALIYET`](#ithalat_giris_maliyet) | İthalat girişinin ek maliyetleri | 9 |
+| [`ITHALAT_GIRIS_SERINO`](#ithalat_giris_serino) | İthalat girişinin seri numaraları | 15 |
 
 ## ITHALAT
 
 İthalat dosyaları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -47,18 +45,22 @@
 | `DEGISTIRME_TARIHI` | timestamp |  | Son değişiklik zamanı |
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
 | `STOK_HESAP_KODU` | varchar | 30 | Stok hesap kodu |
+| `GUMRUK_BYN_TARIHI` | timestamp |  | Gümrük beyanname tarihi |
+| `GUMRUK_BYN_NO` | varchar | 30 | Gümrük beyanname numarası |
+| `TASIYICI_BLCRKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
+| `GUMRUK_MUSAVIR_BLCRKODU` | bigint |  | Bağlı kaydın numarası (`CARI.BLKODU`) |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BLCRKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir |
+| `TASIYICI_BLCRKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir * |
+| `GUMRUK_MUSAVIR_BLCRKODU` | [`CARI`](04-cari.md#cari) | BLKODU ile eşleşir * |
 
 ## ITHALAT_GIRIS
 
 İthalat girişleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -76,12 +78,17 @@
 | `DEGISTIRME_TARIHI` | timestamp |  | Son değişiklik zamanı |
 | `SUBE_KODU` | varchar | 30 | Şube kodu |
 | `DEPO_ADI` | varchar | 30 | Depo adı |
+| `ITHALAT_BLKODU` | bigint |  | Bağlı kaydın numarası (`ITHALAT.BLKODU`) |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `ITHALAT_BLKODU` | [`ITHALAT`](#ithalat) | BLKODU ile eşleşir * |
 
 ## ITHALAT_GIRIS_STOK
 
 İthalat girişindeki stoklar
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -103,6 +110,10 @@
 | `DVZ_TUTARI_SON` | double precision |  | Son tutar (döviz) |
 | `DOVIZ_ALIS` | double precision |  | Belge anındaki alış kuru |
 | `DOVIZ_SATIS` | double precision |  | Belge anındaki satış kuru |
+| `KPB_EKMLY_FIYATI` | double precision |  | Ek maliyet fiyatı, ana para birimi |
+| `KPB_EKMLY_TUTARI` | double precision |  | Ek maliyet tutarı, ana para birimi |
+| `DVZ_EKMLY_FIYATI` | double precision |  | Ek maliyet fiyatı, döviz |
+| `DVZ_EKMLY_TUTARI` | double precision |  | Ek maliyet tutarı, döviz |
 
 **İlişkiler**
 
@@ -114,8 +125,6 @@
 ## ITHALAT_GIRIS_MALIYET
 
 İthalat girişinin ek maliyetleri
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -129,6 +138,9 @@
 | `DAGITIM_SEKLI` | smallint |  | Dağıtım şekli |
 | `DAGITIM_TUTARI` | double precision |  | Dağıtım tutarı |
 | `BLFORMULKODU` | bigint |  | Bağlı kaydın numarası (`ENBOY_FORMUL_TANIM.BLKODU`) |
+| `TUM_URUNLERE_YANSIT` | smallint |  | Bütün ürünlere yansıtma seçeneği |
+| `DAGITILAN_TUTAR` | double precision |  | Dağıtılan tutar |
+| `DAGITIM_BLFHKODLARI` | varchar | 500 | Dağıtımın yapıldığı fatura satırları |
 
 **İlişkiler**
 
@@ -141,8 +153,6 @@
 ## ITHALAT_GIRIS_SERINO
 
 İthalat girişinin seri numaraları
-
-> Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.
 
 **Birincil anahtar:** `BLKODU`
 
@@ -163,6 +173,8 @@
 | `MIKTARI` | double precision |  | Miktar |
 | `SON_KULLANMA_TARIHI` | timestamp |  | Son kullanma tarihi |
 | `URETIM_TARIHI` | timestamp |  | Üretim tarihi |
+| `BLIHKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
+| `BLIGKODU` | bigint |  | Bağlı kaydın numarası, hedef tablosu kesin değil |
 
 **İlişkiler**
 

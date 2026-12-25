@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EFATURA_AYAR tablosu: e-Belge (e-Fatura, e-Arşiv, e-İrsaliye) ayarları | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox EFATURA_AYAR tablosu: e-Belge (e-Fatura, e-Arşiv, e-İrsaliye) ayarları. 7 alanın Türkçe açıklaması ve tipi: BLKODU, FIRMA_KODU, MAIL_KONU.">
+<meta name="description" content="Akınsoft Wolvox EFATURA_AYAR tablosu: e-Belge (e-Fatura, e-Arşiv, e-İrsaliye) ayarları. 72 alanın Türkçe açıklaması ve tipi: BLKODU, FIRMA_KODU, MAIL_KONU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/EFATURA_AYAR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/EFATURA_AYAR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/EFATURA_AYAR.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Tablo Rehberi</a> / <a href="../tablolar.html#m6">e-Belge</a></nav>
 <h1><code>EFATURA_AYAR</code> tablosu</h1>
 <p>e-Belge (e-Fatura, e-Arşiv, e-İrsaliye) ayarları. Akınsoft Wolvox veritabanında, e-Belge modülünde yer alır.</p>
-<p class="not">Alan listesi eksiksiz değildir, anlamı açık olan alanlar yazıldı.</p>
 <p>Birincil anahtar: <code>BLKODU</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -28,6 +27,71 @@
 <tr><td><code>CARI_SENARYO</code></td><td>Carinin senaryosu</td><td>smallint</td></tr>
 <tr><td><code>CARI_HESAP</code></td><td>Cari hesap</td><td>smallint</td></tr>
 <tr><td><code>ENTEGRATOR</code></td><td>e-Belge entegratörü</td><td>smallint</td></tr>
+<tr><td><code>VERGIKODU_OTV</code></td><td>ÖTV vergi kodu</td><td>varchar (5)</td></tr>
+<tr><td><code>GUNCELLEME_TARIHI</code></td><td>Güncelleme tarihi</td><td>timestamp</td></tr>
+<tr><td><code>PORTAL_USER</code></td><td>Portal kullanıcı adı</td><td>varchar (50)</td></tr>
+<tr><td><code>PORTAL_PWD</code></td><td>Portal şifresi</td><td>varchar (25)</td></tr>
+<tr><td><code>WS_USER</code></td><td>Web servis kullanıcı adı</td><td>varchar (50)</td></tr>
+<tr><td><code>WS_PWD</code></td><td>Web servis şifresi</td><td>varchar (25)</td></tr>
+<tr><td><code>EKLE_ACIKLAMA_2</code></td><td>İkinci açıklamayı ekleme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>EKLE_SAHISFRM_UNVAN</code></td><td>Şahıs firmasının unvanını ekleme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>EKLE_ACIK_ADRES</code></td><td>Açık adresi ekleme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>FATURA_NO_GUNCELLE</code></td><td>Fatura numarasını güncelleme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>MAIL_SABLON</code></td><td>E-posta şablonu</td><td>blob</td></tr>
+<tr><td><code>MAIL_CARI_YETKDEP</code></td><td>E-posta gidecek yetkilinin bölümü</td><td>varchar (30)</td></tr>
+<tr><td><code>CARI_GOND_TIPI</code></td><td>Cariye gönderim tipi</td><td>smallint</td></tr>
+<tr><td><code>DOSYA_OLARAK_EKLE</code></td><td>Dosya olarak ekleme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>OTMGONDER_EFATURA</code></td><td>e-Faturayı otomatik gönderme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>OTMGONDER_EARSIV</code></td><td>e-Arşivi otomatik gönderme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>CARIKYT_MAILKNT</code></td><td>Cari kaydında e-posta kontrolü seçeneği</td><td>smallint</td></tr>
+<tr><td><code>CARIKYT_VERGINOKNT</code></td><td>Cari kaydında vergi numarası kontrolü seçeneği</td><td>smallint</td></tr>
+<tr><td><code>OPS_YAZI_ILE</code></td><td>Tutarı yazıyla ekleme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>HRK_SERINO</code></td><td>Satırda seri numarası seçeneği</td><td>smallint</td></tr>
+<tr><td><code>HRK_ACIKLAMA</code></td><td>Satırda açıklama seçeneği</td><td>smallint</td></tr>
+<tr><td><code>DISMODUL_BILG_GONDER</code></td><td>Dış modül bilgisini gönderme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>EKLE_CARI_BAKIYE</code></td><td>Cari bakiyeyi ekleme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>VADE_EKLE</code></td><td>Vadeyi ekleme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>IMPORT_ORJ_STOK_ADI</code></td><td>İçe aktarmada özgün stok adını kullanma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>TASLAK_DURUMU</code></td><td>Taslak durumu</td><td>smallint</td></tr>
+<tr><td><code>GUNCELLEME_TARIHI_IRS</code></td><td>İrsaliye güncelleme tarihi</td><td>timestamp</td></tr>
+<tr><td><code>TEDARIKCI_STKKODU_EKLE</code></td><td>Tedarikçi stok kodunu ekleme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>FATURADAN_BILGI_AL</code></td><td>Bilgiyi faturadan alma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>KAPALI_FATURA_BILGILERI</code></td><td>Kapalı fatura bilgileri seçeneği</td><td>smallint</td></tr>
+<tr><td><code>GONDERICI_POSTA_KUTUSU</code></td><td>Gönderici posta kutusu</td><td>varchar (250)</td></tr>
+<tr><td><code>EMAIL_GONDERILSIN</code></td><td>E-posta gönderme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>DOVIZ_KUR_AKTAR</code></td><td>Döviz kurunu aktarma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>IRS_EKLE_ACIKLAMA_2</code></td><td>İrsaliyede ikinci açıklamayı ekleme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>IRS_DISMODUL_BILG_GONDER</code></td><td>İrsaliyede dış modül bilgisini gönderme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>IRS_VADE_EKLE</code></td><td>İrsaliyede vadeyi ekleme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>IRS_OPS_YAZI_ILE</code></td><td>İrsaliyede tutarı yazıyla ekleme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>IRS_EKLE_CARI_BAKIYE</code></td><td>İrsaliyede cari bakiyeyi ekleme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>IRS_TEDARIKCI_STKKODU_EKLE</code></td><td>İrsaliyede tedarikçi stok kodunu ekleme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>IRS_HRK_ACIKLAMA</code></td><td>İrsaliye satırında açıklama seçeneği</td><td>smallint</td></tr>
+<tr><td><code>IRS_HRK_SERINO</code></td><td>İrsaliye satırında seri numarası seçeneği</td><td>smallint</td></tr>
+<tr><td><code>IRS_DOSYA_OLARAK_EKLE</code></td><td>İrsaliyeyi dosya olarak ekleme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>IRS_FATURA_NO_GUNCELLE</code></td><td>İrsaliyede belge numarasını güncelleme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>IRS_TASLAK_DURUMU</code></td><td>İrsaliyenin taslak durumu</td><td>smallint</td></tr>
+<tr><td><code>IRS_OPS_SEVK_TARIHI</code></td><td>İrsaliyede sevk tarihi seçeneği</td><td>smallint</td></tr>
+<tr><td><code>FATURA_HAREKET_FIYAT_YUVARLA</code></td><td>Fatura satır fiyatını yuvarlama seçeneği</td><td>smallint</td></tr>
+<tr><td><code>HRK_SERINO_GTARIHI</code></td><td>Satırda seri numarasının garanti tarihi seçeneği</td><td>smallint</td></tr>
+<tr><td><code>AUTO_GIB_MUKELLEF_SORGULAMA</code></td><td>GİB mükellef sorgusunu otomatik yapma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>FATURAHRSORT</code></td><td>Fatura satırlarının sıralama alanı</td><td>varchar (40)</td></tr>
+<tr><td><code>FATURAHRSORT_DESC</code></td><td>Fatura satırlarını azalan sıralama seçeneği</td><td>smallint</td></tr>
+<tr><td><code>IRSALIYEHRSORT</code></td><td>İrsaliye satırlarının sıralama alanı</td><td>varchar (40)</td></tr>
+<tr><td><code>IRSALIYEHRSORT_DESC</code></td><td>İrsaliye satırlarını azalan sıralama seçeneği</td><td>smallint</td></tr>
+<tr><td><code>IRSALIYEDEN_BILGI_AL</code></td><td>Bilgiyi irsaliyeden alma seçeneği</td><td>smallint</td></tr>
+<tr><td><code>DISMODUL_IRS_DESPATCH</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
+<tr><td><code>IRSALIYE_FIYAT_SIFIR</code></td><td>İrsaliye fiyatını sıfır gönderme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>ADIS_DOSYA_OLARAK_EKLE</code></td><td>Adisyonu dosya olarak ekleme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>ADIS_OPS_YAZI_ILE</code></td><td>Adisyonda tutarı yazıyla ekleme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>ADIS_HRK_ACIKLAMA</code></td><td>Adisyon satırında açıklama seçeneği</td><td>smallint</td></tr>
+<tr><td><code>ADISYON_NO_GUNCELLE</code></td><td>Adisyon numarasını güncelleme seçeneği</td><td>smallint</td></tr>
+<tr><td><code>EMUH_GVSTOPAJ_BOS</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
+<tr><td><code>ADIS_ODEME_ACIKLAMA</code></td><td>Adisyonda ödeme açıklaması seçeneği</td><td>smallint</td></tr>
+<tr><td><code>EARS_TEKNOLOJIK_SERI</code></td><td>e-Arşivde teknolojik cihaz seri numarası seçeneği</td><td>smallint</td></tr>
+<tr><td><code>EFAT_TIBBICIHAZ_SERI</code></td><td>e-Faturada tıbbi cihaz seri numarası seçeneği</td><td>smallint</td></tr>
+<tr><td><code>IRS_MAIL_BOS</code></td><td>Açıklaması bilinmiyor</td><td>smallint</td></tr>
+<tr><td><code>EKLE_MUSTAHSIL_ADVEUNVAN</code></td><td>Müstahsilde ad ve unvanı ekleme seçeneği</td><td>smallint</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/moduller/07-ebelge.md#efatura_ayar">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

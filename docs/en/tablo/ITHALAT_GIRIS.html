@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ITHALAT_GIRIS table: Import receipts | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table ITHALAT_GIRIS: Import receipts. Descriptions and types of its 10 fields: BLKODU, KODU, ACIKLAMA, TARIHI, KAYDEDEN, DEGISTIREN.">
+<meta name="description" content="Akınsoft Wolvox table ITHALAT_GIRIS: Import receipts. Descriptions and types of its 11 fields: BLKODU, KODU, ACIKLAMA, TARIHI, KAYDEDEN, DEGISTIREN.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ITHALAT_GIRIS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/ITHALAT_GIRIS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/ITHALAT_GIRIS.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m13">Imports</a></nav>
 <h1><code>ITHALAT_GIRIS</code> table</h1>
 <p>Import receipts. Part of the Imports module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -31,6 +30,11 @@
 <tr><td><code>DEGISTIRME_TARIHI</code></td><td>Last change time</td><td>timestamp</td></tr>
 <tr><td><code>SUBE_KODU</code></td><td>Branch code</td><td>varchar (30)</td></tr>
 <tr><td><code>DEPO_ADI</code></td><td>Warehouse name</td><td>varchar (30)</td></tr>
+<tr><td><code>ITHALAT_BLKODU</code></td><td>Number of the linked record (<code>ITHALAT.BLKODU</code>)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ITHALAT_BLKODU</code></td><td><a href="ITHALAT.html"><code>ITHALAT</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="ITHALAT_GIRIS_STOK.html"><code>ITHALAT_GIRIS_STOK</code></a>, <a href="ITHALAT_GIRIS_MALIYET.html"><code>ITHALAT_GIRIS_MALIYET</code></a></p>

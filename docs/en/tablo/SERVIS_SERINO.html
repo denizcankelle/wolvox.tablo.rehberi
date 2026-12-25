@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SERVIS_SERINO table: Serial numbers of a service line | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table SERVIS_SERINO: Serial numbers of a service line. Descriptions and types of its 11 fields: BLKODU, BLMASKODU, BLSTKODU, TUTAR_TURU.">
+<meta name="description" content="Akınsoft Wolvox table SERVIS_SERINO: Serial numbers of a service line. Descriptions and types of its 12 fields: BLKODU, BLMASKODU, BLSTKODU, TUTAR_TURU.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SERVIS_SERINO.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/SERVIS_SERINO.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/SERVIS_SERINO.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m14">Technical Service</a></nav>
 <h1><code>SERVIS_SERINO</code> table</h1>
 <p>Serial numbers of a service line. Part of the Technical Service module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -32,11 +31,13 @@
 <tr><td><code>ACIKLAMA</code></td><td>Description</td><td>varchar (60)</td></tr>
 <tr><td><code>GARANTI_TARIHI</code></td><td>Warranty date</td><td>timestamp</td></tr>
 <tr><td><code>MIKTARI</code></td><td>Quantity</td><td>double precision</td></tr>
+<tr><td><code>BLSRKODU</code></td><td>Number of the linked record (<code>SERVIS.BLKODU</code>)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLMASKODU</code></td><td><a href="SERVIS.html"><code>SERVIS</code></a></td><td>matches BLKODU *</td></tr>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
+<tr><td><code>BLSRKODU</code></td><td><a href="SERVIS.html"><code>SERVIS</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/15-servis.md#servis_serino">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

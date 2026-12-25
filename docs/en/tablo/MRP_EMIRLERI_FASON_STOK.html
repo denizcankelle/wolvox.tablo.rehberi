@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MRP_EMIRLERI_FASON_STOK table: Items held by a subcontractor | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table MRP_EMIRLERI_FASON_STOK: Items held by a subcontractor. Descriptions and types of its 12 fields: BLKODU, BLSTKODU, MIKTARI.">
+<meta name="description" content="Akınsoft Wolvox table MRP_EMIRLERI_FASON_STOK: Items held by a subcontractor. Descriptions and types of its 23 fields: BLKODU, BLSTKODU, MIKTARI.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_EMIRLERI_FASON_STOK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/MRP_EMIRLERI_FASON_STOK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/MRP_EMIRLERI_FASON_STOK.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m11">Production (MRP)</a></nav>
 <h1><code>MRP_EMIRLERI_FASON_STOK</code> table</h1>
 <p>Items held by a subcontractor. Part of the Production (MRP) module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <p>Primary key: <code>BLKODU</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -33,11 +32,24 @@
 <tr><td><code>BIRIMI</code></td><td>Unit</td><td>varchar (15)</td></tr>
 <tr><td><code>BIRIM_KATSAYI</code></td><td>Unit factor</td><td>double precision</td></tr>
 <tr><td><code>STOK_TIPI</code></td><td>Item type</td><td>smallint</td></tr>
+<tr><td><code>BLURKODU</code></td><td>Number of the linked record (<code>MRP_EMIRLERI.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>BLURHRKODU</code></td><td>Number of the linked record (<code>MRP_EMIRLERI_DETAY.BLKODU</code>)</td><td>bigint</td></tr>
+<tr><td><code>PLN_MALIYET_YM</code></td><td>Planned semi-finished cost</td><td>double precision</td></tr>
+<tr><td><code>PLN_MALIYET_ARATOP</code></td><td>Subtotal of the planned cost</td><td>double precision</td></tr>
+<tr><td><code>PLN_MALIYET_FIRE</code></td><td>Planned waste cost</td><td>double precision</td></tr>
+<tr><td><code>PLN_MALIYET_GENTOP</code></td><td>Grand total of the planned cost</td><td>double precision</td></tr>
+<tr><td><code>SNC_MALIYET_YM</code></td><td>Actual semi-finished cost</td><td>double precision</td></tr>
+<tr><td><code>SNC_MALIYET_ARATOP</code></td><td>Subtotal of the actual cost</td><td>double precision</td></tr>
+<tr><td><code>SNC_MALIYET_FIRE</code></td><td>Actual waste cost</td><td>double precision</td></tr>
+<tr><td><code>SNC_MALIYET_GENTOP</code></td><td>Grand total of the actual cost</td><td>double precision</td></tr>
+<tr><td><code>MIKTARI_YM</code></td><td>Semi-finished quantity</td><td>double precision</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BLSTKODU</code></td><td><a href="STOK.html"><code>STOK</code></a></td><td>matches BLKODU</td></tr>
 <tr><td><code>BLMASKODU</code></td><td><a href="MRP_EMIRLERI_FASON.html"><code>MRP_EMIRLERI_FASON</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLURKODU</code></td><td><a href="MRP_EMIRLERI.html"><code>MRP_EMIRLERI</code></a></td><td>matches BLKODU *</td></tr>
+<tr><td><code>BLURHRKODU</code></td><td><a href="MRP_EMIRLERI_DETAY.html"><code>MRP_EMIRLERI_DETAY</code></a></td><td>matches BLKODU *</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/12-uretim.md#mrp_emirleri_fason_stok">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

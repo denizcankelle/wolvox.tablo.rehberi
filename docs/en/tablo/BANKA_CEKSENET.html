@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BANKA_CEKSENET table: Cheques and notes given to a bank | Akınsoft Wolvox</title>
-<meta name="description" content="Akınsoft Wolvox table BANKA_CEKSENET: Cheques and notes given to a bank. Descriptions and types of its 5 fields: BLMASKODU, TANIMI, BASLANGIC_NO, BITIS_NO.">
+<meta name="description" content="Akınsoft Wolvox table BANKA_CEKSENET: Cheques and notes given to a bank. Descriptions and types of its 10 fields: BLMASKODU, TANIMI, BASLANGIC_NO, BITIS_NO.">
 <link rel="canonical" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BANKA_CEKSENET.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/tablo/BANKA_CEKSENET.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/wolvox.tablo.rehberi/en/tablo/BANKA_CEKSENET.html">
@@ -17,7 +17,6 @@
 <nav><a href="../">Akınsoft Wolvox Table Guide</a> / <a href="../tablolar.html#m9">Cash and Bank</a></nav>
 <h1><code>BANKA_CEKSENET</code> table</h1>
 <p>Cheques and notes given to a bank. Part of the Cash and Bank module in the Akınsoft Wolvox database.</p>
-<p class="not">The field list is not complete; only fields with a clear meaning are listed.</p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>BLMASKODU</code></td><td>Number of the parent record</td><td>bigint</td></tr>
@@ -25,6 +24,11 @@
 <tr><td><code>BASLANGIC_NO</code></td><td>Start number</td><td>integer</td></tr>
 <tr><td><code>BITIS_NO</code></td><td>End number</td><td>integer</td></tr>
 <tr><td><code>BLKODU</code></td><td>Record number (primary key)</td><td>bigint</td></tr>
+<tr><td><code>HAZIR_NO</code></td><td>Prepared number</td><td>integer</td></tr>
+<tr><td><code>BAGLI_HESAPNO</code></td><td>Linked account number</td><td>varchar (30)</td></tr>
+<tr><td><code>BASINA_EKLE</code></td><td>Text added at the start</td><td>varchar (6)</td></tr>
+<tr><td><code>BASAMAK_SAYISI</code></td><td>Number of digits</td><td>smallint</td></tr>
+<tr><td><code>HESAP_KODUCEK</code></td><td>Cheque account code</td><td>varchar (30)</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/blob/main/en/modules/10-kasa-banka.md#banka_ceksenet">Open on GitHub</a>, <a href="https://github.com/denizcankelle/wolvox.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
