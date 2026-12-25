@@ -1,0 +1,12 @@
+[
+["akinsoft-wolvox-acik-siparisler", "Akınsoft Wolvox açık siparişler SQL sorgusu", "Akınsoft Wolvox: open orders SQL query", ["SIPARIS", "SIPARISHR"]],
+["akinsoft-wolvox-aylik-satis", "Akınsoft Wolvox aylık satış SQL sorgusu", "Akınsoft Wolvox: monthly sales SQL query", ["FATURA"]],
+["akinsoft-wolvox-cari-bakiye", "Akınsoft Wolvox cari bakiye SQL sorgusu", "Akınsoft Wolvox: account balances SQL query", ["CARI", "CARIHR"]],
+["akinsoft-wolvox-cari-ekstre", "Akınsoft Wolvox cari ekstre SQL sorgusu", "Akınsoft Wolvox: account statement SQL query", ["CARIHR", "CARI"]],
+["akinsoft-wolvox-cari-yaslandirma", "Akınsoft Wolvox cari yaşlandırma SQL sorgusu", "Akınsoft Wolvox: account ageing SQL query", ["CARIHR", "CARI"]],
+["akinsoft-wolvox-cek-senet-vadeleri", "Akınsoft Wolvox çek ve senet vadeleri SQL sorgusu", "Akınsoft Wolvox: check and note due dates SQL query", ["CEK_SENET", "CARI"]],
+["akinsoft-wolvox-en-cok-satan-urunler", "Akınsoft Wolvox en çok satan ürünler SQL sorgusu", "Akınsoft Wolvox: best-selling items SQL query", ["FATURAHR", "FATURA"]],
+["akinsoft-wolvox-hareketsiz-stok", "Akınsoft Wolvox hareketsiz stok SQL sorgusu", "Akınsoft Wolvox: slow-moving stock SQL query", ["STOK", "STOKHR"]],
+["akinsoft-wolvox-kdv-ozeti", "Akınsoft Wolvox KDV özeti SQL sorgusu", "Akınsoft Wolvox: VAT summary SQL query", ["FATURAHR", "FATURA"]],
+["akinsoft-wolvox-stok-miktari", "Akınsoft Wolvox stok miktarı SQL sorgusu", "Akınsoft Wolvox: stock quantity SQL query", ["STOK", "STOKHR"]]
+]
